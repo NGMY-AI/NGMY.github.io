@@ -8,10 +8,10 @@ Ld(d){var w
 if(d===0)return $.Ei()
 if(d===1)return $.a5s()
 if(d===2)return $.i_r()
-if(Math.abs(d)<4294967296)return C.bfg(A.n.L(d))
+if(Math.abs(d)<4294967296)return C.bfh(A.n.L(d))
 w=C.ilg(d)
 return w},
-bfg(d){var w,v,u,t,s=d<0
+bfh(d){var w,v,u,t,s=d<0
 if(s){if(d===-9223372036854776e3){w=new Uint16Array(4)
 w[3]=32768
 v=C.uD(4,w)
@@ -77,7 +77,7 @@ w&2&&B.ak(g)
 g[v]=(t|o)>>>0
 o=A.n.h_(u,r)}w&2&&B.ak(g)
 g[n]=o},
-cTB(d,e,f,g){var w,v=e-g
+cTC(d,e,f,g){var w,v=e-g
 if(v===0)for(w=e-1;w>=0;--w){v=d[w]-f[w]
 if(v!==0)return v}return v},
 ilh(d,e,f,g,h){var w,v,u
@@ -89,7 +89,7 @@ w&2&&B.ak(h)
 h[u]=v&65535
 v=v>>>16}w&2&&B.ak(h)
 h[e]=v},
-bfh(d,e,f,g,h){var w,v,u
+bfi(d,e,f,g,h){var w,v,u
 for(w=h.$flags|0,v=0,u=0;u<g;++u){v+=d[u]-f[u]
 w&2&&B.ak(h)
 h[u]=v&65535
@@ -117,11 +117,11 @@ return w},
 oL:function oL(d,e,f){this.a=d
 this.b=e
 this.c=f},
-cTC:function cTC(){},
 cTD:function cTD(){},
-cTE:function cTE(d,e){this.a=d
+cTE:function cTE(){},
+cTF:function cTF(d,e){this.a=d
 this.b=e},
-cTF:function cTF(d){this.a=d},
+cTG:function cTG(d){this.a=d},
 aWd:function aWd(d,e){this.a=d
 this.b=e},
 hAu(d,e,f){var w=new C.TV(d,A.n.ao(Date.now(),1000),e)
@@ -135,17 +135,17 @@ _.as=_.Q=null
 _.at=f},
 a6t:function a6t(d,e){this.a=d
 this.b=e},
-bOs:function bOs(d){this.a=d
+bOt:function bOt(d){this.a=d
 this.c=this.b=0},
-i2Z(){return new C.bME()},
-bME:function bME(){var _=this
+i2Z(){return new C.bMF()},
+bMF:function bMF(){var _=this
 _.ax=_.at=_.as=_.Q=_.z=_.y=_.x=_.w=_.r=_.f=_.e=_.d=_.c=_.b=_.a=$
 _.ay=0
 _.ch=-1
 _.cx=_.CW=0
 _.fr=_.dy=_.dx=_.db=_.cy=$
 _.fx=0},
-cLe:function cLe(d){var _=this
+cLf:function cLf(d){var _=this
 _.a=-1
 _.r=_.f=0
 _.x=d},
@@ -154,18 +154,18 @@ if(d.gau(d))return new Uint8Array(0)
 w=new Uint8Array(B.cd(d.gd9z(d)))
 v=f*2+2
 u=C.hIG(C.hII(),64)
-t=new C.ctZ(u)
+t=new C.cu_(u)
 u=u.b
 u===$&&B.d()
 t.c=new Uint8Array(u)
-t.a=new C.cu_(e,1000,v)
+t.a=new C.cu0(e,1000,v)
 s=new Uint8Array(v)
 return A.aI.dm(s,0,t.cX_(w,0,s,0))},
-cLc:function cLc(d,e){this.c=d
+cLd:function cLd(d,e){this.c=d
 this.d=e},
 aB0:function aB0(d,e){this.a=d
 this.b=e},
-cLf:function cLf(d,e,f,g){var _=this
+cLg:function cLg(d,e,f,g){var _=this
 _.b=0
 _.c=d
 _.w=_.r=_.f=_.e=_.d=0
@@ -176,11 +176,11 @@ _.Q=null
 _.at=f
 _.ay=_.ax=null
 _.ch=g},
-bdT:function bdT(){var _=this
+bdU:function bdU(){var _=this
 _.as=_.Q=_.y=_.x=_.w=_.a=0
 _.at=""
 _.ch=_.ax=null},
-cLd:function cLd(){this.a=$},
+cLe:function cLe(){this.a=$},
 hKt(d,e){var w,v,u=d.length
 if(u!==e.length)return!1
 for(w=0,v=0;v<u;++v)w|=d[v]^e[v]
@@ -192,7 +192,7 @@ d[1]=e>>>8&255
 d[2]=e>>>16&255
 d[3]=e>>>24&255
 for(w=4;w<=15;++w)d[w]=0},
-bLe:function bLe(d,e,f){var _=this
+bLf:function bLf(d,e,f){var _=this
 _.a=1
 _.b=d
 _.c=e
@@ -204,7 +204,7 @@ return(d&$.qY[e])<<e>>>0},
 oe(d,e){e&=31
 return(d>>>e|C.hyd(d,32-e))>>>0},
 hIH(d){var w,v=new C.awB()
-if(B.jk(d))v.aPK(d,null)
+if(B.jk(d))v.aPI(d,null)
 else{x.dl.a(d)
 w=d.a
 w===$&&B.d()
@@ -213,28 +213,28 @@ w=d.b
 w===$&&B.d()
 v.b=w}return v},
 hII(){var w=C.hIH(0),v=new Uint8Array(4),u=x.S
-u=new C.cu0(w,v,A.GB,5,B.c4(5,0,!1,u),B.c4(80,0,!1,u))
+u=new C.cu1(w,v,A.GB,5,B.c4(5,0,!1,u),B.c4(80,0,!1,u))
 u.iG(0)
 return u},
-hIG(d,e){var w=new C.ctX(d,e)
+hIG(d,e){var w=new C.ctY(d,e)
 w.b=20
 w.d=new Uint8Array(e)
 w.e=new Uint8Array(e+20)
 return w},
-ctW:function ctW(){},
-cu_:function cu_(d,e,f){this.a=d
+ctX:function ctX(){},
+cu0:function cu0(d,e,f){this.a=d
 this.b=e
 this.c=f},
-ctU:function ctU(){},
+ctV:function ctV(){},
 awA:function awA(d){this.a=d},
-ctZ:function ctZ(d){this.a=$
+cu_:function cu_(d){this.a=$
 this.b=d
 this.c=$},
-ctV:function ctV(){},
-ctT:function ctT(){},
+ctW:function ctW(){},
+ctU:function ctU(){},
 awB:function awB(){this.b=this.a=$},
-ctY:function ctY(){},
-cu0:function cu0(d,e,f,g,h,i){var _=this
+ctZ:function ctZ(){},
+cu1:function cu1(d,e,f,g,h,i){var _=this
 _.a=d
 _.b=e
 _.c=$
@@ -243,26 +243,26 @@ _.e=g
 _.f=h
 _.r=i
 _.w=$},
-ctX:function ctX(d,e){var _=this
+ctY:function ctY(d,e){var _=this
 _.a=d
 _.b=$
 _.c=e
 _.e=_.d=$},
-ctS:function ctS(){},
-ctR:function ctR(d){var _=this
+ctT:function ctT(){},
+ctS:function ctS(d){var _=this
 _.a=0
 _.b=$
 _.c=!1
 _.d=d},
-bWM:function bWM(){},
-bWN:function bWN(d){this.a=d},
+bWN:function bWN(){},
+bWO:function bWO(d){this.a=d},
 iot(d){if(d<0.36363636363636365)return 7.5625*d*d
 else if(d<0.7272727272727273){d-=0.5454545454545454
 return 7.5625*d*d+0.75}else if(d<0.9090909090909091){d-=0.8181818181818182
 return 7.5625*d*d+0.9375}d-=0.9545454545454546
 return 7.5625*d*d+0.984375},
-bfw:function bfw(){},
-cEp:function cEp(){},
+bfx:function bfx(){},
+cEq:function cEq(){},
 abb:function abb(d){this.a=d},
 iB7(d,e,f,g,h,i,j,k){var w,v,u,t,s,r,q,p=new C.fUd(15,d,f,e,g,h),o=i*i,n=A.h.S(i/1.4142135623730951)
 for(w=0;w<=n;++w){v=Math.sqrt(o-w*w)
@@ -292,9 +292,9 @@ w=1
 break}t=q.b
 s=t==null?null:J.t(t,"items")
 if(x.j.b(s)){t=J.cL(s,x.f)
-t=B.ct(t,new C.c7N(),t.$ti.k("L.E"),x.P)
+t=B.ct(t,new C.c7O(),t.$ti.k("L.E"),x.P)
 r=B.B(t,B.a3(t).k("L.E"))}else r=B.a([],x.bV)
-A.d.aZ(r,new C.c7O())
+A.d.aZ(r,new C.c7P())
 u=r
 w=1
 break
@@ -337,13 +337,13 @@ w=1
 break
 case 1:return B.h(u,v)}})
 return B.i($async$ar_,v)},
-c7P(d){return C.i8S(d)},
+c7Q(d){return C.i8S(d)},
 i8S(d){var w=0,v=B.j(x.dc),u,t=2,s=[],r,q,p,o,n,m
-var $async$c7P=B.e(function(e,f){if(e===1){s.push(f)
+var $async$c7Q=B.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:t=4
 o=B.ag("[^A-Za-z0-9_-]",!0,!1,!1,!1)
 w=7
-return B.b(T.ajN("ngmy_menu_lib_v1_zzslide_"+B.aD(d,o,""),A.hh),$async$c7P)
+return B.b(T.ajN("ngmy_menu_lib_v1_zzslide_"+B.aD(d,o,""),A.hh),$async$c7Q)
 case 7:r=f
 o=r.b
 q=o==null?null:J.t(o,"deck")
@@ -369,7 +369,7 @@ case 3:w=2
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
-return B.i($async$c7P,v)},
+return B.i($async$c7Q,v)},
 aqZ(d){var w=0,v=B.j(x.y),u,t,s,r
 var $async$aqZ=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:w=3
@@ -377,7 +377,7 @@ return B.b(C.aqY(),$async$aqZ)
 case 3:r=f
 if(r==null){u=!1
 w=1
-break}J.mI(r,new C.c7Q(d))
+break}J.mI(r,new C.c7R(d))
 w=4
 return B.b(B.mZ("ngmy_menu_lib_v1_zzslides_index",B.J(["items",r,"savedAt",new B.W(Date.now(),0,!1).aa().ag()],x.N,x.z),null),$async$aqZ)
 case 4:t=f
@@ -391,9 +391,9 @@ w=1
 break
 case 1:return B.h(u,v)}})
 return B.i($async$aqZ,v)},
-c7N:function c7N(){},
 c7O:function c7O(){},
-c7Q:function c7Q(d){this.a=d},
+c7P:function c7P(){},
+c7R:function c7R(d){this.a=d},
 iM4(d,e,f){return B.bX(A.L,null,new C.hck(e,f,null),d,!0,!0,!0,null,!1,!1,x.H)},
 hck:function hck(d,e,f){this.a=d
 this.b=e
@@ -616,7 +616,7 @@ case 1:return B.f(t.at(-1),v)}})
 return B.i($async$aje,v)},
 iM9(d,e){return B.a6(d,!1).ca(B.e4(new C.hcG(e),!0,null,x.H))},
 ill(d){var w=d.b
-return A.a.i(w.a)==="My Book"&&A.d.cE(w.d,new C.cUZ())},
+return A.a.i(w.a)==="My Book"&&A.d.cE(w.d,new C.cV_())},
 ph:function ph(d,e,f){this.a=d
 this.b=e
 this.c=f},
@@ -635,38 +635,38 @@ _.d=d
 _.e=!0
 _.f=e
 _.c=_.a=null},
-cUZ:function cUZ(){},
+cV_:function cV_(){},
+cV1:function cV1(d,e){this.a=d
+this.b=e},
+cV4:function cV4(d){this.a=d},
+cV5:function cV5(d){this.a=d},
+cV3:function cV3(){},
+cV6:function cV6(d,e){this.a=d
+this.b=e},
+cV2:function cV2(d){this.a=d},
+cV7:function cV7(){},
 cV0:function cV0(d,e){this.a=d
 this.b=e},
-cV3:function cV3(d){this.a=d},
-cV4:function cV4(d){this.a=d},
-cV2:function cV2(){},
-cV5:function cV5(d,e){this.a=d
-this.b=e},
-cV1:function cV1(d){this.a=d},
-cV6:function cV6(){},
-cV_:function cV_(d,e){this.a=d
-this.b=e},
-cV7:function cV7(){},
-cUV:function cUV(d){this.a=d},
-cUT:function cUT(d){this.a=d},
+cV8:function cV8(){},
+cUW:function cUW(d){this.a=d},
 cUU:function cUU(d){this.a=d},
-cUW:function cUW(d,e){this.a=d
+cUV:function cUV(d){this.a=d},
+cUX:function cUX(d,e){this.a=d
 this.b=e},
+cUT:function cUT(d){this.a=d},
 cUS:function cUS(d){this.a=d},
+cUQ:function cUQ(d,e){this.a=d
+this.b=e},
 cUR:function cUR(d){this.a=d},
+cUZ:function cUZ(){},
+cUY:function cUY(d){this.a=d},
 cUP:function cUP(d,e){this.a=d
 this.b=e},
-cUQ:function cUQ(d){this.a=d},
-cUY:function cUY(){},
-cUX:function cUX(d){this.a=d},
 cUO:function cUO(d,e){this.a=d
 this.b=e},
 cUN:function cUN(d,e){this.a=d
 this.b=e},
-cUM:function cUM(d,e){this.a=d
-this.b=e},
-cV8:function cV8(d){this.a=d},
+cV9:function cV9(d){this.a=d},
 a00:function a00(d,e,f){this.c=d
 this.d=e
 this.a=f},
@@ -679,36 +679,36 @@ _.w=d
 _.x=null
 _.y=!1
 _.c=_.a=null},
+cUg:function cUg(d){this.a=d},
 cUf:function cUf(d){this.a=d},
-cUe:function cUe(d){this.a=d},
-cUh:function cUh(d,e,f){this.a=d
-this.b=e
-this.c=f},
-cUp:function cUp(){},
-cUq:function cUq(d){this.a=d},
 cUi:function cUi(d,e,f){this.a=d
 this.b=e
 this.c=f},
-cUg:function cUg(d,e){this.a=d
-this.b=e},
-cUk:function cUk(d,e){this.a=d
+cUq:function cUq(){},
+cUr:function cUr(d){this.a=d},
+cUj:function cUj(d,e,f){this.a=d
+this.b=e
+this.c=f},
+cUh:function cUh(d,e){this.a=d
 this.b=e},
 cUl:function cUl(d,e){this.a=d
 this.b=e},
 cUm:function cUm(d,e){this.a=d
 this.b=e},
-cUj:function cUj(d){this.a=d},
-cUo:function cUo(d){this.a=d},
 cUn:function cUn(d,e){this.a=d
 this.b=e},
-cUv:function cUv(d){this.a=d},
-cUr:function cUr(d,e){this.a=d
+cUk:function cUk(d){this.a=d},
+cUp:function cUp(d){this.a=d},
+cUo:function cUo(d,e){this.a=d
 this.b=e},
+cUw:function cUw(d){this.a=d},
 cUs:function cUs(d,e){this.a=d
 this.b=e},
 cUt:function cUt(d,e){this.a=d
 this.b=e},
 cUu:function cUu(d,e){this.a=d
+this.b=e},
+cUv:function cUv(d,e){this.a=d
 this.b=e},
 aBz:function aBz(d,e,f,g,h,i){var _=this
 _.c=d
@@ -729,15 +729,15 @@ return new Uint8Array(B.cd(B.Jl(92).Ae(u,A.rH)))},
 hQz(d){var w,v,u,t
 for(w=d.z,v=w.length,u=0;u<v;++u){t=w[u]
 if(t.db==="marriage_locked_bg")return t}return null},
-bIJ(d,e,f,g,h){var w=0,v=B.j(x.H),u,t,s
-var $async$bIJ=B.e(function(i,j){if(i===1)return B.f(j,v)
+bIK(d,e,f,g,h){var w=0,v=B.j(x.H),u,t,s
+var $async$bIK=B.e(function(i,j){if(i===1)return B.f(j,v)
 for(;;)switch(w){case 0:t=C.ajP(e)
 s=t==null?null:C.hwF(t)
 if(s==null){w=1
 break}w=3
-return B.b(B.bX(A.L,null,new C.h30(s,t,f,g,h),d,!0,!0,!0,null,!1,!1,x.H),$async$bIJ)
+return B.b(B.bX(A.L,null,new C.h30(s,t,f,g,h),d,!0,!0,!0,null,!1,!1,x.H),$async$bIK)
 case 3:case 1:return B.h(u,v)}})
-return B.i($async$bIJ,v)},
+return B.i($async$bIK,v)},
 h36(a7,a8,a9){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4=null,a5=B.zy(A.cM.aM(A.a.aV(a7,A.a.c8(a7,",")+1))),a6=B.zy(a8)
 if(a5==null||a6==null)throw B.Y("Could not read the picture.")
 w=a9.a
@@ -846,7 +846,7 @@ a4=h
 a6=m.a
 a8=a6==null?b1:a6.dP(l+a3,k+a4,b1)
 e=a8==null?new B.i9():a8
-j+=Math.abs(J.bKR(f)-J.bKR(e))+Math.abs(f.gbb()-e.gbb())+Math.abs(J.bKP(f)-J.bKP(e));++i}if(i>0&&j/i<30)continue}}u=C.h36(u,new Uint8Array(B.cd(B.Jl(92).Ae(o,A.rH))),t)}d=u
+j+=Math.abs(J.bKS(f)-J.bKS(e))+Math.abs(f.gbb()-e.gbb())+Math.abs(J.bKQ(f)-J.bKQ(e));++i}if(i>0&&j/i<30)continue}}u=C.h36(u,new Uint8Array(B.cd(B.Jl(92).Ae(o,A.rH))),t)}d=u
 return d}catch(a9){return b3}},
 h30:function h30(d,e,f,g,h){var _=this
 _.a=d
@@ -868,30 +868,30 @@ _.w=_.r=null
 _.x=!1
 _.z=_.y=0
 _.c=_.a=null},
-dd2:function dd2(d,e,f){this.a=d
+dd3:function dd3(d,e,f){this.a=d
 this.b=e
 this.c=f},
-dd6:function dd6(d){this.a=d},
-dcZ:function dcZ(d,e,f){this.a=d
+dd7:function dd7(d){this.a=d},
+dd_:function dd_(d,e,f){this.a=d
 this.b=e
 this.c=f},
-dd_:function dd_(d){this.a=d},
-dd0:function dd0(d,e){this.a=d
-this.b=e},
+dd0:function dd0(d){this.a=d},
 dd1:function dd1(d,e){this.a=d
 this.b=e},
-dd3:function dd3(){},
-dd4:function dd4(d,e){this.a=d
+dd2:function dd2(d,e){this.a=d
 this.b=e},
+dd4:function dd4(){},
 dd5:function dd5(d,e){this.a=d
 this.b=e},
-dd9:function dd9(d){this.a=d},
-dd8:function dd8(d,e){this.a=d
+dd6:function dd6(d,e){this.a=d
 this.b=e},
 dda:function dda(d){this.a=d},
-dd7:function dd7(d,e){this.a=d
+dd9:function dd9(d,e){this.a=d
 this.b=e},
 ddb:function ddb(d){this.a=d},
+dd8:function dd8(d,e){this.a=d
+this.b=e},
+ddc:function ddc(d){this.a=d},
 hV1(d){var w="marriage_field_",v=d.db
 if(!A.a.Y(v,w))return null
 return A.d.gH(A.a.eu(v,w,"").split(":"))},
@@ -1005,7 +1005,7 @@ a2=a6.e
 a3=a6.f
 break}}d=w.z
 d.$flags&1&&B.ak(d,16)
-A.d.LC(d,new C.h39(e),!0)
+A.d.LB(d,new C.h39(e),!0)
 d=w.z
 a4=Date.now()
 a7=$.fz
@@ -1046,7 +1046,7 @@ case 7:r=f
 p=r.nX("ngmy_kiapo_hidden_presentations_"+A.a.i(d).toLowerCase())
 q=p==null?A.M:p
 o=q
-o=new B.O(o,C.iKl(),B.T(o).k("O<1,o>")).c1(0,new C.cjT())
+o=new B.O(o,C.iKl(),B.T(o).k("O<1,o>")).c1(0,new C.cjU())
 o=B.d9(o,o.$ti.k("L.E"))
 u=o
 w=1
@@ -1132,7 +1132,7 @@ r=p.aa().ag()
 m=q.h(0,"id")
 s.n(0,o,B.J(["at",r,"id",J.k(m==null?"":m)],u,u))}}},
 hoL(){var w=$.CL
-return w.bs(w,new C.cjU())},
+return w.bs(w,new C.cjV())},
 Xy(){var w=0,v=B.j(x.H),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3
 var $async$Xy=B.e(function(a4,a5){if(a4===1){s.push(a5)
 w=t}for(;;)switch(w){case 0:w=3
@@ -1145,7 +1145,7 @@ m=x.N
 l=x.z
 k=n.b(o.h(a2,"deletedByState"))?B.a1(n.a(o.h(a2,"deletedByState")),m,l):B.S(m,l)
 j=$.CM
-i=new B.cj(j,B.a3(j).k("cj<1,2>")).aR(0,new C.cjW(k))
+i=new B.cj(j,B.a3(j).k("cj<1,2>")).aR(0,new C.cjX(k))
 if(n.b(o.h(a2,"deletedByState")))C.hGy(n.a(o.h(a2,"deletedByState")))
 if(n.b(o.h(a2,"byState")))for(o=J.im(n.a(o.h(a2,"byState"))),o=o.gae(o);o.A();){j=o.gO(o)
 h=j.b
@@ -1190,7 +1190,7 @@ case 2:return B.f(s.at(-1),v)}})
 return B.i($async$Xy,v)},
 Pg(a2,a3){var w=0,v=B.j(x.H),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1
 var $async$Pg=B.e(function(a4,a5){if(a4===1){s.push(a5)
-w=t}for(;;)switch(w){case 0:if($.cjV&&!a3){w=1
+w=t}for(;;)switch(w){case 0:if($.cjW&&!a3){w=1
 break}i=$.hGx
 if(i&&!a3&&!a2){w=1
 break}w=!i||a3?3:4
@@ -1245,7 +1245,7 @@ w=18
 break
 case 15:w=2
 break
-case 18:case 14:$.cjV=!0
+case 18:case 14:$.cjW=!0
 case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$Pg,v)},
@@ -1309,22 +1309,22 @@ break}q=$.CL.h(0,o)
 n=q==null?null:q.hM()
 if(n==null){u=null
 w=1
-break}u=C.bID(n)
+break}u=C.bIE(n)
 w=1
 break
 case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$XA,v)},
-cjX(d){var w=0,v=B.j(x.y),u,t
-var $async$cjX=B.e(function(e,f){if(e===1)return B.f(f,v)
+cjY(d){var w=0,v=B.j(x.y),u,t
+var $async$cjY=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:w=3
-return B.b(C.Pg(!0,!1),$async$cjX)
+return B.b(C.Pg(!0,!1),$async$cjY)
 case 3:t=A.a.i(d).toLowerCase()
 u=$.CM.am(0,t)&&$.CL.h(0,t)==null
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$cjX,v)},
+return B.i($async$cjY,v)},
 aa1(d){var w=0,v=B.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h
 var $async$aa1=B.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:i=A.a.i(d).toLowerCase()
@@ -1339,7 +1339,7 @@ l=o==null?null:o.a
 if(l==null)l=""
 k=x.N
 n.n(0,i,B.J(["at",m,"id",l],k,k))
-$.cjV=!0
+$.cjW=!0
 w=4
 return B.b(C.Xz(),$async$aa1)
 case 4:w=5
@@ -1412,7 +1412,7 @@ g=A.a.i(h==null?"":h)
 h=i.db
 if((h==="__kiapo_video__"||A.a.Y(h,"__kiapo_video___"))&&A.a.Y(g,"data:"))i.at=null}$.CL.n(0,e,l)
 C.hoL()
-$.cjV=!0
+$.cjW=!0
 w=11
 return B.b(C.Xz(),$async$Ph)
 case 11:w=12
@@ -1519,7 +1519,7 @@ return C.eg(A.rZ,!1,j,A.aF,"marriage_field_"+d+":"+A.h.a1(g,3),4280640491,i,A.bm
 hP8(d){var w="marriage_field_",v=d.db
 if(!A.a.Y(v,w))return null
 return A.d.gH(A.a.eu(v,w,"").split(":"))},
-bID(a8){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5=null,a6="hati_kiapo_uongozi",a7="__kiapo_video___"
+bIE(a8){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5=null,a6="hati_kiapo_uongozi",a7="__kiapo_video___"
 if(a8.w!==a6)return a8
 w=a8.x
 v=w==null
@@ -1637,7 +1637,7 @@ break}else l=o
 w=12
 break
 case 11:w=13
-return B.b(C.cjX(p),$async$a4C)
+return B.b(C.cjY(p),$async$a4C)
 case 13:case 12:if(l){if(f.e!=null)f.M(x.q).f.T(B.b2(null,null,null,null,null,A.t,null,B.c("Hati ya Kiapo cha Uongozi ya "+p+" imefutwa na Admin. Admin pekee anaweza kuunda mpya.",null,null,null,null,null,null,null,null,null,null),null,A.Z,null,null,null,null,null,null,null,null,null,null))
 w=1
 break}if(!s){if(f.e!=null){q=f.M(x.q).f
@@ -1647,9 +1647,9 @@ break}h.$1(C.hwf(p))
 case 1:return B.h(u,v)}})
 return B.i($async$a4C,v)},
 fFX:function fFX(){},
-cjT:function cjT(){},
 cjU:function cjU(){},
-cjW:function cjW(d){this.a=d},
+cjV:function cjV(){},
+cjX:function cjX(d){this.a=d},
 h1Q:function h1Q(d){this.a=d},
 h1R:function h1R(){},
 fXe:function fXe(d){this.a=d},
@@ -1668,11 +1668,11 @@ aHX:function aHX(){var _=this
 _.d=null
 _.r=_.f=_.e=!1
 _.c=_.a=null},
-euI:function euI(d){this.a=d},
-euG:function euG(d){this.a=d},
-euH:function euH(d){this.a=d},
 euJ:function euJ(d){this.a=d},
+euH:function euH(d){this.a=d},
+euI:function euI(d){this.a=d},
 euK:function euK(d){this.a=d},
+euL:function euL(d){this.a=d},
 ko(d,e,f,g,h,i,j,k,l,m,n){var w=C.cC()
 return C.eg(e,!1,f,A.aF,k.length===0?"marriage_locked":"marriage_locked_"+k,4280640491,g,A.bm,h,"",i,w,null,"","",0,!1,"",j,D.aV,4280172719,2,d,0,0,"",D.c2,D.cV,l,m,n)},
 ht3(d){return C.ko("NGMY",A.K,d&16777215|251658240,60,A.u,0.09,-0.52,"watermark",0.5,-0.11,0.025)},
@@ -1705,7 +1705,7 @@ s=j+(l-0.025875)/2
 A.d.u(v,B.a([C.ko("AKUNA DENI",A.dL,r,22,A.u,l,0,"nim_akuna_deni",0.268,u,j),C.l9(0,0.025875,D.aV,r,2,"nim_akuna_box",0.046,t,s),C.ko("\u2713",A.K,r,18,A.u,0.029875,0,"nim_akuna_tick",0.046,t,s-0.002),C.l9(0,l,D.aV,0,0,"nim_akuna_hit",t+0.046-u,u,j)],w))}return v},
 ht4(d,e,f,g,h,i,j){var w=4293056712,v=h*0.56,u=f+v+0.01,t=u+0.08,s=f+h-t,r=""+e,q=f+0.026,p=v-0.026
 return B.a([C.ko(r+".",A.aU,i,13,A.C,0.024,0,"wln_"+d+"_"+r,0.026,f,g),C.M3("witness_"+d+"_"+r+"_name",q,g,p,A.aU,!0,16,j,"[Jina la Shahidi]"),C.aiu(q,g+A.h.D(0.0272,0.02,0.06),p,w),C.ko("Sahihi:",A.aU,j,15,A.a7,0.028,0,"wls_"+d+"_"+r,0.077,u,g),C.eg(A.aU,!1,4279310375,A.aF,"marriage_sign_"+d+"_witness_"+r,0,24,A.bm,A.a7,"",0.05,C.cC(),null,"","",0,!1,"",0,D.aV,0,2,"",0,0,"",D.c2,D.dZ,s,t,g-0.004),C.aiu(t,g+0.044,s,w)],x.u)},
-My(d,e){var w,v,u,t=x.mg,s=e!=null?B.a([e],t):B.a([D.cCh,D.dfM,D.dcf,D.dEE,D.cBU,D.dvt,D.dxK],t)
+My(d,e){var w,v,u,t=x.mg,s=e!=null?B.a([e],t):B.a([D.cCh,D.dfM,D.dcg,D.dEE,D.cBU,D.dvt,D.dxK],t)
 for(t=s.length,w=0;w<s.length;s.length===t||(0,B.I)(s),++w)for(v=A.d.gae(s[w]);v.A();){u=v.gO(0)
 if(u.a===d)return u}return null},
 hsm(d,e,f,g,h,i,j,k,l,m,n,o,p,q){var w,v,u,t,s=d.d,r=C.So(s)
@@ -1995,7 +1995,7 @@ a0=h
 a5=m.a
 a7=a5==null?a9:a5.dP(l+d,k+a0,a9)
 e=a7==null?new B.i9():a7
-j+=Math.abs(J.bKR(f)-J.bKR(e))+Math.abs(f.gbb()-e.gbb())+Math.abs(J.bKP(f)-J.bKP(e));++i}if(i>0&&j/i<30)return a9}}d=B.Jl(92).Ae(o,A.rH)
+j+=Math.abs(J.bKS(f)-J.bKS(e))+Math.abs(f.gbb()-e.gbb())+Math.abs(J.bKQ(f)-J.bKQ(e));++i}if(i>0&&j/i<30)return a9}}d=B.Jl(92).Ae(o,A.rH)
 return d}catch(a8){return a9}},
 So(d){var w
 switch(d.a){case 36:w=D.hVm
@@ -2031,7 +2031,7 @@ v=h.vV(v[1])
 m=h.grN()
 l=h.a
 k=e?"parents":"couple"
-return new B.buZ([l,"assets/hati/"+l+"_"+k+".jpg",(n-v)/m,(q-p)/o,u/t,s/r])},
+return new B.bv_([l,"assets/hati/"+l+"_"+k+".jpg",(n-v)/m,(q-p)/o,u/t,s/r])},
 isy(d7,d8,d9,e0,e1,e2,e3,e4,e5){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1=null,c2=4280640491,c3=4280172719,c4="marriage_locked",c5=4279310375,c6=4279673674,c7="Jina la Shahidi",c8="marriage_locked_",c9=new C.fG4(d7),d0=new C.fG0(d7,new C.fG5(d7),c9),d1=960/d7.grO(),d2=new C.fG1(d1,d7),d3=new C.fG3(),d4=B.a([],x.u),d5=e4==="HATI YA KUHOWA",d6=d7.a
 d6=d5?d6:d6+"_notitle"
 w=$.zw.h(0,d6)
@@ -2226,7 +2226,7 @@ if(C.hux(r)==null&&C.So(r)==null){w=4
 break}r=s.a
 if(!$.izj.K(0,r)){w=4
 break}w=6
-return B.b(C.bJn(d,$.hRf.c0(0,r,new C.h3a(s)),270,1.6),$async$a4Y)
+return B.b(C.bJo(d,$.hRf.c0(0,r,new C.h3a(s)),270,1.6),$async$a4Y)
 case 6:w=7
 return B.b($.aS.glZ(),$async$a4Y)
 case 7:w=4
@@ -2513,12 +2513,12 @@ _.aG=d0
 _.aN=d1
 _.aO=d2
 _.aP=d3},
-dlA:function dlA(){},
-dlw:function dlw(d){this.a=d},
+dlB:function dlB(){},
 dlx:function dlx(d){this.a=d},
 dly:function dly(d){this.a=d},
 dlz:function dlz(d){this.a=d},
-bje:function bje(d,e,f,g,h,i){var _=this
+dlA:function dlA(d){this.a=d},
+bjf:function bjf(d,e,f,g,h,i){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -2547,17 +2547,17 @@ this.b=e},
 ag7:function ag7(d,e,f){this.c=d
 this.d=e
 this.a=f},
-egB:function egB(){},
-egC:function egC(d,e,f,g){var _=this
+egC:function egC(){},
+egD:function egD(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
+egB:function egB(d,e){this.a=d
+this.b=e},
 egA:function egA(d,e){this.a=d
 this.b=e},
-egz:function egz(d,e){this.a=d
-this.b=e},
-bli:function bli(d,e,f){this.c=d
+blj:function blj(d,e,f){this.c=d
 this.d=e
 this.a=f},
 fXi:function fXi(){},
@@ -2590,7 +2590,7 @@ aUc(d){var w=0,v=B.j(x.gM),u,t=2,s=[],r,q,p,o,n,m,l,k
 var $async$aUc=B.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:w=3
 return B.b(C.hwH(),$async$aUc)
-case 3:p=$.bKJ()
+case 3:p=$.bKK()
 o=x.N
 n=B.B(p.a,o)
 r=n
@@ -2598,7 +2598,7 @@ if(J.fO(r,d))m=D.eal
 else{if(J.ab(r)>=4){u=D.eam
 w=1
 break}else J.bU(r,d)
-m=D.eak}p.sp(0,B.wL(r,o))
+m=D.eak}p.sp(0,B.wK(r,o))
 t=5
 w=8
 return B.b(B.aB(),$async$aUc)
@@ -2623,7 +2623,7 @@ return B.i($async$aUc,v)},
 ajP(d){var w,v,u,t=d.c
 for(w=t.length,v=0;v<3;++v){u=D.aFH[v]
 if(A.a.Y(t,u)&&w>u.length)return A.a.aV(t,u.length)}return null},
-hV2(d,e,f){var w,v,u=$.bKJ().a,t=B.a([],f.k("N<0>"))
+hV2(d,e,f){var w,v,u=$.bKK().a,t=B.a([],f.k("N<0>"))
 for(w=J.aL(u),v=B.T(d).k("X<1>");w.A();)A.d.u(t,new B.X(d,new C.h33(e,w.gO(w),f),v))
 t=B.B(t,f)
 A.d.u(t,new B.X(d,new C.h34(u,e,f),v))
@@ -2640,7 +2640,7 @@ this.c=f},
 aRY(d){return B.a6p(d>>>16&255,d>>>8&255,d&255,d>>>24&255)},
 fIo(d,e,f){var w=new C.fIp(d,f,e)
 return(w.$1(24)<<24|w.$1(16)<<16|w.$1(8)<<8|w.$1(0))>>>0},
-bHq(d,e){return $.iz8.c0(0,d,new C.fQm(d,e))},
+bHr(d,e){return $.iz8.c0(0,d,new C.fQm(d,e))},
 hQQ(d,e){return $.ioE.c0(0,d,new C.fLE(e))},
 ht0(d){var w,v,u,t,s,r,q
 for(w=1;w<5;++w){v=D.a7w[w]
@@ -2650,12 +2650,12 @@ s=D.a7w[w-1]
 r=s.a
 q=s.b
 if(d<=u)return C.fIo(q,t,A.h.D((d-r)/(u-r),0,1))}return A.d.gal(D.a7w).b},
-iIi(){return C.bHq("gold_strip",new C.h7W())},
-iIh(){return C.bHq("gold_coin",new C.h7V())},
-iIg(d,e){return C.bHq("band_"+d+"_"+e,new C.h7T(d,e))},
+iIi(){return C.bHr("gold_strip",new C.h7W())},
+iIh(){return C.bHr("gold_coin",new C.h7V())},
+iIg(d,e){return C.bHr("band_"+d+"_"+e,new C.h7T(d,e))},
 hNP(d,e,f,g,h){var w=B.a([new E.fU(e,f-g),new E.fU(e+g,f),new E.fU(e,f+g),new E.fU(e-g,f)],x.J)
 E.BK(d,C.aRY(h),w)},
-iIk(d,e,f){return C.bHq("seal_"+d+"_"+B.v(e)+"_"+f,new C.h7Y(e,f,d))},
+iIk(d,e,f){return C.bHr("seal_"+d+"_"+B.v(e)+"_"+f,new C.h7Y(e,f,d))},
 v_(d,e,f,g){return C.hQQ("paper_"+g+"_"+d+"_"+f+"_"+e,new C.h7X(g,d,e,f))},
 huu(d,e,f,g,h,i,j,a0){var w,v,u,t,s,r,q,p,o=null,n=C.aRY(j),m=e+i,l=e+g,k=l-i
 E.iX(d,!0,A.d5,n,o,A.cQ,a0,m,k,f,f)
@@ -2675,7 +2675,7 @@ p=s+1.5707963267948966*r/18
 k=A.h.S(u+i*Math.cos(q))
 w=A.h.S(t+i*Math.sin(q))
 E.iX(d,!0,A.d5,n,o,A.cQ,a0,k,A.h.S(u+i*Math.cos(p)),w,A.h.S(t+i*Math.sin(p)))}}},
-hW7(d){return C.bHq("diamond_"+d,new C.h7U(d))},
+hW7(d){return C.bHr("diamond_"+d,new C.h7U(d))},
 fIp:function fIp(d,e,f){this.a=d
 this.b=e
 this.c=f},
@@ -2700,14 +2700,14 @@ return C.eg(e,!1,f,A.aF,j.length===0?"marriage_locked":"marriage_locked_"+j,4280
 DX(d,e,f,g,h,i,j,k,l){var w=C.cC()
 return C.eg(A.aU,!1,4279310375,A.aF,i.length===0?"marriage_locked":"marriage_locked_"+i,d,24,A.bm,A.a7,"",e,w,null,"","",0,!1,"",0,f,g,h,"",0,0,"",D.c2,D.dZ,j,k,l)},
 hPz(d,e,f){return C.DX(0,0.002,D.fG,4293056712,0.8,"ul_"+B.v(d)+"_"+B.v(e),f,d,e+0.022)},
-bG1(d,e,f,g,h){return B.a([C.DX(4294967288,0.032,D.aV,4291404327,1.15,"pill_"+d,g,f,e),C.M9(d,A.K,h,11,A.u,0.024,"pill_t_"+d,g,f,e+0.005)],x.u)},
+bG2(d,e,f,g,h){return B.a([C.DX(4294967288,0.032,D.aV,4291404327,1.15,"pill_"+d,g,f,e),C.M9(d,A.K,h,11,A.u,0.024,"pill_t_"+d,g,f,e+0.005)],x.u)},
 htn(d,e,f,g,h){var w=d+f/2,v=e+0.006,u=f*0.4,t=B.v(e)
 return B.a([C.DX(0,0.002,D.fG,g,1,"orn_l_"+t,u,d,v),C.DX(h,0.016,D.lO,g,0.9,"orn_c_"+t,0.024,w-0.012,e),C.DX(0,0.002,D.fG,g,1,"orn_r_"+t,u,w+0.018,v)],x.u)},
 a3Y(d,e,f,g,h,i,j,k){var w=d.length*i*0.0027+0.006,v=C.M9(d,A.aU,j,i,A.O,0.022,"ll_"+e,w,f,g),u=f+w,t=h-w,s=C.cC()
 return B.a([v,C.eg(A.K,!1,j,A.aF,"marriage_field_"+e+":"+A.h.a1(t,3),4280640491,i,A.cN,A.O,"",0.02,s,null,"","",0,!1,"",0,D.aV,4280172719,2,k,0,0,"",D.c2,D.cV,t,u,g-0.002),C.hPz(u,g+0.018,t)],x.u)},
 hPA(d,e,f,g,h,i){var w=4291404327,v=f+0.002
 return B.a([C.DX(h,0.028,D.aV,h,0,"chv_"+d,g,e,f),C.DX(w,0.024,D.lO,w,0,"chv_l_"+d,0.024,e-0.008,v),C.DX(w,0.024,D.lO,w,0,"chv_r_"+d,0.024,e+g-0.016,v),C.M9(d,A.K,i,9.5,A.u,0.02,"chv_t_"+d,g,e,f+0.004)],x.u)},
-bG0(d,e,f,g,h){var w=e+0.12,v=g-0.12
+bG1(d,e,f,g,h){var w=e+0.12,v=g-0.12
 return B.a([C.M9("Sahihi:",A.aU,h,10,A.O,0.02,"is_"+d,0.12,e,f),C.eg(A.aU,!1,4279310375,A.aF,"marriage_sign_"+d,0,24,A.bm,A.a7,"",0.032,C.cC(),null,"","",0,!1,"",0,D.aV,0,2,"",0,0,"",D.c2,D.dZ,v,w,f-0.006),C.hPz(w,f+0.016,v)],x.u)},
 hx4(d){var w,v
 for(w=0;w<19;++w){v=D.UC[w]
@@ -2746,17 +2746,17 @@ _.d=g
 _.e=h
 _.f=i
 _.r=j},
-boU:function boU(d,e,f,g){var _=this
+boV:function boV(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
 hhW:function hhW(){},
 aga:function aga(d){this.a=d},
-ezv:function ezv(d,e){this.a=d
+ezw:function ezw(d,e){this.a=d
 this.b=e},
-ezu:function ezu(d){this.a=d},
-ezt:function ezt(d,e){this.a=d
+ezv:function ezv(d){this.a=d},
+ezu:function ezu(d,e){this.a=d
 this.b=e},
 ahV:function ahV(d,e,f){this.c=d
 this.d=e
@@ -2769,18 +2769,18 @@ fV(d){return B.a6p(d>>>16&255,d>>>8&255,d&255,255)},
 iwd(a2){var w,v,u=4292128567,t=4285213214,s=4294967035,r=4290283019,q=null,p=4279378237,o=4294966515,n=4294373082,m=4289102906,l=4291404327,k=4294966774,j=4294702831,i=4285218602,h=4291394365,g=4294967295,f=4294964964,e=4294965484,d=4280241466,a0=4287326484,a1=4294966518
 switch(a2.a){case 0:return C.hS7(4294570461,4293910718,4284234270,u)
 case 1:return C.hS7(4294635750,4293975240,t,4292912216)
-case 2:w=C.bFA(s,4294505966,r)
-C.bFK(w,14,16,p)
+case 2:w=C.bFB(s,4294505966,r)
+C.bFL(w,14,16,p)
 C.l8(w,8,9,464,836,u,1.2)
 C.DT(w,2,2,1,1,u,10)
 C.DT(w,478,2,-1,1,u,10)
 C.DT(w,2,852,1,-1,u,10)
 C.DT(w,478,852,-1,-1,u,10)
 return w
-case 3:return C.bFA(o,n,m)
-case 4:return C.iqm(C.bFA(4294376440,4293653998,4290287194))
-case 5:w=C.bFA(4294965238,4294437098,4288444980)
-C.bFK(w,14,16,4283043359)
+case 3:return C.bFB(o,n,m)
+case 4:return C.iqm(C.bFB(4294376440,4293653998,4290287194))
+case 5:w=C.bFB(4294965238,4294437098,4288444980)
+C.bFL(w,14,16,4283043359)
 C.l8(w,6,7,468,840,u,1)
 C.l8(w,9,10,462,834,l,0.7)
 return w
@@ -2823,7 +2823,7 @@ case 20:return C.irC()
 case 21:v=B.h5(q,q,A.c_,0,A.e2,854,q,0,3,q,A.c_,480,!1)
 C.zx(v,e,4293976768)
 C.tE(v,e)
-C.bFK(v,14,16,p)
+C.bFL(v,14,16,p)
 B.jm(v,!0,C.fV(u),4,475,4,9)
 B.jm(v,!0,C.fV(u),4,475,844,849)
 B.jm(v,!0,C.fV(u),4,9,4,849)
@@ -2865,7 +2865,7 @@ return v
 case 24:v=B.h5(q,q,A.c_,0,A.e2,854,q,0,3,q,A.c_,480,!1)
 C.zx(v,a1,4294174404)
 C.tE(v,a1)
-C.bFK(v,14,16,p)
+C.bFL(v,14,16,p)
 B.jm(v,!0,C.fV(u),3,476,3,8)
 B.jm(v,!0,C.fV(u),3,476,845,850)
 B.jm(v,!0,C.fV(u),3,8,3,850)
@@ -2881,7 +2881,7 @@ C.lq(v,472,8,3,t,!0)
 C.lq(v,8,846,3,t,!0)
 C.lq(v,472,846,3,t,!0)
 return v
-case 25:case 26:case 27:case 28:case 29:case 30:case 31:case 32:case 33:case 34:case 35:case 36:case 37:case 38:case 39:case 40:case 41:return C.bFA(o,n,m)}},
+case 25:case 26:case 27:case 28:case 29:case 30:case 31:case 32:case 33:case 34:case 35:case 36:case 37:case 38:case 39:case 40:case 41:return C.bFB(o,n,m)}},
 zx(d,e,f){var w,v,u,t,s,r=null,q=e>>>16&255,p=f>>>16&255,o=e>>>8&255,n=f>>>8&255,m=e&255,l=f&255,k=0
 for(;;){w=d.a
 v=w==null
@@ -2944,20 +2944,20 @@ C.DT(v,478,2,-1,1,g,11)
 C.DT(v,2,852,1,-1,g,11)
 C.DT(v,478,852,-1,-1,g,11)
 return v},
-bFA(d,e,f){var w=null,v=B.h5(w,w,A.c_,0,A.e2,854,w,0,3,w,A.c_,480,!1)
+bFB(d,e,f){var w=null,v=B.h5(w,w,A.c_,0,A.e2,854,w,0,3,w,A.c_,480,!1)
 C.zx(v,d,e)
 C.tE(v,d)
 C.l8(v,14,16,452,822,f,1.6)
 C.l8(v,20,22,440,810,f,0.8)
 return v},
-bFK(d,e,f,g){var w,v=C.fV(g)
+bFL(d,e,f,g){var w,v=C.fV(g)
 B.jm(d,!0,v,0,479,0,f-1)
 w=854-f
 B.jm(d,!0,v,0,479,w,853);--w
 B.jm(d,!0,v,0,e-1,f,w)
 B.jm(d,!0,v,480-e,479,f,w)},
 iqm(d){var w,v,u=4291404327
-C.bFK(d,14,16,4279122734)
+C.bFL(d,14,16,4279122734)
 for(w=10;w<470;w+=14){C.lq(d,w,8,3,u,!0)
 C.lq(d,w,846,3,u,!0)}for(v=18;v<836;v+=16){C.lq(d,7,v,3,u,!0)
 C.lq(d,473,v,3,u,!0)}return d},
@@ -3077,8 +3077,8 @@ for(v=40;v<440;v+=16){w.$4(v,22,1,1)
 w.$4(v,832,1,1)}for(u=44;u<810;u+=18){w.$4(22,u,1,1)
 w.$4(458,u,-1,1)}C.huU(p,!1,!0,r,q,q,34,16,18)
 return p},
-bGv(d,e,f,g,h,i){B.jm(d,!0,C.fV(i),e,e+g,f,f+h)},
-bHr(d,e,f,g,h,a0,a1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i
+bGw(d,e,f,g,h,i){B.jm(d,!0,C.fV(i),e,e+g,f,f+h)},
+bHs(d,e,f,g,h,a0,a1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i
 for(w=e+g,v=a0>>>16&255,u=a1>>>16&255,t=a0>>>8&255,s=a1>>>8&255,r=a0&255,q=a1&255,p=h-1,o=h<=1,n=0;n<h;++n){m=o?0:n/p
 l=1-m
 k=A.n.D(A.h.S(v*l+u*m),0,255)
@@ -3115,9 +3115,9 @@ r[2]=u&255
 r[3]=255
 E.iX(d,!1,A.d5,new B.lR(r),null,A.cQ,1,t,t,f,s);++q}},
 isu(d,e){var w,v,u=null,t=B.h5(u,u,A.c_,0,A.e2,854,u,0,3,u,A.c_,480,!1)
-for(w=0;w<854;w+=30)for(v=0;v<480;v+=30)C.ist(t,v,w,30,D.de1,(A.n.ao(v,30)+A.n.ao(w,30)&1)===0)
-C.bGv(t,44,44,392,766,d)
-C.bHr(t,44,44,392,766,d,e)
+for(w=0;w<854;w+=30)for(v=0;v<480;v+=30)C.ist(t,v,w,30,D.de2,(A.n.ao(v,30)+A.n.ao(w,30)&1)===0)
+C.bGw(t,44,44,392,766,d)
+C.bHs(t,44,44,392,766,d,e)
 C.tE(t,d)
 C.l8(t,44,44,392,766,4292128567,2.2)
 C.l8(t,50,50,380,754,4279898632,0.8)
@@ -3146,8 +3146,8 @@ B.lb(d,!0,A.d5,C.fV(h),o,A.cQ,2,e,f)}},
 itL(d,e){var w,v,u,t,s=null,r=B.h5(s,s,A.c_,0,A.e2,854,s,0,3,s,A.c_,480,!1)
 B.jm(r,!0,C.fV(4284103196),0,479,0,853)
 for(w=0,v=18;v<854;v+=32)for(u=18;u<480;u+=32,w=t){t=w+1
-C.itK(r,u,v,w,4292391514)}C.bGv(r,46,46,388,762,d)
-C.bHr(r,46,46,388,762,d,e)
+C.itK(r,u,v,w,4292391514)}C.bGw(r,46,46,388,762,d)
+C.bHs(r,46,46,388,762,d,e)
 C.tE(r,d)
 C.l8(r,46,46,388,762,4291404327,1.8)
 return r},
@@ -3161,8 +3161,8 @@ B.jm(s,!0,C.fV(4280948752),0,479,0,853)
 B.jm(s,!0,C.fV(u),0,479,0,78)
 B.jm(s,!0,C.fV(u),0,479,776,853)
 for(w=28;w<460;w+=44){C.hMx(s,w,39,t)
-C.hMx(s,w,815,t)}C.bGv(s,38,92,404,670,d)
-C.bHr(s,38,92,404,670,d,e)
+C.hMx(s,w,815,t)}C.bGw(s,38,92,404,670,d)
+C.bHs(s,38,92,404,670,d,e)
 C.tE(s,d)
 C.l8(s,38,92,404,670,t,1.8)
 C.l8(s,45,99,390,656,4287322667,0.8)
@@ -3193,8 +3193,8 @@ u[3]=255
 E.iX(q,!0,A.d5,new B.lR(u),s,A.cQ,1.1,v,v,0,853)}B.jm(q,!0,C.fV(r),0,479,0,70)
 B.jm(q,!0,C.fV(r),0,479,798,853)
 for(t=0;t<5;++t)C.itb(q,70+t*85,48,4292128567)
-C.bGv(q,48,78,384,712,d)
-C.bHr(q,48,78,384,712,d,e)
+C.bGw(q,48,78,384,712,d)
+C.bHs(q,48,78,384,712,d,e)
 C.tE(q,d)
 C.l8(q,48,78,384,712,4291404327,1.6)
 return q},
@@ -3206,8 +3206,8 @@ u[0]=232
 u[1]=215
 u[2]=176
 u[3]=255
-B.lb(r,!0,A.d5,new B.lR(u),t,A.cQ,1,v,w)}C.bGv(r,40,40,400,774,d)
-C.bHr(r,40,40,400,774,d,e)
+B.lb(r,!0,A.d5,new B.lR(u),t,A.cQ,1,v,w)}C.bGw(r,40,40,400,774,d)
+C.bHs(r,40,40,400,774,d,e)
 C.tE(r,d)
 C.l8(r,40,40,400,774,4291058750,2)
 C.l8(r,48,48,384,758,s,0.8)
@@ -3304,18 +3304,18 @@ break
 case 6:throw B.Y(q!=null&&B.HX(q)?y.T:"The AI could not do that just now. Try again.")
 case 1:return B.h(u,v)}})
 return B.i($async$aii,v)},
-bJa(d){return C.iHN(d)},
+bJb(d){return C.iHN(d)},
 iHN(d){var w=0,v=B.j(x.fn),u,t=2,s=[],r,q,p,o,n,m
-var $async$bJa=B.e(function(e,f){if(e===1){s.push(f)
+var $async$bJb=B.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:t=4
 r='You are a professional Swahili newspaper editor and journalist: a native speaker from Tanzania or Kenya whose writing every Swahili reader finds natural, warm and correct.\nThe newspaper page below was written or translated by a machine, so it may sound stiff, foreign or word-for-word. Rewrite EVERY field so it reads as if a skilled native Swahili journalist wrote it first: natural, clear, correct and professional. Fix wrong grammar (noun classes, verb agreement, tenses), odd or invented words and any English sentence structure. Keep every fact, name and number and do not add facts. Keep the same fields and the same number of paragraphs. Write people\'s names with normal capitals, except KB PABLO QR.\nSWAHILI THAT REAL SWAHILI SPEAKERS USE (critical): translate the MEANING and write the way a Swahili speaker in Tanzania, Kenya or eastern Congo would say it. NEVER translate word for word. Many English phrases have no literal Swahili twin and sound strange or are not understood if copied. Examples:\n- "family tree" is NOT "mti wa familia": say "ukoo" (the family line), "nasaba", or "historia ya ukoo wetu". "family book" -> "kitabu cha familia" or "kitabu cha ukoo".\n- ancestors -> "mababu" / "wazee wa zamani"; grandparents -> "babu na bibi"; great-grandparent -> "babu/bibi mkubwa"; descendants -> "wazao" / "vizazi vyetu"; generation -> "kizazi"; heritage / legacy -> "urithi", "mila na desturi"; bloodline -> "ukoo", "damu moja"; roots -> "asili yetu".\n- relatives: cousin -> "binamu"; father\'s brother -> "baba mdogo" / "baba mkubwa"; mother\'s brother -> "mjomba"; father\'s sister -> "shangazi"; mother\'s sister -> "mama mdogo" / "mama mkubwa"; nephew or niece -> "mpwa"; in-laws -> "wakwe"; brother- or sister-in-law -> "shemeji"; spouse -> "mke" (wife) / "mume" (husband) / "mwenzi wake"; firstborn -> "mzaliwa wa kwanza" / "kifungua mimba"; last-born -> "kitinda mimba"; elders -> "wazee"; clan -> "ukoo" / "kabila".\n- life events: was born -> "alizaliwa"; passed away / died -> "alifariki" / "alifariki dunia"; he married -> "alimuoa", she married -> "aliolewa na"; raised -> "alilea"; moved -> "alihamia"; blessing -> "baraka"; memories -> "kumbukumbu"; story -> "hadithi" / "simulizi"; chapter -> "sura"; page -> "ukurasa"; "our family" -> "familia yetu".\n- Use everyday words, short clear sentences and natural word order. If an idea has no good Swahili word, explain it simply instead of inventing a word. Never use a rare or strange word you are not sure about.\n- WRITE AS A NATIVE AUTHOR, NOT AS A TRANSLATOR. Build every sentence the Swahili way (short, clear, with the right subject and tense markers) and join ideas with "na", "kisha", "baadaye", "hivyo", "ndipo". Never keep the shape of an English sentence.\n- KEEP IT PLAIN AND WARM. Drop flowery English phrases and pictures that do not work in Swahili ("the tree grew wider", "bloodlines shaped nations", "carried great destinies", "sacred story", "anchors the beginning") and say the plain fact instead. Never add big claims that the facts do not give.\n- Correct Swahili grammar: noun-class agreement (mtoto mmoja, watoto watatu, kijiji kimoja, vijiji vitatu), tenses (a-li- past, a-na- now, a-ta- future, a-me- done) and the right "wa / cha / la / ya / za / vya".\n- Write people\'s names with normal capitals (Ikungu Ele, Muteleka), never in ALL CAPITALS. Place names and dates stay as they are.\n- Example. English: "Through Ekama Pele the family grew, and he had three children: Muteleka, Bembesile and Nyakasi Ebulo." Good Swahili: "Familia iliendelea kukua kupitia Ekama Pele, aliyepata watoto watatu: Muteleka, Bembesile na Nyakasi Ebulo." Bad, word for word (never write like this): "Kupitia Ekama Pele, mti ulikua mpana zaidi, ukizaa watoto watatu wa msingi."\n\nPage: '+A.T.ar(d.ak(),null)+'\nReply with JSON only, with exactly the same fields: {"paper":"newspaper name","category":"ONE of COMMUNITY, TECHNOLOGY, BUSINESS, EDUCATION, WORLD NEWS, FEATURE","headline":"...","subhead":"...","byline":"By ...","caption":"one sentence about the picture","body":["paragraph 1","paragraph 2","paragraph 3","paragraph 4"],"pullQuote":"a short line from the story","sidebarTitle":"Did you know?","sidebarText":"two short sentences"}\n'
 w=7
-return B.b(C.aii(r,null),$async$bJa)
+return B.b(C.aii(r,null),$async$bJb)
 case 7:q=f
 p=C.htf(q)
 if(p==null){u=d
 w=1
-break}o=d.aHL(p)
+break}o=d.aHJ(p)
 if(o.r.length===0||A.d.aJ(o.r," ").length<A.d.aJ(d.r," ").length*0.5){u=d
 w=1
 break}u=o
@@ -3335,7 +3335,7 @@ case 3:w=2
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
-return B.i($async$bJa,v)},
+return B.i($async$bJb,v)},
 hRh(d){var w,v=G.hwb(d)
 v=B.aD(v,"book","newspaper")
 if(G.a4U(d)!=="sw"){w=B.ag("swahili|kiswahili",!1,!1,!1,!1)
@@ -3355,20 +3355,20 @@ w=3
 return B.b(C.aii('You are the editor-in-chief of a newspaper called "'+o+'". Write its front-page story in the voice of '+g.at+".\n"+t+'\n\nWHAT THE OWNER ASKED FOR: """'+n+'"""\n'+s+"\nRules:\n"+C.hRh(n)+'\nReply with JSON only, in exactly this shape: {"paper":"newspaper name","category":"ONE of COMMUNITY, TECHNOLOGY, BUSINESS, EDUCATION, WORLD NEWS, FEATURE","headline":"...","subhead":"...","byline":"By ...","caption":"one sentence about the picture","body":["paragraph 1","paragraph 2","paragraph 3","paragraph 4"],"pullQuote":"a short line from the story","sidebarTitle":"Did you know?","sidebarText":"two short sentences"}\n',e),$async$haq)
 case 3:r=m.htf(i)
 if(r==null)throw B.Y(y.S)
-q=new C.AA(o,"NGMY NEWS","","","By the NGMY Newsroom","",A.M,"","","").aHL(r)
+q=new C.AA(o,"NGMY NEWS","","","By the NGMY Newsroom","",A.M,"","","").aHJ(r)
 t=q.r
 if(t.length===0)throw B.Y("The AI did not write a story. Try again.")
 s=n+" "+A.d.aJ(t," ")
 if(G.a4U(s)!=="sw"){p=B.ag("swahili|kiswahili",!1,!1,!1,!1)
 s=p.b.test(s)}else s=!0
-u=s&&G.a4U(A.d.aJ(t," "))==="sw"?C.bJa(q):q
+u=s&&G.a4U(A.d.aJ(t," "))==="sw"?C.bJb(q):q
 w=1
 break
 case 1:return B.h(u,v)}})
 return B.i($async$haq,v)},
-bIB(d,e,f,g,h){return C.iF0(d,e,f,g,h)},
+bIC(d,e,f,g,h){return C.iF0(d,e,f,g,h)},
 iF0(d,e,f,g,h){var w=0,v=B.j(x.nY),u,t,s,r,q,p,o,n,m,l,k,j
-var $async$bIB=B.e(function(i,a0){if(i===1)return B.f(a0,v)
+var $async$bIC=B.e(function(i,a0){if(i===1)return B.f(a0,v)
 for(;;)switch(w){case 0:l=B.a([],x.s)
 k=e.length
 k=k>6?A.d.fA(e,k-6):e
@@ -3381,16 +3381,16 @@ k=A.T.ar(d.ak(),null)
 t=q.length===0?"":"EARLIER IN THIS CONVERSATION:\n"+q+"\n"
 j=C
 w=3
-return B.b(C.aii('You are the editor-in-chief of the newspaper "'+d.a+'", written in the voice of '+h.at+". The owner is talking to you about the page below. They may ask a question about NGMY or the page (just answer it), or ask you to change, add, shorten, rewrite or fix something (change ONLY that).\n"+l+"\n\nTHE PAGE NOW: "+k+"\n"+t+'\nTHE OWNER SAYS: """'+f+'"""\nRules:\n'+C.hRh(f)+'\n- Keep every part they did not mention exactly as it is. Keep the story about 330 to 400 words unless they ask for another length.\nReply with JSON only: {"message":"one or two friendly sentences: your answer, or what you changed","changes":{ ...only the fields you change, using the same names as the page... }}. For a pure question leave "changes" empty.\n',g),$async$bIB)
+return B.b(C.aii('You are the editor-in-chief of the newspaper "'+d.a+'", written in the voice of '+h.at+". The owner is talking to you about the page below. They may ask a question about NGMY or the page (just answer it), or ask you to change, add, shorten, rewrite or fix something (change ONLY that).\n"+l+"\n\nTHE PAGE NOW: "+k+"\n"+t+'\nTHE OWNER SAYS: """'+f+'"""\nRules:\n'+C.hRh(f)+'\n- Keep every part they did not mention exactly as it is. Keep the story about 330 to 400 words unless they ask for another length.\nReply with JSON only: {"message":"one or two friendly sentences: your answer, or what you changed","changes":{ ...only the fields you change, using the same names as the page... }}. For a pure question leave "changes" empty.\n',g),$async$bIC)
 case 3:p=j.htf(a0)
 if(p==null)throw B.Y(y.S)
 o=p.h(0,"changes")
-if(x.f.b(o)&&J.cM(o)){n=d.aHL(B.a1(o,x.N,x.z))
+if(x.f.b(o)&&J.cM(o)){n=d.aHJ(B.a1(o,x.N,x.z))
 m=A.T.ar(n.ak(),null)!==A.T.ar(d.ak(),null)}else{n=d
 m=!1}w=m&&G.a4U(A.d.aJ(n.r," "))==="sw"?4:5
 break
 case 4:w=6
-return B.b(C.bJa(n),$async$bIB)
+return B.b(C.bJb(n),$async$bIC)
 case 6:n=a0
 case 5:l=p.h(0,"message")
 if(l==null)l=m?"Done.":"Okay."
@@ -3398,7 +3398,7 @@ u=new C.aaD(A.a.i(B.v(l)),n,m)
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$bIB,v)},
+return B.i($async$bIC,v)},
 aaD:function aaD(d,e,f){this.a=d
 this.b=e
 this.c=f},
@@ -3420,49 +3420,49 @@ _.at=""
 _.ax=j
 _.ay=k
 _.c=_.a=null},
-eCs:function eCs(d){this.a=d},
-eCr:function eCr(){},
 eCt:function eCt(d){this.a=d},
-eCq:function eCq(d,e){this.a=d
+eCs:function eCs(){},
+eCu:function eCu(d){this.a=d},
+eCr:function eCr(d,e){this.a=d
 this.b=e},
-eCu:function eCu(){},
-eC4:function eC4(d,e){this.a=d
+eCv:function eCv(){},
+eC5:function eC5(d,e){this.a=d
 this.b=e},
-eC0:function eC0(d,e){this.a=d
+eC1:function eC1(d,e){this.a=d
 this.b=e},
-eCb:function eCb(d){this.a=d},
-eCc:function eCc(d,e){this.a=d
+eCc:function eCc(d){this.a=d},
+eCd:function eCd(d,e){this.a=d
 this.b=e},
-eCd:function eCd(d){this.a=d},
-eC6:function eC6(d,e){this.a=d
-this.b=e},
+eCe:function eCe(d){this.a=d},
 eC7:function eC7(d,e){this.a=d
 this.b=e},
 eC8:function eC8(d,e){this.a=d
 this.b=e},
-eC9:function eC9(d){this.a=d},
+eC9:function eC9(d,e){this.a=d
+this.b=e},
 eCa:function eCa(d){this.a=d},
-eC5:function eC5(d,e){this.a=d
+eCb:function eCb(d){this.a=d},
+eC6:function eC6(d,e){this.a=d
 this.b=e},
-eC2:function eC2(d){this.a=d},
 eC3:function eC3(d){this.a=d},
-eCj:function eCj(d){this.a=d},
+eC4:function eC4(d){this.a=d},
 eCk:function eCk(d){this.a=d},
-eCi:function eCi(d){this.a=d},
-eCl:function eCl(d,e){this.a=d
+eCl:function eCl(d){this.a=d},
+eCj:function eCj(d){this.a=d},
+eCm:function eCm(d,e){this.a=d
 this.b=e},
-eCh:function eCh(d,e){this.a=d
+eCi:function eCi(d,e){this.a=d
 this.b=e},
-eCm:function eCm(d){this.a=d},
-eCg:function eCg(d){this.a=d},
 eCn:function eCn(d){this.a=d},
-eCf:function eCf(d){this.a=d},
-eCo:function eCo(d,e){this.a=d
+eCh:function eCh(d){this.a=d},
+eCo:function eCo(d){this.a=d},
+eCg:function eCg(d){this.a=d},
+eCp:function eCp(d,e){this.a=d
 this.b=e},
-eCe:function eCe(d,e){this.a=d
+eCf:function eCf(d,e){this.a=d
 this.b=e},
-eCp:function eCp(d){this.a=d},
-eC1:function eC1(d,e){this.a=d
+eCq:function eCq(d){this.a=d},
+eC2:function eC2(d,e){this.a=d
 this.b=e},
 aUo(){var w=0,v=B.j(x.H),u,t=2,s=[],r,q,p,o
 var $async$aUo=B.e(function(d,e){if(d===1){s.push(e)
@@ -3485,7 +3485,7 @@ break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$aUo,v)},
-bJ1(d){return A.EA[B.m2(d)-1]+", "+A.ph[B.bM(d)-1]+" "+B.bY(d)+", "+B.bD(d)},
+bJ2(d){return A.EA[B.m2(d)-1]+", "+A.ph[B.bM(d)-1]+" "+B.bY(d)+", "+B.bD(d)},
 iwS(d){var w,v,u,t,s
 for(w="",v=0;v<13;++v){u=D.dJV[v]
 t=u.a
@@ -3538,9 +3538,9 @@ _.r=j
 _.w=k
 _.x=l
 _.y=m},
-cnG:function cnG(d){this.a=d},
-cnE:function cnE(){},
+cnH:function cnH(d){this.a=d},
 cnF:function cnF(){},
+cnG:function cnG(){},
 ua:function ua(d,e){this.a=d
 this.b=e},
 CA:function CA(d,e){this.a=d
@@ -3580,27 +3580,27 @@ _.d=e
 _.e=f
 _.f=g
 _.a=h},
-cnH:function cnH(d,e,f,g,h){var _=this
+cnI:function cnI(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-cnI:function cnI(d,e,f,g,h,i){var _=this
+cnJ:function cnJ(d,e,f,g,h,i){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h
 _.f=i},
-cnJ:function cnJ(d){this.a=d},
-bhP:function bhP(d){this.a=d},
-bhO:function bhO(d,e){this.b=d
+cnK:function cnK(d){this.a=d},
+bhQ:function bhQ(d){this.a=d},
+bhP:function bhP(d,e){this.b=d
 this.a=e},
-bA7:function bA7(d){this.a=d},
-bed:function bed(d,e){this.b=d
+bA8:function bA8(d){this.a=d},
+bee:function bee(d,e){this.b=d
 this.a=e},
-bxB:function bxB(d,e){this.b=d
+bxC:function bxC(d,e){this.b=d
 this.a=e},
 hVJ(d){var w,v,u
 for(w=$.a5v(),v=0;v<30;++v){u=w[v]
@@ -3902,35 +3902,35 @@ _.z=""
 _.as=_.Q=null
 _.at=!1
 _.c=_.a=_.ax=null},
-deh:function deh(d){this.a=d},
-deg:function deg(d,e){this.a=d
-this.b=e},
-dei:function dei(d,e){this.a=d
-this.b=e},
-def:function def(d,e){this.a=d
-this.b=e},
-ded:function ded(d){this.a=d},
-dec:function dec(){},
-dee:function dee(){},
-de7:function de7(d){this.a=d},
-de8:function de8(d){this.a=d},
-de9:function de9(d){this.a=d},
-de6:function de6(d,e){this.a=d
-this.b=e},
-dea:function dea(d,e){this.a=d
-this.b=e},
-deb:function deb(d,e){this.a=d
-this.b=e},
-del:function del(d){this.a=d},
-dem:function dem(d,e){this.a=d
-this.b=e},
-dek:function dek(d,e){this.a=d
-this.b=e},
-den:function den(d,e){this.a=d
+dei:function dei(d){this.a=d},
+deh:function deh(d,e){this.a=d
 this.b=e},
 dej:function dej(d,e){this.a=d
 this.b=e},
+deg:function deg(d,e){this.a=d
+this.b=e},
+dee:function dee(d){this.a=d},
+ded:function ded(){},
+def:function def(){},
+de8:function de8(d){this.a=d},
+de9:function de9(d){this.a=d},
+dea:function dea(d){this.a=d},
+de7:function de7(d,e){this.a=d
+this.b=e},
+deb:function deb(d,e){this.a=d
+this.b=e},
+dec:function dec(d,e){this.a=d
+this.b=e},
+dem:function dem(d){this.a=d},
+den:function den(d,e){this.a=d
+this.b=e},
+del:function del(d,e){this.a=d
+this.b=e},
 deo:function deo(d,e){this.a=d
+this.b=e},
+dek:function dek(d,e){this.a=d
+this.b=e},
+dep:function dep(d,e){this.a=d
 this.b=e},
 hi7:function hi7(d,e){this.a=d
 this.b=e},
@@ -3942,27 +3942,27 @@ _.d=d
 _.e=e
 _.f=!1
 _.c=_.a=null},
-ddX:function ddX(){},
-de2:function de2(d){this.a=d},
-de1:function de1(d,e,f){this.a=d
+ddY:function ddY(){},
+de3:function de3(d){this.a=d},
+de2:function de2(d,e,f){this.a=d
 this.b=e
 this.c=f},
-ddY:function ddY(d,e){this.a=d
-this.b=e},
 ddZ:function ddZ(d,e){this.a=d
 this.b=e},
 de_:function de_(d,e){this.a=d
 this.b=e},
-de0:function de0(d){this.a=d},
-de3:function de3(d,e){this.a=d
+de0:function de0(d,e){this.a=d
 this.b=e},
+de1:function de1(d){this.a=d},
 de4:function de4(d,e){this.a=d
 this.b=e},
-de5:function de5(d){this.a=d},
+de5:function de5(d,e){this.a=d
+this.b=e},
+de6:function de6(d){this.a=d},
 b60:function b60(d,e){this.c=d
 this.a=e},
 hfJ(d,e,f){return B.hT(A.v.j(0.45),!0,"Close",d,new C.hfK(e),new C.hfL(),A.iw,!0,f)},
-cho(d,e,f,g,h,i,j,k){return new C.b3z(k,j,e,d,i,g,f,h,null)},
+chp(d,e,f,g,h,i,j,k){return new C.b3z(k,j,e,d,i,g,f,h,null)},
 hfK:function hfK(d){this.a=d},
 hfL:function hfL(){},
 b3z:function b3z(d,e,f,g,h,i,j,k,l){var _=this
@@ -3975,13 +3975,13 @@ _.w=i
 _.x=j
 _.y=k
 _.a=l},
-chp:function chp(d){this.a=d},
+chq:function chq(d){this.a=d},
 asx:function asx(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-chn:function chn(d){this.a=d},
+cho:function cho(d){this.a=d},
 WZ:function WZ(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
@@ -4064,7 +4064,7 @@ r=w[3]
 w=e+u
 q=f+t
 p=o.d?A.K:A.aU
-return new B.bu_(p,new B.a5(w,q,w+(g-u-s),q+(h-t-r)))},
+return new B.bu0(p,new B.a5(w,q,w+(g-u-s),q+(h-t-r)))},
 iEE(c7,c8,c9,d0,d1,d2,d3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3=4294967295,c4=d2.length,c5=c4!==0?d2[0]:4280232247,c6=c4>1?d2[1]:c5
 c4=B.a([],x.U)
 w=B.a([],x.fV)
@@ -4277,7 +4277,7 @@ h1b:function h1b(){},
 b3y:function b3y(d,e,f){this.c=d
 this.d=e
 this.a=f},
-chm:function chm(d,e,f,g){var _=this
+chn:function chn(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -4291,13 +4291,13 @@ this.b=e},
 a0Y:function a0Y(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bkD:function bkD(){this.d=$
+bkE:function bkE(){this.d=$
 this.c=this.a=null},
+dpq:function dpq(d,e){this.a=d
+this.b=e},
 dpp:function dpp(d,e){this.a=d
 this.b=e},
 dpo:function dpo(d,e){this.a=d
-this.b=e},
-dpn:function dpn(d,e){this.a=d
 this.b=e},
 h1j(d){var w,v
 if(d==null)return null
@@ -4350,7 +4350,7 @@ return t},
 iEJ(c5,c6,c7,c8,c9,d0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7="NGMY",b8=4294967295,b9=d0.length,c0=b9!==0?d0[0]:4280232247,c1=b9>1?d0[1]:c0,c2=b9>2?d0[2]:4293257195,c3=b9>3?d0[3]:4294572795,c4=b9>4?d0[4]:c1
 b9=B.a([],x.U)
 w=B.a([],x.fV)
-v=new C.dvq(b9,w)
+v=new C.dvr(b9,w)
 u=c6+c8/2
 t=c7+c9/2
 s=c6+0.07
@@ -4527,7 +4527,7 @@ iMq(d,e,f){return C.hfJ(d,new C.hfM(e,f),x.H)},
 rd:function rd(d,e,f){this.a=d
 this.b=e
 this.d=f},
-dvq:function dvq(d,e){this.a=d
+dvr:function dvr(d,e){this.a=d
 this.b=e},
 fEj:function fEj(d,e,f,g){var _=this
 _.a=d
@@ -4551,7 +4551,7 @@ h1k:function h1k(){},
 b3C:function b3C(d,e,f){this.c=d
 this.d=e
 this.a=f},
-byb:function byb(d,e){this.b=d
+byc:function byc(d,e){this.b=d
 this.a=e},
 b3B:function b3B(d,e){this.c=d
 this.a=e},
@@ -4560,7 +4560,7 @@ this.b=e},
 a39:function a39(d,e,f){this.c=d
 this.d=e
 this.a=f},
-byc:function byc(){this.d=$
+byd:function byd(){this.d=$
 this.c=this.a=null},
 fnf:function fnf(d,e){this.a=d
 this.b=e},
@@ -4574,12 +4574,12 @@ for(w=0;w<9;++w){v=D.xP[w]
 if(v.a===d)return v}return null},
 aka(){var w=0,v=B.j(x.H),u,t=2,s=[],r,q,p
 var $async$aka=B.e(function(d,e){if(d===1){s.push(e)
-w=t}for(;;)switch(w){case 0:if($.bFZ!=null){w=1
+w=t}for(;;)switch(w){case 0:if($.bG_!=null){w=1
 break}t=4
 w=7
 return B.b($.oi().il(0,"assets/images/ngmy_logo.png"),$async$aka)
 case 7:r=e
-$.bFZ=J.eU(J.tN(r))
+$.bG_=J.eU(J.tN(r))
 t=2
 w=6
 break
@@ -4594,7 +4594,7 @@ case 2:return B.f(s.at(-1),v)}})
 return B.i($async$aka,v)},
 hNy(){var w,v,u,t,s,r,q,p,o,n,m=null,l=$.hPw
 if(l!=null)return l
-w=$.bFZ
+w=$.bG_
 if(w==null)return m
 v=B.zy(w)
 if(v==null)return m
@@ -4630,7 +4630,7 @@ n=p.gi5(p)
 m=p.gis(p)
 l=A.h.S(t*o)
 k=u.a
-if(k!=null)k.jQ(n,m,s,r,q,l)}v=E.bHP(u)
+if(k!=null)k.jQ(n,m,s,r,q,l)}v=E.bHQ(u)
 j="data:image/png;base64,"+A.cS.gcq().aM(v)
 $.hPv.n(0,d,j)
 return j},
@@ -4838,17 +4838,17 @@ q=r-0.3
 v=r/2
 u=n*72
 switch(o.gkc()){case"line":d.ux(0,D.aV,v,w-n*0.45,q,0.012,d.fa(77),0)
-d.aNG(0,s,v,w+n*0.05,q,u*0.38,d.fa(153),n)
+d.aNE(0,s,v,w+n*0.05,q,u*0.38,d.fa(153),n)
 break
 case"tag":t=Math.min(q,n*7.2)
 d.ux(0,D.aV,v,w,t,n,d.fa(36),0)
-d.aNG(0,s,v,w,t-0.1,u*0.36,d.fa(166),n)
+d.aNE(0,s,v,w,t-0.1,u*0.36,d.fa(166),n)
 break
 default:d.ux(0,D.aV,v,w,r-0.16,n,d.fa(31),0)
-d.aNG(0,s,v,w,q,u*0.4,d.fa(153),n)}},
+d.aNE(0,s,v,w,q,u*0.4,d.fa(153),n)}},
 iym(d,e,f){var w,v,u,t,s,r,q=B.a([],x.u),p=J.a0(e),o=p.gI(e)>4?p.h(e,4):0,n=p.gI(e)>5&&p.h(e,5)!==0,m=p.h(e,0),l=p.h(e,2),k=p.h(e,1),j=p.h(e,3),i=Math.abs(Math.abs(p.gI(e)>4?p.h(e,4):0)-1.5707963267948966)<0.01?p.h(e,3):p.h(e,2)
 p=Math.abs(Math.abs(p.gI(e)>4?p.h(e,4):0)-1.5707963267948966)<0.01?p.h(e,2):p.h(e,3)
-w=new C.dpm(f,d,o,n,m+l/2,k+j/2,i,p,q)
+w=new C.dpn(f,d,o,n,m+l/2,k+j/2,i,p,q)
 switch(d.a){case"diagonal":C.iq4(w)
 break
 case"pattern":C.iuZ(w)
@@ -4916,7 +4916,7 @@ if(t==null)t=A.d.gH(D.me)
 for(u=J.aL(a1.r),s=x.u,r=x.j,q=x.a,p=x.X,o=x.U,n=a2.a,m=x.P;u.A();){l=u.gO(u)
 k=l.z
 k.$flags&1&&B.ak(k,16)
-A.d.LC(k,C.iKy(),!0)
+A.d.LB(k,C.iKy(),!0)
 j=A.d.bl(l.z,C.I2())
 if(j<0)continue
 w=l.z[j]
@@ -4949,12 +4949,12 @@ if(r!=null&&r.length!==0)for(u=s.geY(0).d,q=u.length,p=0;p<q;++p){o=u[p]
 n=o.a
 if(n===r||o.b.toLowerCase()===r)s=s.biT(n)}if(B.qX(v.h(d,"one")))s=s.biN(B.DQ(v.h(d,"one")))
 m=v.h(d,"place")
-if(typeof m=="number"&&m>=0&&m<=8)s=s.aIU(A.h.L(m))
+if(typeof m=="number"&&m>=0&&m<=8)s=s.aIS(A.h.L(m))
 if(typeof m=="string"){u=A.a.i(m)
 u=B.aD(u.toLowerCase(),"centre","center")
 l=A.d.c8(D.JT,B.aD(u,"middle","center"))
-if(l>=0)s=s.aIU(l)}if(typeof v.h(d,"size")=="number")s=s.xD(B.d6(v.h(d,"size")))
-if(typeof v.h(d,j)=="number")s=s.aJ2(B.d6(v.h(d,j)))
+if(l>=0)s=s.aIS(l)}if(typeof v.h(d,"size")=="number")s=s.xD(B.d6(v.h(d,"size")))
+if(typeof v.h(d,j)=="number")s=s.aJ0(B.d6(v.h(d,j)))
 if(J.z(v.h(d,"reset"),!0))s=s.cVw(!0,1,1)
 return s.B(0,e)?k:s},
 iMr(d,e,f){return C.hfJ(d,new C.hfN(e,f),x.H)},
@@ -4973,8 +4973,8 @@ _.c=f
 _.d=g
 _.e=h
 _.f=i},
-chr:function chr(d){this.a=d},
-dpm:function dpm(d,e,f,g,h,i,j,k,l){var _=this
+chs:function chs(d){this.a=d},
+dpn:function dpn(d,e,f,g,h,i,j,k,l){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -4984,7 +4984,7 @@ _.f=i
 _.r=j
 _.w=k
 _.x=l},
-dpq:function dpq(){},
+dpr:function dpr(){},
 fAT:function fAT(d,e,f){this.a=d
 this.b=e
 this.c=f},
@@ -4997,7 +4997,7 @@ this.b=e},
 a3C:function a3C(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bBg:function bBg(){this.d=$
+bBh:function bBh(){this.d=$
 this.c=this.a=null},
 fwm:function fwm(d){this.a=d},
 fwd:function fwd(d,e){this.a=d
@@ -5022,15 +5022,15 @@ _.d=e
 _.e=f
 _.f=g
 _.a=h},
-bp1:function bp1(d){var _=this
+bp2:function bp2(d){var _=this
 _.d=d
 _.e=""
 _.c=_.a=null},
+e3x:function e3x(d){this.a=d},
 e3w:function e3w(d){this.a=d},
-e3v:function e3v(d){this.a=d},
-e3t:function e3t(d,e){this.a=d
-this.b=e},
 e3u:function e3u(d,e){this.a=d
+this.b=e},
+e3v:function e3v(d,e){this.a=d
 this.b=e},
 iGg(d){return d.b===D.dZ&&d.db==="paper_craft_lines"},
 ilq(d,e,f,g,h,i,j,k){return new C.aCr(k,h,e,g,i,f,d,j)},
@@ -5174,7 +5174,7 @@ iEF(d,e,f){var w,v,u,t,s,r,q=null,p=C.hug(d),o=e/p.a,n=f/p.b,m=o/72,l=B.a([G.hqe
 for(w=p.w,v=w.length,u=0;u<w.length;w.length===v||(0,B.I)(w),++u){t=w[u]
 s=B.qH(t.d)
 r=t.f?A.eN:A.vv
-l.push(new G.vP(t.a*o,q,t.b*n-1,q,B.ff(t.c,q,q,q,B.ho(q,s,q,q,q,q,q,q,q,A.dK,q,q,t.e*m,q,r,q,!0,q,q,q,q),q)))}return G.bbI(l)},
+l.push(new G.vP(t.a*o,q,t.b*n-1,q,B.ff(t.c,q,q,q,B.ho(q,s,q,q,q,q,q,q,q,A.dK,q,q,t.e*m,q,r,q,!0,q,q,q,q),q)))}return G.bbJ(l)},
 iqB(d){var w=B.aD(d,"&","&amp;")
 w=B.aD(w,"<","&lt;")
 w=B.aD(w,">","&gt;")
@@ -5327,7 +5327,7 @@ p=C.hR_(v,t,w)
 A.d.u(q,B.cD(p,1,null,B.T(p).c))
 q.push(e)
 return q}},
-bFE(d,e,f,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4){var w,v,u,t,s,r=d.a,q=e+a0,p=f+a1,o=C.hOi(new B.m(e,f),new B.m(q,f),A.rS,b4,b3,b1),n=C.hOi(new B.m(q,p),new B.m(e,p),A.hv,a5,a4,a2),m=a9==null?a6:a9,l=a8==null?a6:a8,k=q+m,j=f+0,i=p-b0,h=x.g,g=B.a([new B.m(q,f),new B.m(k,j),new B.m(k,i),new B.m(q,p)],h)
+bFF(d,e,f,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4){var w,v,u,t,s,r=d.a,q=e+a0,p=f+a1,o=C.hOi(new B.m(e,f),new B.m(q,f),A.rS,b4,b3,b1),n=C.hOi(new B.m(q,p),new B.m(e,p),A.hv,a5,a4,a2),m=a9==null?a6:a9,l=a8==null?a6:a8,k=q+m,j=f+0,i=p-b0,h=x.g,g=B.a([new B.m(q,f),new B.m(k,j),new B.m(k,i),new B.m(q,p)],h)
 k=e-l
 w=B.a([new B.m(e,p),new B.m(k,i),new B.m(k,j),new B.m(e,f)],h)
 d.z.push(B.J(["b",B.a([A.h.b8(e*1000)/1000,A.h.b8(f*1000)/1000,A.h.b8(a0*1000)/1000,A.h.b8(a1*1000)/1000],x.n),"t",d.ea(o),"r",d.ea(g),"u",d.ea(n),"l",d.ea(w)],x.N,x.K))
@@ -5368,12 +5368,12 @@ w=f+1.1+0.12
 v=o-n-0.08-w
 if(v>=1.3){u=Math.min(1.5,v)
 t=Math.min(3.6,g-0.8)
-d.aHB(p,e+(g-t)/2,w+(v-u)/2,t,u)}else{s=e+0.3
+d.aHz(p,e+(g-t)/2,w+(v-u)/2,t,u)}else{s=e+0.3
 r=e+g-n-0.12-s
 t=Math.min(3.6,r)
 q=o-0.25-w
 u=Math.min(1.5,q)
-d.aHB(p,s+(r-t)/2,w+(q-u)/2,t,u)}},
+d.aHz(p,s+(r-t)/2,w+(q-u)/2,t,u)}},
 hS6(d,a0,a1,a2,a3,a4,a5,a6,a7){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=a0+a3,e=a1+a3
 d.dI(a4,C.hh(f,e,a2,a2))
 for(w=f+a2,v=e+a2,u=[new B.a5(f,a1,w,e),new B.a5(f,v,w,v+a3),new B.a5(a0,e,f,v),new B.a5(w,e,w+a3,v)],t=u.length,s=a6!=null,r=x.g,q=d.b,p=x.a,o=0;o<t;++o){n=u[o]
@@ -5411,7 +5411,7 @@ d.fe(a0,e,q,e)
 d.fe(a0,v,q,v)
 d.fe(f,e,f,v)
 d.fe(w,e,w,v)},
-bFz(d,e,f,g,h,i,j,k,l){var w,v,u,t,s=f.aI(0,e),r=s.eB(0,s.gcD()),q=-r.b,p=r.a,o=new B.m(q,p),n=e.a6(0,f).eB(0,2)
+bFA(d,e,f,g,h,i,j,k,l){var w,v,u,t,s=f.aI(0,e),r=s.eB(0,s.gcD()),q=-r.b,p=r.a,o=new B.m(q,p),n=e.a6(0,f).eB(0,2)
 if(n.a6(0,o).aI(0,g).gcD()<n.aI(0,g).gcD())o=new B.m(-q,-p)
 w=e.a6(0,r.aK(0,i))
 v=f.aI(0,r.aK(0,j))
@@ -5452,7 +5452,7 @@ v=d.d
 q.vo(v,7.27,1.02,0.34)
 q.vo(w,7.27,1.02,0.3)
 q.l_(0,"YN",6.97,0.79,0.6,0.46,!0,v,13)
-q.aNH(0,"Your Name",0.875,0.66,5.4,0.42,A.aU,!0,w,15)
+q.aNF(0,"Your Name",0.875,0.66,5.4,0.42,A.aU,!0,w,15)
 q.rR(0,"Street Address  -  City, State ZIP  -  email@example.com",0.875,1.06,5.6,0.3,A.aU,8)
 q.rR(0,"Month Day, Year",4.9,1.5,2.725,0.3,A.dL,9)
 q.rR(0,y.r,0.925,2.125,3.4,1,A.aU,10.5)
@@ -5463,7 +5463,7 @@ q.dI(d.c,C.hh(0.875,10.25,6.75,0.02))
 q.pf(0.875,4,6.75,6.1)
 return q.kJ("Window Envelope Letter","Window letter for #10 envelopes  -  Letter 8.5 x 11 in  -  print at Actual size (100%)")},
 hNc(d,e,f,g,h,i,j,k,l){var w=null,v=C.kV(d),u=(8.5-l)/2,t=0.35+(10.1-(j+g+e))/2+j
-C.bFE(v,u,t,l,g,e,w,f,D.C_,u,w,w,w,0.35,j,w,k,D.C_)
+C.bFF(v,u,t,l,g,e,w,f,D.C_,u,w,w,w,0.35,j,w,k,D.C_)
 v.atW(u+l-0.95,t+0.22,0.75,0.88)
 v.pf(u,t,l,g)
 C.hse(v,u,t,l,g)
@@ -5473,7 +5473,7 @@ ixm(a2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0=null,a1=C.kV(a2)
 for(w=[0.95,5.05],v=w.length,u=x.n,t=a2.d,s=a1.b,r=x.a,q=a2.c,p=a2.b,o=a2.e,n=x.g,m=a1.at,l=0;l<v;++l){k=w[l]
 j=k<3
 i=j?k:a0
-C.bFE(a1,k,3.15,2.5,3.6,2.7,t,2.7,D.b4d,0.7,a0,i,j?a0:8.5-k-2.5,0.35,1.8,a0,1.4,D.C_)
+C.bFF(a1,k,3.15,2.5,3.6,2.7,t,2.7,D.b4d,0.7,a0,i,j?a0:8.5-k-2.5,0.35,1.8,a0,1.4,D.C_)
 i=A.h.b8(k*1000)
 h=A.n.b8(3150)
 g=A.n.b8(2500)
@@ -5494,7 +5494,7 @@ s.push(i)
 a1.rR(0,"Variety: ____________\nPlanted: ____________\nHarvest: ____________",k+0.12,5.05,2.26,1.15,A.aU,8.5)}return a1.kJ("Seed Envelopes","Two seed or coin envelopes 2.5 x 3.6 in  -  Letter 8.5 x 11 in  -  print at Actual size (100%)")},
 irv(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e=C.kV(d)
 for(w=[1.45,6.3],v=w.length,u=x.n,t=d.b,s=d.c,r=x.g,q=e.b,p=x.a,o=e.at,n=d.e,m=0;m<v;++m){l=w[m]
-C.bFE(e,2.45,l,3.6,2.4,1.2,f,0.9,D.C_,2.45,f,f,f,0.3,1.1,l<3?t:n,0.7,D.C_)
+C.bFF(e,2.45,l,3.6,2.4,1.2,f,0.9,D.C_,2.45,f,f,f,0.3,1.1,l<3?t:n,0.7,D.C_)
 k=A.n.b8(2450)
 j=A.h.b8(l*1000)
 i=A.n.b8(3600)
@@ -5510,7 +5510,7 @@ A.d.u(k,e.ea(j))
 q.push(k)
 e.AO(0,"To: ______________\nFrom: ____________",2.95,l+1.2,2.6,0.75,9)}return e.kJ("Gift Card Envelopes","Two gift card envelopes 3.6 x 2.4 in  -  Letter 8.5 x 11 in  -  print at Actual size (100%)")},
 isP(d){var w,v,u=null,t=C.kV(d)
-C.bFE(t,1.2000000000000002,2.9,6.1,4.5,3,u,2.6,D.C_,1.2000000000000002,u,u,u,0.35,2.5,u,2.05,D.C_)
+C.bFF(t,1.2000000000000002,2.9,6.1,4.5,3,u,2.6,D.C_,1.2000000000000002,u,u,u,0.35,2.5,u,2.05,D.C_)
 t.atW(6.35,3.12,0.75,0.88)
 t.pf(1.2000000000000002,2.9,6.1,4.5)
 C.hse(t,1.2000000000000002,2.9,6.1,4.5)
@@ -5524,7 +5524,7 @@ w=d.c
 p.vo(w,7.25,1.2,0.36)
 p.vo(o,7.25,1.2,0.3)
 p.l_(0,"YN",6.95,0.97,0.6,0.46,!0,d.d,13)
-p.aNH(0,"Your Name",0.75,0.8,5.6,0.45,A.aU,!0,o,17)
+p.aNF(0,"Your Name",0.75,0.8,5.6,0.45,A.aU,!0,o,17)
 p.rR(0,"Street Address  -  City  -  phone or email",0.75,1.25,5.6,0.3,A.aU,8.5)
 p.rR(0,"Month Day, Year",4.75,1.85,3,0.3,A.dL,9.5)
 p.rR(0,"Dear Name,",0.75,2.25,4,0.36,A.aU,12)
@@ -5588,7 +5588,7 @@ n=new C.fMg()
 m=B.a([D.ab8],i)
 for(l=0;l<4;++l){k=h[l]
 m.push(k[1])
-i=C.bFz(j,k[1],k[2],n.$1(k),0.6,0.5,0.08,0.1,0.22)
+i=C.bFA(j,k[1],k[2],n.$1(k),0.6,0.5,0.08,0.1,0.22)
 v=B.T(i)
 u=new B.ib(i,1,null,v.k("ib<1>"))
 u.mC(i,1,null,v.c)
@@ -5621,15 +5621,15 @@ q=s[0].a6(0,s[1]).a6(0,s[2]).eB(0,3)
 p=B.a([new B.m(7.199999999999999,f),new B.m(8.5,f+0.3),new B.m(8.5,e-0.3),new B.m(7.199999999999999,e)],d)
 h.oN(p)
 d=B.a([new B.m(0,f),new B.m(2.4,f)],d)
-o=C.bFz(h,t[0],v,r,0.55,0.12,0.45,0.18,0.18)
+o=C.bFA(h,t[0],v,r,0.55,0.12,0.45,0.18,0.18)
 A.d.u(d,B.cD(o,1,i,B.T(o).c))
-o=C.bFz(h,v,t[2],r,0.55,0.45,0.12,0.18,0.18)
+o=C.bFA(h,v,t[2],r,0.55,0.45,0.12,0.18,0.18)
 A.d.u(d,B.cD(o,1,i,B.T(o).c))
 A.d.u(d,p)
 d.push(new B.m(4.8,e))
-o=C.bFz(h,s[0],u,q,0.55,0.12,0.45,0.18,0.18)
+o=C.bFA(h,s[0],u,q,0.55,0.12,0.45,0.18,0.18)
 A.d.u(d,B.cD(o,1,i,B.T(o).c))
-o=C.bFz(h,u,s[2],q,0.55,0.45,0.12,0.18,0.18)
+o=C.bFA(h,u,s[2],q,0.55,0.45,0.12,0.18,0.18)
 A.d.u(d,B.cD(o,1,i,B.T(o).c))
 d.push(new B.m(0,e))
 d.push(new B.m(0,f))
@@ -5848,7 +5848,7 @@ A.d.u(a0,a8.ea(a1))
 s.push(a0)
 q.push(B.a([A.n.b8(6300)/1000,A.h.b8((d+0.22)*1000)/1000,A.n.b8(750)/1000,A.n.b8(880)/1000],p))
 a8.rR(0,"Write your message here...",1.5,d+0.3,2.85,3.4,A.aU,11)
-a8.aHB(y.r,4.67,d+1.22,2.43,1.35)}return B.a([a7.kJ("Postcards - picture side","Two 6 x 4 in postcards  -  Letter 8.5 x 11 in  -  print at Actual size (100%)"),a8.kJ("Postcards - address side","Address side  -  print on the back of page 1 (two-sided)")],x.v)},
+a8.aHz(y.r,4.67,d+1.22,2.43,1.35)}return B.a([a7.kJ("Postcards - picture side","Two 6 x 4 in postcards  -  Letter 8.5 x 11 in  -  print at Actual size (100%)"),a8.kJ("Postcards - address side","Address side  -  print on the back of page 1 (two-sided)")],x.v)},
 iqV(b7){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6=C.kV(b7)
 b6.x=null
 for(w=[0,5.5],v=w.length,u=x.n,t=b7.b,s=b7.e,r=x.g,q=b6.b,p=x.a,o=b6.at,n=x.o,m=b6.e,l=b7.d,k=b7.c,j=0,i=0;i<v;++i){h=w[i]
@@ -5878,7 +5878,7 @@ b3=A.n.b8(3850)
 b4=A.n.b8(3200)
 b5=A.n.b8(0)
 o.push(B.a([b1/1000,b2/1000,b3/1000,b4/1000,b5/1000,0],u))
-b6.l_(0,D.d9q[j],a9,e,3.85,0.6,!0,t,20)
+b6.l_(0,D.d9r[j],a9,e,3.85,0.6,!0,t,20)
 a9=b0-0.4
 b0=a9+0.8
 a9=B.a([new B.m(a9,d),new B.m(b0,d),new B.m(b0,a0),new B.m(a9,a0)],r)
@@ -5919,7 +5919,7 @@ a6=A.n.b8(2750)
 a7=A.n.b8(0)
 q.push(B.a([a1/1000,a2/1000,a5/1000,a6/1000,a7/1000,0],w))
 a1=a0+1.1
-a8.aNH(0,D.dDQ[l],a1,h+0.4,2.85,0.48,A.aU,!0,v,13)
+a8.aNF(0,D.dDQ[l],a1,h+0.4,2.85,0.48,A.aU,!0,v,13)
 a2=a0+1.17
 a5=h+0.91
 a6=a2+0.6
@@ -5968,7 +5968,7 @@ d=C.qf(g,f,0.075,0.075,0,6.283185307179586,32)
 v.push(a3.ea(d))
 g=C.qf(g,e-0.3,0.075,0.075,0,6.283185307179586,32)
 v.push(a3.ea(g))
-a3.l_(0,D.d9R[l],h+0.45,f,1.9333333333333336,0.5,!0,w,13)
+a3.l_(0,D.d9S[l],h+0.45,f,1.9333333333333336,0.5,!0,w,13)
 a3.rR(0,"To:\nFrom:",h+0.25,e+0.78,2.3333333333333335,0.55,A.aU,8);++l}return a3.C("Folded Gift Tags")},
 ior(a2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=C.kV(a2)
 for(w=a2.b,v=a1.e,u=x.o,t=x.n,s=a2.d,r=a1.b,q=x.a,p=x.g,o=a1.at,n=a2.c,m=a2.e,l=x.t,k=0;k<4;++k){j=k*2.125
@@ -6091,7 +6091,7 @@ b5=A.n.b8(2050)
 b6=A.n.b8(0)
 n.push(B.a([b1/1000,b4/1000,b3/1000,b5/1000,b6/1000,0],u))
 b8.d7O(0,b7,b2,f,3.65,0.85,!0,22)
-b8.aNF(0,"Table 1",b2,e,3.65,0.4,t,10)
+b8.aND(0,"Table 1",b2,e,3.65,0.4,t,10)
 b8.d7R(0,b7,b2,d,3.65,0.85,!0,22,3.141592653589793)
 b8.d7S(0,"Table 1",b2,a0,3.65,0.4,t,10,3.141592653589793)}}return b8.C("Place Cards")},
 ivH(d){var w,v,u,t,s,r,q=C.kV(d)
@@ -6234,7 +6234,7 @@ this.c=f},
 h1h:function h1h(){},
 h1i:function h1i(d,e){this.a=d
 this.b=e},
-wW:function wW(d,e,f,g,h,i){var _=this
+wV:function wV(d,e,f,g,h,i){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -6309,32 +6309,32 @@ fWV:function fWV(){},
 fWW:function fWW(){},
 asy:function asy(d,e){this.c=d
 this.a=e},
-chq:function chq(d){this.a=d},
+chr:function chr(d){this.a=d},
 hi9:function hi9(){},
 a0o:function a0o(d){this.a=d},
-bhi:function bhi(d){var _=this
+bhj:function bhj(d){var _=this
 _.d=0
 _.e="All"
 _.f=d
 _.c=_.a=null},
-des:function des(d){this.a=d},
-det:function det(d,e){this.a=d
-this.b=e},
+det:function det(d){this.a=d},
 deu:function deu(d,e){this.a=d
-this.b=e},
-der:function der(d,e){this.a=d
 this.b=e},
 dev:function dev(d,e){this.a=d
 this.b=e},
-deq:function deq(d,e){this.a=d
+des:function des(d,e){this.a=d
 this.b=e},
-dew:function dew(d,e,f,g,h){var _=this
+dew:function dew(d,e){this.a=d
+this.b=e},
+der:function der(d,e){this.a=d
+this.b=e},
+dex:function dex(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-dep:function dep(d,e,f){this.a=d
+deq:function deq(d,e,f){this.a=d
 this.b=e
 this.c=f},
 hXR(d,e){return B.a6(d,!1).ca(B.e4(new C.hic(e,null),!0,null,x.R))},
@@ -6351,38 +6351,38 @@ _.w=_.r=0.5
 _.x=1
 _.y=!1
 _.c=_.a=null},
-eDe:function eDe(){},
-eDf:function eDf(d){this.a=d},
-eDd:function eDd(d,e){this.a=d
+eDf:function eDf(){},
+eDg:function eDg(d){this.a=d},
+eDe:function eDe(d,e){this.a=d
 this.b=e},
-eD1:function eD1(d){this.a=d},
 eD2:function eD2(d){this.a=d},
-eD8:function eD8(d){this.a=d},
-eD9:function eD9(d,e){this.a=d
+eD3:function eD3(d){this.a=d},
+eD9:function eD9(d){this.a=d},
+eDa:function eDa(d,e){this.a=d
 this.b=e},
-eD6:function eD6(d){this.a=d},
-eD7:function eD7(d,e,f){this.a=d
+eD7:function eD7(d){this.a=d},
+eD8:function eD8(d,e,f){this.a=d
 this.b=e
 this.c=f},
-eD3:function eD3(d,e,f,g){var _=this
+eD4:function eD4(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-eDa:function eDa(d,e){this.a=d
+eDb:function eDb(d,e){this.a=d
 this.b=e},
+eD6:function eD6(d,e){this.a=d
+this.b=e},
+eDc:function eDc(d){this.a=d},
 eD5:function eD5(d,e){this.a=d
 this.b=e},
-eDb:function eDb(d){this.a=d},
-eD4:function eD4(d,e){this.a=d
+eDd:function eDd(d,e){this.a=d
 this.b=e},
-eDc:function eDc(d,e){this.a=d
-this.b=e},
-bhm:function bhm(d,e,f){this.b=d
+bhn:function bhn(d,e,f){this.b=d
 this.c=e
 this.a=f},
 iMW(d){return B.a6(d,!1).ca(B.e4(new C.hit(),!0,null,x.I))},
-bGd(d,e){var w,v,u,t,s,r,q=B.c4(20,0,!1,x.dx)
+bGe(d,e){var w,v,u,t,s,r,q=B.c4(20,0,!1,x.dx)
 for(w=0;w<4;++w)for(v=w*5,u=v+4,t=0;t<5;++t){for(s=0,r=0;r<4;++r)s+=d[v+r]*e[r*5+t]
 if(t===4)s+=d[u]
 q[v+t]=s}return q},
@@ -6623,7 +6623,7 @@ feR:function feR(d,e){this.a=d
 this.b=e},
 fe8:function fe8(d){this.a=d},
 ffp:function ffp(d){this.a=d},
-bl1:function bl1(d,e){this.b=d
+bl2:function bl2(d,e){this.b=d
 this.a=e},
 iHZ(d){var w=A.a.i(d).length
 if(w<=40)return 66
@@ -6663,20 +6663,20 @@ w.a=n
 t=m[r].b
 v=t.index+t[0].length}n=w.a=n+A.a.aV(d,v)
 return n.charCodeAt(0)==0?n:n},
-bGT(){var w=$.bFT,v=$.Sr
+bGU(){var w=$.bFU,v=$.Sr
 $.Sr=v+1
 return w+"_"+v},
-iK(d,e,f,g,h,i,j){return C.eg(A.aU,!1,4279310375,A.aF,"",i,24,A.bm,A.a7,"",h,C.bGT(),null,"","",0,!1,"",j,d,i,0,"",0,0,"",D.c2,D.dZ,g,e,f)},
+iK(d,e,f,g,h,i,j){return C.eg(A.aU,!1,4279310375,A.aF,"",i,24,A.bm,A.a7,"",h,C.bGU(),null,"","",0,!1,"",j,d,i,0,"",0,0,"",D.c2,D.dZ,g,e,f)},
 oP(d,e,f,g){var w=f*9
 return C.iK(D.eh,d-f/2,e-w/32,f,w/16,g,0)},
 ipM(d,e,f){var w,v,u,t,s,r,q,p,o,n,m,l,k=4279310375
 switch(d.a){case 0:w=B.a([],x.u)
 for(v=[0.12,0.26,0.4,0.54,0.68,0.82,0.94],u=v.length,t=e&16777215,s=t|855638016,r=0;r<u;++r){q=v[r]
-p=$.bFT
+p=$.bFU
 o=$.Sr
 $.Sr=o+1
 w.push(new C.e5(p+"_"+o,D.dZ,0,q,1,0.0016,"",24,A.a7,A.bm,A.aF,k,A.aU,null,D.aV,s,s,0,0,!1,"",0,D.c2,0,"","","","","",!1,0))}for(v=[0.18,0.5,0.82],u=v.length,s=t|570425344,r=0;r<u;++r){n=v[r]
-p=$.bFT
+p=$.bFU
 o=$.Sr
 $.Sr=o+1
 w.push(new C.e5(p+"_"+o,D.dZ,n,0,0.004,1,"",24,A.a7,A.bm,A.aF,k,A.aU,null,D.aV,s,s,0,0,!1,"",0,D.c2,0,"","","","","",!1,0))}w.push(C.oP(0.88,0.1,0.5,f&16777215|855638016))
@@ -6710,7 +6710,7 @@ t=u?0.035:0.02
 s=(m&1)===0?e:f
 s=((u?255:170)<<24|s&16777215)>>>0
 p=t*9
-o=$.bFT
+o=$.bFU
 l=$.Sr
 $.Sr=l+1
 w.push(new C.e5(o+"_"+l,D.dZ,v.a-t/2,v.b-p/32,t,p/16,"",24,A.a7,A.bm,A.aF,k,A.aU,null,D.eh,s,s,0,0,!1,"",0,D.c2,0,"","","","","",!1,0))}w.push(C.oP(0.85,0.12,0.35,f&16777215|570425344))
@@ -6732,7 +6732,7 @@ return B.a([C.iK(D.eh,0.62,0.02,0.5,0.16,v,0.6),C.iK(D.eh,0.78,0.12,0.4,0.12,u,0
 case 14:w=f&16777215|1711276032
 return B.a([C.iK(D.aV,0.09,0.12,0.16,0.006,e,0),C.iK(D.aV,0.05,0.03,0.9,0.001,w,0),C.iK(D.aV,0.05,0.97,0.9,0.001,w,0)],x.u)}},
 iDU(d,e,f,g,h,i,j,k,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3){var w,v,u,t,s,r,q,p,o,n=4279310375,m=4280640491,l=4280172719
-$.bFT=j
+$.bFU=j
 $.Sr=0
 w=A.a.i(a6)
 if(w.length===0)w=d.y
@@ -6742,7 +6742,7 @@ t=new C.h_H()
 s=b3?0:d.e
 r=b3?0:d.f
 q=B.a([],x.u)
-if(g!=null&&g.length!==0)q.push(C.eg(A.aU,!1,n,A.aF,"ngmy_quote_background",m,24,A.bm,A.a7,"",1,C.bGT(),g,"","",0,!1,"",0,D.aV,l,2,"",0,0,"",D.c2,D.k6,1,0,0))
+if(g!=null&&g.length!==0)q.push(C.eg(A.aU,!1,n,A.aF,"ngmy_quote_background",m,24,A.bm,A.a7,"",1,C.bGU(),g,"","",0,!1,"",0,D.aV,l,2,"",0,0,"",D.c2,D.k6,1,0,0))
 if(a9)A.d.u(q,C.ipM(d.d,d.r,d.w))
 if(a7)q.push(t.$9$align$weight("\u201c",0.08,A.h.D(a8-0.13,0,1),0.84,0.1,200,d.r,e,A.u))
 p=B.ag("[*~^]",!0,!1,!1,!1)
@@ -6753,9 +6753,9 @@ if(v.length!==0)q.push(t.$10$align$style$weight("\u2014 "+v,0.09,A.h.D(a8+0.39,0
 p=u&16777215
 q.push(t.$8$weight("NGMY",0.3,0.925,0.4,0.028,22,(p|3003121664)>>>0,A.u))
 q.push(t.$8$weight("New Global Movement for Youth",0.1,0.96,0.8,0.025,14,(p|2566914048)>>>0,A.a7))
-if(a0!=null&&a0.length!==0)q.push(C.eg(A.aU,!1,n,A.aF,"ngmy_quote_logo",m,24,A.bm,A.a7,a1,a3*9/16,C.bGT(),a0,"","",0,!1,a2,0,D.aV,l,2,"",0,0,"",D.c2,D.k6,a3,a4,a5))
+if(a0!=null&&a0.length!==0)q.push(C.eg(A.aU,!1,n,A.aF,"ngmy_quote_logo",m,24,A.bm,A.a7,a1,a3*9/16,C.bGU(),a0,"","",0,!1,a2,0,D.aV,l,2,"",0,0,"",D.c2,D.k6,a3,a4,a5))
 return C.ri(s,r,0,0,q,j+"_slide",D.qq,"","","",D.dx)},
-tm:function tm(d,e){this.a=d
+tl:function tl(d,e){this.a=d
 this.b=e},
 mR:function mR(d,e,f,g,h,i,j,k,l,m){var _=this
 _.a=d
@@ -6784,7 +6784,7 @@ u=w.h(d,"outline")
 t=B.v(u==null?"":u)
 if(v==null||t.length===0)return null
 u=x.j
-if(u.b(w.h(d,"extras"))){u=J.b8(u.a(w.h(d,"extras")),new C.cpk(),x.N)
+if(u.b(w.h(d,"extras"))){u=J.b8(u.a(w.h(d,"extras")),new C.cpl(),x.N)
 s=B.B(u,u.$ti.k("aj.E"))}else s=B.a([],x.s)
 u=v.bU()
 w=w.h(d,"request")
@@ -6871,7 +6871,7 @@ _.a=d
 _.b=e
 _.c=f
 _.d=g},
-cpk:function cpk(){},
+cpl:function cpl(){},
 h8I:function h8I(d){this.a=d},
 fM5:function fM5(d){this.a=d},
 fM6:function fM6(){},
@@ -7151,8 +7151,8 @@ w=1
 break
 case 1:return B.h(u,v)}})
 return B.i($async$h1m,v)},
-bIC(d,e,f,g,h,i,j,k){var w=0,v=B.j(x.I),u,t,s,r,q,p,o
-var $async$bIC=B.e(function(l,m){if(l===1)return B.f(m,v)
+bID(d,e,f,g,h,i,j,k){var w=0,v=B.j(x.I),u,t,s,r,q,p,o
+var $async$bID=B.e(function(l,m){if(l===1)return B.f(m,v)
 for(;;)switch(w){case 0:if(e.length!==0){t=B.aR(x.N)
 for(s=B.e9(f,f.r,B.a3(f).c),r=s.$ti.c;s.A();){q=s.d
 t.K(0,(q==null?r.a(q):q).b)}C.iIM(e,t,i,k)}if(h!=null)h.$1("Making your changes\u2026")
@@ -7161,12 +7161,12 @@ t=C.iIK(d,f,i,j.length,k)
 s=p==null?null:p.b
 o=C
 w=3
-return B.b(C.aRS(t,"The AI could not make that change. Try saying it another way.",s==null?"colorful":s,A.i9),$async$bIC)
+return B.b(C.aRS(t,"The AI could not make that change. Try saying it another way.",s==null?"colorful":s,A.i9),$async$bID)
 case 3:u=o.aSg(m,f,h,g,D.ex_,j)
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$bIC,v)},
+return B.i($async$bID,v)},
 aRS(d,e,f,g){var w=0,v=B.j(x.iO),u,t,s,r,q,p,o,n
 var $async$aRS=B.e(function(h,i){if(h===1)return B.f(i,v)
 for(;;)switch(w){case 0:w=3
@@ -7362,9 +7362,9 @@ iMK(d,e,f){return B.bX(A.L,null,new C.hhO(f,e),d,!0,!0,!0,null,!1,!1,x.I)},
 im9(){var w,v,u,t=1000*Date.now()&2147483647,s=new B.e7()
 s.cV(t)
 w=D.cTT[s.aw(10)]
-v=new C.eyT(s)
+v=new C.eyU(s)
 u=x.N
-return new C.eyS(w,s.aw(4),J.ez(v.$1$2(D.dnn,1,x.aB)),w.r[s.aw(3)],v.$1$2(D.dHb,2+s.aw(2),u),v.$1$2(D.dyF,2,u),v.$1$2(D.dKV,4,x.eN),t)},
+return new C.eyT(w,s.aw(4),J.ez(v.$1$2(D.dnn,1,x.aB)),w.r[s.aw(3)],v.$1$2(D.dHb,2+s.aw(2),u),v.$1$2(D.dyF,2,u),v.$1$2(D.dKV,4,x.eN),t)},
 inX(a2,a3,a4,a5){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g="lux_frame",f="goldframe",e="lux_emblem",d=a5.a,a0=d.c,a1=new B.e7()
 a1.cV(a5.w+a3*13)
 w=new C.fzz(a4)
@@ -7379,7 +7379,7 @@ if(n==="spotlight")A.d.cl(a2,0,w.$8(D.eh,0.1+a1.ai()*0.45,0.05+a1.ai()*0.3,0.45,
 else A.d.cl(a2,0,w.$8(D.aV,0,0,1,1,0,"lux_back",a5.xV(0,n)))
 m=t[(a3+1)%t.length]
 t=a3&1
-if(t===1&&m!==n&&m!=="spotlight")A.d.cl(a2,1,w.$8(D.aV,0,0,1,1,0,"lux_back2",a5.aKj(0,m,r)))
+if(t===1&&m!==n&&m!=="spotlight")A.d.cl(a2,1,w.$8(D.aV,0,0,1,1,0,"lux_back2",a5.aKh(0,m,r)))
 switch(a5.b){case 0:a2.push(w.$12$anim$delay$stroke$strokeWidth(D.aV,0.022,0.038,0.956,0.924,0,g,a5.xV(0,f),D.dx,150,C.a4m(a0,176),1.6))
 a2.push(u.$4(0.022,0.038,"lux_c1",300))
 a2.push(u.$4(0.978,0.038,"lux_c2",380))
@@ -7393,7 +7393,7 @@ a2.push(u.$5$size(0.5,0.968,"lux_c2",480,0.026))
 break
 case 2:a2.push(w.$10$anim$delay(D.aV,0,0,1,1,0,"lux_filigree",a5.xV(0,"filigree"),D.dx,200))
 break
-default:a2.push(w.$10$anim$delay(D.aV,0.08,0.06,0.84,0.004,C.a4m(a0,208),"lux_rule",a5.aKj(0,"shimmer",r),D.w5,150))
+default:a2.push(w.$10$anim$delay(D.aV,0.08,0.06,0.84,0.004,C.a4m(a0,208),"lux_rule",a5.aKh(0,"shimmer",r),D.w5,150))
 a2.push(w.$10$anim$delay(D.aV,0.08,0.936,0.84,0.004,C.a4m(a0,144),"lux_rule2","",D.KA,220))}l=!A.d.aR(a2,new C.fzy())||a3===0
 s=a5.d
 if(l)a2.push(v.$9(s,0.44,0.06,0.12,0.14,40,e,a5.xV(0,"crest"),350))
@@ -7420,7 +7420,7 @@ _.r=j
 _.w=k},
 h8N:function h8N(d){this.a=d},
 h8O:function h8O(){},
-x0:function x0(d,e){this.a=d
+x_:function x_(d,e){this.a=d
 this.b=e},
 aaL:function aaL(d,e,f,g,h,i,j,k,l){var _=this
 _.a=d
@@ -7599,14 +7599,14 @@ _.d=g},
 aI7:function aI7(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bpT:function bpT(d,e){var _=this
+bpU:function bpU(d,e){var _=this
 _.d=$
 _.bz$=d
 _.ab$=e
 _.c=_.a=null},
-eyV:function eyV(d){this.a=d},
-eyU:function eyU(){},
-bnk:function bnk(d,e){this.b=d
+eyW:function eyW(d){this.a=d},
+eyV:function eyV(){},
+bnl:function bnl(d,e){this.b=d
 this.a=e},
 h8P:function h8P(d){this.a=d},
 h8Q:function h8Q(){},
@@ -7625,24 +7625,24 @@ aFz:function aFz(){var _=this
 _.e=_.d=$
 _.f=!1
 _.c=_.a=_.r=null},
-dzQ:function dzQ(d){this.a=d},
 dzR:function dzR(d){this.a=d},
-dzS:function dzS(d,e){this.a=d
-this.b=e},
-dzV:function dzV(d){this.a=d},
-dzW:function dzW(d,e){this.a=d
-this.b=e},
-dzU:function dzU(d,e){this.a=d
-this.b=e},
-dzX:function dzX(d){this.a=d},
+dzS:function dzS(d){this.a=d},
 dzT:function dzT(d,e){this.a=d
 this.b=e},
-byJ:function byJ(d,e,f,g){var _=this
+dzW:function dzW(d){this.a=d},
+dzX:function dzX(d,e){this.a=d
+this.b=e},
+dzV:function dzV(d,e){this.a=d
+this.b=e},
+dzY:function dzY(d){this.a=d},
+dzU:function dzU(d,e){this.a=d
+this.b=e},
+byK:function byK(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-eyS:function eyS(d,e,f,g,h,i,j,k){var _=this
+eyT:function eyT(d,e,f,g,h,i,j,k){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -7651,7 +7651,7 @@ _.e=h
 _.f=i
 _.r=j
 _.w=k},
-eyT:function eyT(d){this.a=d},
+eyU:function eyU(d){this.a=d},
 fzz:function fzz(d){this.a=d},
 fzB:function fzB(d,e){this.a=d
 this.b=e},
@@ -7669,7 +7669,7 @@ return v}}catch(u){}return null},
 b6k:function b6k(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bru:function bru(d,e){this.c=d
+brv:function brv(d,e){this.c=d
 this.a=e},
 iEn(d){return A.d.du(D.Jx,new C.h0T(d),new C.h0U())},
 iEo(d){var w,v,u,t=A.a.i(d)
@@ -7703,7 +7703,7 @@ A.d.cl(d.z,0,e)},
 dK(d,e,f,g,h,i,j,k,l){return C.eg(A.aU,!1,4279310375,A.aF,"",d,24,A.bm,A.a7,"",e,"design_"+C.cC(),null,"","",0,!1,"",f,g,h,i,"",0,0,"",D.c2,D.dZ,j,k,l)},
 hU1(d,e){var w
 C.ipg(d)
-w=A.d.du($.bKK(),new C.fZG(e),new C.fZH())
+w=A.d.du($.bKL(),new C.fZG(e),new C.fZH())
 $.LV=w.a
 d.x=w.a;++d.y
 try{w.aj(d)}finally{$.LV=""}d.z=B.bs(d.z,!0,x._)},
@@ -7740,12 +7740,12 @@ fZG:function fZG(d){this.a=d},
 fZH:function fZH(){},
 js(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r){return C.eg(d,e,f,g,"",4280640491,h,i,j,"",k,l,null,"","",0,!1,"",0,D.aV,4280172719,2,m,n,0,"",o,D.cV,p,q,r)},
 Eb(d,e,f,g,h,i,j,k,l){return C.eg(A.aU,!1,4279310375,A.aF,"",d,24,A.bm,A.a7,"",e,f,null,"","",0,!1,"",0,g,h,i,"",0,0,"",D.c2,D.dZ,j,k,l)},
-bJr(){var w=new B.W(Date.now(),0,!1)
+bJs(){var w=new B.W(Date.now(),0,!1)
 return A.i8[B.bM(w)-1]+" "+B.bY(w)+", "+B.bD(w)},
 eL:function eL(d,e,f){this.a=d
 this.b=e
 this.c=f},
-bGB(d){return new B.jf((A.n.aH(d,24)&255)/255,(A.n.aH(d,16)&255)/255,(A.n.aH(d,8)&255)/255,(d&255)/255)},
+bGC(d){return new B.jf((A.n.aH(d,24)&255)/255,(A.n.aH(d,16)&255)/255,(A.n.aH(d,8)&255)/255,(d&255)/255)},
 iv3(d){var w,v
 if(d==null||!A.a.Y(d,"data:image"))return null
 try{w=B.aqf(A.cM.aM(A.d.gal(d.split(","))))
@@ -7759,18 +7759,18 @@ default:return A.X8}},
 iv0(d){switch(d.a){case 2:return A.wF
 case 1:case 5:return A.Zf
 default:return A.ag5}},
-hQF(d,e){var w,v=null,u=d.ay,t=A.n.aH(u,24),s=A.n.aH(d.ch,24),r=(t&255)===0?v:C.bGB(u),q=(s&255)===0?v:C.bGB(d.ch),p=A.h.D(d.CW*(e/960),0.35,6)
+hQF(d,e){var w,v=null,u=d.ay,t=A.n.aH(u,24),s=A.n.aH(d.ch,24),r=(t&255)===0?v:C.bGC(u),q=(s&255)===0?v:C.bGC(d.ch),p=A.h.D(d.CW*(e/960),0.35,6)
 u=q==null
 if(u)w=v
 else{t=new B.ok(q,p,A.lw)
 w=new B.qq(t,t,t,t)}switch(d.ax.a){case 1:return B.mk(v,v,v,new B.lh(r,w,v,A.ahw,v),v,v,v,v)
 case 4:return u?new B.h7(v,v,v):B.y1(B.mk(v,v,q,v,p+0.4,v,v,v))
-default:return B.mk(v,v,v,new B.lh(r,w,B.wu(4),A.ip,v),v,v,v,v)}},
+default:return B.mk(v,v,v,new B.lh(r,w,B.wt(4),A.ip,v),v,v,v,v)}},
 iv2(a1,a2,a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i=a1.c*a2,h=a1.d*a3,g=a1.b,f=g===D.dZ,e=f?0.4:12,d=A.h.D(a1.e*a2,e,a2),a0=A.h.D(a1.f*a3,e,a3)
 switch(g.a){case 0:f=C.iv0(a1.as)
 w=A.h.D(a1.w*(a2/960),3,96)
 v=C.iv5(a1)
-u=C.bGB(a1.Q)
+u=C.bGC(a1.Q)
 t=a1.x.a>=700?A.eN:A.vv
 s=a1.y===A.cN?A.zW:A.ar9
 r=a1.z
@@ -7784,7 +7784,7 @@ if(f.length===0)f="Image"
 q=B.y1(B.ff(f,j,j,j,B.ho(j,A.uo,j,j,j,j,j,j,j,A.dK,j,j,10,j,j,j,!0,j,j,j,j),j))}else q=new B.Jg(p,o?A.ahs:A.ZG,j,j)
 break
 case 3:f=new B.ok(A.KW,1,A.lw)
-v=B.wu(6)
+v=B.wt(6)
 u=a1.db
 if(u.length===0)u="PDF document"
 q=B.mk(A.wF,B.ff(u,j,j,j,B.ho(j,D.eNC,j,j,j,j,j,j,j,A.dK,j,j,11,j,A.eN,j,!0,j,j,j,j),A.ox),j,new B.lh(F.aQm,new B.qq(f,f,f,f),v,A.ip,j),j,j,j,j)
@@ -7809,13 +7809,13 @@ f=g===D.cV
 if(f){k=A.n.aH(a1.Q,24)&255
 if(k<255)q=new B.abd(k/255,q)}if(f)return new G.vP(i,j,h,j,new B.Uy(new B.lg(d,d,a0,1/0),q))
 if(g===D.lN){g=new B.ok(A.KW,1,A.lw)
-g=B.mk(A.wF,q,j,new B.lh(A.qu,new B.qq(g,g,g,g),B.wu(4),A.ip,j),j,j,D.bMm,j)}else g=q
+g=B.mk(A.wF,q,j,new B.lh(A.qu,new B.qq(g,g,g,g),B.wt(4),A.ip,j),j,j,D.bMm,j)}else g=q
 return new G.vP(i,j,h,j,new B.h7(d,a0,g))},
-hQG(d,e,f,g){var w,v=null,u=C.bGB(d.e),t=d.f
-t=B.a([G.hqe(t!=null?B.mk(v,v,v,new B.lh(v,v,v,A.ip,new B.b0C(F.Zi,A.ag2,B.a([u,C.bGB(t)],x.ks),v)),v,v,v,v):B.mk(v,v,u,v,v,v,v,v))],x.le)
+hQG(d,e,f,g){var w,v=null,u=C.bGC(d.e),t=d.f
+t=B.a([G.hqe(t!=null?B.mk(v,v,v,new B.lh(v,v,v,A.ip,new B.b0C(F.Zi,A.ag2,B.a([u,C.bGC(t)],x.ks),v)),v,v,v,v):B.mk(v,v,u,v,v,v,v,v))],x.le)
 w=d.z
 A.d.u(t,new B.O(w,new C.fKC(f,g),B.T(w).k("O<1,fs>")))
-return G.bbI(t)},
+return G.bbJ(t)},
 hxB(d){var w=0,v=B.j(x.R),u,t,s,r,q,p
 var $async$hxB=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:q=B.a6X(null,"NGMY Slides",d.b)
@@ -7842,7 +7842,7 @@ return B.i($async$hxB,v)},
 iv1(d){var w,v,u,t,s,r,q,p,o,n,m=null,l=C.hw8(d.r),k=l==null,j=k?m:l.b,i=A.a.i(j==null?"":j),h=k?m:l.ganD()
 if(h==null)h=A.aFf
 j=B.qH(4279308564)
-w=B.wu(18)
+w=B.wt(18)
 v=new B.ok(B.qH(4287531653),3,A.lw)
 u=i.length===0?"My links":i
 u=B.a([B.y1(B.ff(u,m,m,m,B.ho(m,A.qu,m,m,m,m,m,m,m,A.dK,m,m,12,m,A.eN,m,!0,m,m,m,m),m))],x.le)
@@ -7900,29 +7900,29 @@ _.c=d
 _.d=e
 _.e=f
 _.a=g},
-bpd:function bpd(d,e,f){var _=this
+bpe:function bpe(d,e,f){var _=this
 _.d=d
 _.e=$
 _.bz$=e
 _.ab$=f
 _.c=_.a=null},
-ebQ:function ebQ(d){this.a=d},
-ebP:function ebP(d,e,f){this.a=d
+ebR:function ebR(d){this.a=d},
+ebQ:function ebQ(d,e,f){this.a=d
 this.b=e
 this.c=f},
-ebO:function ebO(d,e,f,g){var _=this
+ebP:function ebP(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-bxd:function bxd(d,e,f,g){var _=this
+bxe:function bxe(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
 fkF:function fkF(d,e){this.a=d
 this.b=e},
-bk4:function bk4(d,e,f,g){var _=this
+bk5:function bk5(d,e,f,g){var _=this
 _.b=d
 _.c=e
 _.d=f
@@ -7932,12 +7932,12 @@ _.c=d
 _.d=e
 _.e=f
 _.a=g},
-cjn:function cjn(){},
-cjo:function cjo(d){this.a=d},
-cjp:function cjp(d,e,f){this.a=d
+cjo:function cjo(){},
+cjp:function cjp(d){this.a=d},
+cjq:function cjq(d,e,f){this.a=d
 this.b=e
 this.c=f},
-cjq:function cjq(d,e,f){this.a=d
+cjr:function cjr(d,e,f){this.a=d
 this.b=e
 this.c=f},
 hg4:function hg4(d){this.a=d},
@@ -7947,21 +7947,21 @@ aDT:function aDT(){var _=this
 _.f=_.e=_.d=$
 _.r=0
 _.c=_.a=null},
-dod:function dod(d,e,f){this.a=d
+doe:function doe(d,e,f){this.a=d
 this.b=e
 this.c=f},
-doi:function doi(d){this.a=d},
 doj:function doj(d){this.a=d},
-doh:function doh(d){this.a=d},
 dok:function dok(d){this.a=d},
-dog:function dog(d,e){this.a=d
-this.b=e},
+doi:function doi(d){this.a=d},
 dol:function dol(d){this.a=d},
-dof:function dof(d){this.a=d},
-dom:function dom(d){this.a=d},
-doe:function doe(d,e){this.a=d
+doh:function doh(d,e){this.a=d
 this.b=e},
-don:function don(d,e){this.a=d
+dom:function dom(d){this.a=d},
+dog:function dog(d){this.a=d},
+don:function don(d){this.a=d},
+dof:function dof(d,e){this.a=d
+this.b=e},
+doo:function doo(d,e){this.a=d
 this.b=e},
 hg3:function hg3(d){this.a=d},
 hg2:function hg2(d){this.a=d},
@@ -7974,12 +7974,12 @@ aPW:function aPW(){},
 iMZ(d){return B.bX(A.L,null,new C.hiD(),d,!0,!0,!0,null,!1,!1,x.N)},
 hiD:function hiD(){},
 a1c:function a1c(d){this.a=d},
-blD:function blD(d){this.d=d
+blE:function blE(d){this.d=d
 this.c=this.a=null},
-dv9:function dv9(d){this.a=d},
-dva:function dva(d,e){this.a=d
+dva:function dva(d){this.a=d},
+dvb:function dvb(d,e){this.a=d
 this.b=e},
-dvb:function dvb(d){this.a=d},
+dvc:function dvc(d){this.a=d},
 ir6(d){var w,v=d.split("@")
 if(v.length>1){w=B.c9(v[1],16)
 if(w!=null)return B.b0(w)}return A.x6},
@@ -8014,13 +8014,13 @@ default:w=null
 break}return w},
 iGI(d,e,f,g){var w,v,u,t,s,r=null,q=A.d.gH(d.split("@")),p=C.ir6(d)
 switch(q){case"shimmer":return B.oH(A.Nd,g,new C.h50(p,A.h.F(e,6.283185307179586)/6.283185307179586*1.8-0.4))
-case"golddust":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bkX(e,f,p,r),A.aA),r)],x.p),r)
+case"golddust":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bkY(e,f,p,r),A.aA),r)],x.p),r)
 case"spotlight":w=Math.sin(e)
 v=Math.cos(e*0.7)
 u=Math.sin(e*2)
 t=Math.sin(e*3)
-return B.dQ(B.e0(A.z,B.d3(G.c0i(g,new B.F1(40,40,r)),0.75+t*0.25),1+u*0.08,r,r),new B.m(w*60,v*26))
-case"goldframe":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bkE(e,p,r),A.aA),r)],x.p),r)
+return B.dQ(B.e0(A.z,B.d3(G.c0j(g,new B.F1(40,40,r)),0.75+t*0.25),1+u*0.08,r,r),new B.m(w*60,v*26))
+case"goldframe":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bkF(e,p,r),A.aA),r)],x.p),r)
 case"twinkle":s=Math.sin(e)
 w=A.h.D(0.55+s*0.45,0,1)
 return B.d3(B.eO(A.z,e*0.5,B.e0(A.z,g,0.8+(s+1)*0.18,r,r),r),w)
@@ -8033,55 +8033,55 @@ t[11]=0.002
 u.fP(e)
 u.nm(Math.sin(e)*0.3)
 return B.dQ(B.fK(A.z,g,r,u,!0),new B.m(w*22,v*12))
-case"rays":return new B.am(A.a0,r,A.b7,A.t,B.a([new B.dp(!0,B.b5(r,r,r,new C.btR(e,f,p,r),A.aA),r),g],x.p),r)
-case"bokeh":return new B.am(A.a0,r,A.b7,A.t,B.a([new B.dp(!0,B.b5(r,r,r,new C.bfo(e,f,p,r),A.aA),r),g],x.p),r)
-case"aurora":return new B.am(A.a0,r,A.b7,A.t,B.a([new B.dp(!0,B.b5(r,r,r,new C.bf1(e,f,p,r),A.aA),r),g],x.p),r)
-case"velvet":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bB5(e,p,r),A.aA),r)],x.p),r)
-case"sparkle":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.by1(e,f,p,r),A.aA),r)],x.p),r)
-case"sheen":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bx9(e,p,r),A.aA),r)],x.p),r)
-case"filigree":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bjY(e,p,r),A.aA),r)],x.p),r)
+case"rays":return new B.am(A.a0,r,A.b7,A.t,B.a([new B.dp(!0,B.b5(r,r,r,new C.btS(e,f,p,r),A.aA),r),g],x.p),r)
+case"bokeh":return new B.am(A.a0,r,A.b7,A.t,B.a([new B.dp(!0,B.b5(r,r,r,new C.bfp(e,f,p,r),A.aA),r),g],x.p),r)
+case"aurora":return new B.am(A.a0,r,A.b7,A.t,B.a([new B.dp(!0,B.b5(r,r,r,new C.bf2(e,f,p,r),A.aA),r),g],x.p),r)
+case"velvet":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bB6(e,p,r),A.aA),r)],x.p),r)
+case"sparkle":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.by2(e,f,p,r),A.aA),r)],x.p),r)
+case"sheen":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bxa(e,p,r),A.aA),r)],x.p),r)
+case"filigree":return new B.am(A.a0,r,A.b7,A.t,B.a([g,new B.dp(!0,B.b5(r,r,r,new C.bjZ(e,p,r),A.aA),r)],x.p),r)
 case"crest":s=Math.sin(e)
 return new B.am(A.z,r,A.ac,A.f,B.a([B.bT(0,new B.dp(!0,B.e0(A.z,new B.bP(new B.p(r,r,r,r,r,new B.bW(A.z,0.5,A.w,r,0,B.a([p.j(0.35+s*0.12),p.j(0)],x.O),r,r),A.a6),A.bn,r,r),1.6+s*0.15,r,r),r),0,0,0),B.eO(A.z,s*0.06,B.e0(A.z,g,1+s*0.05,r,r),r)],x.p),r)}return g},
 h50:function h50(d,e){this.a=d
 this.b=e},
-bkX:function bkX(d,e,f,g){var _=this
+bkY:function bkY(d,e,f,g){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.a=g},
-bkE:function bkE(d,e,f){this.b=d
+bkF:function bkF(d,e,f){this.b=d
 this.c=e
 this.a=f},
-btR:function btR(d,e,f,g){var _=this
+btS:function btS(d,e,f,g){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.a=g},
-bfo:function bfo(d,e,f,g){var _=this
+bfp:function bfp(d,e,f,g){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.a=g},
-bf1:function bf1(d,e,f,g){var _=this
+bf2:function bf2(d,e,f,g){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.a=g},
-bB5:function bB5(d,e,f){this.b=d
+bB6:function bB6(d,e,f){this.b=d
 this.c=e
 this.a=f},
-by1:function by1(d,e,f,g){var _=this
+by2:function by2(d,e,f,g){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.a=g},
-bx9:function bx9(d,e,f){this.b=d
+bxa:function bxa(d,e,f){this.b=d
 this.c=e
 this.a=f},
-bjY:function bjY(d,e,f){this.b=d
+bjZ:function bjZ(d,e,f){this.b=d
 this.d=e
 this.a=f},
-dnV:function dnV(d,e,f,g,h){var _=this
+dnW:function dnW(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -8167,31 +8167,31 @@ k=B.B(B.a([C.DX(i,0.016,D.lO,4291404327,0.8,"ring_jewel",0.028,0.42544,0.008),C.
 k.push(C.M9("HATI YA NDOA",A.K,i,32,A.u,0.048,"title",0.78,0.11,0.086))
 k.push(C.M9("Hati ya Makubaliano ya Ndoa",A.K,i,12,A.a7,0.018,"subtitle",0.78,0.11,0.134))
 A.d.u(k,C.htn(0.2,0.154,0.6,4291404327,i))
-A.d.u(k,C.bG1("TAARIFA ZA WANANDOA",0.176,0.2,0.6,i))
+A.d.u(k,C.bG2("TAARIFA ZA WANANDOA",0.176,0.2,0.6,i))
 A.d.u(k,C.a3Y("Jina la Mume:","groom_name",0.11,0.218,0.78,11,i,""))
 A.d.u(k,C.a3Y("Jina la Mke:","bride_name",0.11,0.25,0.78,11,i,""))
 A.d.u(k,C.a3Y("Tarehe ya Ndoa:","tarehe",0.11,0.282,0.78,11,i,""))
 A.d.u(k,C.a3Y("Mahali:","bride_house",0.11,0.314,0.78,11,i,""))
-A.d.u(k,C.bG1("TAMKO LA MAKUBALIANO",0.35,0.2,0.6,i))
+A.d.u(k,C.bG2("TAMKO LA MAKUBALIANO",0.35,0.2,0.6,i))
 k.push(C.DX(m,0.082,D.aV,4291404327,1.15,"intro_frame",0.792,0.104,0.384))
 g=C.cC()
 k.push(C.eg(A.aU,!1,i,A.aF,"marriage_field_utangulizi:"+A.h.a1(0.78,3),4280640491,9.5,A.bm,A.cD,"",0.074,g,null,"","",0,!1,"",0,D.aV,4280172719,2,y.O,0,0,"",D.c2,D.cV,0.78,0.11,0.388))
 A.d.u(k,C.htn(0.22,0.47,0.56,4291404327,i))
-A.d.u(k,C.bG1("MASHAHIDI",0.49,0.26,0.48,i))
+A.d.u(k,C.bG2("MASHAHIDI",0.49,0.26,0.48,i))
 A.d.u(k,C.hPA("Shahidi wa Mume",0.11,0.528,0.37,i,4294967295))
 A.d.u(k,C.hPA("Shahidi wa Mke",0.52,0.528,0.37,i,4294967295))
 A.d.u(k,C.a3Y("Jina:","witness_mume_1_name",0.11,0.564,0.37,10,i,""))
 A.d.u(k,C.a3Y("Jina:","witness_mke_1_name",0.52,0.564,0.37,10,i,""))
-A.d.u(k,C.bG0("witness_mume_1",0.11,0.596,0.37,i))
-A.d.u(k,C.bG0("witness_mke_1",0.52,0.596,0.37,i))
-A.d.u(k,C.bG1("SAHIHI ZA WANANDOA",0.64,0.2,0.6,i))
+A.d.u(k,C.bG1("witness_mume_1",0.11,0.596,0.37,i))
+A.d.u(k,C.bG1("witness_mke_1",0.52,0.596,0.37,i))
+A.d.u(k,C.bG2("SAHIHI ZA WANANDOA",0.64,0.2,0.6,i))
 k.push(C.M9("Mume",A.K,i,11,A.u,0.016,"mume_h",0.37,0.11,0.678))
 k.push(C.M9("Mke",A.K,i,11,A.u,0.016,"mke_h",0.37,0.52,0.678))
-A.d.u(k,C.bG0("mchumba_mume",0.11,0.7,0.37,i))
-A.d.u(k,C.bG0("mchumba_mke",0.52,0.7,0.37,i))
-A.d.u(k,C.bG1("MWANDISHI / MSIMAMIZI",0.744,0.18,0.64,i))
+A.d.u(k,C.bG1("mchumba_mume",0.11,0.7,0.37,i))
+A.d.u(k,C.bG1("mchumba_mke",0.52,0.7,0.37,i))
+A.d.u(k,C.bG2("MWANDISHI / MSIMAMIZI",0.744,0.18,0.64,i))
 A.d.u(k,C.a3Y("Jina:","mwandishi",0.11,0.784,0.26,10,i,""))
-A.d.u(k,C.bG0("witness_mume_2",0.38,0.784,0.26,i))
+A.d.u(k,C.bG1("witness_mume_2",0.38,0.784,0.26,i))
 A.d.u(k,C.a3Y("Tarehe:","mchumba_mume_tarehe",0.65,0.784,0.24,10,i,""))
 h=B.B(C.htn(0.22,0.83,0.56,4291404327,i),h)
 h.push(C.M9("NGMY",A.K,i,13,A.u,0.022,"ngmy_mark",0.6,0.2,0.846))
@@ -8219,7 +8219,7 @@ hS4(d){var w,v,u=J.k(d==null?"fade":d)
 for(w=0;w<22;++w){v=D.Uk[w]
 if(v.b===u)return v}return D.dx},
 iqn(d){var w,v,u=J.k(d==null?"text":d)
-for(w=0;w<6;++w){v=D.dcv[w]
+for(w=0;w<6;++w){v=D.dcw[w]
 if(v.b===u)return v}return D.cV},
 ixs(d){var w,v,u=J.k(d==null?"rectangle":d)
 for(w=0;w<7;++w){v=D.dI1[w]
@@ -8249,7 +8249,7 @@ if(o==null)o=0
 n=x.X.a(d.h(0,"elements"))
 if(n==null)n=m
 else{n=J.cL(n,x.f)
-n=B.ct(n,new C.cph(),n.$ti.k("L.E"),x._)
+n=B.ct(n,new C.cpi(),n.$ti.k("L.E"),x._)
 n=B.B(n,B.a3(n).k("L.E"))}return C.ri(t,s,o,q,n==null?B.a([],x.u):n,l,u,v,p,w,r)},
 isz(d){var w,v,u=J.k(d==null?"titleContent":d)
 for(w=0;w<9;++w){v=D.awM[w]
@@ -8293,10 +8293,10 @@ h=h==null?a4:J.k(h)
 g=x.X
 f=g.a(a7.h(0,"aiSlideIds"))
 if(f==null)f=a4
-else{f=J.b8(f,new C.cp3(),x.N)
+else{f=J.b8(f,new C.cp4(),x.N)
 f=B.B(f,f.$ti.k("aj.E"))}e=g.a(a7.h(0,"aiExtras"))
 if(e==null)e=a4
-else{e=J.b8(e,new C.cp4(),x.N)
+else{e=J.b8(e,new C.cp5(),x.N)
 e=B.B(e,e.$ti.k("aj.E"))}d=a7.h(0,"finaleStyle")
 d=d==null?a4:J.k(d)
 a0=a7.h(0,"finaleTitle")
@@ -8310,7 +8310,7 @@ if(a3==null)a3=a4
 g=g.a(a7.h(0,"slides"))
 if(g==null)g=a4
 else{g=J.cL(g,x.f)
-g=B.ct(g,new C.cp5(),g.$ti.k("L.E"),x.B)
+g=B.ct(g,new C.cp6(),g.$ti.k("L.E"),x.B)
 g=B.B(g,B.a3(g).k("L.E"))}return C.AC(n,e,h,f,u,t,j,r,a2,d,a1,a0,a6,k,i,q,w,a3,l,m,g==null?B.a([C.ri(4294967295,a4,0,0,a4,C.cC(),D.qq,"","","",D.dx)],x.v):g,v,p,o,s)},
 k7(d){return d==="marriage_agreement"||d==="hati_kuhowa"||d==="hati_kuhoweya"||d==="hati_malipo_awamu"||d==="hati_kiapo_uongozi"},
 iod(d){var w,v,u=J.k(d==null?"landscape169":d)
@@ -8319,7 +8319,7 @@ if(v.b===u)return v}return D.Fb},
 cC(){var w=Date.now(),v=$.fz
 $.fz=v+1
 return""+1000*w+"_"+v},
-cpE(d,e,f){var w,v,u,t,s,r,q,p=null,o="Click to add title",n=4280640491,m=4280172719,l=4279310375
+cpF(d,e,f){var w,v,u,t,s,r,q,p=null,o="Click to add title",n=4280640491,m=4280172719,l=4279310375
 d.d=e
 A.d.a7(d.z)
 if(e!==D.Fc){d.e=f.f.m()
@@ -8383,10 +8383,10 @@ v=C.eg(A.aU,!1,f.d.m(),A.aF,"",n,26,A.bm,A.u,"",0.1,v,p,"","",0,!1,"",0,D.aV,m,2
 u=C.cC()
 A.d.u(w,B.a([v,C.eg(A.aU,!1,f.e.m(),A.aF,"",n,18,A.bm,A.a7,"",0.78,u,p,"","",0,!1,"",0,D.aV,m,2,"Name: _______________\nDate: _______________\n\n1. _________________________________\n\n2. _________________________________\n\n3. _________________________________",0,0,"",D.c2,D.cV,0.88,0.06,0.16)],x.u))
 break}},
-ifu(d){return A.d.du(D.a7z,new C.cpF(d),new C.cpG())},
-ifo(d){C.hHK(d,new C.cpv())
+ifu(d){return A.d.du(D.a7z,new C.cpG(d),new C.cpH())},
+ifo(d){C.hHK(d,new C.cpw())
 return d},
-ifm(d){C.hHK(d,new C.cpp())},
+ifm(d){C.hHK(d,new C.cpq())},
 ifp(d){var w,v,u,t,s,r,q,p,o,n
 for(w=d.length,v=!1,u=0;u<d.length;d.length===w||(0,B.I)(d),++u)for(t=J.aL(d[u].r);t.A();)for(s=t.gO(t).z,r=s.length,q=0;q<s.length;s.length===r||(0,B.I)(s),++q){p=s[q]
 o=p.at
@@ -8395,7 +8395,7 @@ n=$.zw.h(0,A.a.aV(o,8))
 if(n==null)continue
 p.at=n
 v=!0}return v},
-ifn(d){var w,v,u,t,s,r,q,p,o,n="slides",m=new C.cpr(new C.cpq()),l=B.a([],x.bV)
+ifn(d){var w,v,u,t,s,r,q,p,o,n="slides",m=new C.cps(new C.cpr()),l=B.a([],x.bV)
 for(w=d.length,v=x.j,u=x.N,t=x.z,s=0;s<d.length;d.length===w||(0,B.I)(d),++s){r=d[s]
 q=J.a0(r)
 if(v.b(q.h(r,n))){p=B.nW(null,null,u,t)
@@ -8423,18 +8423,18 @@ if(!q.b(u))continue
 try{C.ifm(u)
 J.bU(v,C.Yh(B.a1(u,s,r)))}catch(p){}}return v}catch(p){t=B.a([],x.F)
 return t}},
-hps(d,e){var w,v,u,t=B.S(x.N,x.I),s=new C.cpA(t)
+hps(d,e){var w,v,u,t=B.S(x.N,x.I),s=new C.cpB(t)
 for(w=J.aL(d);w.A();)s.$1(w.gO(w))
 for(w=e.length,v=0;v<e.length;e.length===w||(0,B.I)(e),++v)s.$1(e[v])
 w=t.$ti.k("ba<2>")
 u=B.B(new B.ba(t,w),w.k("L.E"))
-A.d.aZ(u,new C.cpz())
+A.d.aZ(u,new C.cpA())
 return u},
 hHL(d,e){var w,v,u=d.length
 if(u===0)return e
 w=e.length
 if(w===0)return d
-v=new C.cps()
+v=new C.cpt()
 if(u!==w)return u>=w?d:e
 return v.$1(d).cb(v.$1(e))?d:e},
 hHM(d){var w,v,u,t,s,r,q,p,o=A.a.i(d.toLowerCase())
@@ -8447,8 +8447,8 @@ w=q==null?C.hxD("ngmy_slides_decks_"+A.a.i(d.toLowerCase())):q
 if(typeof w!="string"||A.a.i(w).length===0)return null
 v=C.hHN(w)
 u=C.hxD("ngmy_slides_deleted_"+A.a.i(d.toLowerCase()))
-if(x.j.b(u)){t=J.b8(u,new C.cpw(),x.N).fJ(0)
-J.mI(v,new C.cpx(t))}return v}catch(p){return null}},
+if(x.j.b(u)){t=J.b8(u,new C.cpx(),x.N).fJ(0)
+J.mI(v,new C.cpy(t))}return v}catch(p){return null}},
 aaN(d){return C.ifq(d)},
 ifq(d){var w=0,v=B.j(x.k),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f
 var $async$aaN=B.e(function(e,a0){if(e===1){s.push(a0)
@@ -8456,7 +8456,7 @@ w=t}for(;;)switch(w){case 0:j={}
 i=A.a.i(d.toLowerCase())
 C.aUb()
 j.a=0
-r=new C.cpy(j,B.S(x.N,x.k))
+r=new C.cpz(j,B.S(x.N,x.k))
 n=x.F
 q=B.a([],n)
 t=4
@@ -8500,12 +8500,12 @@ break
 case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$aaN,v)},
-cpo(d){return C.ifl(d)},
+cpp(d){return C.ifl(d)},
 ifl(d){var w=0,v=B.j(x.gi),u,t=2,s=[],r,q,p,o
-var $async$cpo=B.e(function(e,f){if(e===1){s.push(f)
+var $async$cpp=B.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return B.b(B.aB(),$async$cpo)
+return B.b(B.aB(),$async$cpp)
 case 7:r=f
 q=r.nX("ngmy_slides_deleted_"+A.a.i(d.toLowerCase()))
 if(q==null)q=A.M
@@ -8527,7 +8527,7 @@ case 3:w=2
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
-return B.i($async$cpo,v)},
+return B.i($async$cpp,v)},
 b6p(d,e){return C.ifr(d,e)},
 ifr(d,e){var w=0,v=B.j(x.H),u=1,t=[],s,r,q,p,o,n,m
 var $async$b6p=B.e(function(f,g){if(f===1){t.push(g)
@@ -8567,7 +8567,7 @@ case 3:w=5
 return B.b(C.aaN(b4),$async$uk)
 case 5:j=b7
 case 4:w=6
-return B.b(C.cpo(b4),$async$uk)
+return B.b(C.cpp(b4),$async$uk)
 case 6:i=b7
 h=B.S(x.N,x.I)
 for(g=J.aL(j);g.A();){f=g.gO(g)
@@ -8584,11 +8584,11 @@ else e=!0
 e=!e}else e=!0
 if(e)h.n(0,f,a0)}g=h.$ti.k("ba<2>")
 f=g.k("X<L.E>")
-a4=B.B(new B.X(new B.ba(h,g),new C.cpB(i),f),f.k("L.E"))
-A.d.aZ(a4,new C.cpC())
+a4=B.B(new B.X(new B.ba(h,g),new C.cpC(i),f),f.k("L.E"))
+A.d.aZ(a4,new C.cpD())
 $.b6o.n(0,a7,a4)
 h=B.T(a4).k("O<1,a9<o,@>>")
-a5=B.B(new B.O(a4,new C.cpD(),h),h.k("aj.E"))
+a5=B.B(new B.O(a4,new C.cpE(),h),h.k("aj.E"))
 r=a5
 q=A.T.ar(r,null)
 $.hpr.n(0,a7,q)
@@ -8745,9 +8745,9 @@ _.w=k
 _.x=l
 _.y=m
 _.z=n},
-cpi:function cpi(){},
 cpj:function cpj(){},
-cph:function cph(){},
+cpk:function cpk(){},
+cpi:function cpi(){},
 hu:function hu(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,a0,a1,a2,a3,a4){var _=this
 _.a=d
 _.b=e
@@ -8774,11 +8774,11 @@ _.dx=a1
 _.dy=a2
 _.fr=a3
 _.fx=a4},
-cp6:function cp6(){},
 cp7:function cp7(){},
-cp3:function cp3(){},
+cp8:function cp8(){},
 cp4:function cp4(){},
 cp5:function cp5(){},
+cp6:function cp6(){},
 ki:function ki(d,e,f,g,h,i,j){var _=this
 _.a=d
 _.b=e
@@ -8787,24 +8787,24 @@ _.d=g
 _.e=h
 _.f=i
 _.r=j},
-cpF:function cpF(d){this.a=d},
-cpG:function cpG(){},
-cpv:function cpv(){},
-cpp:function cpp(){},
+cpG:function cpG(d){this.a=d},
+cpH:function cpH(){},
+cpw:function cpw(){},
 cpq:function cpq(){},
-cpr:function cpr(d){this.a=d},
-cpA:function cpA(d){this.a=d},
-cpz:function cpz(){},
-cps:function cps(){},
+cpr:function cpr(){},
+cps:function cps(d){this.a=d},
+cpB:function cpB(d){this.a=d},
+cpA:function cpA(){},
 cpt:function cpt(){},
 cpu:function cpu(){},
-cpw:function cpw(){},
-cpx:function cpx(d){this.a=d},
-cpy:function cpy(d,e){this.a=d
+cpv:function cpv(){},
+cpx:function cpx(){},
+cpy:function cpy(d){this.a=d},
+cpz:function cpz(d,e){this.a=d
 this.b=e},
-cpB:function cpB(d){this.a=d},
-cpC:function cpC(){},
+cpC:function cpC(d){this.a=d},
 cpD:function cpD(){},
+cpE:function cpE(){},
 iH0(d,e){var w=x.N,v=B.S(w,x._)
 w=new C.h5I(e,v,d,B.aR(w))
 w.$1(new C.h5E())
@@ -8826,23 +8826,23 @@ _.c=d
 _.d=e
 _.e=f
 _.a=g},
-cpd:function cpd(d){this.a=d},
-cpc:function cpc(){},
-cpe:function cpe(){},
-cpf:function cpf(d,e){this.a=d
+cpe:function cpe(d){this.a=d},
+cpd:function cpd(){},
+cpf:function cpf(){},
+cpg:function cpg(d,e){this.a=d
 this.b=e},
-cpg:function cpg(d){this.a=d},
+cph:function cph(d){this.a=d},
 arQ:function arQ(d,e){this.c=d
 this.a=e},
-boW:function boW(d,e){var _=this
+boX:function boX(d,e){var _=this
 _.d=$
 _.bz$=d
 _.ab$=e
 _.c=_.a=null},
-dXQ:function dXQ(){},
+dXR:function dXR(){},
 aPF:function aPF(){},
-cpl(d,e,f){var w=0,v=B.j(x.y),u,t
-var $async$cpl=B.e(function(g,h){if(g===1)return B.f(h,v)
+cpm(d,e,f){var w=0,v=B.j(x.y),u,t
+var $async$cpm=B.e(function(g,h){if(g===1)return B.f(h,v)
 for(;;)switch(w){case 0:if(f){u=!0
 w=1
 break}t=A.a.i(e)
@@ -8853,15 +8853,15 @@ break}u=B.lB(!1,d,t,!1,null,A.aaI,null)
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$cpl,v)},
-ifi(d){var w=A.d.bl(D.Jx,new C.cpm(d))
+return B.i($async$cpm,v)},
+ifi(d){var w=A.d.bl(D.Jx,new C.cpn(d))
 if(w<0)return!0
 return w>=4},
-ifj(d){var w=A.d.bl($.bKK(),new C.cpn(d))
+ifj(d){var w=A.d.bl($.bKL(),new C.cpo(d))
 if(w<0)return!0
 return w>=5},
-cpm:function cpm(d){this.a=d},
 cpn:function cpn(d){this.a=d},
+cpo:function cpo(d){this.a=d},
 iIZ(d,e,f){var w,v=null,u=""+f,t="ngmy-pdf-"+A.a.ga_(d)+"-"+u,s=f>0?d+"#page="+u:d
 $.xP()
 $.qm().pG(t,new C.h95(s),!0)
@@ -8870,7 +8870,7 @@ if(e.length!==0){w=B.n(4)
 u.push(B.ao(v,B.q(v,B.c(e,v,v,v,v,v,v,D.fTC,v,v,v),A.f,v,v,new B.p(A.bc,v,v,w,v,v,A.m),v,v,v,v,A.np,v,v,v),v,v,4,v,4,v))}return new B.am(A.a0,v,A.b7,A.t,u,v)},
 h95:function h95(d){this.a=d},
 iIz(){return C.hxu()},
-iEW(){return C.bIz()},
+iEW(){return C.bIA()},
 iHj(){return C.hxi()},
 aUa(d,e,f){var w=0,v=B.j(x.H),u
 var $async$aUa=B.e(function(g,h){if(g===1)return B.f(h,v)
@@ -8885,7 +8885,7 @@ case 1:return B.h(u,v)}})
 return B.i($async$aUa,v)},
 h8a(d,e){var w=0,v=B.j(x.H),u
 var $async$h8a=B.e(function(f,g){if(f===1)return B.f(g,v)
-for(;;)switch(w){case 0:u=$.bGC
+for(;;)switch(w){case 0:u=$.bGD
 if(u==null)u=e+".pdf"
 w=2
 return B.b(B.bX(A.L,null,new C.h8b(u,e==="Invoice"),d,!0,!1,!0,null,!1,!1,x.H),$async$h8a)
@@ -8936,9 +8936,9 @@ case 20:return"\ud83c\udfa2"
 case 21:return"\ud83c\udfad"}},
 iIH(d){if(d===D.c2)return"None"
 return C.hxw(d)},
-bHb(d,e,f,g){return C.ixA(d,e,f,g)},
+bHc(d,e,f,g){return C.ixA(d,e,f,g)},
 ixA(d,e,f,g){var w=0,v=B.j(x.H),u,t,s
-var $async$bHb=B.e(function(h,i){if(h===1)return B.f(i,v)
+var $async$bHc=B.e(function(h,i){if(h===1)return B.f(i,v)
 for(;;)switch(w){case 0:s={}
 if(d.e==null){w=1
 break}t=B.a6(d,!0)
@@ -8946,12 +8946,12 @@ if($.htH&&t.qp())t.e3()
 $.htH=!0
 s.a=null
 w=3
-return B.b(B.hT(A.br,!0,"Animation preview",d,new C.fNy(s,e,g,f),null,A.eM,!0,x.H),$async$bHb)
+return B.b(B.hT(A.br,!0,"Animation preview",d,new C.fNy(s,e,g,f),null,A.eM,!0,x.H),$async$bHc)
 case 3:s=s.a
 if(s!=null)s.a2(0)
 $.htH=!1
 case 1:return B.h(u,v)}})
-return B.i($async$bHb,v)},
+return B.i($async$bHc,v)},
 hjt(d,e,f){var w=0,v=B.j(x.H),u,t,s,r
 var $async$hjt=B.e(function(g,h){if(g===1)return B.f(h,v)
 for(;;)switch(w){case 0:e.$0()
@@ -8961,7 +8961,7 @@ s=f===D.c2
 r=s?"\u23ed\ufe0f None \u2014 no slide transition":C.hxw(f)+" Slide transition preview"
 s=s?Al.Df:A.pZ
 w=3
-return B.b(C.bHb(d,s,new B.a4(t,t*0.56,B.bv(B.n(14),new C.aNa(f,null),A.ap),null),r),$async$hjt)
+return B.b(C.bHc(d,s,new B.a4(t,t*0.56,B.bv(B.n(14),new C.aNa(f,null),A.ap),null),r),$async$hjt)
 case 3:case 1:return B.h(u,v)}})
 return B.i($async$hjt,v)},
 hUL(d,e,f){var w,v,u=null,t=A.cn.aB(0,A.h.D(e,0,1))
@@ -8994,8 +8994,8 @@ v=0.6+t*0.4
 w.kf(v,v,v,1)
 return B.fK(A.z,B.d3(f,t),u,w,!0)
 case 11:case 12:case 14:case 15:case 20:return B.dQ(B.d3(f,t),new B.m((1-t)*24,0))}},
-bKb(d,e,f){var w=0,v=B.j(x.H),u,t,s,r
-var $async$bKb=B.e(function(g,h){if(g===1)return B.f(h,v)
+bKc(d,e,f){var w=0,v=B.j(x.H),u,t,s,r
+var $async$bKc=B.e(function(g,h){if(g===1)return B.f(h,v)
 for(;;)switch(w){case 0:e.$0()
 if(d.e==null){w=1
 break}t=A.h.D(B.aH(d,A.bZ,x.w).w.a.a*0.88,300,440)
@@ -9003,9 +9003,9 @@ s=f===D.c2
 r=s?"\u23ed\ufe0f None \u2014 no element animation":C.hxw(f)+" Element animation preview"
 s=s?Al.Df:A.pZ
 w=3
-return B.b(C.bHb(d,s,new B.a4(t,t*0.62,B.bv(B.n(14),new C.aDw(f,null),A.ap),null),r),$async$bKb)
+return B.b(C.bHc(d,s,new B.a4(t,t*0.62,B.bv(B.n(14),new C.aDw(f,null),A.ap),null),r),$async$bKc)
 case 3:case 1:return B.h(u,v)}})
-return B.i($async$bKb,v)},
+return B.i($async$bKc,v)},
 ip5(d){var w,v,u=d.length
 if(u===0)return u
 for(w=u-1,v=0;v<64;++v)u=u*31+d.charCodeAt(A.n.ao(v*w,63))&536870911
@@ -9020,9 +9020,9 @@ iIG(d,e){var w=$.hzF()
 if(w.am(0,d))return
 w.n(0,d,e)
 $.aT3=$.aT3+e.length},
-bJn(d,e,f,g){return C.iII(d,e,f,g)},
+bJo(d,e,f,g){return C.iII(d,e,f,g)},
 iII(d,e,f,g){var w=0,v=B.j(x.H),u,t=2,s=[],r,q,p,o,n,m,l,k,j
-var $async$bJn=B.e(function(h,i){if(h===1){s.push(i)
+var $async$bJo=B.e(function(h,i){if(h===1){s.push(i)
 w=t}for(;;)switch(w){case 0:l=B.dU(d,A.nL)
 k=l==null?null:l.b
 if(k==null)k=2
@@ -9035,7 +9035,7 @@ break}q=C.hWe(n.e*f,k,g)
 if(d.e==null){w=1
 break}t=7
 w=10
-return B.b(G.aV4(B.czT(q,null,new B.pa(C.hWd(r),1),!1),d),$async$bJn)
+return B.b(G.aV4(B.czU(q,null,new B.pa(C.hWd(r),1),!1),d),$async$bJo)
 case 10:t=2
 w=9
 break
@@ -9050,7 +9050,7 @@ w=3
 break
 case 5:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
-return B.i($async$bJn,v)},
+return B.i($async$bJo,v)},
 hWd(d){var w,v,u,t,s,r=$.hzF(),q=r.X(0,d)
 if(q!=null){r.n(0,d,q)
 return q}w=A.cM.aM(A.a.aV(d,A.a.c8(d,",")+1))
@@ -9147,19 +9147,19 @@ _.Q=l
 _.as=m
 _.at=n
 _.a=o},
-cpa:function cpa(d){this.a=d},
-cpb:function cpb(d,e,f,g){var _=this
+cpb:function cpb(d){this.a=d},
+cpc:function cpc(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-cp9:function cp9(d,e,f,g,h){var _=this
+cpa:function cpa(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-cp8:function cp8(){},
+cp9:function cp9(){},
 b6i:function b6i(d,e){this.b=d
 this.a=e},
 h5D:function h5D(d){this.a=d},
@@ -9175,7 +9175,7 @@ fNx:function fNx(d,e){this.a=d
 this.b=e},
 aNa:function aNa(d,e){this.c=d
 this.a=e},
-bAA:function bAA(d,e){var _=this
+bAB:function bAB(d,e){var _=this
 _.d=$
 _.bz$=d
 _.ab$=e
@@ -9191,14 +9191,14 @@ _.d=e
 _.e=f
 _.f=g
 _.a=h},
-bp9:function bp9(d,e){var _=this
+bpa:function bpa(d,e){var _=this
 _.d=$
 _.bz$=d
 _.ab$=e
 _.c=_.a=null},
+e8R:function e8R(d){this.a=d},
 e8Q:function e8Q(d){this.a=d},
 e8P:function e8P(d){this.a=d},
-e8O:function e8O(d){this.a=d},
 auY:function auY(d,e){this.b=d
 this.a=e},
 G0:function G0(d,e,f,g){var _=this
@@ -9206,30 +9206,30 @@ _.c=d
 _.d=e
 _.e=f
 _.a=g},
-cp2:function cp2(d){this.a=d},
-cp1:function cp1(d,e,f,g){var _=this
+cp3:function cp3(d){this.a=d},
+cp2:function cp2(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
 aDw:function aDw(d,e){this.c=d
 this.a=e},
-bjn:function bjn(){this.d=0
+bjo:function bjo(){this.d=0
 this.c=this.a=null},
+dl1:function dl1(d){this.a=d},
 dl0:function dl0(d){this.a=d},
-dl_:function dl_(d){this.a=d},
 aat:function aat(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.a=h},
-bpR:function bpR(d,e){var _=this
+bpS:function bpS(d,e){var _=this
 _.d=null
 _.bz$=d
 _.ab$=e
 _.c=_.a=null},
-eyB:function eyB(d,e,f){this.a=d
+eyC:function eyC(d,e,f){this.a=d
 this.b=e
 this.c=f},
 fOX:function fOX(){},
@@ -9238,10 +9238,10 @@ _.c=d
 _.e=e
 _.f=f
 _.a=g},
-bkB:function bkB(d,e,f){this.b=d
+bkC:function bkC(d,e,f){this.b=d
 this.c=e
 this.a=f},
-bw1:function bw1(d,e,f,g){var _=this
+bw2:function bw2(d,e,f,g){var _=this
 _.b=d
 _.c=e
 _.d=f
@@ -9252,7 +9252,7 @@ _.a=d
 _.b=e
 _.c=f
 _.d=g},
-bx6:function bx6(d,e,f){this.b=d
+bx7:function bx7(d,e,f){this.b=d
 this.c=e
 this.a=f},
 aPV:function aPV(){},
@@ -9261,7 +9261,7 @@ aRI:function aRI(){},
 h6S(){var w=0,v=B.j(x.aC),u,t,s,r
 var $async$h6S=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b($.y9.cr().NZ(D.dFH,A.vu,!0),$async$h6S)
+return B.b($.y9.cr().NY(D.dFH,A.vu,!0),$async$h6S)
 case 3:r=e
 if(r==null||J.ch(r.a)){u=null
 w=1
@@ -9278,13 +9278,13 @@ iI7(d,e){var w,v=d.toLowerCase()
 if(A.a.c3(v,".pdf"))return new C.aaM(d,new B.a2E(A.cS.gcq().aM(e),"application/pdf"),"")
 if(A.a.c3(v,".docx")){w=C.izu(e)
 if(A.a.i(w).length===0)throw B.Y("No readable words were found in that Word file.")
-return new C.aaM(d,null,w.length>6e4?A.a.av(w,0,6e4):w)}w=A.cd.MP(0,e,!0)
+return new C.aaM(d,null,w.length>6e4?A.a.av(w,0,6e4):w)}w=A.cd.MO(0,e,!0)
 if(A.a.i(w).length===0)throw B.Y("That file is empty.")
 return new C.aaM(d,null,w.length>6e4?A.a.av(w,0,6e4):w)},
-izu(d){var w,v,u,t,s,r,q,p,o=null,n=new C.cLd().cWL(B.t6(d,A.iJ,o,o),o,o,!1).cYJ(0,"word/document.xml")
+izu(d){var w,v,u,t,s,r,q,p,o=null,n=new C.cLe().cWL(B.t5(d,A.iJ,o,o),o,o,!1).cYJ(0,"word/document.xml")
 if(n==null)return""
 w=n.d63()
-v=A.cd.MP(0,w==null?$.hYj():w,!0).split("</w:p>")
+v=A.cd.MO(0,w==null?$.hYj():w,!0).split("</w:p>")
 u=new B.fa("")
 for(w=v.length,t=x.N,s=0;s<w;++s){r=v[s]
 q=B.ag("<w:t[^>]*>([^<]*)</w:t>",!0,!1,!1,!1).l6(0,r)
@@ -10124,17 +10124,17 @@ this.c=f},
 aCT:function aCT(d,e,f){this.c=d
 this.e=e
 this.a=f},
-bi8:function bi8(d,e){var _=this
+bi9:function bi9(d,e){var _=this
 _.e=_.d=$
 _.dv$=d
 _.bd$=e
 _.c=_.a=null},
+dgt:function dgt(d){this.a=d},
 dgs:function dgs(d){this.a=d},
-dgr:function dgr(d){this.a=d},
-bin:function bin(d,e){this.c=d
+bio:function bio(d,e){this.c=d
 this.a=e},
-dgQ:function dgQ(d){this.a=d},
 dgR:function dgR(d){this.a=d},
+dgS:function dgS(d){this.a=d},
 Lh:function Lh(d,e,f,g,h,i,j){var _=this
 _.c=d
 _.d=e
@@ -10143,15 +10143,15 @@ _.f=g
 _.r=h
 _.w=i
 _.a=j},
-bi7:function bi7(){this.d=!1
+bi8:function bi8(){this.d=!1
 this.c=this.a=null},
-dgp:function dgp(d){this.a=d},
-dgl:function dgl(d){this.a=d},
 dgq:function dgq(d){this.a=d},
-dgk:function dgk(d){this.a=d},
-dgo:function dgo(d){this.a=d},
 dgm:function dgm(d){this.a=d},
-dgn:function dgn(d,e){this.a=d
+dgr:function dgr(d){this.a=d},
+dgl:function dgl(d){this.a=d},
+dgp:function dgp(d){this.a=d},
+dgn:function dgn(d){this.a=d},
+dgo:function dgo(d,e){this.a=d
 this.b=e},
 Rw:function Rw(d,e,f,g,h,i){var _=this
 _.c=d
@@ -10201,9 +10201,9 @@ this.b=e},
 eUW:function eUW(d){this.a=d},
 Ln:function Ln(d,e){this.c=d
 this.a=e},
-bxE:function bxE(d,e){this.b=d
+bxF:function bxF(d,e){this.b=d
 this.a=e},
-bnc:function bnc(d,e,f,g,h,i,j){var _=this
+bnd:function bnd(d,e,f,g,h,i,j){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -10211,7 +10211,7 @@ _.f=g
 _.r=h
 _.w=i
 _.a=j},
-bnb:function bnb(d,e,f,g,h,i,j){var _=this
+bnc:function bnc(d,e,f,g,h,i,j){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -10221,12 +10221,12 @@ _.w=i
 _.a=j},
 aOA:function aOA(){},
 aQC:function aQC(){},
-bDu:function bDu(){},
+bDv:function bDv(){},
 aQD:function aQD(){},
 h96(){var w=0,v=B.j(x.c3),u,t,s,r,q
 var $async$h96=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b($.y9.cr().NZ(B.a(["pdf"],x.s),A.vu,!0),$async$h96)
+return B.b($.y9.cr().NY(B.a(["pdf"],x.s),A.vu,!0),$async$h96)
 case 3:q=e
 if(q==null||J.ch(q.a)){u=null
 w=1
@@ -10236,7 +10236,7 @@ if(s==null||s.length===0){u=null
 w=1
 break}r=A.a.i(t.b)
 if(r.length===0)r="document.pdf"
-u=new B.buG(s,"data:application/pdf;base64,"+A.cS.gcq().aM(s),r)
+u=new B.buH(s,"data:application/pdf;base64,"+A.cS.gcq().aM(s),r)
 w=1
 break
 case 1:return B.h(u,v)}})
@@ -10261,9 +10261,9 @@ w=1
 break
 case 1:return B.h(u,v)}})
 return B.i($async$h8X,v)},
-bJq(d,e,f,g){return C.iJ2(d,e,f,g)},
+bJr(d,e,f,g){return C.iJ2(d,e,f,g)},
 iJ2(b4,b5,b6,b7){var w=0,v=B.j(x.T),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3
-var $async$bJq=B.e(function(b8,b9){if(b8===1){s.push(b9)
+var $async$bJr=B.e(function(b8,b9){if(b8===1){s.push(b9)
 w=t}for(;;)switch(w){case 0:if(!new B.eh(b4,x.i8).gae(0).A()){u=null
 w=1
 break}t=4
@@ -10316,11 +10316,11 @@ continue}a2=new B.m((a1.a-o)/j*800,(a1.b-n)/i*h)
 if(a0!=null)f.ah(a0,a2,d)
 a0=a2}a3=g.ng()
 w=7
-return B.b(a3.w8(800,h),$async$bJq)
+return B.b(a3.w8(800,h),$async$bJr)
 case 7:a4=b9
 a3.t()
 w=8
-return B.b(a4.ht(A.ht),$async$bJq)
+return B.b(a4.ht(A.ht),$async$bJr)
 case 8:a5=b9
 a4.t()
 if(a5==null){u=null
@@ -10346,7 +10346,7 @@ case 3:w=2
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
-return B.i($async$bJq,v)},
+return B.i($async$bJr,v)},
 aUR(d,e,f){return C.iIQ(d,e,f)},
 iIQ(d,e,f){var w=0,v=B.j(x.kd),u,t,s,r,q
 var $async$aUR=B.e(function(g,h){if(g===1)return B.f(h,v)
@@ -10362,7 +10362,7 @@ w=1
 break}t=r.a
 t.toString
 w=4
-return B.b(C.bJq(q,t,r.b,r.c),$async$aUR)
+return B.b(C.bJr(q,t,r.b,r.c),$async$aUR)
 case 4:s=h
 if(s==null){u=null
 w=1
@@ -10436,27 +10436,27 @@ hO3(d){var w=B.aD(d,"&","&amp;")
 w=B.aD(w,"<","&lt;")
 w=B.aD(w,">","&gt;")
 return B.aD(w,'"',"&quot;")},
-bJo(d,e){var w=0,v=B.j(x.H)
-var $async$bJo=B.e(function(f,g){if(f===1)return B.f(g,v)
+bJp(d,e){var w=0,v=B.j(x.H)
+var $async$bJp=B.e(function(f,g){if(f===1)return B.f(g,v)
 for(;;)switch(w){case 0:w=2
-return B.b(B.cf(null,null,!0,null,new C.h94(e,C.iJ0(e),d),d,null,!0,!0,x.H),$async$bJo)
+return B.b(B.cf(null,null,!0,null,new C.h94(e,C.iJ0(e),d),d,null,!0,!0,x.H),$async$bJp)
 case 2:return B.h(null,v)}})
-return B.i($async$bJo,v)},
-bJp(){var w=0,v=B.j(x.T),u,t,s
-var $async$bJp=B.e(function(d,e){if(d===1)return B.f(e,v)
+return B.i($async$bJp,v)},
+bJq(){var w=0,v=B.j(x.T),u,t,s
+var $async$bJq=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b(B.Ea(92,2400),$async$bJp)
+return B.b(B.Ea(92,2400),$async$bJq)
 case 3:s=e
 if(s==null){u=null
 w=1
 break}w=4
-return B.b(C.h8X(s),$async$bJp)
+return B.b(C.h8X(s),$async$bJq)
 case 4:t=e
 u=t==null?s:t
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$bJp,v)},
+return B.i($async$bJq,v)},
 aUS(d){var w=0,v=B.j(x.N),u,t,s,r,q
 var $async$aUS=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:w=3
@@ -10592,7 +10592,7 @@ r=C.zE(a2==null?"":a2)
 if(r==null)r=a3!=null?C.hWg(a3,null,A.Q):null
 q=x.N
 p=B.aR(q)
-for(o=J.dx(s),n=J.aL(o.ghT(s)),m=x.f;n.A();){l=n.gO(n)
+for(o=J.dx(s),n=J.aL(o.ghU(s)),m=x.f;n.A();){l=n.gO(n)
 if(!m.b(l))continue
 k=J.t(l,"claimCode")
 j=C.zE(J.k(k==null?"":k))
@@ -10666,7 +10666,7 @@ return B.b(C.Yk(),$async$av0)
 case 6:t=f
 s=J.a0(t)
 r=s.gI(t)
-s.bs(t,new C.cpH(q))
+s.bs(t,new C.cpI(q))
 w=s.gI(t)!==r?7:8
 break
 case 7:w=9
@@ -10895,21 +10895,21 @@ $.fz=q+1
 J.aM(s,"id",""+1000*r+"_"+q)}}p=C.Yh(B.a1(o,x.N,x.z))
 if(e&&C.k7(p.w))p.Q=new B.W(Date.now(),0,!1).aa().bN(144e8).ag()
 return p},
-bJ7(){var w=0,v=B.j(x.hw),u,t,s
-var $async$bJ7=B.e(function(d,e){if(d===1)return B.f(e,v)
+bJ8(){var w=0,v=B.j(x.hw),u,t,s
+var $async$bJ8=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b(B.HY(),$async$bJ7)
+return B.b(B.HY(),$async$bJ8)
 case 3:s=e
 if(s==null||A.a.i(s).length===0){u=null
 w=1
 break}w=4
-return B.b(C.akj(s),$async$bJ7)
+return B.b(C.akj(s),$async$bJ8)
 case 4:t=e
 u=J.ch(t)?null:t
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$bJ7,v)},
+return B.i($async$bJ8,v)},
 hiG(d){var w=0,v=B.j(x.T),u,t
 var $async$hiG=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:w=3
@@ -10927,7 +10927,7 @@ case 1:return B.h(u,v)}})
 return B.i($async$hiG,v)},
 iN1(d,e,f,g,h){return B.a6(d,!1).ca(B.e4(new C.hiJ(h,e,g,f),!0,null,x.H))},
 h8U:function h8U(d){this.a=d},
-cpH:function cpH(d){this.a=d},
+cpI:function cpI(d){this.a=d},
 h90:function h90(){},
 fCj:function fCj(d){this.a=d},
 hiH:function hiH(){},
@@ -10974,7 +10974,7 @@ _.d=e
 _.e=f
 _.f=g
 _.a=h},
-bqd:function bqd(){var _=this
+bqe:function bqe(){var _=this
 _.c=_.a=_.f=_.e=_.d=null},
 eUz:function eUz(d,e){this.a=d
 this.b=e},
@@ -10995,7 +10995,7 @@ eNw:function eNw(d){this.a=d},
 eNv:function eNv(){},
 eNx:function eNx(d){this.a=d},
 eNy:function eNy(d){this.a=d},
-bAW:function bAW(){},
+bAX:function bAX(){},
 av1:function av1(d){this.a=d},
 aIC:function aIC(d){var _=this
 _.d=d
@@ -11005,7 +11005,7 @@ eUF:function eUF(d){this.a=d},
 eUE:function eUE(d){this.a=d},
 ivz(){var w,v,u,t
 for(v=0;v<4;++v){w=D.drT[v]
-try{if(Ai.c5i(w)){u=w
+try{if(Ai.c5j(w)){u=w
 return u}}catch(t){}}return null},
 Td(d,e){return C.iF4(d,e)},
 iF4(c5,c6){var w=0,v=B.j(x.T),u,t=2,s=[],r=[],q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4
@@ -11016,7 +11016,7 @@ w=1
 break}q=C.ivz()
 if(q==null){u="This browser cannot record video. Try Chrome, Edge, or a recent Safari."
 w=1
-break}b2=c6.gaHS()
+break}b2=c6.gaHQ()
 b3=b2>=1
 b4=c2.a=A.h.S(b3?1280:1280*b2)
 b5=c2.b=A.h.S(b3?1280/b2:1280)
@@ -11162,15 +11162,15 @@ h2d:function h2d(){},
 h29:function h29(d){this.a=d},
 h2a:function h2a(d){this.a=d},
 h2b:function h2b(d){this.a=d},
-bB9:function bB9(d,e,f){this.c=d
+bBa:function bBa(d,e,f){this.c=d
 this.d=e
 this.a=f},
 fw2:function fw2(){},
 fw3:function fw3(){},
-cq2(d){var w=0,v=B.j(x.dW),u,t,s
-var $async$cq2=B.e(function(e,f){if(e===1)return B.f(f,v)
+cq3(d){var w=0,v=B.j(x.dW),u,t,s
+var $async$cq3=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:w=3
-return B.b(E.av9(d,A.Bk),$async$cq2)
+return B.b(E.av9(d,A.Bk),$async$cq3)
 case 3:s=f
 if(s==null){u=null
 w=1
@@ -11181,8 +11181,8 @@ break}u=t
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$cq2,v)},
-cq1(d){if(d==null)return!1
+return B.i($async$cq3,v)},
+cq2(d){if(d==null)return!1
 return d==="marriage_agreement"||d==="hati_kuhowa"||d==="hati_kuhoweya"||d==="hati_malipo_awamu"},
 aau:function aau(d,e,f,g,h){var _=this
 _.c=d
@@ -11190,14 +11190,14 @@ _.d=e
 _.e=f
 _.f=g
 _.a=h},
-bpW:function bpW(d){var _=this
+bpX:function bpX(d){var _=this
 _.d=null
 _.e=d
 _.f=!1
 _.c=_.a=null},
-ezs:function ezs(d){this.a=d},
-ezq:function ezq(d){this.a=d},
-ezr:function ezr(d,e){this.a=d
+ezt:function ezt(d){this.a=d},
+ezr:function ezr(d){this.a=d},
+ezs:function ezs(d,e){this.a=d
 this.b=e},
 abo:function abo(d,e,f,g,h,i,j,k,l,m,n){var _=this
 _.cx=d
@@ -11215,9 +11215,9 @@ _.ow$=n},
 abp:function abp(d,e){this.a=d
 this.b=e},
 b86:function b86(){},
-cu1:function cu1(){},
 cu2:function cu2(){},
-cu3:function cu3(d,e,f,g,h,i,j,k,l){var _=this
+cu3:function cu3(){},
+cu4:function cu4(d,e,f,g,h,i,j,k,l){var _=this
 _.as=d
 _.a=e
 _.b=f
@@ -11256,12 +11256,12 @@ s=B.aD(r.toUpperCase(),u,"")
 if(s.length>=2)return A.a.av(s,0,2)
 return A.a.av(s+"XX",0,2)},
 hVr(){var w,v
-for(w=0,v='=== EVERYTHING YOU KNOW ABOUT NGMY (use only this; never invent features, numbers, prices, names or dates) ===\nTHE FOUNDER: NGMY stands for New Global Movement for Youth. It was created by KB PABLO QR (always written in capital letters), the Founder, President and CEO of NGMY. The "QR" in his name comes from QR codes, which NGMY and his business use a lot, and it is part of his brand. He built NGMY as one app (ngmy.org) that gives young people and families tools for work, money, learning, community and creativity. When a story is about the CEO, call him KB PABLO QR, Founder, President and CEO of NGMY. Do not give him a different name, age, birthplace, degrees, awards or family details, and do not make up quotes from him.\n\nFEATURES:\n';w<118;++w)v+="- "+D.dfc[w]+"\n"
+for(w=0,v='=== EVERYTHING YOU KNOW ABOUT NGMY (use only this; never invent features, numbers, prices, names or dates) ===\nTHE FOUNDER: NGMY stands for New Global Movement for Youth. It was created by KB PABLO QR (always written in capital letters), the Founder, President and CEO of NGMY. The "QR" in his name comes from QR codes, which NGMY and his business use a lot, and it is part of his brand. He built NGMY as one app (ngmy.org) that gives young people and families tools for work, money, learning, community and creativity. When a story is about the CEO, call him KB PABLO QR, Founder, President and CEO of NGMY. Do not give him a different name, age, birthplace, degrees, awards or family details, and do not make up quotes from him.\n\nFEATURES:\n';w<118;++w)v+="- "+D.d5u[w]+"\n"
 v=v+"\nABOUT THE COMMUNITY AND THE SYSTEM (facts you can use; do not invent numbers, names or dates):\n- The community is M'MBONDO (also written MBONDO). Its motto is \"EMO 'YA M'MBONDO\". Members live in different US states.\n- The Civic Registry \u2014 people also just call it \"the system\" \u2014 was built inside the NGMY app for the M'MBONDO community.\n- Why it was built: a big problem in the community was not seeing where contribution money went. People gave but were unsure what happened to their money, so trust and giving went down. The system brings light: every contribution gets a receipt, members can see where the money is going and how much has been contributed, and that transparency builds trust and the confidence to keep contributing \u2014 when you know where your money goes, you give.\n- What it does:\n  \u2022 Registers community members with their details and a member ID card (Registry ID), kept safely as the community's records.\n  \u2022 Lets each state know how many members it has (state totals, nationwide totals).\n  \u2022 Records contributions with receipts and contribution reports, so everyone sees the money trail.\n  \u2022 Authorized Registrars enroll members and help them; there is a help mode for assisted sign-up.\n  \u2022 Civic Voting for community decisions, and a Civic State Wallet that shows each state's funds.\n- How NGMY helps members beyond the registry: help finding jobs and applying for them, fixing their houses, helping them get houses, sending money, and NGMY Advisors (AI advisors) who help people apply for jobs, food stamps and other benefits and fill out applications for them.\n- Tone for this community: warm, proud, hopeful and trustworthy; it is about unity, transparency and helping each other.\n\n\nHOW MEMBERS USE THE APP:\n"+"WHAT NGMY IS: NGMY stands for New Global Movement for Youth \u2014 multi-hub app by KB PABLO QR (Founder/CEO). Live site ngmy.org. Wallet balance in USD. Gmail login (@gmail.com), password 6+ chars, also Google/GitHub sign-in.\n\nBOTTOM NAV (7 tabs):\n1) Home \u2014 brand, Helper AI entry, loans, tech frames (Neural/Signal/Core/Vault Channel games).\n2) Tool Hub \u2014 Business Card Creator, Menu Studio (+ Bio Studio), Business Essentials.\n3) Slides \u2014 presentations + Marriage/Hati documents.\n4) NGMY Hub (center) \u2014 Civic Registry, NGMY Store, Help Center, Document Scanner; center star may open App Builder when enabled.\n5) Advisors \u2014 AI advisor chat (this hub).\n6) Creator Hub \u2014 Doc Share, Quote Calc, QR Generator, Play Zone, Kiswahili School, Recorder, Video Studio, Phone Unlock.\n7) Profile \u2014 theme, logout, legal, Worksheets (Projects / Cashier IOUs / Family Tree).\n\nMENU STUDIO (Tool Hub \u2192 Menu Studio):\n- Menus tab: design restaurant/business menus, publish public link https://ngmy.org/?m={slug}\n- First menu free; more menus need Menu Studio subscription (paywall shows price).\n- Bios tab (same studio): link-in-bio pages, publish https://ngmy.org/?b={slug}\n- First Bio free with starter template; more Bios/templates need Bio Studio subscription.\n- Extra Bio photo/header changes may need a photo pack after free changes.\n- Local Menu / Local Bio: Home Essentials hub \u2192 device-local publish at /local-menu/ and /local-bio/\n\nBUSINESS CARD: Tool Hub \u2192 create/edit/download. Paid unlock for edit+download window (paywall).\n\nSLIDES: Slides tab. Free blank + some class templates/designs. Slides Pro unlocks more. Marriage documents are a separate short session unlock.\n\nADVISORS: 10 free minutes, then Advisors subscription for unlimited chat (admins unlimited). ADVISOR BROWSER: the live browser is free for 10 minutes, then $5.99 buys 2 hours (Stripe or Cash App with a screenshot approved by an admin) to use within a week; it only counts while the browser is open.\n\nCIVIC REGISTRY (NGMY Hub): community ID, PIN gate, enrollment, registrars (AR), civic registrar roles. Guest enroll can use ?civic=enroll. Georgia stays free. Every other state gets a 2-month free Civic Registry trial for Authorized Registrars, then $50/mo State Registrar sponsorship starting month 3.\n\nVAULT GAMES (Home \u2192 Vault Channel): arcade games. Need an active Growth Income investment for full access; otherwise one free play total. Free trial does not unlock games.\n\nGROWTH INCOME / INVEST: purchase a plan, daily clock-in for ROI over work days; min withdraw typically $10. Plans are $5, $20, $30, $50 and $100 (the most expensive is $100). Plan availability is admin-controlled.\n\nCREATOR TOOLS:\n- Doc Share \u2014 share docs; free individual creations then paid / org license.\n- QR Generator \u2014 free saves then paid access window.\n- Transfer \u2014 receive free; limited free sends then monthly unlock.\n- Kiswahili School \u2014 Basics free; other levels one-time unlock.\n- Document Scanner \u2014 trial then monthly.\n- Message Translator \u2014 paid unlimited.\n- Phone Unlock \u2014 short access window.\n- Video Studio / Recorder / Play Zone \u2014 Creator Hub tools.\n- Worksheets \u2192 Cashier (IOUs/receipts), Family Tree (create/photos may be paid).\n- Invoices \u2014 free standard tier with limited free premium saves; paid templates via paywall.\n- App Builder \u2014 Hub center (if enabled); cloud + Bolt AI may be paid.\n- Music Studio \u2014 AI songs may cost wallet credits when enabled.\n\nSTORE / JOBS / LOANS / HELP: Store in NGMY Hub; loans from Home; jobs/helpers need approval; Help Center + NGMY Helper AI for support.\n\nGUEST LINKS (no full login): /bio/, /local-bio/, /menu/, /local-menu/, /invoice/, /app/{slug}.\n\nHOW TO HELP MEMBERS: Give clear tap-by-tap steps. Stay in character. If unsure of a live price, send them to the feature paywall rather than guessing.\n"
 return A.a.i(v.charCodeAt(0)==0?v:v)},
-bH8(d,e){return C.ixu(d,e)},
+bH9(d,e){return C.ixu(d,e)},
 ixu(d,e){var w=0,v=B.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l
-var $async$bH8=B.e(function(f,g){if(f===1){s.push(g)
+var $async$bH9=B.e(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:t=4
 if(d.length===0){u=!1
 w=1
@@ -11273,7 +11273,7 @@ n=window.navigator
 n.toString
 o=n
 w=7
-return B.b(B.el(B.jO(o,"share",[p]),x.H),$async$bH8)
+return B.b(B.el(B.jO(o,"share",[p]),x.H),$async$bH9)
 case 7:u=!0
 w=1
 break
@@ -11291,33 +11291,33 @@ case 3:w=2
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
-return B.i($async$bH8,v)},
+return B.i($async$bH9,v)},
 hxu(){var w=0,v=B.j(x.y),u,t,s
 var $async$hxu=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:t=$.fKE
-s=$.bGC
+s=$.bGD
 if(s==null)s="presentation.pdf"
 if(t==null||t.length===0){u=!1
 w=1
-break}u=C.bH8(t,s)
+break}u=C.bH9(t,s)
 w=1
 break
 case 1:return B.h(u,v)}})
 return B.i($async$hxu,v)},
-bIz(){var w=0,v=B.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l,k,j
-var $async$bIz=B.e(function(d,e){if(d===1){s.push(e)
+bIA(){var w=0,v=B.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l,k,j
+var $async$bIA=B.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:m=$.fKE
-l=$.bGC
+l=$.bGD
 k=l==null?"presentation.pdf":l
 if(m==null||m.length===0){u=!1
 w=1
 break}w=A8.hOX()?3:4
 break
 case 3:w=5
-return B.b(C.bH8(m,k),$async$bIz)
+return B.b(C.bH9(m,k),$async$bIA)
 case 5:if(e){u=!0
 w=1
-break}case 4:r=$.bGD
+break}case 4:r=$.bGE
 if(r==null||r.length===0){u=!1
 w=1
 break}t=7
@@ -11331,7 +11331,7 @@ o=document.body
 if(o!=null)o.appendChild(q).toString
 J.Ic(q)
 w=10
-return B.b(B.bN(A.a3,null,x.H),$async$bIz)
+return B.b(B.bN(A.a3,null,x.H),$async$bIA)
 case 10:J.mf(q)
 u=!0
 w=1
@@ -11350,10 +11350,10 @@ case 6:w=2
 break
 case 9:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
-return B.i($async$bIz,v)},
+return B.i($async$bIA,v)},
 hxi(){var w=0,v=B.j(x.y),u,t,s,r
 var $async$hxi=B.e(function(d,e){if(d===1)return B.f(e,v)
-for(;;)switch(w){case 0:r=$.bGD
+for(;;)switch(w){case 0:r=$.bGE
 if(r==null||r.length===0){u=!1
 w=1
 break}try{t=window
@@ -11535,7 +11535,7 @@ p=new C.oL(q===0?!1:w,r,q)
 if(w){if((s[v]&A.n.e9(1,u)-1)!==0)return p.aI(0,$.a5s())
 for(o=0;o<v;++o)if(s[o]!==0)return p.aI(0,$.a5s())}return p},
 aQ(d,e){var w,v=this.a
-if(v===e.a){w=C.cTB(this.b,this.c,e.b,e.c)
+if(v===e.a){w=C.cTC(this.b,this.c,e.b,e.c)
 return v?0-w:w}return v?-1:1},
 abu(d,e){var w,v,u,t=this,s=t.c,r=d.c
 if(s<r)return d.abu(t,e)
@@ -11551,7 +11551,7 @@ if(s===0)return $.Ei()
 w=d.c
 if(w===0)return t.a===e?t:t.wg(0)
 v=new Uint16Array(s)
-C.bfh(t.b,s,d.b,w,v)
+C.bfi(t.b,s,d.b,w,v)
 u=C.uD(s,v)
 return new C.oL(u===0?!1:e,v,u)},
 bGO(d,e){var w,v,u,t,s,r=this.c,q=d.c
@@ -11589,7 +11589,7 @@ w=e.c
 if(w===0)return u
 v=u.a
 if(v===e.a)return u.abu(e,v)
-if(C.cTB(u.b,t,e.b,w)>=0)return u.IZ(e,v)
+if(C.cTC(u.b,t,e.b,w)>=0)return u.IZ(e,v)
 return e.IZ(u,!v)},
 aI(d,e){var w,v,u=this,t=u.c
 if(t===0)return e.wg(0)
@@ -11597,7 +11597,7 @@ w=e.c
 if(w===0)return u
 v=u.a
 if(v!==e.a)return u.abu(e,v)
-if(C.cTB(u.b,t,e.b,w)>=0)return u.IZ(e,v)
+if(C.cTC(u.b,t,e.b,w)>=0)return u.IZ(e,v)
 return e.IZ(u,!v)},
 aK(d,e){var w,v,u,t,s,r,q,p=this.c,o=e.c
 if(p===0||o===0)return $.Ei()
@@ -11610,7 +11610,7 @@ q=C.uD(w,t)
 return new C.oL(q===0?!1:r,t,q)},
 bUe(d){var w,v,u,t
 if(this.c<d.c)return $.Ei()
-this.aXc(d)
+this.aXa(d)
 w=$.hrs.cr()-$.aBp.cr()
 v=C.hru($.hrr.cr(),$.aBp.cr(),$.hrs.cr(),w)
 u=C.uD(w,v)
@@ -11618,13 +11618,13 @@ t=new C.oL(!1,v,u)
 return this.a!==d.a&&u>0?t.wg(0):t},
 cz1(d){var w,v,u,t=this
 if(t.c<d.c)return t
-t.aXc(d)
+t.aXa(d)
 w=C.hru($.hrr.cr(),0,$.aBp.cr(),$.aBp.cr())
 v=C.uD($.aBp.cr(),w)
 u=new C.oL(!1,w,v)
 if($.hrt.cr()>0)u=u.mZ(0,$.hrt.cr())
 return t.a&&u.c>0?u.wg(0):u},
-aXc(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=g.c
+aXa(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=g.c
 if(f===$.hKW&&d.c===$.hKY&&g.b===$.hKV&&d.b===$.hKX)return
 w=d.b
 v=d.c
@@ -11641,18 +11641,18 @@ n=new Uint16Array(q)
 m=C.hrv(t,s,o,n)
 l=q+1
 k=r.$flags|0
-if(C.cTB(r,q,n,m)>=0){k&2&&B.ak(r)
+if(C.cTC(r,q,n,m)>=0){k&2&&B.ak(r)
 r[q]=1
-C.bfh(r,l,n,m,r)}else{k&2&&B.ak(r)
+C.bfi(r,l,n,m,r)}else{k&2&&B.ak(r)
 r[q]=0}j=new Uint16Array(s+2)
 j[s]=1
-C.bfh(j,s+1,t,s,j)
+C.bfi(j,s+1,t,s,j)
 i=q-1
 while(o>0){h=C.ili(p,r,i);--o
 C.hL_(h,j,0,r,o,s)
 if(r[i]<h){m=C.hrv(j,s,o,n)
-C.bfh(r,l,n,m,r)
-while(--h,r[i]<h)C.bfh(r,l,n,m,r)}--i}$.hKV=g.b
+C.bfi(r,l,n,m,r)
+while(--h,r[i]<h)C.bfi(r,l,n,m,r)}--i}$.hKV=g.b
 $.hKW=f
 $.hKX=w
 $.hKY=v
@@ -11660,11 +11660,11 @@ $.hrr.b=r
 $.hrs.b=l
 $.aBp.b=s
 $.hrt.b=u},
-ga_(d){var w,v,u,t=new C.cTC(),s=this.c
+ga_(d){var w,v,u,t=new C.cTD(),s=this.c
 if(s===0)return 6707
 w=this.a?83585:429689
 for(v=this.b,u=0;u<s;++u)w=t.$2(w,v[u])
-return new C.cTD().$1(w)},
+return new C.cTE().$1(w)},
 B(d,e){if(e==null)return!1
 return e instanceof C.oL&&this.aQ(0,e)===0},
 us(d,e){return this.aQ(0,e)>0},
@@ -11683,11 +11683,11 @@ w[6]=(t&15)<<4
 w[7]=(w[7]|A.n.aH(t,4))>>>0
 o.a=o.b=0
 o.c=n
-s=new C.cTE(o,p)
+s=new C.cTF(o,p)
 n=s.$1(5)
 w[6]=w[6]|n&15
 for(r=5;r>=0;--r)w[r]=s.$1(8)
-q=new C.cTF(w)
+q=new C.cTG(w)
 if(J.z(s.$1(1),1))if((w[0]&1)===1)q.$0()
 else if(o.b!==0)q.$0()
 else for(r=o.c;r>=0;--r)if(v[r]!==0){q.$0()
@@ -11744,11 +11744,11 @@ bjJ(){var w,v
 if(this.as!=null)return
 w=this.Q
 if(w!=null){v=w.atj().f4()
-this.as=new C.bWN(v)}},
+this.as=new C.bWO(v)}},
 ga0(d){return this.at}}
 C.a6t.prototype={
 a9(){return"CompressionType."+this.b}}
-C.bOs.prototype={
+C.bOt.prototype={
 eQ(d){var w,v,u,t,s=this
 if(d===0)return 0
 if(s.c===0){s.c=8
@@ -11763,8 +11763,8 @@ u=s.b
 t=s.c-d
 v=w+(A.n.h_(u,t)&A.AU[d])
 s.c=t}return v}}
-C.bME.prototype={
-cWK(d,e){var w,v,u,t,s,r=this,q=new C.bOs(d)
+C.bMF.prototype={
+cWK(d,e){var w,v,u,t,s,r=this,q=new C.bOt(d)
 r.cx=r.CW=r.ch=r.ay=0
 if(q.eQ(8)!==66||q.eQ(8)!==90||q.eQ(8)!==104)return!1
 w=r.a=q.eQ(8)-48
@@ -11859,7 +11859,7 @@ u=new Int32Array(16)
 c9.r=u
 for(a0=4095,a1=15;a1>=0;--a1){for(o=a1*16,a2=15;a2>=0;--a2){v[a0]=o+a2;--a0}u[a1]=a0+1}c9.ay=0
 c9.ch=-1
-a3=c9.ayo(d3)
+a3=c9.ayn(d3)
 if(a3<0)return-1
 for(a4=0;;){if(a3===e)break
 if(a3===0||a3===1){a5=-1
@@ -11868,7 +11868,7 @@ do{if(a6>=2097152)return-1
 if(a3===0)a5+=a6
 else if(a3===1)a5+=2*a6
 a6*=2
-a3=c9.ayo(d3)}while(a3===0||a3===1);++a5
+a3=c9.ayn(d3)}while(a3===0||a3===1);++a5
 v=c9.e
 v===$&&B.d()
 a7=v[c9.f[c9.r[0]]]
@@ -11928,7 +11928,7 @@ n===$&&B.d()
 u=u[a7]
 n.$flags&2&&B.ak(n)
 n[a4]=u;++a4
-a3=c9.ayo(d3)
+a3=c9.ayn(d3)
 continue}}if(d2>=a4)return-1
 for(v=c9.at,w=0;w<=255;++w){u=v[w]
 if(u<0||u>a4)return-1}v=c9.dy=new Int32Array(257)
@@ -12050,7 +12050,7 @@ b5=u[b6]
 c8=b5&255
 b5=b5>>>8
 c4=c4+1+1}return c1},
-ayo(d){var w,v,u,t,s=this,r=s.ay
+ayn(d){var w,v,u,t,s=this,r=s.ay
 if(r===0){r=++s.ch
 w=s.ax
 w===$&&B.d()
@@ -12112,8 +12112,8 @@ if(v[w]!==0){v=t.e
 u=t.fx++
 v.$flags&2&&B.ak(v)
 v[u]=w}}}}
-C.cLe.prototype={
-aNa(d,e,f){var w,v,u,t,s,r=this,q=r.a=r.bXU(e)
+C.cLf.prototype={
+aN8(d,e,f){var w,v,u,t,s,r=this,q=r.a=r.bXU(e)
 if(q<0)return
 e.c=q
 if(e.aT()!==101010256)return
@@ -12124,18 +12124,18 @@ e.b6()
 r.f=e.aT()
 r.r=e.aT()
 w=e.b6()
-if(w>0)e.aNd(w,!1)
+if(w>0)e.aNb(w,!1)
 r.cxG(e)
 q=r.r
 v=r.f
-u=e.aQn(Math.min(v,1024),v,q)
+u=e.aQl(Math.min(v,1024),v,q)
 q=r.x
 for(;;){v=u.c
 t=u.d
 t===$&&B.d()
 if(!(v<t))break
 if(u.aT()!==33639248)break
-s=new C.bdT()
+s=new C.bdU()
 s.d62(0,u,e,f)
 q.push(s)}},
 cxG(d){var w,v,u,t,s=d.c,r=this.a-20
@@ -12171,15 +12171,15 @@ q=d.c
 p=r.b
 d.c=q+(p==null?0:p.length-r.c)
 o=new B.apg(A.iJ)
-o.aRC(r.f4(),A.iJ,null,null)
+o.aRA(r.f4(),A.iJ,null,null)
 for(n=s;n>=0;--n){o.c=n
 if(o.aT()===101010256){d.c=w
 return t+n}}t=t>0&&t<u?0:t-u}return-1}}
-C.cLc.prototype={}
+C.cLd.prototype={}
 C.aB0.prototype={
 a9(){return"ZipEncryptionMode."+this.b}}
-C.cLf.prototype={
-aNa(d,e,f){var w,v,u,t,s,r,q,p,o=this
+C.cLg.prototype={
+aN8(d,e,f){var w,v,u,t,s,r,q,p,o=this
 if(e.aT()!==67324752)return
 e.b6()
 o.b=e.b6()
@@ -12204,7 +12204,7 @@ o.ay=f
 o.Q=e.hC(t)
 if(o.at!==D.G9&&u>2){w=o.y
 w.toString
-s=B.t6(w,A.iJ,null,null)
+s=B.t5(w,A.iJ,null,null)
 for(;;){w=s.c
 t=s.d
 t===$&&B.d()
@@ -12217,7 +12217,7 @@ w.toString
 r=w[s.c++]
 q=s.b6()
 o.at=D.b3N
-o.ax=new C.cLc(r,q)
+o.ax=new C.cLd(r,q)
 w=D.aM2.h(0,q)
 o.c=w==null?D.P3:w}}}if((o.b&8)!==0){p=e.aT()
 if(p===134695760)o.f=e.aT()
@@ -12226,7 +12226,7 @@ o.r=e.aT()
 o.w=e.aT()}},
 gI(d){return this.btG().length},
 atj(){var w,v,u,t,s,r=this,q=null,p=r.Q
-if(p==null)return B.t6(new Uint8Array(0),A.iJ,q,q)
+if(p==null)return B.t5(new Uint8Array(0),A.iJ,q,q)
 w=r.at
 if(w!==D.G9)if(p.gI(0)<=0)r.at=D.G9
 else{if(w===D.b3M){p=r.bSv(p)
@@ -12241,13 +12241,13 @@ p=r.Q
 p.toString
 A.qR.a77(p,t,!0,!1)
 u.b=t.Iy()}r.Q.c=v
-return B.t6(u.bn(),A.iJ,q,q)}else if(w===D.ans){s=B.abe(A.iJ,32768)
+return B.t5(u.bn(),A.iJ,q,q)}else if(w===D.ans){s=B.abe(A.iJ,32768)
 p=r.Q
 v=p.c
 C.i2Z().cWK(p,s)
 u=s.Iy()
 r.Q.c=v
-return B.t6(u,A.iJ,q,q)}else return B.t6(p.f4(),A.iJ,q,q)},
+return B.t5(u,A.iJ,q,q)}else return B.t5(p.f4(),A.iJ,q,q)},
 btG(){var w=this.Q
 if(w==null)return new Uint8Array(0)
 return w.f4()},
@@ -12258,18 +12258,18 @@ v=w[1].a6(0,v.Xa(0,C.Ld(255)))
 w[1]=v
 w[1]=v.aK(0,C.Ld(134775813)).a6(0,C.Ld(1)).Xa(0,C.Ld(4294967295))
 w[2]=C.Ld(C.hT6(w[2].L(0),w[1].mZ(0,24).L(0)))},
-aWx(){var w=(this.ch[2].Xa(0,C.Ld(65535)).L(0)|2)>>>0
+aWv(){var w=(this.ch[2].Xa(0,C.Ld(65535)).L(0)|2)>>>0
 return w*((w^1)>>>0)>>>8&255},
 bSv(d){var w,v,u,t,s,r=this,q=null
-if(r.Q==null)return B.t6(new Uint8Array(0),A.iJ,q,q)
+if(r.Q==null)return B.t5(new Uint8Array(0),A.iJ,q,q)
 for(w=0;w<12;++w){v=r.Q
 u=v.b
 u.toString
-r.bfr(u[v.c++]^r.aWx())}t=r.Q.f4()
-for(v=t.length,u=t.$flags|0,w=0;w<v;++w){s=t[w]^r.aWx()
+r.bfr(u[v.c++]^r.aWv())}t=r.Q.f4()
+for(v=t.length,u=t.$flags|0,w=0;w<v;++w){s=t[w]^r.aWv()
 r.bfr(s)
 u&2&&B.ak(t)
-t[w]=s}return B.t6(t,A.iJ,q,q)},
+t[w]=s}return B.t5(t,A.iJ,q,q)},
 bS8(d){var w,v,u,t,s,r,q,p,o,n,m,l,k=this.ax.c
 if(k===1){w=d.hC(8).f4()
 v=16}else if(k===2){w=d.hC(12).f4()
@@ -12286,10 +12286,10 @@ k=v*2
 o=new Uint8Array(B.cd(A.aI.dm(q,v,k)))
 if(!C.hKt(A.aI.dm(q,k,k+2),u))throw B.Y(B.ft("password error"))
 k=new Uint8Array(16)
-n=new C.bLe(k,new Uint8Array(16),p)
+n=new C.bLf(k,new Uint8Array(16),p)
 k=x.S
 m=J.a7Y(0,k)
-m=n.r=new C.ctR(m)
+m=n.r=new C.ctS(m)
 m.c=!0
 m.b=m.bsY(!0,new C.awA(p))
 if(m.c)m.d=B.bs(D.pk,!0,k)
@@ -12302,8 +12302,8 @@ k=s.f4()
 m=n.x
 m===$&&B.d()
 if(!C.hKt(k,m))throw B.Y(B.ft("macs don't match"))
-return B.t6(r,A.iJ,null,null)}}
-C.bdT.prototype={
+return B.t5(r,A.iJ,null,null)}}
+C.bdU.prototype={
 d62(d,e,f,g){var w,v,u,t,s,r,q,p,o,n=this
 n.a=e.b6()
 e.b6()
@@ -12324,7 +12324,7 @@ n.as=e.aT()
 if(w>0)n.at=e.arX(w)
 if(v>0){t=e.hC(v).f4()
 n.ax=t
-if(v>=4){s=B.t6(t,A.iJ,null,null)
+if(v>=4){s=B.t5(t,A.iJ,null,null)
 for(;;){t=s.c
 r=s.d
 r===$&&B.d()
@@ -12340,14 +12340,14 @@ p-=8}if(p>=8&&n.w===4294967295){n.w=o.ud()
 p-=8}if(p>=8&&n.as===4294967295){n.as=o.ud()
 p-=8}if(p>=4&&n.y===65535)n.y=o.aT()}}}}if(u>0)e.arX(u)
 f.c=n.as
-t=new C.cLf(D.P3,n,D.G9,B.a([C.Ld(0),C.Ld(0),C.Ld(0)],x.aa))
+t=new C.cLg(D.P3,n,D.G9,B.a([C.Ld(0),C.Ld(0),C.Ld(0)],x.aa))
 n.ch=t
-t.aNa(0,f,g)},
+t.aN8(0,f,g)},
 v(d){return this.at}}
-C.cLd.prototype={
-cWL(d,e,f,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=null,g=new C.cLe(B.a([],x.kZ))
+C.cLe.prototype={
+cWL(d,e,f,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=null,g=new C.cLf(B.a([],x.kZ))
 this.a=g
-g.aNa(0,d,f)
+g.aN8(0,d,f)
 g=B.a([],x.mV)
 w=B.S(x.N,x.S)
 v=new C.aWd(g,w)
@@ -12366,9 +12366,9 @@ o=k.as
 if(o==null)j=h
 else{o=o.a
 j=new B.apg(A.iJ)
-j.aRC(o,A.iJ,h,h)}i=j==null?h:j.f4()
+j.aRA(o,A.iJ,h,h)}i=j==null?h:j.f4()
 if(i!=null)new B.Hp(!1).F3(i,0,h,!0)}}return v}}
-C.bLe.prototype={
+C.bLf.prototype={
 d5x(d,e,f){var w,v,u,t,s,r,q,p,o,n,m=this,l=m.w
 l===$&&B.d()
 l.a.E3(0,d,0,f)
@@ -12391,7 +12391,7 @@ w=l.b
 w===$&&B.d()
 w=new Uint8Array(w)
 m.x=w
-l.N6(w,0)
+l.N5(w,0)
 m.x=A.aI.dm(m.x,0,10)
 w=m.w
 l=w.a
@@ -12400,11 +12400,11 @@ w=w.d
 w===$&&B.d()
 l.E3(0,w,0,w.length)
 return f}}
-C.ctW.prototype={}
-C.cu_.prototype={}
-C.ctU.prototype={}
+C.ctX.prototype={}
+C.cu0.prototype={}
+C.ctV.prototype={}
 C.awA.prototype={}
-C.ctZ.prototype={
+C.cu_.prototype={
 cX_(d,e,f,g){var w,v,u,t,s,r,q,p,o=this,n=o.a
 n===$&&B.d()
 w=n.c
@@ -12428,19 +12428,19 @@ v.E3(0,d,0,d.length)
 v.E3(0,f,0,4)
 u=m.c
 u===$&&B.d()
-w.N6(u,0)
+w.N5(u,0)
 u=m.c
 A.aI.fX(g,h,h+u.length,u)
 for(u=g.$flags|0,t=1;t<e;++t){s=m.c
 v.E3(0,s,0,s.length)
-w.N6(m.c,0)
+w.N5(m.c,0)
 for(s=m.c,r=s.length,q=0;q!==r;++q){p=h+q
 o=g[p]
 n=s[q]
 u&2&&B.ak(g)
 g[p]=o^n}}}}
-C.ctV.prototype={}
-C.ctT.prototype={}
+C.ctW.prototype={}
+C.ctU.prototype={}
 C.awB.prototype={
 B(d,e){var w,v,u
 if(e==null)return!1
@@ -12460,10 +12460,10 @@ w===$&&B.d()
 w=A.n.us(w,e.gc6_())
 if(!w)e.gc6_()
 return w},
-aPK(d,e){this.a=0
+aPI(d,e){this.a=0
 this.b=d},
-uv(d){return this.aPK(d,null)},
-aQq(d){var w,v=this,u=v.b
+uv(d){return this.aPI(d,null)},
+aQo(d){var w,v=this,u=v.b
 u===$&&B.d()
 w=u+d
 u=w>>>0
@@ -12474,13 +12474,13 @@ v.a=u
 v.a=u>>>0}},
 v(d){var w=this,v=new B.fa(""),u=w.a
 u===$&&B.d()
-w.b6V(v,u)
+w.b6U(v,u)
 u=w.b
 u===$&&B.d()
-w.b6V(v,u)
+w.b6U(v,u)
 u=v.a
 return u.charCodeAt(0)==0?u:u},
-b6V(d,e){var w,v=A.n.fQ(e,16)
+b6U(d,e){var w,v=A.n.fQ(e,16)
 for(w=8-v.length;w>0;--w)d.a+="0"
 d.a+=v},
 ga_(d){var w,v=this.a
@@ -12488,7 +12488,7 @@ v===$&&B.d()
 w=this.b
 w===$&&B.d()
 return B.bC(v,w,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j)}}
-C.ctY.prototype={
+C.ctZ.prototype={
 iG(d){var w,v=this
 v.a.uv(0)
 v.c=0
@@ -12508,14 +12508,14 @@ w=t+1
 v.c=w
 u.$flags&2&&B.ak(u)
 u[t]=d&255
-if(w===4){v.b8o(u,0)
-v.c=0}v.a.aQq(1)},
+if(w===4){v.b8n(u,0)
+v.c=0}v.a.aQo(1)},
 E3(d,e,f,g){var w=this.cvZ(e,f,g)
 f+=w
 g-=w
 w=this.cw_(e,f,g)
 this.cvQ(e,f+w,g-w)},
-N6(d,e){var w,v=this,u=C.hIH(v.a),t=u.a
+N5(d,e){var w,v=this,u=C.hIH(v.a),t=u.a
 t===$&&B.d()
 t=C.hyd(t,3)
 u.a=t
@@ -12529,7 +12529,7 @@ v.axc()
 v.cpO(d,e)
 v.iG(0)
 return 20},
-b8o(d,e){var w=this,v=w.w
+b8n(d,e){var w=this,v=w.w
 v===$&&B.d()
 w.w=v+1
 w.r[v]=J.oY(A.aI.gaS(d),d.byteOffset,d.length).getUint32(e,A.j0===w.d)
@@ -12539,10 +12539,10 @@ this.w=0
 A.d.h3(this.r,0,16,0)},
 cvQ(d,e,f){while(f>0){this.asN(d[e]);++e;--f}},
 cw_(d,e,f){var w,v
-for(w=this.a,v=0;f>4;){this.b8o(d,e)
+for(w=this.a,v=0;f>4;){this.b8n(d,e)
 e+=4
 f-=4
-w.aQq(4)
+w.aQo(4)
 v+=4}return v},
 cvZ(d,e,f){var w,v=0
 for(;;){w=this.c
@@ -12581,7 +12581,7 @@ q=J.oY(A.aI.gaS(d),d.byteOffset,u)
 q.$flags&2&&B.ak(q,11)
 q.setUint32(e+s*4,r,t)}},
 gd6(d){return this.f}}
-C.cu0.prototype={
+C.cu1.prototype={
 d5w(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i
 for(w=this.r,v=16;v<80;++v){u=w[v-3]^w[v-8]^w[v-14]^w[v-16]
 w[v]=((u&$.qY[1])<<1|u>>>31)>>>0}t=this.f
@@ -12659,7 +12659,7 @@ t[1]=t[1]+r>>>0
 t[2]=t[2]+q>>>0
 t[3]=t[3]+p>>>0
 t[4]=t[4]+o>>>0}}
-C.ctX.prototype={
+C.ctY.prototype={
 bmb(d){var w,v,u,t,s=this,r=s.a
 r.iG(0)
 w=d.a
@@ -12670,7 +12670,7 @@ u===$&&B.d()
 if(v>u){r.E3(0,w,0,v)
 w=s.d
 w===$&&B.d()
-r.N6(w,0)
+r.N5(w,0)
 w=s.b
 w===$&&B.d()
 v=w}else{t=s.d
@@ -12685,14 +12685,14 @@ s.bgF(s.d,u,54)
 s.bgF(s.e,u,92)
 u=s.d
 r.E3(0,u,0,u.length)},
-N6(d,e){var w,v,u=this,t=u.a,s=u.e
+N5(d,e){var w,v,u=this,t=u.a,s=u.e
 s===$&&B.d()
 w=u.c
 w===$&&B.d()
-t.N6(s,w)
+t.N5(s,w)
 s=u.e
 t.E3(0,s,0,s.length)
-v=t.N6(d,e)
+v=t.N5(d,e)
 s=u.e
 A.aI.h3(s,w,s.length,0)
 s=u.d
@@ -12703,8 +12703,8 @@ bgF(d,e,f){var w,v,u
 for(w=d.$flags|0,v=0;v<e;++v){u=d[v]
 w&2&&B.ak(d)
 d[v]=u^f}}}
-C.ctS.prototype={}
-C.ctR.prototype={
+C.ctT.prototype={}
+C.ctS.prototype={
 a5n(d){return(D.pk[d&255]&255|(D.pk[d>>>8&255]&255)<<8|(D.pk[d>>>16&255]&255)<<16|D.pk[d>>>24&255]<<24)>>>0},
 bsY(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=a0.a
 e===$&&B.d()
@@ -12978,15 +12978,15 @@ d.setUint32(b4,(a4&255^(w&255)<<8^(v&255)<<16^u<<24^s)>>>0,!0)
 d.setUint32(b4+4,(r&255^(q&255)<<8^(a7&255)<<16^m<<24^l)>>>0,!0)
 d.setUint32(b4+8,(k&255^(j&255)<<8^(i&255)<<16^h<<24^g)>>>0,!0)
 d.setUint32(b4+12,(f&255^(e&255)<<8^(a8&255)<<16^a5<<24^t)>>>0,!0)}}
-C.bWM.prototype={}
-C.bWN.prototype={
+C.bWN.prototype={}
+C.bWO.prototype={
 gI(d){var w=this.a.length
 return w},
-atj(){return B.t6(this.a,A.iJ,null,null)}}
-C.bfw.prototype={
+atj(){return B.t5(this.a,A.iJ,null,null)}}
+C.bfx.prototype={
 w9(d){return C.iot(d)}}
-C.cEp.prototype={
-OE(d){var w=d.w,v=Math.max(1,A.h.cB(w/186)),u=Math.max(0,w-16*(v-1))/v,t=u/0.52
+C.cEq.prototype={
+OD(d){var w=d.w,v=Math.max(1,A.h.cB(w/186)),u=Math.max(0,w-16*(v-1))/v,t=u/0.52
 return new B.acQ(v,t+20,u+16,t,u,B.uO(d.x))},
 o1(d){return!1}}
 C.abb.prototype={
@@ -13003,16 +13003,16 @@ d3B(d){return this.d.$1(d)},
 d1d(){return this.e.$0()}}
 C.aNw.prototype={
 Z(){this.a4()
-this.Rf()},
-Rf(){var w=0,v=B.j(x.H),u,t=this,s
-var $async$Rf=B.e(function(d,e){if(d===1)return B.f(e,v)
+this.Re()},
+Re(){var w=0,v=B.j(x.H),u,t=this,s
+var $async$Re=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b(t.a.d1d(),$async$Rf)
+return B.b(t.a.d1d(),$async$Re)
 case 3:s=e
 if(t.c==null){w=1
 break}t.l(new C.fuv(t,s))
 case 1:return B.h(u,v)}})
-return B.i($async$Rf,v)},
+return B.i($async$Re,v)},
 a0G(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p
 var $async$a0G=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:r=t.a.c
@@ -13026,7 +13026,7 @@ case 3:s=e
 if(t.c==null){w=1
 break}t.l(new C.fuB(t,s,p))
 w=4
-return B.b(t.Rf(),$async$a0G)
+return B.b(t.Re(),$async$a0G)
 case 4:case 1:return B.h(u,v)}})
 return B.i($async$a0G,v)},
 a0F(d){return this.cAf(d)},
@@ -13036,7 +13036,7 @@ for(;;)switch(w){case 0:if(t.r){w=1
 break}t.l(new C.fuw(t))
 s=J.t(d,"id")
 w=3
-return B.b(C.c7P(J.k(s==null?"":s)),$async$a0F)
+return B.b(C.c7Q(J.k(s==null?"":s)),$async$a0F)
 case 3:r=f
 if(r==null){if(t.c==null){w=1
 break}t.l(new C.fux(t))
@@ -13051,9 +13051,9 @@ case 4:if(t.c==null){w=1
 break}t.l(new C.fuy(t,r))
 case 1:return B.h(u,v)}})
 return B.i($async$a0F,v)},
-Re(d,e){return this.bT1(0,e)},
+Rd(d,e){return this.bT1(0,e)},
 bT1(d,e){var w=0,v=B.j(x.H),u,t=this,s,r,q
-var $async$Re=B.e(function(f,g){if(f===1)return B.f(g,v)
+var $async$Rd=B.e(function(f,g){if(f===1)return B.f(g,v)
 for(;;)switch(w){case 0:if(t.r){w=1
 break}s=J.a0(e)
 r=s.h(e,"name")
@@ -13061,24 +13061,24 @@ q=J.k(r==null?"this presentation":r)
 r=t.c
 r.toString
 w=3
-return B.b(B.cf(null,null,!0,null,new C.fuq(q),r,null,!0,!0,x.y),$async$Re)
+return B.b(B.cf(null,null,!0,null,new C.fuq(q),r,null,!0,!0,x.y),$async$Rd)
 case 3:if(g!==!0||t.c==null){w=1
 break}t.l(new C.fur(t))
 s=s.h(e,"id")
 w=4
-return B.b(C.aqZ(J.k(s==null?"":s)),$async$Re)
+return B.b(C.aqZ(J.k(s==null?"":s)),$async$Rd)
 case 4:if(t.c==null){w=1
 break}t.l(new C.fus(t))
 w=5
-return B.b(t.Rf(),$async$Re)
+return B.b(t.Re(),$async$Rd)
 case 5:case 1:return B.h(u,v)}})
-return B.i($async$Re,v)},
+return B.i($async$Rd,v)},
 cPF(d){var w=B.bf(d),v=w==null?null:w.bU()
 if(v==null)return""
 return A.i8[B.bM(v)-1]+" "+B.bY(v)},
-aWo(d,e){var w=null,v=B.n(e*0.3)
+aWm(d,e){var w=null,v=B.n(e*0.3)
 return B.q(w,B.V(d,A.c,w,w,w,e*0.5),A.f,w,w,new B.p(w,w,w,v,w,D.RV,A.m),w,e,w,w,w,w,w,e)},
-aWn(d){return this.aWo(d,44)},
+aWl(d){return this.aWm(d,44)},
 bdI(d,e,f,g){var w,v,u=null,t=this.w===d,s=t?D.RV:u,r=B.n(14),q=B.V(e,t?A.c:A.aE,u,u,u,17),p=x.p
 q=B.a([q,A3.wn,B.c(f,u,u,u,u,u,u,B.l(u,u,t?A.c:A.aE,u,u,u,u,u,u,u,u,13.5,u,u,A.C,u,u,!0,u,u,u,u,u,u,u,u),u,u,u)],p)
 if(g>0){w=A.c.j(t?0.25:0.1)
@@ -13086,7 +13086,7 @@ v=B.n(10)
 A.d.u(q,B.a([A3.wn,B.q(u,B.c(""+g,u,u,u,u,u,u,B.l(u,u,t?A.c:A.aR,u,u,u,u,u,u,u,u,11,u,u,A.u,u,u,!0,u,u,u,u,u,u,u,u),u,u,u),A.f,u,u,new B.p(w,u,u,v,u,u,A.m),u,u,u,u,D.bNz,u,u,u)],p))}return B.E(B.aA(A.c0,B.cY(u,B.A(q,A.l,u,A.ba,A.i,0,u,u),u,u,A.b0,new B.p(u,u,u,r,u,s,A.m),A.hg,u,u,u,u,A.rl,u,u,u),A.y,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,new C.fuF(this,d),u,u,u,u,u,u,!1,A.a4),1)},
 ctV(d){var w,v,u,t,s,r,q=null,p=this.d.q(0,d.a),o=p?A.di.j(0.14):D.a1d,n=B.n(18),m=p?A.di:A.dA
 m=B.K(m,A.r,p?1.8:1)
-w=this.aWn(A.rF)
+w=this.aWl(A.rF)
 v=B.c(d.b,q,1,A.a2,q,q,q,M.ae4,q,q,q)
 u=J.ab(d.r)
 t=J.ab(d.r)===1?"":"s"
@@ -13099,7 +13099,7 @@ return B.aA(q,B.cY(q,B.A(B.a([w,A.bd,t,B.cY(q,r,q,q,A.b0,new B.p(q,q,u,q,q,v,A.a
 cBV(d){var w,v,u,t,s,r=this,q=null,p=J.a0(d),o=p.h(d,"savedAt"),n=r.cPF(J.k(o==null?"":o))
 o=B.n(18)
 w=B.K(A.dA,A.r,1)
-v=r.aWn(A.QV)
+v=r.aWl(A.QV)
 u=p.h(d,"name")
 u=B.c(J.k(u==null?"Presentation":u),q,1,A.a2,q,q,q,M.ae4,q,q,q)
 p=p.h(d,"slides")
@@ -13120,7 +13120,7 @@ v=w!==0&&j.d.a===w
 w=B.aH(d,A.bZ,x.w).w
 u=B.q(i,i,A.f,i,i,new B.p(A.aS,i,i,B.n(3),i,i,A.m),i,4,i,i,i,i,i,42)
 t=x.p
-s=B.a([j.aWo(A.Aw,46),A.bd,D.bOy],t)
+s=B.a([j.aWm(A.Aw,46),A.bd,D.bOy],t)
 if(j.r)s.push(D.eM3)
 s.push(B.aI(i,i,i,i,A.u4,i,i,i,new C.fuI(d),i,i,i,i,i,i))
 s=B.A(s,A.l,i,A.e,A.i,0,i,i)
@@ -13170,53 +13170,53 @@ R(){return new C.aBB(B.a([],x.l),B.fc(null,x.H))},
 ge8(){return this.c}}
 C.aBB.prototype={
 Z(){this.a4()
-this.Rp()},
-Rp(){var w=0,v=B.j(x.H),u,t=this,s
-var $async$Rp=B.e(function(d,e){if(d===1)return B.f(e,v)
+this.Ro()},
+Ro(){var w=0,v=B.j(x.H),u,t=this,s
+var $async$Ro=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b(C.a4D(t.a.c),$async$Rp)
+return B.b(C.a4D(t.a.c),$async$Ro)
 case 3:s=e
 if(t.c==null){w=1
-break}t.l(new C.cV0(t,s))
+break}t.l(new C.cV1(t,s))
 case 1:return B.h(u,v)}})
-return B.i($async$Rp,v)},
+return B.i($async$Ro,v)},
 cIu(d){var w,v,u,t=this
 d.c=new B.W(Date.now(),0,!1)
-w=J.nM(t.d,new C.cV3(d))
+w=J.nM(t.d,new C.cV4(d))
 v=w<0
 if(v&&C.ill(d))return t.f
 u=t.d
 if(v)J.lu(u,0,d)
 else J.aM(u,w,d)
 v=x.b
-B.hn6(new C.cV4(t),v)
-return t.f=t.f.bB(new C.cV5(t,d),v).eH(new C.cV6())},
+B.hn6(new C.cV5(t),v)
+return t.f=t.f.bB(new C.cV6(t,d),v).eH(new C.cV7())},
 Kr(d,e,f){return this.cn9(0,e,f)},
-b3w(d,e){return this.Kr(0,e,!1)},
+b3v(d,e){return this.Kr(0,e,!1)},
 cn9(d,e,f){var w=0,v=B.j(x.H),u,t=this,s
 var $async$Kr=B.e(function(g,h){if(g===1)return B.f(h,v)
 for(;;)switch(w){case 0:s=t.c
 if(s==null){w=1
 break}w=3
-return B.b(B.a6(s,!1).ca(B.e4(new C.cV_(t,e),!1,null,x.H)),$async$Kr)
+return B.b(B.a6(s,!1).ca(B.e4(new C.cV0(t,e),!1,null,x.H)),$async$Kr)
 case 3:w=4
 return B.b(t.f,$async$Kr)
 case 4:w=5
-return B.b(t.Rp(),$async$Kr)
+return B.b(t.Ro(),$async$Kr)
 case 5:case 1:return B.h(u,v)}})
 return B.i($async$Kr,v)},
-b2L(d){var w=A.n.v(1000*Date.now()),v=d==null?D.e06:d
+b2K(d){var w=A.n.v(1000*Date.now()),v=d==null?D.e06:d
 this.Kr(0,new C.ph(w,v,new B.W(Date.now(),0,!1)),!0)},
-ccP(){return this.b2L(null)},
+ccP(){return this.b2K(null)},
 agY(){var w=0,v=B.j(x.H),u,t=this,s,r
 var $async$agY=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:r=t.c
 r.toString
 w=3
-return B.b(B.bX(A.L,null,new C.cV7(),r,!1,!1,!0,null,!1,!1,x.jw),$async$agY)
+return B.b(B.bX(A.L,null,new C.cV8(),r,!1,!1,!0,null,!1,!1,x.jw),$async$agY)
 case 3:s=e
 if(s==null||t.c==null){w=1
-break}t.b2L(s)
+break}t.b2K(s)
 case 1:return B.h(u,v)}})
 return B.i($async$agY,v)},
 Kq(d,e){return this.bST(0,e)},
@@ -13225,15 +13225,15 @@ var $async$Kq=B.e(function(f,g){if(f===1)return B.f(g,v)
 for(;;)switch(w){case 0:s=t.c
 s.toString
 w=3
-return B.b(B.cf(null,null,!0,null,new C.cUV(e),s,null,!0,!0,x.y),$async$Kq)
+return B.b(B.cf(null,null,!0,null,new C.cUW(e),s,null,!0,!0,x.y),$async$Kq)
 case 3:if(g!==!0){w=1
-break}t.l(new C.cUW(t,e))
+break}t.l(new C.cUX(t,e))
 w=4
 return B.b(t.f,$async$Kq)
 case 4:w=5
 return B.b(C.aje(t.a.c,e.a),$async$Kq)
 case 5:w=6
-return B.b(t.Rp(),$async$Kq)
+return B.b(t.Ro(),$async$Kq)
 case 6:case 1:return B.h(u,v)}})
 return B.i($async$Kq,v)},
 EP(d){return this.bKL(d)},
@@ -13242,7 +13242,7 @@ var $async$EP=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:r=t.c
 r.toString
 w=3
-return B.b(B.bX(A.L,null,new C.cUR(d),r,!0,!0,!1,null,!1,!1,x.N),$async$EP)
+return B.b(B.bX(A.L,null,new C.cUS(d),r,!0,!0,!1,null,!1,!1,x.N),$async$EP)
 case 3:s=f
 r=t.c
 if(r==null){w=1
@@ -13255,7 +13255,7 @@ break
 default:w=5
 break}break
 case 6:w=9
-return B.b(t.b3w(0,d),$async$EP)
+return B.b(t.b3v(0,d),$async$EP)
 case 9:w=5
 break
 case 7:w=10
@@ -13268,17 +13268,17 @@ case 11:w=5
 break
 case 5:case 1:return B.h(u,v)}})
 return B.i($async$EP,v)},
-c5W(){var w,v,u,t,s=null,r=[D.e09,D.e07,D.e08],q=new C.cUY(),p=B.n(26),o=x.V,n=B.a([new B.ac(0,A.G,A.de.j(0.4),A.eS,24)],o),m=x.p,l=B.a([],m)
+c5W(){var w,v,u,t,s=null,r=[D.e09,D.e07,D.e08],q=new C.cUZ(),p=B.n(26),o=x.V,n=B.a([new B.ac(0,A.G,A.de.j(0.4),A.eS,24)],o),m=x.p,l=B.a([],m)
 for(w=0;w<3;++w){v=D.dHZ[w]
 u=A.c.j(0.18)
 t=new B.aP(999,999)
-l.push(B.q(s,B.c(v,s,s,s,s,s,s,A.pB,s,s,s),A.f,s,s,new B.p(u,s,s,new B.bc(t,t,t,t),s,s,A.m),s,s,s,s,A.p2,s,s,s))}return B.q(s,B.A(B.a([B.E(B.w(B.a([D.hoT,A.N,B.bV(A.bF,l,A.bp,s,6,6),A.aN,B.aA(s,B.q(s,D.fxT,A.f,s,s,new B.p(A.c,s,s,B.n(999),B.a([new B.ac(0,A.G,A.v.j(0.2),A.cO,10)],o),s,A.m),s,s,s,s,Y.apK,s,s,s),A.y,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new C.cUX(this),s,s,s,s,s,s,!1,A.a4)],m),A.B,s,A.e,A.i,0,A.p),1),new B.a4(130,110,new B.am(A.z,s,A.ac,A.t,B.a([q.$3(r[0],-0.22,-30),q.$3(r[2],0.22,30),q.$3(r[1],0,0)],m),s),s)],m),A.l,s,A.e,A.i,0,s,s),A.f,s,s,new B.p(s,s,s,p,n,D.cdB,A.m),s,s,s,s,D.bKK,s,s,s)},
+l.push(B.q(s,B.c(v,s,s,s,s,s,s,A.pB,s,s,s),A.f,s,s,new B.p(u,s,s,new B.bc(t,t,t,t),s,s,A.m),s,s,s,s,A.p2,s,s,s))}return B.q(s,B.A(B.a([B.E(B.w(B.a([D.hoT,A.N,B.bV(A.bF,l,A.bp,s,6,6),A.aN,B.aA(s,B.q(s,D.fxT,A.f,s,s,new B.p(A.c,s,s,B.n(999),B.a([new B.ac(0,A.G,A.v.j(0.2),A.cO,10)],o),s,A.m),s,s,s,s,Y.apK,s,s,s),A.y,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new C.cUY(this),s,s,s,s,s,s,!1,A.a4)],m),A.B,s,A.e,A.i,0,A.p),1),new B.a4(130,110,new B.am(A.z,s,A.ac,A.t,B.a([q.$3(r[0],-0.22,-30),q.$3(r[2],0.22,30),q.$3(r[1],0,0)],m),s),s)],m),A.l,s,A.e,A.i,0,s,s),A.f,s,s,new B.p(s,s,s,p,n,D.cdB,A.m),s,s,s,s,D.bKK,s,s,s)},
 bKJ(d){var w,v=null,u=d.b.d.length,t=B.n(6),s=B.a([new B.ac(0,A.G,A.v.j(0.5),A.cC,14)],x.V),r=x.p
-s=B.q(v,B.bv(B.n(6),new B.am(A.a0,v,A.b7,A.t,B.a([new B.d8(A.c1,A.z,A.f,G.arB(d.b),v),D.eS7,B.ao(v,B.aA(v,B.q(v,D.c5F,A.f,v,v,D.bdc,v,26,v,v,v,v,v,26),A.y,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,new C.cUM(this,d),v,v,v,v,v,v,!1,A.a4),v,v,v,4,4,v)],r),v),A.ap),A.f,v,v,new B.p(v,v,v,t,s,v,A.m),v,v,v,v,v,v,v,v)
+s=B.q(v,B.bv(B.n(6),new B.am(A.a0,v,A.b7,A.t,B.a([new B.d8(A.c1,A.z,A.f,G.arB(d.b),v),D.eS7,B.ao(v,B.aA(v,B.q(v,D.c5F,A.f,v,v,D.bdc,v,26,v,v,v,v,v,26),A.y,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,new C.cUN(this,d),v,v,v,v,v,v,!1,A.a4),v,v,v,4,4,v)],r),v),A.ap),A.f,v,v,new B.p(v,v,v,t,s,v,A.m),v,v,v,v,v,v,v,v)
 t=A.a.i(d.b.a)
 t=B.c(t.length===0?"Untitled Book":t,v,1,A.a2,v,v,v,D.fNN,v,v,v)
 w=u===1?"":"s"
-return B.aA(v,B.w(B.a([new B.fD(0.6470588235294118,s,v),A.N,t,B.c(""+u+" page"+w,v,v,v,v,v,v,D.fUZ,v,v,v)],r),A.B,v,A.e,A.i,0,A.p),A.y,!1,v,v,v,v,v,v,v,v,new C.cUN(this,d),v,v,v,v,v,v,v,v,v,v,v,v,v,v,new C.cUO(this,d),v,v,v,v,v,v,!1,A.a4)},
+return B.aA(v,B.w(B.a([new B.fD(0.6470588235294118,s,v),A.N,t,B.c(""+u+" page"+w,v,v,v,v,v,v,D.fUZ,v,v,v)],r),A.B,v,A.e,A.i,0,A.p),A.y,!1,v,v,v,v,v,v,v,v,new C.cUO(this,d),v,v,v,v,v,v,v,v,v,v,v,v,v,v,new C.cUP(this,d),v,v,v,v,v,v,!1,A.a4)},
 C(d){var w,v,u,t=this,s=null,r=x.p,q=B.eR(B.a([new B.C(A.Pv,B.fJ(B.aA(s,B.q(s,A.avn,A.f,s,s,new B.p(s,s,s,s,B.a([new B.ac(0,A.G,A.b4.j(0.5),A.J,12)],x.V),F.xO,A.a6),s,36,s,s,s,s,s,36),A.y,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,t.gcee(),s,s,s,s,s,s,!1,A.a4),s,"Write with AI",s,s,s),s)],r),s,s,!0,!0,A.L,s,1,!0,s,0,!1,s,!1,F.nZ,s,s,s,!0,s,s,s,s,s,D.hoX,s,s,s,1,s,!0)
 if(t.e)r=D.bgS
 else{w=t.c5W()
@@ -13286,14 +13286,14 @@ v=B.a([D.h9G,A.aa],r)
 if(J.cM(t.d)){u=B.n(999)
 v.push(B.q(s,B.c(""+J.ab(t.d),s,s,s,s,s,s,D.fNf,s,s,s),A.f,s,s,new B.p(D.bmc,s,s,u,s,s,A.m),s,s,s,s,A.zO,s,s,s))}r=B.a([new B.nB(Ac.a2H,new B.l5(w,s),s),new B.nB(D.bK6,new B.l5(B.A(v,A.l,s,A.e,A.i,0,s,s),s),s)],r)
 if(J.ch(t.d))r.push(D.fF4)
-else r.push(new B.nB(D.bJx,B.QL(new B.pl(new C.cV8(t),J.ab(t.d),!0,!0,!0,0,B.tL(),s),D.bg5),s))
+else r.push(new B.nB(D.bJx,B.QL(new B.pl(new C.cV9(t),J.ab(t.d),!0,!0,!0,0,B.tL(),s),D.bg5),s))
 r=B.vc(0,s,A.t,s,A.y,s,s,s,s,s,!1,s,A.ah,!1,r)}return B.c6(q,D.bkL,r,s,!1,!1,s,s)}}
 C.a00.prototype={
 R(){return new C.aBx(B.a([],x.iy))},
 Wl(d){return this.d.$1(d)}}
 C.aJc.prototype={}
 C.aBx.prototype={
-b3x(d,e,f){var w=$.ay(),v=new B.au(new B.bd(d,A.bb,A.aP),w),u=this.gb3v()
+b3w(d,e,f){var w=$.ay(),v=new B.au(new B.bd(d,A.bb,A.aP),w),u=this.gb3u()
 v.aU(0,u)
 w=new B.au(new B.bd(e,A.bb,A.aP),w)
 w.aU(0,u)
@@ -13302,13 +13302,13 @@ FD(){var w,v=this
 v.y=!0
 w=v.x
 if(w!=null)w.a2(0)
-v.x=B.cE(A.rk,new C.cUf(v))},
+v.x=B.cE(A.rk,new C.cUg(v))},
 Z(){var w,v,u,t,s,r,q,p,o,n,m=this
 m.a4()
 w=m.a.c.b
 v=$.ay()
 u=new B.au(new B.bd(w.a,A.bb,A.aP),v)
-t=m.gb3v()
+t=m.gb3u()
 u.aU(0,t)
 m.d!==$&&B.aU()
 m.d=u
@@ -13326,7 +13326,7 @@ o=new B.au(new B.bd(p.a,A.bb,A.aP),v)
 o.aU(0,t)
 n=new B.au(new B.bd(p.b,A.bb,A.aP),v)
 n.aU(0,t)
-r.push(new C.aJc(o,n,p.c))}if(r.length===0)r.push(m.b3x("Page 1","",""))},
+r.push(new C.aJc(o,n,p.c))}if(r.length===0)r.push(m.b3w("Page 1","",""))},
 t(){var w,v,u,t,s,r=this,q=r.x
 if(q!=null)q.a2(0)
 if(r.y){r.a.c.b=r.gpZ()
@@ -13363,7 +13363,7 @@ u=o.r
 u===$&&B.d()
 t=B.a([],x.jD)
 for(s=o.w,r=s.length,q=0;q<s.length;s.length===r||(0,B.I)(s),++q){p=s[q]
-t.push(new G.ne(A.a.i(p.a.a.a),p.b.a.a,p.c,""))}return new G.tc(n,w,v,t,u)},
+t.push(new G.ne(A.a.i(p.a.a.a),p.b.a.a,p.c,""))}return new G.tb(n,w,v,t,u)},
 Cm(){var w=0,v=B.j(x.H),u=this,t
 var $async$Cm=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:t=u.x
@@ -13375,16 +13375,16 @@ w=2
 return B.b(t.Wl(t.c),$async$Cm)
 case 2:return B.h(null,v)}})
 return B.i($async$Cm,v)},
-cec(){this.l(new C.cUe(this))
+cec(){this.l(new C.cUf(this))
 this.FD()},
-b2q(d,e){var w=this,v=d+e
+b2p(d,e){var w=this,v=d+e
 if(v<0||v>=w.w.length)return
-w.l(new C.cUh(w,d,v))
+w.l(new C.cUi(w,d,v))
 w.FD()},
 ced(d,e){var w=A.d.cO(this.w,e)
-this.l(new C.cUp())
+this.l(new C.cUq())
 this.FD()
-$.aS.U$.push(new C.cUq(w))},
+$.aS.U$.push(new C.cUr(w))},
 SL(d){return this.ctL(d)},
 ctL(d){var w=0,v=B.j(x.H),u,t=2,s=[],r=this,q,p,o,n,m,l
 var $async$SL=B.e(function(e,f){if(e===1){s.push(f)
@@ -13398,7 +13398,7 @@ return B.b(q.fF(),$async$SL)
 case 8:p=f
 o=q.b.toLowerCase()
 n=J.akU(o,".png")?"image/png":"image/jpeg"
-r.l(new C.cUi(d,n,p))
+r.l(new C.cUj(d,n,p))
 r.FD()
 t=2
 w=6
@@ -13420,27 +13420,27 @@ w=3
 return B.b(G.hXz(r,t.gpZ()),$async$zb)
 case 3:s=e
 if(s==null||t.c==null){w=1
-break}t.l(new C.cUg(t,s))
+break}t.l(new C.cUh(t,s))
 t.FD()
 case 1:return B.h(u,v)}})
 return B.i($async$zb,v)},
 cu2(d){var w,v=this,u=null,t=G.h1o(d.c)
-if(t==null)return new B.bK(A.a5,u,u,B.hA(D.bZp,D.hci,new C.cUk(v,d),u),u)
+if(t==null)return new B.bK(A.a5,u,u,B.hA(D.bZp,D.hci,new C.cUl(v,d),u),u)
 w=x.p
-return new B.C(A.cA,new B.am(A.a0,u,A.ac,A.t,B.a([B.bv(B.n(12),B.ha(t,A.z,u,u,A.cr,A.c1,!0,140,!1,u,1/0),A.ap),B.ao(u,B.A(B.a([v.ba5(A.k4,new C.cUl(v,d)),A.b6,v.ba5(A.cE,new C.cUm(v,d))],w),A.l,u,A.e,A.i,0,u,u),u,u,u,6,6,u)],w),u),u)},
+return new B.C(A.cA,new B.am(A.a0,u,A.ac,A.t,B.a([B.bv(B.n(12),B.ha(t,A.z,u,u,A.cr,A.c1,!0,140,!1,u,1/0),A.ap),B.ao(u,B.A(B.a([v.ba5(A.k4,new C.cUm(v,d)),A.b6,v.ba5(A.cE,new C.cUn(v,d))],w),A.l,u,A.e,A.i,0,u,u),u,u,u,6,6,u)],w),u),u)},
 ba5(d,e){var w=null
 return B.aE(!1,A.a3,!0,w,B.aN(!1,w,!0,new B.C(A.hQ,B.V(d,A.c,w,w,w,18),w),A.cz,!0,w,w,w,w,w,w,w,w,w,w,w,e,w,w,w,w,w,w,w),A.f,A.bc,0,w,w,A.cz,w,w,A.ai)},
-Lc(){var w=0,v=B.j(x.H),u,t=this,s
-var $async$Lc=B.e(function(d,e){if(d===1)return B.f(e,v)
+Lb(){var w=0,v=B.j(x.H),u,t=this,s
+var $async$Lb=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b(t.Cm(),$async$Lc)
+return B.b(t.Cm(),$async$Lb)
 case 3:s=t.c
 if(s==null){w=1
 break}w=4
-return B.b(G.hyf(s,t.gpZ(),new C.cUo(t)),$async$Lc)
+return B.b(G.hyf(s,t.gpZ(),new C.cUp(t)),$async$Lb)
 case 4:case 1:return B.h(u,v)}})
-return B.i($async$Lc,v)},
-C(d){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=x.p,j=B.eR(B.a([new B.C(A.q1,B.hA(D.c3r,D.hiy,m.gaDy(),B.fu(l,l,l,l,l,l,l,l,l,l,l,A.bO,l,l,l,l,l,l,l,l,l,l,l,l,l,l)),l),B.aI(l,l,l,l,A.avm,l,l,l,new C.cUr(m,d),l,l,l,l,"Save",l)],k),l,l,!0,!0,F.a09,l,1,l,l,l,!1,l,!1,F.nZ,l,l,l,!0,l,l,l,l,l,D.hda,l,l,l,1,l,!0),i=B.aZs(A.m0,A.c,A.ZO,A.pd,D.hdV,m.gceb()),h=B.n(18),g=m.gaBe(),f=B.a([new B.ac(0,A.G,A.v.j(0.4),A.hH,12)],x.V)
+return B.i($async$Lb,v)},
+C(d){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=x.p,j=B.eR(B.a([new B.C(A.q1,B.hA(D.c3r,D.hiy,m.gaDx(),B.fu(l,l,l,l,l,l,l,l,l,l,l,A.bO,l,l,l,l,l,l,l,l,l,l,l,l,l,l)),l),B.aI(l,l,l,l,A.avm,l,l,l,new C.cUs(m,d),l,l,l,l,"Save",l)],k),l,l,!0,!0,F.a09,l,1,l,l,l,!1,l,!1,F.nZ,l,l,l,!0,l,l,l,l,l,D.hda,l,l,l,1,l,!0),i=B.aZs(A.m0,A.c,A.ZO,A.pd,D.hdV,m.gceb()),h=B.n(18),g=m.gaBd(),f=B.a([new B.ac(0,A.G,A.v.j(0.4),A.hH,12)],x.V)
 f=B.aA(l,B.q(l,new B.a4(92,142.1818181818182,new B.d8(A.dE,A.z,A.f,G.arB(m.gpZ()),l),l),A.f,l,l,new B.p(l,l,l,l,f,l,A.m),l,l,l,l,l,l,l,l),A.y,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,g,l,l,l,l,l,l,!1,A.a4)
 w=m.r
 w===$&&B.d()
@@ -13459,13 +13459,13 @@ w=new B.aP(16,16)
 u=new B.ax(A.m0.j(0.18),1,A.r,-1)
 t=v+1
 s=B.c("Page "+t,l,l,l,l,l,l,D.h0D,l,l,l)
-r=B.aI(l,l,l,l,D.c1X,l,l,l,v===0?l:new C.cUs(m,v),l,l,l,l,"Move up",A.cp)
+r=B.aI(l,l,l,l,D.c1X,l,l,l,v===0?l:new C.cUt(m,v),l,l,l,l,"Move up",A.cp)
 q=h.length
-p=B.aI(l,l,l,l,D.c8S,l,l,l,v===q-1?l:new C.cUt(m,v),l,l,l,l,"Move down",A.cp)
-q=q===1?l:new C.cUu(m,v)
+p=B.aI(l,l,l,l,D.c8S,l,l,l,v===q-1?l:new C.cUu(m,v),l,l,l,l,"Move down",A.cp)
+q=q===1?l:new C.cUv(m,v)
 o=new B.aP(12,12)
 n=new B.aP(12,12)
-f.push(B.q(l,B.w(B.a([new B.bZ(A.aJ,A.e,A.i,A.l,l,A.p,l,0,B.a([s,A.aX,r,p,B.aI(l,l,l,l,B.V(A.es,A.pV,l,l,l,18),l,l,l,q,l,l,l,l,"Remove page",A.cp)],k),l),B.aO(l,A.M,!1,l,!0,A.t,l,B.aQ(),h[v].a,l,l,l,l,l,2,new B.ee(l,l,l,"Title",l,l,l,l,l,l,l,l,l,l,l,l,!0,!0,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,!0,A.c,l,l,l,l,l,l,l,new B.b6(4,new B.bc(o,o,o,o),A.dz),!0,l,l,l,l),A.y,!0,l,!0,l,!1,l,A.am,l,l,l,l,l,l,l,l,l,1,l,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,A.ad,l,l,l,l,l,l,l,l,l,l,l,A.cg,!0,A.a8,l,A.an,l,l,l,l),A.aj,m.cu2(h[v]),B.aO(l,A.M,!1,l,!0,A.t,l,B.aQ(),h[v].b,l,l,l,l,l,2,new B.ee(l,l,l,"Write here\u2026 long pages flow onto the next paper page",l,l,l,l,l,l,l,l,l,l,l,l,!0,!0,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,!0,A.c,l,l,l,l,l,l,l,new B.b6(4,new B.bc(n,n,n,n),A.dz),!0,l,l,l,l),A.y,!0,l,!0,l,!1,l,A.am,l,l,l,l,l,l,l,l,l,l,5,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,A.ad,l,l,l,l,l,l,l,l,l,l,l,l,!0,A.a8,l,A.an,l,l,l,l)],k),A.l,l,A.e,A.i,0,A.p),A.f,l,l,new B.p(F.nZ,l,new B.bE(u,u,u,u),new B.bc(w,w,w,w),l,l,A.m),l,l,new C.abb(g),A.dX,D.bI0,l,l,l))}return B.pi(!0,B.c6(j,F.am2,B.ck(f,l,l,D.bIv,l,l,A.ah,!1),l,!1,!1,i,l),new C.cUv(m),x.K)}}
+f.push(B.q(l,B.w(B.a([new B.bZ(A.aJ,A.e,A.i,A.l,l,A.p,l,0,B.a([s,A.aX,r,p,B.aI(l,l,l,l,B.V(A.es,A.pV,l,l,l,18),l,l,l,q,l,l,l,l,"Remove page",A.cp)],k),l),B.aO(l,A.M,!1,l,!0,A.t,l,B.aQ(),h[v].a,l,l,l,l,l,2,new B.ee(l,l,l,"Title",l,l,l,l,l,l,l,l,l,l,l,l,!0,!0,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,!0,A.c,l,l,l,l,l,l,l,new B.b6(4,new B.bc(o,o,o,o),A.dz),!0,l,l,l,l),A.y,!0,l,!0,l,!1,l,A.am,l,l,l,l,l,l,l,l,l,1,l,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,A.ad,l,l,l,l,l,l,l,l,l,l,l,A.cg,!0,A.a8,l,A.an,l,l,l,l),A.aj,m.cu2(h[v]),B.aO(l,A.M,!1,l,!0,A.t,l,B.aQ(),h[v].b,l,l,l,l,l,2,new B.ee(l,l,l,"Write here\u2026 long pages flow onto the next paper page",l,l,l,l,l,l,l,l,l,l,l,l,!0,!0,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,!0,A.c,l,l,l,l,l,l,l,new B.b6(4,new B.bc(n,n,n,n),A.dz),!0,l,l,l,l),A.y,!0,l,!0,l,!1,l,A.am,l,l,l,l,l,l,l,l,l,l,5,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,A.ad,l,l,l,l,l,l,l,l,l,l,l,l,!0,A.a8,l,A.an,l,l,l,l)],k),A.l,l,A.e,A.i,0,A.p),A.f,l,l,new B.p(F.nZ,l,new B.bE(u,u,u,u),new B.bc(w,w,w,w),l,l,A.m),l,l,new C.abb(g),A.dX,D.bI0,l,l,l))}return B.pi(!0,B.c6(j,F.am2,B.ck(f,l,l,D.bIv,l,l,A.ah,!1),l,!1,!1,i,l),new C.cUw(m),x.K)}}
 C.aBz.prototype={
 C(d){var w,v,u=this,t=null,s=u.r,r=s?A.c3:F.nZ,q=B.n(16),p=B.n(16),o=s?A.aD.j(0.08):A.c.j(0.04)
 s=s?A.aD.j(0.16):A.de.j(0.22)
@@ -13476,7 +13476,7 @@ C.a0j.prototype={
 R(){return new C.aCn(B.c4(4,null,!1,x.nh))},
 aj(d){return this.f.$1(d)}}
 C.aCn.prototype={
-gb8Z(){var w,v,u=this,t=!1
+gb8Y(){var w,v,u=this,t=!1
 if(!u.x){w=u.e
 if(!w)v=u.a.d!=null&&u.f
 else v=!0
@@ -13492,7 +13492,7 @@ for(;;)switch(w){case 0:w=3
 return B.b(B.Ea(85,1024),$async$ahI)
 case 3:s=f
 if(s==null||t.c==null){w=1
-break}t.l(new C.dd2(t,d,A.cM.aM(A.a.aV(s,A.a.c8(s,",")+1))))
+break}t.l(new C.dd3(t,d,A.cM.aM(A.a.aV(s,A.a.c8(s,",")+1))))
 case 1:return B.h(u,v)}})
 return B.i($async$ahI,v)},
 a2X(d,e,f,g){return this.cqA(d,e,f,g)},
@@ -13514,36 +13514,36 @@ w=1
 break
 case 1:return B.h(u,v)}})
 return B.i($async$a2X,v)},
-L4(d,e,f,g){return this.cpY(d,e,f,g)},
+L3(d,e,f,g){return this.cpY(d,e,f,g)},
 cpY(d,e,f,g){var w=0,v=B.j(x.R),u,t=this,s,r,q,p,o
-var $async$L4=B.e(function(h,i){if(h===1)return B.f(i,v)
+var $async$L3=B.e(function(h,i){if(h===1)return B.f(i,v)
 for(;;)switch(w){case 0:w=3
-return B.b($.oi().il(0,d.a[1]),$async$L4)
+return B.b($.oi().il(0,d.a[1]),$async$L3)
 case 3:r=i
 q=C.iqw(J.eE(A.dN.gaS(r),r.byteOffset,r.byteLength))
 p=g?"the older man (the father)":"the man (the groom)"
 w=4
-return B.b(t.a2X(q,e,p,g?"the real father, an older man":"the real groom, a man"),$async$L4)
+return B.b(t.a2X(q,e,p,g?"the real father, an older man":"the real groom, a man"),$async$L3)
 case 4:o=i
 t.bd5()
 p=g?"the older woman (the mother)":"the woman (the bride)"
 w=5
-return B.b(t.a2X(o,f,p,g?"the real mother, an older woman":"the real bride, a woman"),$async$L4)
+return B.b(t.a2X(o,f,p,g?"the real mother, an older woman":"the real bride, a woman"),$async$L3)
 case 5:s=i
 t.bd5()
 u=s
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$L4,v)},
+return B.i($async$L3,v)},
 bd5(){if(this.c==null)return
-this.l(new C.dd6(this))},
+this.l(new C.dd7(this))},
 a0h(){var w=0,v=B.j(x.H),u,t=2,s=[],r=this,q,p,o,n,m,l,k,j,i,h,g,f,e
 var $async$a0h=B.e(function(d,a0){if(d===1){s.push(a0)
-w=t}for(;;)switch(w){case 0:if(!r.gb8Z()){w=1
+w=t}for(;;)switch(w){case 0:if(!r.gb8Y()){w=1
 break}q=r.e
 p=r.a.d!=null&&r.f
-r.l(new C.dcZ(r,q,p))
+r.l(new C.dd_(r,q,p))
 t=4
 j={}
 o=B.a([],x.f1)
@@ -13553,18 +13553,18 @@ g=h[0]
 g.toString
 h=h[1]
 h.toString
-J.bU(o,r.L4(i,g,h,!1))}if(p){i=r.a.d
+J.bU(o,r.L3(i,g,h,!1))}if(p){i=r.a.d
 i.toString
 h=r.d
 g=h[2]
 g.toString
 h=h[3]
 h.toString
-J.bU(o,r.L4(i,g,h,!0))}w=7
+J.bU(o,r.L3(i,g,h,!0))}w=7
 return B.b(B.hd(o,x.R),$async$a0h)
 case 7:n=a0
 if(r.c==null){w=1
-break}r.l(new C.dd_(r))
+break}r.l(new C.dd0(r))
 w=8
 return B.b(B.bN(F.a2_,null,x.H),$async$a0h)
 case 8:m=C.hQz(r.a.e)
@@ -13581,7 +13581,7 @@ l=i+1
 i=J.t(n,i)
 h=r.a.d
 h.toString
-j.a=C.h36(o,i,h)}r.a.aj(new C.dd0(j,m))
+j.a=C.h36(o,i,h)}r.a.aj(new C.dd1(j,m))
 o=r.c
 if(o==null){w=1
 break}B.a6(o,!1).e3()
@@ -13596,7 +13596,7 @@ case 4:t=3
 e=s.pop()
 k=B.ad(e)
 if(r.c==null){w=1
-break}r.l(new C.dd1(r,k))
+break}r.l(new C.dd2(r,k))
 w=6
 break
 case 3:w=2
@@ -13606,36 +13606,36 @@ case 2:return B.f(s.at(-1),v)}})
 return B.i($async$a0h,v)},
 cAd(){var w,v,u,t=this,s=C.hQz(t.a.e)
 if(s==null)return
-w=A.d.aR(t.a.e.z,new C.dd3())
+w=A.d.aR(t.a.e.z,new C.dd4())
 v=t.a
 v=w?v.c.a[0]+"_notitle":v.c.a[0]
 u=$.zw.h(0,v)
 if(u==null)return
-t.a.aj(new C.dd4(s,u))
+t.a.aj(new C.dd5(s,u))
 v=t.c
 v.toString
 B.a6(v,!1).e3()
 t.c.M(x.q).f.T(D.fFx)},
-am2(d,e,f){var w=null,v=this.d[e],u=f?1:0.35,t=this.x||!f?w:new C.dd5(this,e),s=B.n(18),r=B.n(18),q=v==null,p=B.K(q?A.aM:L.i3,A.r,1.4),o=q?w:B.amW(A.c1,new B.pa(v,1),w)
+am2(d,e,f){var w=null,v=this.d[e],u=f?1:0.35,t=this.x||!f?w:new C.dd6(this,e),s=B.n(18),r=B.n(18),q=v==null,p=B.K(q?A.aM:L.i3,A.r,1.4),o=q?w:B.amW(A.c1,new B.pa(v,1),w)
 return B.E(B.d3(B.aN(!1,s,!0,B.q(A.b2,B.q(w,B.A(B.a([B.V(q?A.xs:A.e8,L.i3,w,w,w,16),A.b6,new B.cZ(1,A.c6,B.c(d,w,w,A.a2,w,w,w,A.yp,w,w,w),w)],x.p),A.l,w,A.ba,A.i,0,w,w),A.f,w,w,D.bcR,w,w,w,w,A.hD,w,w,1/0),A.f,w,w,new B.p(D.bAf,o,p,r,w,w,A.m),w,130,w,w,w,w,w,w),w,!0,w,w,w,w,w,w,w,w,w,w,w,t,w,w,w,w,w,w,w),u),1)},
-b4F(d,e,f,g,h){var w=null,v=B.n(20),u=B.K(D.a0o,A.r,1),t=x.p,s=B.E(B.w(B.a([B.c(d,w,w,w,w,w,w,A.hm,w,w,w),B.c(e,w,w,w,w,w,w,B.l(w,w,A.c.j(0.55),w,w,w,w,w,w,w,w,12,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],t),A.B,w,A.e,A.i,0,A.p),1)
+b4E(d,e,f,g,h){var w=null,v=B.n(20),u=B.K(D.a0o,A.r,1),t=x.p,s=B.E(B.w(B.a([B.c(d,w,w,w,w,w,w,A.hm,w,w,w),B.c(e,w,w,w,w,w,w,B.l(w,w,A.c.j(0.55),w,w,w,w,w,w,w,w,12,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],t),A.B,w,A.e,A.i,0,A.p),1)
 return B.q(w,B.w(B.a([B.A(B.a([s,B.azC(w,L.i3,w,w,!1,A.y,w,w,w,w,w,w,this.x?w:g,w,w,w,w,w,w,w,w,f)],t),A.l,w,A.e,A.i,0,w,w),A.N,B.A(h,A.l,w,A.e,A.i,0,w,w)],t),A.al,w,A.e,A.i,0,A.p),A.f,w,w,new B.p(A.akt,w,u,v,w,w,A.m),w,w,w,A.zw,D.bHS,w,w,w)},
 C(d){var w,v,u=this,t=null,s=B.aH(d,A.bZ,x.w).w,r=B.n(26),q=B.K(D.a0o,A.r,1),p=B.at(B.q(t,t,A.f,t,t,new B.p(A.aS,t,t,B.n(2),t,t,A.m),t,4,t,t,t,t,t,40),t,t,t),o=u.a,n=B.c(o.r?"Put your own faces on this paper?":"Your pictures on the paper",t,t,t,t,t,t,A.uB,t,t,t)
 o=o.d!=null?"Add a clear photo of each person (face looking at the camera). The AI paints the same traditional picture with your faces: the couple at the top, and the groom's parents beside the hut. Switch off what you do not want.":"Add a clear photo of the man and of the woman (faces looking at the camera). The AI paints the same traditional picture with your faces."
 o=B.c(o,t,t,t,t,t,t,B.l(t,t,A.c.j(0.65),t,t,t,t,t,t,t,t,13,t,t,t,t,1.35,!0,t,t,t,t,t,t,t,t),t,t,t)
 w=u.e
 v=x.p
-w=B.a([p,A.az,n,A.aj,o,u.b4F("The couple","The man and the woman getting married",w,new C.dd9(u),B.a([u.am2("Man (Mume)",0,w),A.bd,u.am2("Woman (Mke)",1,u.e)],v))],v)
+w=B.a([p,A.az,n,A.aj,o,u.b4E("The couple","The man and the woman getting married",w,new C.dda(u),B.a([u.am2("Man (Mume)",0,w),A.bd,u.am2("Woman (Mke)",1,u.e)],v))],v)
 if(u.a.d!=null){p=u.f
-w.push(u.b4F("The groom's parents","Optional: his father and mother",p,new C.dda(u),B.a([u.am2("Father (Baba)",2,p),A.bd,u.am2("Mother (Mama)",3,u.f)],v)))}p=u.r
+w.push(u.b4E("The groom's parents","Optional: his father and mother",p,new C.ddb(u),B.a([u.am2("Father (Baba)",2,p),A.bd,u.am2("Mother (Mama)",3,u.f)],v)))}p=u.r
 if(p!=null)A.d.u(w,B.a([A.az,B.A(B.a([D.fDV,A.ar,B.E(B.c(p,t,t,t,t,t,t,A.yi,t,t,t),1)],v),A.l,t,A.e,A.i,0,t,t)],v))
 p=u.w
 if(p!=null)A.d.u(w,B.a([A.ae,B.c(p,t,t,t,t,t,t,D.fTF,t,t,t)],v))
 w.push(A.aN)
-p=u.gb8Z()?u.gcaJ():t
+p=u.gb8Y()?u.gcaJ():t
 w.push(B.dg(A.Ej,t,B.c(u.x?"Painting\u2026":"Make our picture",t,t,t,t,t,t,t,t,t,t),p,B.bp(L.i3,D.bAP,t,t,M.Hr,t,A.cq,t,t,t,A.lS,t)))
 w.push(A.N)
-if(u.a.r)w.push(B.bG(!1,D.hjp,t,t,!0,t,t,t,u.x?t:new C.ddb(d),t,t))
+if(u.a.r)w.push(B.bG(!1,D.hjp,t,t,!0,t,t,t,u.x?t:new C.ddc(d),t,t))
 else w.push(B.bG(!1,D.hk7,t,t,!0,t,t,t,u.x?t:u.gcAc(),t,t))
 return B.bm(!0,B.q(t,B.cb(B.w(w,A.al,t,A.e,A.P,0,A.p),A.t,t,A.y,t,t,D.bJQ,t,t,A.ah),A.f,t,new B.aY(0,1/0,0,s.a.b*0.9),new B.p(A.ay,t,q,r,t,t,A.m),t,t,t,A.bS,t,t,t,t),!0,!1,A.ag,!0,!0)}}
 C.atZ.prototype={
@@ -13652,7 +13652,7 @@ t=t==null?null:t.t()
 w=2
 return B.b(x.p8.b(t)?t:B.dT(t,x.H),$async$a45)
 case 2:u.d=null
-if(u.c!=null)u.l(new C.euI(u))
+if(u.c!=null)u.l(new C.euJ(u))
 w=3
 return B.b(u.a1r(),$async$a45)
 case 3:return B.h(null,v)}})
@@ -13669,7 +13669,7 @@ throw B.Y(o)}w=7
 return B.b(o.j6(0).d4(0,A.rh),$async$a1r)
 case 7:if(r.c==null){w=1
 break}r.d.uw(!1)
-r.l(new C.euG(r))
+r.l(new C.euH(r))
 t=2
 w=6
 break
@@ -13677,7 +13677,7 @@ case 4:t=3
 m=s.pop()
 q=B.ad(m)
 $.an.$1("[kiapo video] "+B.v(q))
-if(r.c!=null)r.l(new C.euH(r))
+if(r.c!=null)r.l(new C.euI(r))
 w=6
 break
 case 3:w=2
@@ -13691,8 +13691,8 @@ this.a3()},
 cht(){var w=this,v=w.d
 if(v==null||!w.e)return
 if(v.a.f){v.hs(0)
-w.l(new C.euJ(w))}else{v.qN(0)
-w.l(new C.euK(w))}},
+w.l(new C.euK(w))}else{v.qN(0)
+w.l(new C.euL(w))}},
 C(d){var w,v,u,t,s,r,q,p=this,o=null,n=p.a,m=n.c
 if(A.a.i(m==null?"":m).length===0){if(!n.e)return A.bL
 n=B.n(8*n.d)
@@ -13736,18 +13736,18 @@ cXN(d){var w,v,u,t,s=this
 if(Math.abs(d-s.grO()/s.grN())<0.002)return null
 w=s.b
 v=s.c
-if(Math.abs(d-w/v)<0.002){u=new C.dlA()
-return new C.bje(w,v,u,u,u,u)}t=D.dQ5.h(0,s.a)
+if(Math.abs(d-w/v)<0.002){u=new C.dlB()
+return new C.bjf(w,v,u,u,u,u)}t=D.dQ5.h(0,s.a)
 if(t!=null){w=t.a
 w=Math.abs(d-w[4]/w[2])<0.002}else w=!1
 if(w){w=t.a
-return new C.bje(w[4],w[2],new C.dlw(t),new C.dlx(t),new C.dly(t),new C.dlz(t))}return null},
+return new C.bjf(w[4],w[2],new C.dlx(t),new C.dly(t),new C.dlz(t),new C.dlA(t))}return null},
 gd6(d){return this.at}}
-C.bje.prototype={}
+C.bjf.prototype={}
 C.ag7.prototype={
-C(d){var w=C.hV2(this.d,new C.egB(),x.eP)
-return B.on(new C.egC(this,B.R(d).ax.a===A.I,w,d),!0,0.72,0.9,0.5,!1,null)}}
-C.bli.prototype={
+C(d){var w=C.hV2(this.d,new C.egC(),x.eP)
+return B.on(new C.egD(this,B.R(d).ax.a===A.I,w,d),!0,0.72,0.9,0.5,!1,null)}}
+C.blj.prototype={
 C(d){var w,v,u=null,t=B.R(d).ax.a===A.I,s=B.n(18),r=B.n(18),q=B.K(D.jW.j(t?0.35:0.4),A.r,1),p=t?D.OB:A.c,o=x.V,n=B.a([new B.ac(0,A.G,A.v.j(t?0.3:0.08),A.cC,14)],o),m=B.n(10),l=B.K(A.c5.j(0.5),A.r,1)
 o=B.a([new B.ac(0,A.G,A.v.j(0.14),A.dQ,6)],o)
 w=this.c
@@ -13761,16 +13761,16 @@ a9(){return"NgmyHatiPinResult."+this.b}}
 C.yA.prototype={
 a9(){return"NgmyMarriageLayoutKind."+this.b}}
 C.oy.prototype={}
-C.boU.prototype={
+C.boV.prototype={
 a1E(d){var w=null
 return new B.bK(A.a5,w,w,B.Cj(A.z,B.q(w,w,A.f,w,w,new B.p(this.d.j(0.14),w,w,B.n(3),w,w,A.m),w,5,w,w,w,w,w,w),w,d),w)},
 ci5(){return this.a1E(1)},
-aC2(d){var w=null,v=B.n(8),u=B.K(A.iM,A.r,0.9)
+aC1(d){var w=null,v=B.n(8),u=B.K(A.iM,A.r,0.9)
 return B.q(A.z,B.c(d,w,w,w,w,w,w,B.l(w,w,this.d,w,w,w,w,w,w,w,w,6.5,w,w,A.u,w,w,!0,w,0.3,w,w,w,w,w,w),w,w,w),A.f,w,w,new B.p(D.ajB,w,u,v,w,w,A.m),w,13,w,w,w,w,w,w)},
 C(d){var w=this,v=null,u=x.p,t=w.d
-return B.w(B.a([B.A(B.a([B.q(v,v,A.f,v,v,new B.p(v,v,B.K(A.iM,A.r,1.6),v,v,v,A.a6),v,22,v,v,v,v,v,22),B.dQ(B.q(v,v,A.f,v,v,new B.p(v,v,B.K(A.iM,A.r,1.6),v,v,v,A.a6),v,22,v,v,v,v,v,22),new B.m(-8.36,0))],u),A.l,v,A.ba,A.i,0,v,v),A.at,B.c("HATI YA NDOA",v,v,v,v,v,v,B.l(v,v,t,v,v,v,v,v,v,v,v,12,v,v,A.u,v,v,!0,v,v,v,v,v,v,v,v),A.K,v,v),B.c("Hati ya Makubaliano ya Ndoa",v,v,v,v,v,v,B.l(v,v,t.j(0.7),v,v,v,v,v,v,v,v,7,v,v,A.a7,v,v,!0,v,v,v,v,v,v,v,v),A.K,v,v),A.aj,w.aC2("TAARIFA ZA WANANDOA"),A.aj,w.ci5(),A.cR,w.a1E(0.9),A.cR,w.a1E(0.7),A.N,w.aC2("TAMKO LA MAKUBALIANO"),A.h7,w.a1E(1),A.cR,w.a1E(0.95),A.N,w.aC2("MASHAHIDI"),A.aX,B.c("NGMY",v,v,v,v,v,v,B.l(v,v,t,v,v,v,v,v,v,v,v,8,v,v,A.u,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),B.c(w.c.b,v,v,v,v,v,v,B.l(v,v,w.e,v,v,v,v,v,v,v,v,7,v,v,A.O,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],u),A.l,v,A.e,A.i,0,A.p)}}
+return B.w(B.a([B.A(B.a([B.q(v,v,A.f,v,v,new B.p(v,v,B.K(A.iM,A.r,1.6),v,v,v,A.a6),v,22,v,v,v,v,v,22),B.dQ(B.q(v,v,A.f,v,v,new B.p(v,v,B.K(A.iM,A.r,1.6),v,v,v,A.a6),v,22,v,v,v,v,v,22),new B.m(-8.36,0))],u),A.l,v,A.ba,A.i,0,v,v),A.at,B.c("HATI YA NDOA",v,v,v,v,v,v,B.l(v,v,t,v,v,v,v,v,v,v,v,12,v,v,A.u,v,v,!0,v,v,v,v,v,v,v,v),A.K,v,v),B.c("Hati ya Makubaliano ya Ndoa",v,v,v,v,v,v,B.l(v,v,t.j(0.7),v,v,v,v,v,v,v,v,7,v,v,A.a7,v,v,!0,v,v,v,v,v,v,v,v),A.K,v,v),A.aj,w.aC1("TAARIFA ZA WANANDOA"),A.aj,w.ci5(),A.cR,w.a1E(0.9),A.cR,w.a1E(0.7),A.N,w.aC1("TAMKO LA MAKUBALIANO"),A.h7,w.a1E(1),A.cR,w.a1E(0.95),A.N,w.aC1("MASHAHIDI"),A.aX,B.c("NGMY",v,v,v,v,v,v,B.l(v,v,t,v,v,v,v,v,v,v,v,8,v,v,A.u,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),B.c(w.c.b,v,v,v,v,v,v,B.l(v,v,w.e,v,v,v,v,v,v,v,v,7,v,v,A.O,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],u),A.l,v,A.e,A.i,0,A.p)}}
 C.aga.prototype={
-C(d){return B.on(new C.ezv(B.R(d).ax.a===A.I,d),!0,0.92,0.96,0.5,!1,null)}}
+C(d){return B.on(new C.ezw(B.R(d).ax.a===A.I,d),!0,0.92,0.96,0.5,!1,null)}}
 C.ahV.prototype={
 C(d){var w,v,u,t,s,r=null,q=B.R(d).ax.a===A.I,p=B.n(18),o=B.n(18),n=B.K(A.aG.j(q?0.35:0.4),A.r,1),m=q?D.btn:A.c,l=x.V,k=B.a([new B.ac(0,A.G,A.v.j(q?0.3:0.08),A.cC,14)],l),j=B.n(10),i=B.K(A.aG.j(0.5),A.r,1)
 l=B.a([new B.ac(0,A.G,A.v.j(0.14),A.dQ,6)],l)
@@ -13780,7 +13780,7 @@ if(v==null)v=A.d.gH(D.UC)
 u=B.b0(v.f)
 t=B.b0(v.r)
 s=x.p
-l=B.E(B.q(r,new B.fD(0.5625,new B.am(A.a0,r,A.b7,A.t,B.a([B.bT(0,B.ha(C.hx3(v.d),A.z,r,r,A.cr,A.c1,!0,r,!1,r,r),0,0,0),new B.C(A.ap5,new C.boU(v,u,t,r),r)],s),r),r),A.ap,r,r,new B.p(r,r,i,j,l,r,A.m),r,r,r,D.aqk,r,r,r,r),1)
+l=B.E(B.q(r,new B.fD(0.5625,new B.am(A.a0,r,A.b7,A.t,B.a([B.bT(0,B.ha(C.hx3(v.d),A.z,r,r,A.cr,A.c1,!0,r,!1,r,r),0,0,0),new B.C(A.ap5,new C.boV(v,u,t,r),r)],s),r),r),A.ap,r,r,new B.p(r,r,i,j,l,r,A.m),r,r,r,D.aqk,r,r,r,r),1)
 j=A.aG.j(q?0.18:0.16)
 i=B.c(w.b,r,r,r,r,r,r,B.l(r,r,q?A.c:M.Hr,r,r,r,r,r,r,r,r,12.5,r,r,A.u,r,r,!0,r,0.1,r,r,r,r,r,r),r,r,r)
 return B.aE(!1,A.a3,!0,r,B.aN(!1,p,!0,B.q(r,B.w(B.a([l,B.q(r,B.w(B.a([i,A.cR,B.c(w.c,r,2,A.a2,r,r,r,B.l(r,r,q?A.aE:D.blr,r,r,r,r,r,r,r,r,9.5,r,r,r,r,1.32,!0,r,r,r,r,r,r,r,r),r,r,r)],s),A.B,r,A.e,A.i,0,A.p),A.f,r,r,new B.p(r,r,new B.bE(new B.ax(j,1,A.r,-1),A.a1,A.a1,A.a1),r,r,r,A.m),r,r,r,r,D.aon,r,r,r)],s),A.al,r,A.e,A.i,0,A.p),A.f,r,r,new B.p(m,r,n,o,k,r,A.m),r,r,r,r,r,r,r,r),r,!0,r,r,r,r,r,r,r,r,r,r,r,this.d,r,r,r,r,r,r,r),A.f,A.L,0,r,r,r,r,r,A.ai)}}
@@ -13796,8 +13796,8 @@ v.a4()
 v.w=v.a.c
 v.z=new C.AA(C.h5Q(v.y),"NGMY NEWS","","","By the NGMY Newsroom","",A.M,"","","")
 w=x.b
-C.aUo().bB(new C.eCs(v),w)
-$.oi().il(0,"assets/images/ngmy_logo.png").bB(new C.eCt(v),w).eH(new C.eCu())},
+C.aUo().bB(new C.eCt(v),w)
+$.oi().il(0,"assets/images/ngmy_logo.png").bB(new C.eCu(v),w).eH(new C.eCv())},
 t(){var w=this,v=w.e,u=$.ay()
 v.V$=u
 v.W$=0
@@ -13808,27 +13808,27 @@ w.r.t()
 w.a3()},
 ahU(d){var w=null,v=this.c
 if(v!=null)v.M(x.q).f.T(B.b2(w,w,w,w,w,A.t,w,B.c(d,w,w,w,w,w,w,w,w,w,w),w,A.Z,w,w,w,w,w,w,w,w,w,w))},
-KN(){var w=0,v=B.j(x.H),u,t=2,s=[],r=this,q,p,o,n,m,l,k
-var $async$KN=B.e(function(d,e){if(d===1){s.push(e)
+KM(){var w=0,v=B.j(x.H),u,t=2,s=[],r=this,q,p,o,n,m,l,k
+var $async$KM=B.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return B.b(new B.ig().lh(88,1600,A.f5),$async$KN)
+return B.b(new B.ig().lh(88,1600,A.f5),$async$KM)
 case 7:q=e
 if(q==null){w=1
 break}w=8
-return B.b(q.fF(),$async$KN)
+return B.b(q.fF(),$async$KM)
 case 8:p=e
 m=r.c
 if(m==null){w=1
 break}w=9
-return B.b(C.hXR(m,p),$async$KN)
+return B.b(C.hXR(m,p),$async$KM)
 case 9:o=e
 if(o==null||r.c==null){w=1
 break}m=r.c
 m.toString
 w=10
-return B.b(G.aV4(new B.pa(o,1),m),$async$KN)
-case 10:if(r.c!=null)r.l(new C.eC4(r,o))
+return B.b(G.aV4(new B.pa(o,1),m),$async$KM)
+case 10:if(r.c!=null)r.l(new C.eC5(r,o))
 t=2
 w=6
 break
@@ -13842,7 +13842,7 @@ case 3:w=2
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
-return B.i($async$KN,v)},
+return B.i($async$KM,v)},
 Zj(){var w=0,v=B.j(x.H),u,t=this,s,r,q
 var $async$Zj=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:q=t.w
@@ -13857,13 +13857,13 @@ break}s=t.c
 s.toString
 w=4
 return B.b(G.aV4(new B.pa(r,1),s),$async$Zj)
-case 4:if(t.c!=null)t.l(new C.eC0(t,r))
+case 4:if(t.c!=null)t.l(new C.eC1(t,r))
 case 1:return B.h(u,v)}})
 return B.i($async$Zj,v)},
 ahV(){var w=0,v=B.j(x.H),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k,j,i
 var $async$ahV=B.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:if(q.as){w=1
-break}q.l(new C.eCb(q))
+break}q.l(new C.eCc(q))
 t=4
 q.a.toString
 p=C.iKv()
@@ -13876,7 +13876,7 @@ return B.b(p.$4$paper$photo$request$template(null,q.w,o,k),$async$ahV)
 case 7:n=e
 if(q.c==null){r=[1]
 w=5
-break}q.l(new C.eCc(q,n))
+break}q.l(new C.eCd(q,n))
 r.push(6)
 w=5
 break
@@ -13889,7 +13889,7 @@ w=5
 break
 case 3:r=[2]
 case 5:t=2
-if(q.c!=null)q.l(new C.eCd(q))
+if(q.c!=null)q.l(new C.eCe(q))
 w=r.pop()
 break
 case 6:case 1:return B.h(u,v)
@@ -13901,7 +13901,7 @@ w=t}for(;;)switch(w){case 0:i=A.a.i(q.f.a.a)
 h=!0
 if(J.ab(i)!==0)if(!q.as){h=q.z
 h=A.a.i(h.c).length===0&&h.r.length===0}if(h){w=1
-break}q.l(new C.eC6(q,i))
+break}q.l(new C.eC7(q,i))
 t=4
 q.a.toString
 p=C.iKu()
@@ -13914,33 +13914,33 @@ return B.b(p.$5$doc$history$instruction$photo$template(h,k,i,l,m),$async$a1J)
 case 7:o=e
 if(q.c==null){r=[1]
 w=5
-break}q.l(new C.eC7(q,o))
+break}q.l(new C.eC8(q,o))
 r.push(6)
 w=5
 break
 case 4:t=3
 g=s.pop()
 n=B.ad(g)
-if(q.c!=null)q.l(new C.eC8(q,n))
+if(q.c!=null)q.l(new C.eC9(q,n))
 r.push(6)
 w=5
 break
 case 3:r=[2]
 case 5:t=2
-if(q.c!=null)q.l(new C.eC9(q))
-$.aS.U$.push(new C.eCa(q))
+if(q.c!=null)q.l(new C.eCa(q))
+$.aS.U$.push(new C.eCb(q))
 w=r.pop()
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$a1J,v)},
-cil(d){this.l(new C.eC5(this,d))},
+cil(d){this.l(new C.eC6(this,d))},
 FT(){var w=0,v=B.j(x.H),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k,j,i
 var $async$FT=B.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:if(!q.as){k=q.z
 k=A.a.i(k.c).length===0&&k.r.length===0}else k=!0
 if(k){w=1
-break}q.l(new C.eC2(q))
+break}q.l(new C.eC3(q))
 t=4
 w=7
 return B.b($.aS.glZ(),$async$FT)
@@ -13972,18 +13972,18 @@ w=5
 break
 case 3:r=[2]
 case 5:t=2
-if(q.c!=null)q.l(new C.eC3(q))
+if(q.c!=null)q.l(new C.eC4(q))
 w=r.pop()
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$FT,v)},
 C(a5){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=this,a2=null,a3=a1.z,a4=!(A.a.i(a3.c).length===0&&a3.r.length===0)
-a3=B.aI(a2,a2,a2,a2,A.lJ,a2,a2,a2,new C.eCj(a5),a2,a2,a2,a2,a2,a2)
+a3=B.aI(a2,a2,a2,a2,A.lJ,a2,a2,a2,new C.eCk(a5),a2,a2,a2,a2,a2,a2)
 w=x.p
 v=B.a([],w)
-if(a1.ay.length!==0)v.push(B.aI(a2,a2,a2,a2,D.c3Z,a2,a2,a2,new C.eCk(a1),a2,a2,a2,a2,"Undo the last change",a2))
-v.push(B.aI(a2,a2,a2,a2,A.on,a2,a2,a2,a4?a1.gb4Y():a2,a2,a2,a2,a2,"Download",a2))
+if(a1.ay.length!==0)v.push(B.aI(a2,a2,a2,a2,D.c3Z,a2,a2,a2,new C.eCl(a1),a2,a2,a2,a2,"Undo the last change",a2))
+v.push(B.aI(a2,a2,a2,a2,A.on,a2,a2,a2,a4?a1.gb4X():a2,a2,a2,a2,a2,"Download",a2))
 a3=B.eR(v,a2,a2,!0,!0,A.D4,a2,1,!0,a2,0,!1,a2,!1,a2,a2,a3,a2,!0,a2,a2,a2,a2,a2,D.fy3,a2,a2,a2,1,a2,!0)
 v=x.V
 u=B.a([new B.ac(0,A.G,A.v.j(0.6),A.eS,24)],v)
@@ -13998,19 +13998,19 @@ r=a1.w
 if(r!=null){r=B.bv(B.n(10),B.ha(r,A.z,a2,a2,A.cr,A.c1,!1,48,!1,a2,48),A.ap)
 A.d.u(t,B.a([A.ar,r,B.aI(a2,a2,a2,a2,D.c1c,a2,a2,a2,a1.as?a2:a1.gbRp(),a2,a2,a2,a2,"Crop the picture",a2)],w))}t=B.A(t,A.l,a2,A.e,A.i,0,a2,a2)
 r=B.c("2  WHAT SHOULD IT BE ABOUT?  (optional)",a2,a2,a2,a2,a2,a2,A0.uE,a2,a2,a2)
-q=B.aO(a2,A.M,!1,a2,!0,A.t,a2,B.aQ(),a1.e,a2,a2,a2,a2,a2,2,a1.aYj("Leave it empty and the AI picks a story about NGMY"),A.y,!0,a2,!0,a2,!1,a2,A.am,a2,a2,a2,a2,a2,a2,a2,a2,a2,3,1,a2,!1,"\u2022",a2,a2,a2,a2,a2,!1,a2,a2,!1,a2,!0,a2,A.ad,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,A.dr,!0,A.a8,a2,A.an,a2,a2,a2,a2)
+q=B.aO(a2,A.M,!1,a2,!0,A.t,a2,B.aQ(),a1.e,a2,a2,a2,a2,a2,2,a1.aYh("Leave it empty and the AI picks a story about NGMY"),A.y,!0,a2,!0,a2,!1,a2,A.am,a2,a2,a2,a2,a2,a2,a2,a2,a2,3,1,a2,!1,"\u2022",a2,a2,a2,a2,a2,!1,a2,a2,!1,a2,!0,a2,A.ad,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,A.dr,!0,A.a8,a2,A.an,a2,a2,a2,a2)
 p=B.a([],w)
 for(o=0;o<7;++o){n=D.dB8[o]
-p.push(B.lN(a2,D.tu,a2,B.c(n.a,a2,a2,a2,a2,a2,a2,A.nF,a2,a2,a2),A.hJ,new C.eCl(a1,n),a2,a2,S.wH,a2))}p=B.bV(A.bF,p,A.bp,a2,6,8)
+p.push(B.lN(a2,D.tu,a2,B.c(n.a,a2,a2,a2,a2,a2,a2,A.nF,a2,a2,a2),A.hJ,new C.eCm(a1,n),a2,a2,S.wH,a2))}p=B.bV(A.bF,p,A.bp,a2,6,8)
 m=a1.Q
-m=B.bV(A.bF,B.a([D.hp5,A.bd,B.iB(a2,a2,a2,a2,D.h8m,a2,new C.eCm(a1),m==="en",a2,a2,a2,a2),A.aa,B.iB(a2,a2,a2,a2,D.h8h,a2,new C.eCn(a1),m==="sw",a2,a2,a2,a2)],w),A.wB,a2,0,8)
+m=B.bV(A.bF,B.a([D.hp5,A.bd,B.iB(a2,a2,a2,a2,D.h8m,a2,new C.eCn(a1),m==="en",a2,a2,a2,a2),A.aa,B.iB(a2,a2,a2,a2,D.h8h,a2,new C.eCo(a1),m==="sw",a2,a2,a2,a2)],w),A.wB,a2,0,8)
 l=B.c("3  PICK A DESIGN",a2,a2,a2,a2,a2,a2,A0.uE,a2,a2,a2)
 k=B.a([],w)
 for(j=x.di,i=B.cD(D.a7T,0,B.dw(10,"count",x.S),j),h=i.$ti,i=new B.bQ(i,i.gI(0),h.k("bQ<aj.E>")),h=h.k("aj.E");i.A();){g=i.d
-k.push(a1.aWK(g==null?h.a(g):g))}k=B.ck(k,a2,a2,a2,a2,a2,A.aJ,!1)
+k.push(a1.aWI(g==null?h.a(g):g))}k=B.ck(k,a2,a2,a2,a2,a2,A.aJ,!1)
 i=B.a([],w)
 for(j=B.cD(D.a7T,10,a2,j),h=j.$ti,j=new B.bQ(j,j.gI(0),h.k("bQ<aj.E>")),h=h.k("aj.E");j.A();){g=j.d
-i.push(a1.aWK(g==null?h.a(g):g))}j=B.ck(i,a2,a2,a2,a2,a2,A.aJ,!1)
+i.push(a1.aWI(g==null?h.a(g):g))}j=B.ck(i,a2,a2,a2,a2,a2,A.aJ,!1)
 i=a1.as?a2:a1.gcin()
 h=B.n(18)
 v=B.a([new B.ac(0,A.G,A.bH.j(0.4),A.J,18)],v)
@@ -14025,28 +14025,28 @@ d=new B.ax(A.bz,1,A.r,-1)
 u.push(new B.bK(r,a2,a2,B.q(a2,B.c(f.b,a2,a2,a2,a2,a2,a2,D.fYR,a2,a2,a2),A.f,a2,Af.Zz,new B.p(q,a2,new B.bE(d,d,d,d),new B.bc(p,p,p,p),a2,a2,A.m),a2,a2,a2,A.cA,A.hs,a2,a2,a2),a2))}u.push(A.aj)
 t=B.a([],w)
 for(o=0;o<4;++o){a0=D.dkB[o]
-t.push(B.lN(a2,D.tu,a2,B.c(a0,a2,a2,a2,a2,a2,a2,AI.M0,a2,a2,a2),A.hJ,new C.eCo(a1,a0),a2,a2,S.wH,a2))}u.push(B.bV(A.bF,t,A.bp,a2,6,8))
+t.push(B.lN(a2,D.tu,a2,B.c(a0,a2,a2,a2,a2,a2,a2,AI.M0,a2,a2,a2),A.hJ,new C.eCp(a1,a0),a2,a2,S.wH,a2))}u.push(B.bV(A.bF,t,A.bp,a2,6,8))
 u.push(A.S)
-t=B.E(B.aO(a2,A.M,!1,a2,!0,A.t,a2,B.aQ(),a1.f,a2,a2,a2,a2,a2,2,a1.aYj("Ask for a change, or ask a question\u2026"),A.y,!0,a2,!0,a2,!1,a2,A.am,a2,a2,a2,a2,a2,a2,a2,a2,a2,4,1,a2,!1,"\u2022",a2,a2,a2,new C.eCp(a1),a2,!1,a2,a2,!1,a2,!0,a2,A.ad,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,A.dr,!0,A.a8,a2,A.an,a2,a2,a2,a2),1)
+t=B.E(B.aO(a2,A.M,!1,a2,!0,A.t,a2,B.aQ(),a1.f,a2,a2,a2,a2,a2,2,a1.aYh("Ask for a change, or ask a question\u2026"),A.y,!0,a2,!0,a2,!1,a2,A.am,a2,a2,a2,a2,a2,a2,a2,a2,a2,4,1,a2,!1,"\u2022",a2,a2,a2,new C.eCq(a1),a2,!1,a2,a2,!1,a2,!0,a2,A.ad,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,A.dr,!0,A.a8,a2,A.an,a2,a2,a2,a2),1)
 s=a1.as?a2:a1.gcim()
 u.push(B.A(B.a([t,A.aa,B.Ja(A.AA,s,B.nu(a2,A.b4,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2),a2)],w),A.l,a2,A.e,A.i,0,a2,a2))
 u.push(A.az)
-t=a1.as?a2:a1.gb4Y()
+t=a1.as?a2:a1.gb4X()
 u.push(B.dg(A.on,a2,D.hkl,t,B.bp(A.dq,a2,a2,a2,a2,A.LE,a2,a2,new B.bb(B.n(16),A.a1),a2,a2,a2)))
 A.d.u(v,u)}v=B.a([B.ck(v,a1.r,a2,A.aoN,a2,a2,A.ah,!1)],w)
 if(a1.as){u=A.v.j(0.55)
 t=B.n(20)
 s=B.K(F.kI.j(0.5),A.r,1)
 v.push(B.bT(0,B.en(B.at(B.q(a2,B.A(B.a([F.ad0,A.eD,B.c(a1.at,a2,a2,a2,a2,a2,a2,A.jP,a2,a2,a2)],w),A.l,a2,A.e,A.P,0,a2,a2),A.f,a2,a2,new B.p(F.CU,a2,s,t,a2,a2,A.m),a2,a2,a2,a2,D.bL1,a2,a2,a2),a2,a2,a2),u,!0),0,0,0))}return B.c6(a3,A.D4,new B.am(A.a0,a2,A.ac,A.t,v,a2),a2,!1,!1,a2,a2)},
-aYj(d){var w=null
+aYh(d){var w=null
 return B.bB(w,new B.b6(4,B.n(14),A.a1),w,A.f3,w,w,w,w,!0,w,w,w,w,w,w,D.tu,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,A2.LU,d,w,w,w,w,w,w,w,w,w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w)},
-aWK(d){var w,v,u,t=null,s=d.a===this.y.a,r=B.n(12),q=B.b0(d.f),p=s?A.bH:A.bz
+aWI(d){var w,v,u,t=null,s=d.a===this.y.a,r=B.n(12),q=B.b0(d.f),p=s?A.bH:A.bz
 p=B.K(p,A.r,s?2.4:1)
 w=B.a([B.q(t,t,A.f,B.b0(d.x),t,t,t,5,t,A.ld,t,t,t,t),A.h7],x.p)
 for(v=d.w,u=0;u<4;++u)w.push(B.q(t,t,A.f,B.b0(v).j(0.5),t,t,t,2,t,D.bGX,t,t,t,t))
 w.push(A.cR)
 w.push(new B.C(A.jl,B.c(d.b,t,1,A.a2,t,t,t,B.l(t,t,B.b0(v),t,t,t,t,t,t,t,t,9,t,t,A.u,t,t,!0,t,t,t,t,t,t,t,t),t,t,t),t))
-return B.aA(t,B.q(t,B.w(w,A.l,t,A.ba,A.i,0,A.p),A.f,t,t,new B.p(q,t,p,r,t,t,A.m),t,t,t,A.i5,t,t,t,72),A.y,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,new C.eC1(this,d),t,t,t,t,t,t,!1,A.a4)}}
+return B.aA(t,B.q(t,B.w(w,A.l,t,A.ba,A.i,0,A.p),A.f,t,t,new B.p(q,t,p,r,t,t,A.m),t,t,t,A.i5,t,t,t,72),A.y,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,new C.eC2(this,d),t,t,t,t,t,t,!1,A.a4)}}
 C.AA.prototype={
 biU(d,e,f,g,h,i,j,k,l,m){var w=this,v=g==null?w.b:g,u=i==null?w.a:i,t=h==null?w.c:h,s=m==null?w.d:m,r=e==null?w.e:e,q=f==null?w.f:f,p=d==null?w.r:d,o=j==null?w.w:j,n=l==null?w.x:l
 return new C.AA(u,v,t,s,r,q,p,o,n,k==null?w.y:k)},
@@ -14054,11 +14054,11 @@ cUt(d){var w=null
 return this.biU(w,w,w,w,w,d,w,w,w,w)},
 ak(){var w=this
 return B.J(["paper",w.a,"headline",w.c,"subhead",w.d,"byline",w.e,"caption",w.f,"body",w.r,"pullQuote",w.w,"sidebarTitle",w.x,"sidebarText",w.y,"category",w.b],x.N,x.z)},
-aHL(d){var w,v,u,t,s,r,q,p,o,n,m,l,k=null,j="headline",i="category",h=new C.cnG(d),g=d.h(0,"body")
+aHJ(d){var w,v,u,t,s,r,q,p,o,n,m,l,k=null,j="headline",i="category",h=new C.cnH(d),g=d.h(0,"body")
 if(x.j.b(g)){w=B.a([],x.s)
 for(v=J.aL(g);v.A();){u=v.gO(v)
 if(A.a.i(B.v(u)).length!==0)w.push(A.a.i(B.v(u)))}t=w}else if(typeof g=="string"&&A.a.i(g).length!==0){w=A.a.fq(g,B.ag("\\n\\s*\\n",!0,!1,!1,!1))
-w=new B.O(w,new C.cnE(),B.T(w).k("O<1,o>")).c1(0,new C.cnF())
+w=new B.O(w,new C.cnF(),B.T(w).k("O<1,o>")).c1(0,new C.cnG())
 t=B.B(w,w.$ti.k("L.E"))}else t=k
 w=h.$1("paper")
 w=J.ab(w==null?"":w)===0?k:h.$1("paper")
@@ -14083,47 +14083,47 @@ C.m0.prototype={}
 C.b5Z.prototype={
 ts(d,e,f,g,h,i,j){var w=null
 return B.l(w,w,f==null?B.b0(this.d.w):f,w,w,w,w,w,d,w,w,e,i,w,j,w,g,!0,w,h,w,w,w,w,w,w)},
-b5_(d,e,f,g){return this.ts(d,e,null,1.25,f,A.bm,g)},
+b4Z(d,e,f,g){return this.ts(d,e,null,1.25,f,A.bm,g)},
 S2(d,e,f,g,h){return this.ts(d,e,f,1.25,g,A.bm,h)},
-aC8(d,e,f,g,h){return this.ts(d,e,null,f,g,A.bm,h)},
-aC7(d,e,f,g,h){return this.ts(d,e,f,g,0,A.bm,h)},
-b51(d,e,f,g,h){return this.ts(d,e,null,f,0,g,h)},
+aC7(d,e,f,g,h){return this.ts(d,e,null,f,g,A.bm,h)},
+aC6(d,e,f,g,h){return this.ts(d,e,f,g,0,A.bm,h)},
+b50(d,e,f,g,h){return this.ts(d,e,null,f,0,g,h)},
 cir(d,e,f,g,h,i){return this.ts(d,e,f,g,0,h,i)},
-aC6(d,e,f,g){return this.ts(d,e,null,f,0,A.bm,g)},
+aC5(d,e,f,g){return this.ts(d,e,null,f,0,A.bm,g)},
 ahY(d,e,f){return this.ts(d,e,null,f,0,A.bm,A.d4)},
-b50(d,e,f,g,h){return this.ts(d,e,f,g,0,h,A.d4)},
+b5_(d,e,f,g,h){return this.ts(d,e,f,g,0,h,A.d4)},
 ciq(d,e,f,g){return this.ts(d,e,null,f,0,g,A.d4)},
 cip(d,e,f,g){return this.ts(d,e,f,g,0,A.bm,A.d4)},
 ahZ(d,e,f,g,h,i){return this.ts(d,e,f,g,h,A.bm,i)},
-b4Z(d,e,f,g,h,i,j,k,l){var w,v,u=null
+b4Y(d,e,f,g,h,i,j,k,l){var w,v,u=null
 for(w=i;w>j;){v=new B.iU(new B.eH(d,u,u,A.cW,u,u,u,u,u,u,new B.G(!0,u,u,e,u,u,w,f,l,u,u,u,k,u,u,u,u,u,u,u,u,u,u,u,u,u)),A.a8,A.ca,new B.k3(1),u,u,h,u,A.cb,u,A.cK)
 v.nO(g)
-if(!v.b.a.c.gaJz())return w
+if(!v.b.a.c.gaJx())return w
 w-=2}return j},
-ahW(d,e,f,g,h,i,j,k){return this.b4Z(d,e,f,g,h,i,j,k,A.bm)},
-aEu(d,e,f){var w=null,v=d==null?B.b0(this.d.w):d,u=x.p,t=B.a([B.q(w,w,A.f,v,w,w,w,f,w,w,w,w,w,w)],u)
+ahW(d,e,f,g,h,i,j,k){return this.b4Y(d,e,f,g,h,i,j,k,A.bm)},
+aEs(d,e,f){var w=null,v=d==null?B.b0(this.d.w):d,u=x.p,t=B.a([B.q(w,w,A.f,v,w,w,w,f,w,w,w,w,w,w)],u)
 if(e)A.d.u(t,B.a([new B.a4(w,3,w,w),B.q(w,w,A.f,v,w,w,w,0.8,w,w,w,w,w,w)],u))
 return B.w(t,A.l,w,A.e,A.i,0,A.p)},
-aEt(d){return this.aEu(null,!1,d)},
-al1(d,e){return this.aEu(null,d,e)},
-cAY(d,e){return this.aEu(d,!1,e)},
-gb7i(){var w=A.a.i(this.c.a)
+aEr(d){return this.aEs(null,!1,d)},
+al1(d,e){return this.aEs(null,d,e)},
+cAY(d,e){return this.aEs(d,!1,e)},
+gb7h(){var w=A.a.i(this.c.a)
 return w.length===0?"The NGMY Times":w},
-gb_Y(){var w=A.a.i(this.c.c)
+gb_X(){var w=A.a.i(this.c.c)
 if(w.length===0)w="Your headline appears here"
 return this.d.CW?w.toUpperCase():w},
-QF(d,e,f,g,h,i){var w=this,v=null,u=w.d.Q,t=w.ahW(w.gb_Y(),u,A.O,d,g,h,i,1.02)
-return B.c(w.gb_Y(),v,g,A.a2,v,v,v,w.aC7(u,t,f,1.02,A.O),e,v,v)},
-b02(d){return this.QF(d,A.K,null,2,78,30)},
-af1(d,e,f,g,h){return this.QF(d,e,null,f,g,h)},
-c5P(d,e,f,g,h){return this.QF(d,A.K,e,f,g,h)},
-c5O(d,e,f){return this.QF(d,A.K,null,e,f,30)},
+QE(d,e,f,g,h,i){var w=this,v=null,u=w.d.Q,t=w.ahW(w.gb_X(),u,A.O,d,g,h,i,1.02)
+return B.c(w.gb_X(),v,g,A.a2,v,v,v,w.aC6(u,t,f,1.02,A.O),e,v,v)},
+b01(d){return this.QE(d,A.K,null,2,78,30)},
+af1(d,e,f,g,h){return this.QE(d,e,null,f,g,h)},
+c5P(d,e,f,g,h){return this.QE(d,A.K,e,f,g,h)},
+c5O(d,e,f){return this.QE(d,A.K,null,e,f,30)},
 U1(d,e,f,g,h){var w,v=this,u=null,t=v.c.d,s=A.a.i(t)
 if(s.length===0)return A.bL
 w=v.d.as
-return new B.C(A.jF,B.c(s,u,g,A.a2,u,u,u,v.b50(w,v.b4Z(t,w,A.d4,d,g,h,15,1.2,A.cN),f,1.2,A.cN),e,u,u),u)},
+return new B.C(A.jF,B.c(s,u,g,A.a2,u,u,u,v.b5_(w,v.b4Y(t,w,A.d4,d,g,h,15,1.2,A.cN),f,1.2,A.cN),e,u,u),u)},
 bdk(d){return this.U1(d,A.K,null,3,24)},
-aG0(d,e,f,g){return this.U1(d,e,null,f,g)},
+aFZ(d,e,f,g){return this.U1(d,e,null,f,g)},
 cIY(d,e,f){return this.U1(d,A.K,e,3,f)},
 bdl(d,e){return this.U1(d,e,null,3,24)},
 cIW(d,e){return this.U1(d,A.K,null,3,e)},
@@ -14132,12 +14132,12 @@ avw(d,e){var w=this,v=null,u=A.a.i(w.c.e),t=new B.C(A.ez,B.c(u.toUpperCase(),v,v
 if(!e)return t
 u=w.d.w
 return B.A(B.a([B.E(B.q(v,v,A.f,B.b0(u),v,v,v,1.2,v,v,v,v,v,v),1),t,B.E(B.q(v,v,A.f,B.b0(u),v,v,v,1.2,v,v,v,v,v,v),1)],x.p),A.l,v,A.e,A.i,0,v,v)},
-Px(){return this.avw(null,!0)},
+Pw(){return this.avw(null,!0)},
 avv(d){return this.avw(null,d)},
 bNc(d,e){var w=null,v=A.a.i(this.c.f)
 if(v.length===0)return A.bL
 return new B.C(A.hq,new B.a4(d,w,B.c(v,w,2,A.a2,w,w,w,this.ciq(this.d.as,13.5,1.2,A.cN),e,w,w),w),w)},
-wJ(d,a0){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k="Roboto",j=new B.W(Date.now(),0,!1),i=m.gb7i(),h=A.n.ao(j.by(B.c3(B.bD(j),1,1,0,0,0,0,0)).a,864e8),g="VOL. "+C.iwS(Math.max(1,B.bD(j)-2021))+"  \xb7  NO. "+(h+1+3000),f=m.b5_(k,12,1.2,A.O),e=a0?0.62:1
+wJ(d,a0){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k="Roboto",j=new B.W(Date.now(),0,!1),i=m.gb7h(),h=A.n.ao(j.by(B.c3(B.bD(j),1,1,0,0,0,0,0)).a,864e8),g="VOL. "+C.iwS(Math.max(1,B.bD(j)-2021))+"  \xb7  NO. "+(h+1+3000),f=m.b4Z(k,12,1.2,A.O),e=a0?0.62:1
 h=m.d
 w=h.y
 v=h.z
@@ -14147,13 +14147,13 @@ u=m.ahW(i.toUpperCase(),v,A.O,d,1,t*e,30,1)}switch(w){case"bar":w=a0?6:10
 t=B.b0(h.x)
 h=h.ch?B.b0(h.f):A.c
 s=x.p
-return B.w(B.a([B.q(l,B.A(B.a([B.E(B.c(i.toUpperCase(),l,1,A.f6,l,l,l,m.ahZ(v,u*0.84,h,1,1,A.O),l,l,l),1)],s),A.l,l,A.e,A.i,0,l,l),A.f,t,l,l,l,l,l,l,new B.Q(18,w,18,w),l,l,l),A.N,B.A(B.a([B.c(C.bJ1(j).toUpperCase(),l,l,l,l,l,l,f,l,l,l),B.c(g,l,l,l,l,l,l,f,l,l,l),B.c("FREE \xb7 NGMY.ORG",l,l,l,l,l,l,f,l,l,l)],s),A.l,l,A.iC,A.i,0,l,l),A.aj,m.al1(!0,3)],s),A.l,l,A.e,A.i,0,A.p)
+return B.w(B.a([B.q(l,B.A(B.a([B.E(B.c(i.toUpperCase(),l,1,A.f6,l,l,l,m.ahZ(v,u*0.84,h,1,1,A.O),l,l,l),1)],s),A.l,l,A.e,A.i,0,l,l),A.f,t,l,l,l,l,l,l,new B.Q(18,w,18,w),l,l,l),A.N,B.A(B.a([B.c(C.bJ2(j).toUpperCase(),l,l,l,l,l,l,f,l,l,l),B.c(g,l,l,l,l,l,l,f,l,l,l),B.c("FREE \xb7 NGMY.ORG",l,l,l,l,l,l,f,l,l,l)],s),A.l,l,A.iC,A.i,0,l,l),A.aj,m.al1(!0,3)],s),A.l,l,A.e,A.i,0,A.p)
 case"split":h=h.x
 w=x.p
-return B.w(B.a([B.A(B.a([B.q(l,l,A.f,B.b0(h),l,l,l,u*0.8,l,l,l,l,l,14),A.eD,B.E(B.c(i,l,1,A.f6,l,l,l,m.aC6(v,u*0.9,1,A.O),l,l,l),1)],w),A.l,l,A.e,A.i,0,l,l),A.S,B.A(B.a([B.c(C.bJ1(j),l,l,l,l,l,l,m.S2(k,13,B.b0(h),0.6,A.O),l,l,l),B.c(g,l,l,l,l,l,l,f,l,l,l)],w),A.l,l,A.iC,A.i,0,l,l),A.N,m.cAY(B.b0(h),3)],w),A.l,l,A.e,A.i,0,A.p)
+return B.w(B.a([B.A(B.a([B.q(l,l,A.f,B.b0(h),l,l,l,u*0.8,l,l,l,l,l,14),A.eD,B.E(B.c(i,l,1,A.f6,l,l,l,m.aC5(v,u*0.9,1,A.O),l,l,l),1)],w),A.l,l,A.e,A.i,0,l,l),A.S,B.A(B.a([B.c(C.bJ2(j),l,l,l,l,l,l,m.S2(k,13,B.b0(h),0.6,A.O),l,l,l),B.c(g,l,l,l,l,l,l,f,l,l,l)],w),A.l,l,A.iC,A.i,0,l,l),A.N,m.cAY(B.b0(h),3)],w),A.l,l,A.e,A.i,0,A.p)
 case"logo":r=a0?52:64
-w=m.gb7i()
-v=B.c("NGMY",l,l,l,l,l,l,m.aC8(k,r,1,-1.5,A.u),l,l,l)
+w=m.gb7h()
+v=B.c("NGMY",l,l,l,l,l,l,m.aC7(k,r,1,-1.5,A.u),l,l,l)
 t=r*0.2
 s=r*0.04
 q=B.b0(h.x)
@@ -14166,27 +14166,27 @@ case"blackletter":h=x.p
 w=B.A(B.a([B.c(g,l,l,l,l,l,l,f,l,l,l),B.c("PRICE: FREE \xb7 NGMY.ORG",l,l,l,l,l,l,f,l,l,l)],h),A.l,l,A.iC,A.i,0,l,l)
 t=m.al1(!0,1.4)
 s=a0?4:10
-v=B.c(i,l,1,l,l,l,l,m.aC6(v,u,1,A.O),A.K,l,l)
+v=B.c(i,l,1,l,l,l,l,m.aC5(v,u,1,A.O),A.K,l,l)
 q=a0?4:8
-return B.w(B.a([w,A.at,t,new B.a4(l,s,l,l),v,new B.a4(l,q,l,l),m.al1(!0,1.4),A.at,B.c(C.bJ1(j).toUpperCase(),l,l,l,l,l,l,f,A.K,l,l),A.at,m.aEt(3)],h),A.l,l,A.e,A.i,0,A.p)
+return B.w(B.a([w,A.at,t,new B.a4(l,s,l,l),v,new B.a4(l,q,l,l),m.al1(!0,1.4),A.at,B.c(C.bJ2(j).toUpperCase(),l,l,l,l,l,l,f,A.K,l,l),A.at,m.aEr(3)],h),A.l,l,A.e,A.i,0,A.p)
 default:h=x.p
-return B.w(B.a([B.c(i.toUpperCase(),l,1,l,l,l,l,m.aC8(v,u,1,3,A.O),A.K,l,l),A.N,m.al1(!0,1.2),A.at,B.A(B.a([B.c(C.bJ1(j).toUpperCase(),l,l,l,l,l,l,f,l,l,l),B.c(g,l,l,l,l,l,l,f,l,l,l),B.c("NGMY.ORG",l,l,l,l,l,l,f,l,l,l)],h),A.l,l,A.iC,A.i,0,l,l),A.at,m.aEt(3)],h),A.l,l,A.e,A.i,0,A.p)}},
+return B.w(B.a([B.c(i.toUpperCase(),l,1,l,l,l,l,m.aC7(v,u,1,3,A.O),A.K,l,l),A.N,m.al1(!0,1.2),A.at,B.A(B.a([B.c(C.bJ2(j).toUpperCase(),l,l,l,l,l,l,f,l,l,l),B.c(g,l,l,l,l,l,l,f,l,l,l),B.c("NGMY.ORG",l,l,l,l,l,l,f,l,l,l)],h),A.l,l,A.iC,A.i,0,l,l),A.at,m.aEr(3)],h),A.l,l,A.e,A.i,0,A.p)}},
 agf(d){return this.wJ(d,!1)},
 ahX(d,e,f,g){var w=null,v=f*0.9,u=f*0.45,t=e==null?B.b0(this.d.x):e,s=B.n(f)
 return B.q(w,B.c(d,w,w,w,w,w,w,this.ahZ("Roboto",f,g==null?A.c:g,1,0.4,A.u),w,w,w),A.f,w,w,new B.p(t,w,w,s,w,w,A.m),w,w,w,w,new B.Q(v,u,v,u),w,w,w)},
 cio(d,e){return this.ahX(d,null,e,null)},
-b2h(d){var w=null,v=new B.W(Date.now(),0,!1),u=A.n.F(B.d_(v),12)===0?12:A.n.F(B.d_(v),12),t=B.b0(this.d.w).j(0.75),s=this.aC7("Roboto",15,t,1,A.cD),r=B.V(F.arX,t,w,w,w,18),q=A.a.av(A.ph[B.bM(v)-1],0,3),p=A.a.b1(A.n.v(B.fA(v)),2,"0"),o=B.d_(v)>=12?"PM":"AM"
+b2g(d){var w=null,v=new B.W(Date.now(),0,!1),u=A.n.F(B.d_(v),12)===0?12:A.n.F(B.d_(v),12),t=B.b0(this.d.w).j(0.75),s=this.aC6("Roboto",15,t,1,A.cD),r=B.V(F.arX,t,w,w,w,18),q=A.a.av(A.ph[B.bM(v)-1],0,3),p=A.a.b1(A.n.v(B.fA(v)),2,"0"),o=B.d_(v)>=12?"PM":"AM"
 return B.A(B.a([r,A.aa,B.c(q+" "+B.bY(v)+", "+B.bD(v)+"  \xb7  "+u+":"+p+" "+o,w,w,w,w,w,w,s,w,w,w),B.q(w,w,A.f,t.j(0.4),w,w,w,20,w,A.h2,w,w,w,1),B.V(d,t,w,w,w,19),A.aa,B.c("NGMY News",w,w,w,w,w,w,s,w,w,w)],x.p),A.l,w,A.e,A.i,0,w,w)},
-aAI(){return this.b2h(A.ns)},
+aAH(){return this.b2g(A.ns)},
 bah(d,e,f,g){var w=null,v=A.a.i(this.c.c)
 if(v.length===0)v="Your headline appears here"
 return B.c(v,w,e,A.a2,w,w,w,this.ahZ("Roboto",this.ahW(v,"Roboto",A.C,d,e,f,g,1.08),w,1.08,-0.8,A.C),w,w,w)},
-aEx(d,e,f){return this.bah(d,e,f,30)},
-aG3(d,e,f){var w=null,v=A.a.i(this.c.d)
+aEv(d,e,f){return this.bah(d,e,f,30)},
+aG1(d,e,f){var w=null,v=A.a.i(this.c.d)
 if(v.length===0)return A.bL
 return new B.C(A.tK,B.c(v,w,e,A.a2,w,w,w,this.cip("Roboto",f,B.b0(this.d.w).j(0.88),1.35),w,w,w),w)},
-bdp(d){return this.aG3(d,3,22)},
-cJ8(d,e){return this.aG3(d,e,22)},
+bdp(d){return this.aG1(d,3,22)},
+cJ8(d,e){return this.aG1(d,e,22)},
 uO(d,e){var w,v,u,t,s=null,r=this.e
 if(r!=null){w=B.ha(r,A.z,s,s,A.cr,A.c1,!0,e,!1,s,d)
 r=this.d
@@ -14208,7 +14208,7 @@ case 2:w=B.a([new B.ac(0,A.G,A.v.j(0.35),D.eHg,14)],x.V)
 v=k.uO(d-28,e-28-58)
 u=A.a.i(k.c.f)
 if(u.length===0)u="NGMY"
-return B.eO(A.z,-0.035,B.q(j,B.w(B.a([v,B.E(B.at(B.c(u,j,2,A.a2,j,j,j,k.b50(i.as,13.5,D.bna,1.1,A.cN),A.K,j,j),j,j,j),1)],x.p),A.l,j,A.e,A.i,0,A.p),A.f,j,j,new B.p(D.brl,j,j,j,w,j,A.m),j,e,j,j,D.bIq,j,j,d),j)
+return B.eO(A.z,-0.035,B.q(j,B.w(B.a([v,B.E(B.at(B.c(u,j,2,A.a2,j,j,j,k.b5_(i.as,13.5,D.bna,1.1,A.cN),A.K,j,j),j,j,j),1)],x.p),A.l,j,A.e,A.i,0,A.p),A.f,j,j,new B.p(D.brl,j,j,j,w,j,A.m),j,e,j,j,D.bIq,j,j,d),j)
 case 3:w=B.n(30)
 i=B.K(B.b0(i.x),A.r,5)
 return B.q(j,B.bv(B.n(25),k.uO(d-10,e-10),A.ap),A.f,j,j,new B.p(j,j,i,w,j,j,A.m),j,e,j,j,j,j,j,d)
@@ -14220,7 +14220,7 @@ return new B.a4(d,e,B.at(B.q(j,B.id(k.uO(v,v),A.ap),A.f,j,j,new B.p(i,j,w,j,j,j,
 case 5:i=B.a([new B.ac(0,A.G,A.v.j(0.3),D.eGX,10)],x.V)
 return B.eO(A.z,0.025,new B.a4(d,e,new B.am(A.a0,j,A.ac,A.f,B.a([B.bT(0,B.q(j,k.uO(d-18,e-18),A.f,j,j,new B.p(A.c,j,j,j,i,j,A.m),j,j,j,j,A.vr,j,j,j),0,0,0),B.ao(j,B.eO(A.z,-0.6,B.q(j,j,A.f,A.bO.j(0.85),j,j,j,26,j,j,j,j,j,90),j),j,j,-18,j,-10,j),B.ao(-10,B.eO(A.z,-0.6,B.q(j,j,A.f,A.bO.j(0.85),j,j,j,26,j,j,j,j,j,90),j),j,j,j,-18,j,j)],x.p),j),j),j)
 case 6:i=B.b0(i.x)
-return new B.a4(d,e,B.b5(B.ol(k.uO(d,e),A.ap,D.hUU),new C.bhO(i,j),j,j,A.aA),j)
+return new B.a4(d,e,B.b5(B.ol(k.uO(d,e),A.ap,D.hUU),new C.bhP(i,j),j,j,A.aA),j)
 case 7:i=x.p
 w=B.a([k.uO(d-16,e-44)],i)
 for(v=[!0,!1],u=v.length,s=d/34,r=0;r<u;++r){q=v[r]
@@ -14239,11 +14239,11 @@ return B.q(j,k.uO(d-20,e-20),A.f,j,j,new B.p(A.c,j,j,j,i,j,A.m),j,e,j,j,A.bS,j,j
 case 10:return new B.a4(d,e,B.ol(k.uO(d,e),A.ap,D.i3T),j)
 case 0:i=B.K(B.b0(i.w),A.r,2.4)
 return B.q(j,k.uO(d-14,e-14),A.f,j,j,new B.p(j,j,i,j,j,j,A.m),j,e,j,j,A.eH,j,j,d)}},
-aU8(d,e){return this.d.e===D.Vd?A.bL:this.bNc(d,e)},
-YQ(d){return this.aU8(d,A.K)},
-gaFk(){var w=this.c
+aU6(d,e){return this.d.e===D.Vd?A.bL:this.bNc(d,e)},
+YQ(d){return this.aU6(d,A.K)},
+gaFi(){var w=this.c
 return A.a.i(w.y).length!==0||A.a.i(w.w).length!==0},
-aFj(d,e){var w,v,u,t,s,r,q,p,o=this,n=null,m=o.c,l=A.a.i(m.x)
+aFh(d,e){var w,v,u,t,s,r,q,p,o=this,n=null,m=o.c,l=A.a.i(m.x)
 if(l.length===0)l=A.a.i(m.w).length!==0?"":"NGMY NOTES"
 w=A.a.i(m.y)
 v=o.d
@@ -14254,7 +14254,7 @@ s=s.j(v.ch?0.14:0.07)
 r=x.p
 q=B.a([],r)
 m=A.a.i(m.w)
-if(m.length!==0&&w.length===0)q.push(B.E(B.at(B.c("\u201c"+m+"\u201d",n,7,A.a2,n,n,n,o.b51(v.Q,19,1.15,A.cN,A.O),A.K,n,n),n,n,n),1))
+if(m.length!==0&&w.length===0)q.push(B.E(B.at(B.c("\u201c"+m+"\u201d",n,7,A.a2,n,n,n,o.b50(v.Q,19,1.15,A.cN,A.O),A.K,n,n),n,n,n),1))
 else{r=B.a([],r)
 p=l.length!==0
 if(p)r.push(B.c(l.toUpperCase(),n,1,A.a2,n,n,n,o.S2("Roboto",12.5,B.b0(t),1.2,A.u),n,n,n))
@@ -14264,16 +14264,16 @@ r.push(B.E(B.c(m,n,9,A.a2,n,n,n,o.ahY(v.as,13,1.25),n,n,n),1))
 A.d.u(q,r)}return B.q(n,B.jn(B.w(q,A.B,n,A.e,A.i,0,A.p),A.t,n),A.f,n,n,new B.p(s,n,u,n,n,n,A.m),n,e,n,n,A.bg,n,n,d)},
 gcr9(){var w=this.c.r
 return w.length===0?B.a([y.g],x.s):w},
-acE(d,e,f,g){return B.cg(new C.cnH(this,e,d,f,g))},
+acE(d,e,f,g){return B.cg(new C.cnI(this,e,d,f,g))},
 acD(d){return this.acE(d,22,!0,18)},
 Z2(d,e){return this.acE(d,22,!0,e)},
-aVg(d,e,f){return this.acE(d,22,e,f)},
+aVe(d,e,f){return this.acE(d,22,e,f)},
 bPi(d,e,f){return this.acE(d,e,!0,f)},
-bgv(d,e,f,g){return B.cg(new C.cnI(this,e,d,g,!0,f))},
+bgv(d,e,f,g){return B.cg(new C.cnJ(this,e,d,g,!0,f))},
 cpU(){var w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=null,i="Roboto",h=k.d
-switch(h.d.a){case 0:return B.w(B.a([k.agf(824),A.az,k.b02(824),k.bdk(824),A.N,k.Px(),A.ae,B.at(k.ri(824,360),j,j,j),k.YQ(824),A.ae,B.E(k.acD(3),1)],x.p),A.al,j,A.e,A.i,0,A.p)
+switch(h.d.a){case 0:return B.w(B.a([k.agf(824),A.az,k.b01(824),k.bdk(824),A.N,k.Pw(),A.ae,B.at(k.ri(824,360),j,j,j),k.YQ(824),A.ae,B.E(k.acD(3),1)],x.p),A.al,j,A.e,A.i,0,A.p)
 case 1:w=x.p
-return B.w(B.a([k.agf(824),A.aN,new B.a4(j,350,B.A(B.a([new B.a4(440,j,B.w(B.a([k.af1(440,A.aU,3,62,26),k.aG0(440,A.aU,2,20),A.aX,k.avw(B.b0(h.x),!1)],w),A.B,j,A.e,A.i,0,A.p),j),A.LF,B.w(B.a([k.ri(362,310),k.YQ(362)],w),A.l,j,A.e,A.i,0,A.p)],w),A.B,j,A.e,A.i,0,j,j),j),A.S,k.aEt(2),A.ae,B.E(k.acD(3),1)],w),A.al,j,A.e,A.i,0,A.p)
+return B.w(B.a([k.agf(824),A.aN,new B.a4(j,350,B.A(B.a([new B.a4(440,j,B.w(B.a([k.af1(440,A.aU,3,62,26),k.aFZ(440,A.aU,2,20),A.aX,k.avw(B.b0(h.x),!1)],w),A.B,j,A.e,A.i,0,A.p),j),A.LF,B.w(B.a([k.ri(362,310),k.YQ(362)],w),A.l,j,A.e,A.i,0,A.p)],w),A.B,j,A.e,A.i,0,j,j),j),A.S,k.aEr(2),A.ae,B.E(k.acD(3),1)],w),A.al,j,A.e,A.i,0,A.p)
 case 2:w=k.wJ(824,!0)
 v=B.b0(h.x)
 u=h.ch
@@ -14285,48 +14285,48 @@ v=B.q(j,B.w(s,A.l,j,A.e,A.i,0,A.p),A.f,v,j,j,j,j,j,j,AH.Du,j,j,j)
 u=B.a([B.at(k.ri(824,390),j,j,j)],t)
 s=A.a.i(r.f)
 if(s.length!==0&&h.e!==D.Vd){h=A.v.j(0.65)
-u.push(B.ao(0,B.q(j,B.c(s,j,2,A.a2,j,j,j,k.aC7(i,14,A.c,1.15,A.O),j,j,j),A.f,h,j,j,j,j,j,j,A.m6,j,j,j),j,j,0,0,j,j))}return B.w(B.a([w,A.ae,v,A.ae,new B.am(A.a0,j,A.ac,A.t,u,j),A.N,k.Px(),A.S,B.E(k.Z2(2,21),1)],t),A.al,j,A.e,A.i,0,A.p)
+u.push(B.ao(0,B.q(j,B.c(s,j,2,A.a2,j,j,j,k.aC6(i,14,A.c,1.15,A.O),j,j,j),A.f,h,j,j,j,j,j,j,A.m6,j,j,j),j,j,0,0,j,j))}return B.w(B.a([w,A.ae,v,A.ae,new B.am(A.a0,j,A.ac,A.t,u,j),A.N,k.Pw(),A.S,B.E(k.Z2(2,21),1)],t),A.al,j,A.e,A.i,0,A.p)
 case 3:h=k.wJ(824,!0)
 w=k.ri(824,560)
 v=B.a([A.L,A.v.j(0.85)],x.O)
 u=x.p
-return B.w(B.a([h,A.ae,new B.am(A.b2,j,A.ac,A.t,B.a([w,B.ao(0,B.q(j,k.QF(780,A.aU,A.c,3,74,30),A.f,j,j,new B.p(j,j,j,j,j,new B.a7(A.aY,A.b2,A.w,v,j,j),A.m),j,j,j,j,D.bLk,j,j,j),j,j,0,0,j,j)],u),j),k.bdl(824,A.aU),A.N,k.Px(),A.S,B.E(k.acD(3),1)],u),A.al,j,A.e,A.i,0,A.p)
+return B.w(B.a([h,A.ae,new B.am(A.b2,j,A.ac,A.t,B.a([w,B.ao(0,B.q(j,k.QE(780,A.aU,A.c,3,74,30),A.f,j,j,new B.p(j,j,j,j,j,new B.a7(A.aY,A.b2,A.w,v,j,j),A.m),j,j,j,j,D.bLk,j,j,j),j,j,0,0,j,j)],u),j),k.bdl(824,A.aU),A.N,k.Pw(),A.S,B.E(k.acD(3),1)],u),A.al,j,A.e,A.i,0,A.p)
 case 4:h=x.p
-return B.w(B.a([k.agf(824),A.az,k.b02(824),k.bdk(824),A.N,k.Px(),A.ae,B.E(k.bgv(3,300,B.w(B.a([k.ri(300,300),k.YQ(300)],h),A.l,j,A.e,A.i,0,A.p),360),1)],h),A.al,j,A.e,A.i,0,A.p)
+return B.w(B.a([k.agf(824),A.az,k.b01(824),k.bdk(824),A.N,k.Pw(),A.ae,B.E(k.bgv(3,300,B.w(B.a([k.ri(300,300),k.YQ(300)],h),A.l,j,A.e,A.i,0,A.p),360),1)],h),A.al,j,A.e,A.i,0,A.p)
 case 5:w=k.wJ(824,!0)
 v=x.p
-u=B.w(B.a([k.af1(440,A.aU,3,62,26),k.aG0(440,A.aU,2,20),A.aX,k.avv(!1)],v),A.B,j,A.e,A.i,0,A.p)
+u=B.w(B.a([k.af1(440,A.aU,3,62,26),k.aFZ(440,A.aU,2,20),A.aX,k.avv(!1)],v),A.B,j,A.e,A.i,0,A.p)
 return B.w(B.a([w,A.by,new B.a4(j,400,B.A(B.a([new B.a4(440,j,u,j),A.aXB,new B.C(A.hq,k.ri(364,h.e===D.Vd?400:330),j)],v),A.B,j,A.e,A.i,0,j,j),j),A.az,B.E(k.Z2(2,21),1)],v),A.al,j,A.e,A.i,0,A.p)
-case 6:return B.w(B.a([k.agf(824),A.ae,k.c5O(824,2,70),k.cIW(824,21),A.N,k.Px(),A.ae,B.E(k.bgv(3,340,B.at(k.ri(340,340),j,j,j),350),1)],x.p),A.al,j,A.e,A.i,0,A.p)
+case 6:return B.w(B.a([k.agf(824),A.ae,k.c5O(824,2,70),k.cIW(824,21),A.N,k.Pw(),A.ae,B.E(k.bgv(3,340,B.at(k.ri(340,340),j,j,j),350),1)],x.p),A.al,j,A.e,A.i,0,A.p)
 case 7:w=k.wJ(824,!0)
 v=B.b0(h.x)
 u=Date.now()
-u=C.bJ1(new B.W(u,0,!1))
+u=C.bJ2(new B.W(u,0,!1))
 t=x.p
 v=B.a([B.q(j,B.c(u.toUpperCase(),j,j,j,j,j,j,k.S2(i,13,h.ch?B.b0(h.f):A.c,1.2,A.u),A.K,j,j),A.f,v,j,j,j,j,j,j,A.bg,j,j,j),A.az],t)
 u=A.a.i(k.c.w)
-if(u.length!==0)v.push(B.c("\u201c"+u+"\u201d",j,j,j,j,j,j,k.b51(h.Q,24,1.15,A.cN,A.O),j,j,j))
+if(u.length!==0)v.push(B.c("\u201c"+u+"\u201d",j,j,j,j,j,j,k.b50(h.Q,24,1.15,A.cN,A.O),j,j,j))
 v.push(A.aX)
-if(k.gaFk())v.push(k.aFj(230,250))
-return B.w(B.a([w,A.az,B.E(B.A(B.a([new B.a4(230,j,B.w(v,A.al,j,A.e,A.i,0,A.p),j),B.q(j,j,A.f,B.b0(h.w),j,j,j,j,j,A.a2m,j,j,j,1.2),new B.a4(570,j,B.w(B.a([k.af1(570,A.aU,3,62,28),k.cIX(570,A.aU,20),A.N,k.avv(!1),A.N,B.at(k.ri(570,330),j,j,j),k.YQ(570),A.S,B.E(k.aVg(2,!1,17),1)],t),A.al,j,A.e,A.i,0,A.p),j)],t),A.B,j,A.e,A.i,0,j,j),1)],t),A.al,j,A.e,A.i,0,A.p)
+if(k.gaFi())v.push(k.aFh(230,250))
+return B.w(B.a([w,A.az,B.E(B.A(B.a([new B.a4(230,j,B.w(v,A.al,j,A.e,A.i,0,A.p),j),B.q(j,j,A.f,B.b0(h.w),j,j,j,j,j,A.a2m,j,j,j,1.2),new B.a4(570,j,B.w(B.a([k.af1(570,A.aU,3,62,28),k.cIX(570,A.aU,20),A.N,k.avv(!1),A.N,B.at(k.ri(570,330),j,j,j),k.YQ(570),A.S,B.E(k.aVe(2,!1,17),1)],t),A.al,j,A.e,A.i,0,A.p),j)],t),A.B,j,A.e,A.i,0,j,j),1)],t),A.al,j,A.e,A.i,0,A.p)
 case 8:w=k.wJ(824,!0)
 v=h.ch
 u=v?B.b0(h.x):B.b0(h.w)
 t=B.c("\u2605  SPECIAL REPORT  \u2605",j,j,j,j,j,j,k.S2(i,13,v?A.v:B.b0(h.x),3,A.u),j,j,j)
 s=x.p
-return B.w(B.a([w,A.ae,B.q(j,B.w(B.a([t,A.aj,k.QF(788,A.aU,v?A.v:B.b0(h.f),2,72,30)],s),A.B,j,A.e,A.i,0,A.p),A.f,u,j,j,j,j,j,j,D.bJA,j,j,j),k.bdl(824,A.aU),A.S,B.at(k.ri(824,310),j,j,j),k.YQ(824),A.N,k.Px(),A.S,B.E(k.acD(3),1)],s),A.al,j,A.e,A.i,0,A.p)
+return B.w(B.a([w,A.ae,B.q(j,B.w(B.a([t,A.aj,k.QE(788,A.aU,v?A.v:B.b0(h.f),2,72,30)],s),A.B,j,A.e,A.i,0,A.p),A.f,u,j,j,j,j,j,j,D.bJA,j,j,j),k.bdl(824,A.aU),A.S,B.at(k.ri(824,310),j,j,j),k.YQ(824),A.N,k.Pw(),A.S,B.E(k.acD(3),1)],s),A.al,j,A.e,A.i,0,A.p)
 case 10:w=x.p
-return B.w(B.a([k.wJ(824,!0),A.aN,new B.am(A.a0,j,A.ac,A.t,B.a([k.ri(824,430),B.ao(18,k.cio(k.c.b,17),j,j,18,j,j,j)],w),j),A.by,k.aEx(824,3,66),k.bdp(824),A.ae,B.q(j,j,A.f,B.b0(h.w).j(0.25),j,j,j,1,j,j,j,j,j,j),A.ae,k.aAI(),A.az,B.E(k.Z2(2,18),1)],w),A.al,j,A.e,A.i,0,A.p)
+return B.w(B.a([k.wJ(824,!0),A.aN,new B.am(A.a0,j,A.ac,A.t,B.a([k.ri(824,430),B.ao(18,k.cio(k.c.b,17),j,j,18,j,j,j)],w),j),A.by,k.aEv(824,3,66),k.bdp(824),A.ae,B.q(j,j,A.f,B.b0(h.w).j(0.25),j,j,j,1,j,j,j,j,j,j),A.ae,k.aAH(),A.az,B.E(k.Z2(2,18),1)],w),A.al,j,A.e,A.i,0,A.p)
 case 11:h=h.x
 w=x.p
-return B.w(B.a([k.wJ(824,!0),A.by,new B.a4(j,500,B.A(B.a([new B.a4(410,j,B.w(B.a([k.ahX(k.c.b,B.b0(h).j(0.14),15,B.b0(h)),A.aN,k.bah(410,4,58,28),k.aG3(410,6,20),A.aX],w),A.B,j,A.e,A.i,0,A.p),j),Y.aXC,k.ri(390,500)],w),A.B,j,A.e,A.i,0,j,j),j),A.az,k.aAI(),A.aN,B.E(k.Z2(2,18),1)],w),A.al,j,A.e,A.i,0,A.p)
+return B.w(B.a([k.wJ(824,!0),A.by,new B.a4(j,500,B.A(B.a([new B.a4(410,j,B.w(B.a([k.ahX(k.c.b,B.b0(h).j(0.14),15,B.b0(h)),A.aN,k.bah(410,4,58,28),k.aG1(410,6,20),A.aX],w),A.B,j,A.e,A.i,0,A.p),j),Y.aXC,k.ri(390,500)],w),A.B,j,A.e,A.i,0,j,j),j),A.az,k.aAH(),A.aN,B.E(k.Z2(2,18),1)],w),A.al,j,A.e,A.i,0,A.p)
 case 12:w=k.wJ(824,!0)
 v=k.ri(824,420)
 u=B.i82(-0.25)
 t=B.b0(h.x)
 s=B.a([new B.ac(0,A.G,A.v.j(0.4),A.J,10)],x.V)
 r=x.p
-return B.w(B.a([w,A.aN,new B.am(A.a0,j,A.ac,A.t,B.a([v,B.ao(22,B.fK(j,B.q(j,B.c("BREAKING NEWS",j,j,j,j,j,j,k.cir(i,30,A.c,1,A.cN,A.u),j,j,j),A.f,j,j,new B.p(t,j,j,j,s,j,A.m),j,j,j,j,D.bLz,j,j,j),j,u,!0),j,j,0,j,j,j)],r),j),A.by,k.aEx(824,3,62),k.bdp(824),A.ae,B.q(j,j,A.f,B.b0(h.w).j(0.25),j,j,j,1,j,j,j,j,j,j),A.ae,k.b2h(A.mb),A.az,B.E(k.Z2(2,18),1)],r),A.al,j,A.e,A.i,0,A.p)
+return B.w(B.a([w,A.aN,new B.am(A.a0,j,A.ac,A.t,B.a([v,B.ao(22,B.fK(j,B.q(j,B.c("BREAKING NEWS",j,j,j,j,j,j,k.cir(i,30,A.c,1,A.cN,A.u),j,j,j),A.f,j,j,new B.p(t,j,j,j,s,j,A.m),j,j,j,j,D.bLz,j,j,j),j,u,!0),j,j,0,j,j,j)],r),j),A.by,k.aEv(824,3,62),k.bdp(824),A.ae,B.q(j,j,A.f,B.b0(h.w).j(0.25),j,j,j,1,j,j,j,j,j,j),A.ae,k.b2g(A.mb),A.az,B.E(k.Z2(2,18),1)],r),A.al,j,A.e,A.i,0,A.p)
 case 13:w=k.c
 q=A.a.i(w.x)
 if(!(q.length!==0)){v=A.a.i(w.w)
@@ -14334,22 +14334,22 @@ q=v.length!==0?v:"More from NGMY News"}v=k.wJ(824,!0)
 u=h.w
 t=x.p
 w=B.a([k.ri(824,380),B.ao(j,k.ahX(w.b,B.b0(u).j(0.85),15,B.b0(h.f)),j,j,16,j,16,j)],t)
-s=k.aEx(824,2,60)
+s=k.aEv(824,2,60)
 r=k.cJ8(824,2)
-p=k.aAI()
-o=B.E(k.aVg(2,!1,18),1)
+p=k.aAH()
+o=B.E(k.aVe(2,!1,18),1)
 n=B.K(B.b0(u).j(0.18),A.r,1)
 m=B.n(18)
 h=h.x
 l=B.b0(h).j(0.05)
-return B.w(B.a([v,A.aN,new B.am(A.a0,j,A.ac,A.t,w,j),A.aN,s,r,A.S,p,A.az,o,A.ae,B.q(j,B.A(B.a([B.bv(B.n(14),k.uO(150,104),A.ap),A.pv,B.E(B.w(B.a([k.ahX("RELATED",B.b0(h).j(0.14),12,B.b0(h)),A.N,B.c(q,j,2,A.a2,j,j,j,k.aC6(i,19,1.15,A.C),j,j,j)],t),A.B,j,A.e,A.P,0,A.p),1),B.V(A.eO,B.b0(u).j(0.6),j,j,j,30)],t),A.l,j,A.e,A.i,0,j,j),A.f,j,j,new B.p(l,j,n,m,j,j,A.m),j,j,j,j,A.bg,j,j,j)],t),A.al,j,A.e,A.i,0,A.p)
-case 9:return B.w(B.a([k.wJ(824,!0),A.by,k.af1(824,A.aU,3,62,30),k.aG0(824,A.aU,2,22),A.S,k.avv(!1),A.S,B.at(k.ri(824,330),j,j,j),k.aU8(824,A.aU),A.aN,B.E(k.bPi(2,40,21),1)],x.p),A.al,j,A.e,A.i,0,A.p)}},
+return B.w(B.a([v,A.aN,new B.am(A.a0,j,A.ac,A.t,w,j),A.aN,s,r,A.S,p,A.az,o,A.ae,B.q(j,B.A(B.a([B.bv(B.n(14),k.uO(150,104),A.ap),A.pv,B.E(B.w(B.a([k.ahX("RELATED",B.b0(h).j(0.14),12,B.b0(h)),A.N,B.c(q,j,2,A.a2,j,j,j,k.aC5(i,19,1.15,A.C),j,j,j)],t),A.B,j,A.e,A.P,0,A.p),1),B.V(A.eO,B.b0(u).j(0.6),j,j,j,30)],t),A.l,j,A.e,A.i,0,j,j),A.f,j,j,new B.p(l,j,n,m,j,j,A.m),j,j,j,j,A.bg,j,j,j)],t),A.al,j,A.e,A.i,0,A.p)
+case 9:return B.w(B.a([k.wJ(824,!0),A.by,k.af1(824,A.aU,3,62,30),k.aFZ(824,A.aU,2,22),A.S,k.avv(!1),A.S,B.at(k.ri(824,330),j,j,j),k.aU6(824,A.aU),A.aN,B.E(k.bPi(2,40,21),1)],x.p),A.al,j,A.e,A.i,0,A.p)}},
 C(d){var w,v,u,t=this,s=null,r="Roboto",q=t.d,p=q.f,o=x.p,n=B.a([B.bT(0,new B.bP(new B.p(s,s,s,s,s,new B.a7(A.ax,A.aC,A.w,B.a([B.b0(p),B.b0(q.r)],x.O),s,s),A.m),A.bn,s,s),0,0,0)],o)
-if(q.ax)n.push(B.bT(0,B.b5(s,s,s,new C.bed(B.b0(q.w),s),A.aA),0,0,0))
+if(q.ax)n.push(B.bT(0,B.b5(s,s,s,new C.bee(B.b0(q.w),s),A.aA),0,0,0))
 w=q.w
-n.push(new B.C(D.bM3,B.w(B.a([B.E(t.cpU(),1),A.N,B.q(s,s,A.f,B.b0(w),s,s,s,1.4,s,s,s,s,s,s),A.h7,B.A(B.a([B.c("PRINTED WITH NGMY NEWS",s,s,s,s,s,s,t.b5_(r,11,1.4,A.C),s,s,s),B.c("CREATED BY NGMY.ORG",s,s,s,s,s,s,t.S2(r,11,B.b0(q.x),1.4,A.u),s,s,s)],o),A.l,s,A.iC,A.i,0,s,s)],o),A.al,s,A.e,A.i,0,A.p),s))
+n.push(new B.C(D.bM3,B.w(B.a([B.E(t.cpU(),1),A.N,B.q(s,s,A.f,B.b0(w),s,s,s,1.4,s,s,s,s,s,s),A.h7,B.A(B.a([B.c("PRINTED WITH NGMY NEWS",s,s,s,s,s,s,t.b4Z(r,11,1.4,A.C),s,s,s),B.c("CREATED BY NGMY.ORG",s,s,s,s,s,s,t.S2(r,11,B.b0(q.x),1.4,A.u),s,s,s)],o),A.l,s,A.iC,A.i,0,s,s)],o),A.al,s,A.e,A.i,0,A.p),s))
 v=B.b0(w)
-n.push(B.bT(0,new B.dp(!0,B.b5(s,s,s,new C.bxB(v.j(q.ch?0.07:0.06),s),A.aA),s),0,0,0))
+n.push(B.bT(0,new B.dp(!0,B.b5(s,s,s,new C.bxC(v.j(q.ch?0.07:0.06),s),A.aA),s),0,0,0))
 p=B.b0(p).j(0.75)
 v=B.K(B.b0(w).j(0.5),A.r,1.2)
 u=B.n(40)
@@ -14358,13 +14358,13 @@ q=t.f
 if(q!=null)o.push(B.id(B.ha(q,A.z,s,s,A.cr,A.c1,!1,30,!1,s,30),A.ap))
 else o.push(B.V(A.ns,B.b0(w),s,s,s,28))
 o.push(A.aa)
-o.push(B.c("NGMY.ORG",s,s,s,s,s,s,t.aC8(r,15,1,1.6,A.u),s,s,s))
+o.push(B.c("NGMY.ORG",s,s,s,s,s,s,t.aC7(r,15,1,1.6,A.u),s,s,s))
 n.push(B.ao(52,new B.dp(!0,B.d3(B.q(s,B.A(o,A.l,s,A.e,A.P,0,s,s),A.f,s,s,new B.p(p,s,v,u,s,s,A.m),s,s,s,s,D.bNd,s,s,s),0.6),s),s,s,s,40,s,s))
 return new B.a4(900,1260,B.jn(new B.am(A.a0,s,A.ac,A.t,n,s),A.t,s),s)}}
-C.bhP.prototype={
+C.bhQ.prototype={
 jC(d){return C.hL8(d)},
 ki(d){return!1}}
-C.bhO.prototype={
+C.bhP.prototype={
 a5(d,e){var w,v=C.hL8(e)
 $.U()
 w=B.M()
@@ -14373,7 +14373,7 @@ w.b=A.af
 w.c=6
 return d.af(v,w)},
 aD(d){return!d.b.B(0,this.b)}}
-C.bA7.prototype={
+C.bA8.prototype={
 jC(d){var w,v,u,t,s,r,q,p,o=new B.e7()
 o.cV(3)
 w=$.U()
@@ -14396,7 +14396,7 @@ u.ac()}u.E(new B.aq(0,r))
 u.E(new B.bA())
 return u},
 ki(d){return!1}}
-C.bed.prototype={
+C.bee.prototype={
 a5(d,e){var w,v,u,t,s,r,q,p=null,o=new B.e7()
 o.cV(7)
 $.U()
@@ -14407,7 +14407,7 @@ q=50+o.ai()*90
 w.san(new B.bW(A.z,0.5,A.w,p,0,B.a([A.a_t.j(0.13),A.L],v),p,p).az(0,B.c0(r,q)))
 d.P(r,q,w)}w.san(p)},
 aD(d){return!1}}
-C.bxB.prototype={
+C.bxC.prototype={
 a5(d,e){var w,v,u=null,t=e.a,s=B.h1(u,A.cK,u,u,u,B.cX(u,u,u,u,u,u,u,u,u,B.l(u,u,this.b,u,u,u,u,u,"Roboto",u,u,t*0.34,u,u,A.u,u,u,!0,u,10,u,u,u,u,u,u),"NGMY"),A.a8,A.ca,u,A.e6,A.cb)
 s.eL()
 w=d.c
@@ -14432,7 +14432,7 @@ v.e.t()
 for(u=v.f,u=new B.ds(u,u.r,u.e);u.A();){w=u.d
 w.V$=t
 w.W$=0}v.a3()},
-gaWJ(){var w=this.a.d
+gaWH(){var w=this.a.d
 if(w==null)w=C.hUN(this.d.a.a)
 return w==null?this.ax:w},
 cPw(){var w,v,u,t,s,r,q=this,p=null,o=x.p,n=B.a([D.hna,A.aj],o),m=q.a,l=m.d
@@ -14440,18 +14440,18 @@ if(l!=null){o=q.x
 if(o==null){o=m.c
 o=q.x=C.aTS(l,o)}m=q.w
 if(m==null)m="seal"
-n.push(new C.asz(o,m,new C.deh(q),!q.y,p))}else{o=B.a([],o)
+n.push(new C.asz(o,m,new C.dei(q),!q.y,p))}else{o=B.a([],o)
 for(m=x.W,w=0;w<9;++w){v=D.xP[w]
 l=v.a
 u=B.V(v.c,p,p,p,p,14)
 t=B.c(v.b,p,p,p,p,p,p,D.adL,p,p,p)
 s=q.w
 if(s==null)s="seal"
-r=q.y?p:new C.dei(q,v)
+r=q.y?p:new C.dej(q,v)
 o.push(B.iB(u,p,p,new B.b9("craft_wm_"+l,m),t,p,r,s===l,p,p,p,p))}n.push(B.bV(A.bF,o,A.bp,p,6,6))}return B.w(n,A.al,p,A.e,A.i,0,A.p)},
-aWI(){var w=this,v=null,u=w.y,t=w.a.d!=null?"Example: a warm thank-you letter to my landlord for fixing the roof, signed by the whole family":"Example: number 1, a letter to Mr Juma at 12 Uhuru Street, Dar es Salaam...",s=A.c.j(0.06)
-return B.aO(v,A.M,!1,v,!0,A.t,v,B.aQ(),w.d,v,v,v,v,v,2,B.bB(v,new B.b6(4,B.n(16),A.a1),v,v,v,v,v,v,!0,v,v,v,v,v,v,s,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,A.jQ,t,v,v,v,v,v,v,v,v,v,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v),A.y,!0,v,!0,!u,!1,w.e,A.am,v,v,v,D.hR3,v,v,v,v,v,6,3,v,!1,"\u2022",v,new C.ded(w),v,v,v,!1,v,v,!1,v,!0,v,A.ad,v,v,v,v,v,v,v,v,v,v,v,D.adQ,!0,A.a8,v,A.an,v,v,v,v)},
-bTz(d,e){return this.f.c0(0,e,new C.dee())},
+aWG(){var w=this,v=null,u=w.y,t=w.a.d!=null?"Example: a warm thank-you letter to my landlord for fixing the roof, signed by the whole family":"Example: number 1, a letter to Mr Juma at 12 Uhuru Street, Dar es Salaam...",s=A.c.j(0.06)
+return B.aO(v,A.M,!1,v,!0,A.t,v,B.aQ(),w.d,v,v,v,v,v,2,B.bB(v,new B.b6(4,B.n(16),A.a1),v,v,v,v,v,v,!0,v,v,v,v,v,v,s,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,A.jQ,t,v,v,v,v,v,v,v,v,v,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v),A.y,!0,v,!0,!u,!1,w.e,A.am,v,v,v,D.hR3,v,v,v,v,v,6,3,v,!1,"\u2022",v,new C.dee(w),v,v,v,!1,v,v,!1,v,!0,v,A.ad,v,v,v,v,v,v,v,v,v,v,v,D.adQ,!0,A.a8,v,A.an,v,v,v,v)},
+bTz(d,e){return this.f.c0(0,e,new C.def())},
 cNf(d){var w,v,u,t,s,r,q
 if(d==null)return A.hj
 w=x.N
@@ -14463,30 +14463,30 @@ if((q==null?"":q).length!==0)w.n(0,r,A.a.i(t.h(0,r).a.a))}return w},
 ai_(){var w=0,v=B.j(x.H),u,t=2,s=[],r=this,q,p,o,n,m,l,k,j,i,h
 var $async$ai_=B.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:k=A.a.i(r.d.a.a)
-j=r.gaWJ()
+j=r.gaWH()
 i=r.cNf(j)
-if(J.ab(k)===0&&J.ch(i)&&r.a.d==null){r.l(new C.de7(r))
+if(J.ab(k)===0&&J.ch(i)&&r.a.d==null){r.l(new C.de8(r))
 w=1
-break}r.l(new C.de8(r))
+break}r.l(new C.de9(r))
 t=4
 o=J.ab(k)===0?"Write design #"+j.a+" "+j.c+" nicely and professionally.":k
 n=r.r
 m=r.a.c
 w=7
-return B.b(C.h2v(!r.at,j,i,n,new C.de9(r),m,o,r.w),$async$ai_)
+return B.b(C.h2v(!r.at,j,i,n,new C.dea(r),m,o,r.w),$async$ai_)
 case 7:q=e
 o=r.c
 if(o==null){w=1
 break}if(q.c!=null){B.a6(o,!1).N(q.c)
 w=1
-break}r.l(new C.dea(r,q))
+break}r.l(new C.deb(r,q))
 t=2
 w=6
 break
 case 4:t=3
 h=s.pop()
 p=B.ad(h)
-if(r.c!=null)r.l(new C.deb(r,p))
+if(r.c!=null)r.l(new C.dec(r,p))
 w=6
 break
 case 3:w=2
@@ -14494,7 +14494,7 @@ break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$ai_,v)},
-aWN(d){var w,v,u,t,s,r,q,p,o,n,m=null,l=C.hxk(d),k=B.c("DETAILS FOR #"+d.a+" "+d.c.toUpperCase()+"  (optional)",m,m,m,m,m,m,D.fM6,m,m,m),j=x.p,i=B.a([],j)
+aWL(d){var w,v,u,t,s,r,q,p,o,n,m=null,l=C.hxk(d),k=B.c("DETAILS FOR #"+d.a+" "+d.c.toUpperCase()+"  (optional)",m,m,m,m,m,m,D.fM6,m,m,m),j=x.p,i=B.a([],j)
 for(w=l.length,v=x.W,u=0;u<w;++u){t=l[u]
 s=t.d
 r=s?640:300
@@ -14504,7 +14504,7 @@ o=this.y
 s=s?3:1
 n=new B.aP(12,12)
 i.push(new B.a4(r,m,B.aO(m,A.M,!1,m,!0,A.t,m,B.aQ(),p,m,m,m,m,m,2,new B.ee(m,m,m,t.b,AK.yn,m,m,m,m,m,m,m,m,m,m,m,!0,!0,!1,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,!0,A.c.j(0.05),m,m,m,m,m,m,m,new B.b6(4,new B.bc(n,n,n,n),A.a1),!0,m,m,m,m),A.y,!0,m,!0,!o,!1,m,A.am,m,m,m,new B.b9("craft_detail_"+q,v),m,m,m,m,m,s,1,m,!1,"\u2022",m,m,m,m,m,!1,m,m,!1,m,!0,m,A.ad,m,m,m,m,m,m,m,m,m,m,m,H.aYW,!0,A.a8,m,A.an,m,m,m,m),m))}return B.w(B.a([k,A.at,D.hfT,A.N,B.bV(A.bF,i,A.bp,m,8,8)],j),A.al,m,A.e,A.i,0,A.p)},
-C(d){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=m.gaWJ(),j=x.w,i=B.aH(d,A.eZ,j).w
+C(d){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=m.gaWH(),j=x.w,i=B.aH(d,A.eZ,j).w
 j=B.aH(d,A.bZ,j).w
 w=B.at(B.q(l,l,A.f,l,l,new B.p(A.aS,l,l,B.n(99),l,l,A.m),l,4,l,l,l,l,l,40),l,l,l)
 v=m.a.d
@@ -14512,22 +14512,22 @@ u=v!=null
 v=B.c(u?"#"+v.a+" "+v.c:"Create with AI",l,l,l,l,l,l,A.aYV,A.K,l,l)
 t=x.p
 v=B.a([w,A.az,v,A.at,B.c(u?"Fill in what you know and describe the paper you want. The AI writes and designs it in English or Swahili. Everything is optional: skip to write it yourself.":"Say a design number, its name or what you need. The AI writes it for you in English or Swahili.",l,l,l,l,l,l,D.aZr,A.K,l,l)],t)
-if(m.a.d!=null&&k!=null)A.d.u(v,B.a([A.aN,m.aWN(k),A.aN,D.h9l,A.aj,m.aWI()],t))
-if(m.a.d==null)A.d.u(v,B.a([A.by,B.at(B.aA(l,B.q(l,D.c1Z,A.f,l,l,new B.p(l,l,B.K(A.c.j(0.35),A.r,2),l,B.a([new B.ac(2,A.G,A.bk.j(0.5),A.J,24)],x.V),D.awj,A.a6),l,72,l,l,l,l,l,72),A.y,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,new C.del(m),l,l,l,l,l,l,!1,A.a4),l,l,l),A.N,D.hpD,A.az,m.aWI()],t))
+if(m.a.d!=null&&k!=null)A.d.u(v,B.a([A.aN,m.aWL(k),A.aN,D.h9l,A.aj,m.aWG()],t))
+if(m.a.d==null)A.d.u(v,B.a([A.by,B.at(B.aA(l,B.q(l,D.c1Z,A.f,l,l,new B.p(l,l,B.K(A.c.j(0.35),A.r,2),l,B.a([new B.ac(2,A.G,A.bk.j(0.5),A.J,24)],x.V),D.awj,A.a6),l,72,l,l,l,l,l,72),A.y,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,new C.dem(m),l,l,l,l,l,l,!1,A.a4),l,l,l),A.N,D.hpD,A.az,m.aWG()],t))
 w=k==null
 u=!w
 if(u&&m.a.d==null)A.d.u(v,B.a([A.N,B.A(B.a([D.c5t,A.b6,B.E(B.c("Design #"+k.a+" "+k.c,l,l,l,l,l,l,D.fPM,l,l,l),1)],t),A.l,l,A.e,A.i,0,l,l)],t))
 if(m.as!=null){s=D.kG.j(0.16)
 r=B.n(14)
 q=B.K(D.kG.j(0.45),A.r,1)
-A.d.u(v,B.a([A.ae,B.q(l,B.A(B.a([D.c6x,A.aa,B.E(B.c(B.v(m.as)+"\nAnswer in the boxes below or above, then tap Create. Tap Create again to leave it blank.",l,l,l,l,l,l,D.fQh,l,l,l),1)],t),A.B,l,A.e,A.i,0,l,l),A.f,l,l,new B.p(s,l,q,r,l,l,A.m),l,l,D.hR1,l,A.bg,l,l,l)],t))}if(u&&m.a.d==null)A.d.u(v,B.a([A.az,m.aWN(k)],t))
+A.d.u(v,B.a([A.ae,B.q(l,B.A(B.a([D.c6x,A.aa,B.E(B.c(B.v(m.as)+"\nAnswer in the boxes below or above, then tap Create. Tap Create again to leave it blank.",l,l,l,l,l,l,D.fQh,l,l,l),1)],t),A.B,l,A.e,A.i,0,l,l),A.f,l,l,new B.p(s,l,q,r,l,l,A.m),l,l,D.hR1,l,A.bg,l,l,l)],t))}if(u&&m.a.d==null)A.d.u(v,B.a([A.az,m.aWL(k)],t))
 v.push(A.ae)
 if(w){w=B.a([],t)
 for(p=0;p<4;++p){o=D.dzs[p]
 u=B.c(o,l,l,l,l,l,l,A.oA,l,l,l)
 s=A.c.j(0.06)
 r=A.c.j(0.1)
-q=m.y?l:new C.dem(m,o)
+q=m.y?l:new C.den(m,o)
 w.push(B.lN(l,s,l,u,l,q,l,l,new B.ax(r,1,A.r,-1),l))}v.push(B.bV(A.bF,w,A.bp,l,6,6))}v.push(A.az)
 v.push(m.cPw())
 v.push(A.az)
@@ -14535,13 +14535,13 @@ v.push(D.hjn)
 v.push(A.aj)
 w=B.a([],t)
 for(p=0;p<3;++p){u={}
-s=D.dbG[p]
+s=D.dbH[p]
 u.a=null
 n=s.a
 u.a=n
 s=B.c(s.b,l,l,l,l,l,l,A.nF,l,l,l)
 r=m.r
-u=m.y?l:new C.den(u,m)
+u=m.y?l:new C.deo(u,m)
 w.push(B.iB(l,l,l,l,s,l,u,r===n,l,l,l,l))}v.push(B.bV(A.bF,w,A.bp,l,0,8))
 w=m.Q
 if(w!=null)A.d.u(v,B.a([A.ae,B.c(w,l,l,l,l,l,l,D.fMZ,l,l,l)],t))
@@ -14551,7 +14551,7 @@ u=B.a([new B.ac(0,A.G,D.kG.j(0.4),A.J,16)],x.V)
 s=m.y
 r=s?l:m.gcis()
 v.push(new B.a4(l,50,new B.bP(new B.p(l,l,l,w,u,D.a68,A.m),A.bn,B.bG(!1,s?B.A(B.a([A.ad_,A.ar,new B.cZ(1,A.c6,B.c(m.z,l,l,A.a2,l,l,l,A.h8,l,l,l),l)],t),A.l,l,A.ba,A.i,0,l,l):D.fxC,l,l,!0,D.hR_,l,l,r,l,l),l),l))
-if(m.a.d!=null)A.d.u(v,B.a([A.aj,B.bG(!1,D.hmj,l,l,!0,D.hR2,l,l,m.y?l:new C.deo(m,d),l,l)],t))
+if(m.a.d!=null)A.d.u(v,B.a([A.aj,B.bG(!1,D.hmj,l,l,!0,D.hR2,l,l,m.y?l:new C.dep(m,d),l,l)],t))
 return new B.C(new B.Q(0,0,0,i.f.d),B.q(l,B.bm(!0,B.cb(B.w(v,A.al,l,A.e,A.i,0,A.p),A.t,l,A.y,l,l,A.vp,l,l,A.ah),!0,!1,A.ag,!0,!1),A.f,l,new B.aY(0,680,0,j.a.b*0.92),D.ZD,l,l,l,l,l,l,l,l),l)}}
 C.a0m.prototype={
 R(){return new C.aCp(new B.au(A.aw,$.ay()),B.m4(0,null,null))},
@@ -14560,27 +14560,27 @@ yc(d){return this.d.$1(d)}}
 C.aCp.prototype={
 Z(){this.a4()
 C.aka()},
-gR0(){return $.ip4.c0(0,this.a.vx().a,new C.ddX())},
+gR_(){return $.ip4.c0(0,this.a.vx().a,new C.ddY())},
 t(){var w=this.d
 w.V$=$.ay()
 w.W$=0
 this.e.t()
 this.a3()},
-aGu(){$.aS.U$.push(new C.de2(this))},
+aGs(){$.aS.U$.push(new C.de3(this))},
 cEk(d){var w=this
-w.l(new C.de1(w,w.a.yc(new B.aKr([null,0,A.hj,null,null,null,null,d.a,null])),d))
-w.aGu()},
+w.l(new C.de2(w,w.a.yc(new B.aKr([null,0,A.hj,null,null,null,null,d.a,null])),d))
+w.aGs()},
 a1K(d){return this.cDy(d)},
-b52(){return this.a1K(null)},
+b51(){return this.a1K(null)},
 cDy(d){var w=0,v=B.j(x.H),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k,j,i,h,g,f,e
 var $async$a1K=B.e(function(a0,a1){if(a0===1){s.push(a1)
 w=t}for(;;)switch(w){case 0:g=q.d.a.a
 f=J.j_(g)
 if(J.ab(f)===0||q.f){w=1
-break}l=B.B(q.gR0(),x.h8)
+break}l=B.B(q.gR_(),x.h8)
 p=l
-q.l(new C.ddY(q,f))
-q.aGu()
+q.l(new C.ddZ(q,f))
+q.aGs()
 t=4
 g={}
 k=q.a.vx()
@@ -14594,27 +14594,27 @@ k.toString
 g.a=k}else{n=q.a.yc(o)
 if(n){k=o.a[5]
 i=k==null?"Done.":k}else i="I could not find anything to change. Try saying it another way."
-g.a=i}if(q.c!=null)q.l(new C.ddZ(g,q))
+g.a=i}if(q.c!=null)q.l(new C.de_(g,q))
 r.push(6)
 w=5
 break
 case 4:t=3
 e=s.pop()
 m=B.ad(e)
-if(q.c!=null)q.l(new C.de_(q,m))
+if(q.c!=null)q.l(new C.de0(q,m))
 r.push(6)
 w=5
 break
 case 3:r=[2]
 case 5:t=2
-if(q.c!=null)q.l(new C.de0(q))
-q.aGu()
+if(q.c!=null)q.l(new C.de1(q))
+q.aGs()
 w=r.pop()
 break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$a1K,v)},
-C(a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=g.gR0(),d=C.a59(g.a.vx())
+C(a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=g.gR_(),d=C.a59(g.a.vx())
 if(d==null)w=f
 else{w=d.a
 w="#"+w.a+" "+w.c}v=x.p
@@ -14635,20 +14635,20 @@ o=l.a
 n=B.V(l.c,f,f,f,f,14)
 k=B.c(l.b,f,f,f,f,f,f,A.Mb,f,f,f)
 j=C.aU6(g.a.vx())
-i=g.f?f:new C.de3(g,l)
+i=g.f?f:new C.de4(g,l)
 s.push(new B.C(A.eW,B.iB(n,f,f,new B.b9("craft_chat_wm_"+o,r),k,f,i,j.a===o,f,f,f,f),f))}u=B.a([new B.cZ(1,A.c6,u,f),new B.a4(f,36,B.ck(s,f,f,A.ez,f,f,A.aJ,!1),f),A.at],v)
 if(t.gau(e)){t=B.a([],v)
 for(m=0;m<4;++m){h=D.dhF[m]
 s=B.c(h,f,f,f,f,f,f,A.oA,f,f,f)
 r=A.c.j(0.06)
 o=A.c.j(0.1)
-n=g.f?f:new C.de4(g,h)
+n=g.f?f:new C.de5(g,h)
 t.push(new B.C(A.eW,B.lN(f,r,f,s,f,n,f,f,new B.ax(o,1,A.r,-1),f),f))}u.push(new B.a4(f,36,B.ck(t,f,f,A.ez,f,f,A.aJ,!1),f))}t=g.f
 s=A.c.j(0.07)
-t=B.E(B.aO(f,A.M,!0,f,!0,A.t,f,B.aQ(),g.d,f,f,f,f,f,2,B.bB(f,new B.b6(4,B.n(99),A.a1),f,f,f,f,f,f,!0,f,f,f,f,f,f,s,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,A.jQ,"Type a change...",f,f,f,f,f,!0,f,f,f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f),A.y,!0,f,!0,!t,!1,f,A.am,f,f,f,D.hQY,f,f,f,f,f,3,1,f,!1,"\u2022",f,f,f,new C.de5(g),f,!1,f,f,!1,f,!0,f,A.ad,f,f,f,f,f,f,f,f,f,f,f,A.Mf,!0,A.a8,f,A.an,f,A.Xc,f,f),1)
+t=B.E(B.aO(f,A.M,!0,f,!0,A.t,f,B.aQ(),g.d,f,f,f,f,f,2,B.bB(f,new B.b6(4,B.n(99),A.a1),f,f,f,f,f,f,!0,f,f,f,f,f,f,s,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,A.jQ,"Type a change...",f,f,f,f,f,!0,f,f,f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f),A.y,!0,f,!0,!t,!1,f,A.am,f,f,f,D.hQY,f,f,f,f,f,3,1,f,!1,"\u2022",f,f,f,new C.de6(g),f,!1,f,f,!1,f,!0,f,A.ad,f,f,f,f,f,f,f,f,f,f,f,A.Mf,!0,A.a8,f,A.an,f,A.Xc,f,f),1)
 s=g.f?f:g.gcit()
 u.push(new B.C(A.Dn,B.A(B.a([t,A.aa,B.aN(!1,f,!0,B.q(f,D.c3a,A.f,f,f,D.ahg,f,40,f,f,f,f,f,40),A.cz,!0,f,f,f,f,D.hQZ,f,f,f,f,f,f,s,f,f,f,f,f,f,f)],v),A.l,f,A.e,A.i,0,f,f),f))
-return C.cho(B.w(u,A.al,f,A.e,A.P,0,A.p),A.eb,560,520,A.hq,!1,w,"AI helper")}}
+return C.chp(B.w(u,A.al,f,A.e,A.P,0,A.p),A.eb,560,520,A.hq,!1,w,"AI helper")}}
 C.b60.prototype={
 C(d){var w=null
 return B.fJ(B.aE(!1,A.a3,!0,w,B.aN(!1,w,!0,B.q(w,F.RF,A.f,w,w,new B.p(w,w,B.K(A.c.j(0.5),A.r,1.5),w,B.a([new B.ac(0,A.G,D.kG.j(0.45),A.J,12)],x.V),D.cfI,A.a6),w,44,w,w,w,w,w,44),A.cz,!0,w,w,w,w,D.hQX,w,w,w,w,w,w,this.c,w,w,w,w,w,w,w),A.f,A.L,0,w,w,A.cz,w,w,A.ai),w,"Ask the AI to change this",w,w,w)}}
@@ -14665,7 +14665,7 @@ t=x.p
 s=B.a([B.c(m.c,l,1,A.a2,l,l,l,A.qG,l,l,l)],t)
 r=m.d
 if(r!=null)s.push(new B.C(A.rm,B.c(r,l,l,l,l,l,l,AP.XN,l,l,l),l))
-u=B.A(B.a([u,A.bd,B.E(B.w(s,A.B,l,A.e,A.P,0,A.p),1),B.aI(l,l,l,l,F.av9,l,l,D.hR4,new C.chp(d),l,l,l,l,"Close",l)],t),A.l,l,A.e,A.i,0,l,l)
+u=B.A(B.a([u,A.bd,B.E(B.w(s,A.B,l,A.e,A.P,0,A.p),1),B.aI(l,l,l,l,F.av9,l,l,D.hR4,new C.chq(d),l,l,l,l,"Close",l)],t),A.l,l,A.e,A.i,0,l,l)
 s=B.q(l,l,A.f,A.c.j(0.07),l,l,l,1,l,l,l,l,l,l)
 r=B.R(d)
 q=A.c.j(0.07)
@@ -14678,7 +14678,7 @@ q=m.f
 r=m.r?B.cb(q,A.t,l,A.y,l,l,r.cUM(r.b+10),l,l,A.ah):new B.C(r,q,l)
 return B.bm(!0,new B.C(new B.Q(i,i,i,i+g),B.at(new B.cO(new B.aY(0,m.w,0,w),B.aE(!1,A.a3,!0,l,B.q(l,B.w(B.a([new B.C(D.bJT,u,l),s,new B.cZ(1,A.c6,new B.o4(n,r,l),l)],t),A.al,l,A.e,A.P,0,A.p),A.ap,l,l,new B.p(l,l,h,j,v,D.cfg,A.m),l,l,l,l,l,l,l,l),A.f,l,0,l,l,l,l,l,A.hU),l),l,l,l),l),!0,!1,A.ag,!0,!0)}}
 C.asx.prototype={
-C(d){return B.ip(!0,null,null,A.y,new B.hG(3,10,10,this.d,null),new C.chn(this),this.c,A.ag,A.e9,A.ah,!0)}}
+C(d){return B.ip(!0,null,null,A.y,new B.hG(3,10,10,this.d,null),new C.cho(this),this.c,A.ag,A.e9,A.ah,!0)}}
 C.WZ.prototype={
 C(d){var w,v,u,t=this,s=null,r=B.n(14),q=B.n(14),p=t.c,o=p?D.kG:A.fw
 o=B.K(o,A.r,p?3:1)
@@ -14731,7 +14731,7 @@ bqr(d,e,f,g,h){return this.bqs(d,e,f,g,h,!0)},
 kd(d,e,f,g,h){return this.bqs(d,e-d.length*h*0.7/72/2,f,g,h,!0)}}
 C.b3y.prototype={
 C(d){var w,v,u,t,s,r=null,q=this.c,p=C.hwr(q,0.12,0.14,2.2,1.25,!1),o=B.a([0.62,0.9,0.75],x.n),n=p.b.gbD().b-0.30000000000000004,m=x.U,l=B.a([],m)
-for(w=0;w<3;++w)l.push(new C.chm(p,o,w,n).$0())
+for(w=0;w<3;++w)l.push(new C.chn(p,o,w,n).$0())
 v=x.N
 u=x.K
 t=A.T.ar(B.J(["W",2.4400000000000004,"H",1.53,"f",[],"af",B.J(["id",q,"b",B.a([B.a([0.12,0.14,2.2,1.25,0],x.a)],m),"c",this.d],v,u)],v,u),r)
@@ -14744,13 +14744,13 @@ C.b3x.prototype={
 C(d){var w=null
 return B.fJ(B.aE(!1,A.a3,!0,w,B.aN(!1,w,!0,B.q(w,D.c96,A.f,w,w,new B.p(A.c,w,B.K(D.kG,A.r,2),w,B.a([new B.ac(0,A.G,D.kG.j(0.3),A.J,10)],x.V),w,A.a6),w,44,w,w,w,w,w,44),A.cz,!0,w,w,w,w,D.hR5,w,w,w,w,w,w,this.c,w,w,w,w,w,w,w),A.f,A.L,0,w,w,A.cz,w,w,A.ai),w,"Address frame",w,w,w)}}
 C.a0Y.prototype={
-R(){return new C.bkD()},
+R(){return new C.bkE()},
 vx(){return this.c.$0()},
 yc(d){return this.d.$1(d)}}
-C.bkD.prototype={
-C(d){return C.cho(new C.asx(12,1.12,new C.dpp(this,C.iED(this.a.vx())),null),D.arZ,null,520,A.I7,!0,"A neat frame for the name and address and for the sender. The words line up inside it.","Address frame")}}
+C.bkE.prototype={
+C(d){return C.chp(new C.asx(12,1.12,new C.dpq(this,C.iED(this.a.vx())),null),D.arZ,null,520,A.I7,!0,"A neat frame for the name and address and for the sender. The words line up inside it.","Address frame")}}
 C.rd.prototype={}
-C.dvq.prototype={
+C.dvr.prototype={
 dI(d,e){var w,v,u,t=x.a,s=B.a([d,0],t)
 for(w=e.length,v=0;v<e.length;e.length===w||(0,B.I)(e),++v){u=e[v]
 A.d.u(s,B.a([u.a,u.b],t))}return this.a.push(s)},
@@ -14775,25 +14775,25 @@ t.push(new B.aV(d,u,0.03))
 t.push(new B.aV(w,u,0.03))}this.or(4294967295,t)}}
 C.b3C.prototype={
 C(d){var w=null,v=x.N,u=x.K
-return new B.fD(0.8796296296296295,B.b5(w,w,w,new C.byb(A.T.ar(B.J(["W",0.95,"H",1.08,"f",[],"st",B.J(["id",this.c,"b",B.a([B.a([0.1,0.1,0.75,0.88],x.n)],x.m),"c",this.d],v,u)],v,u),w),w),A.aA),w)}}
-C.byb.prototype={
+return new B.fD(0.8796296296296295,B.b5(w,w,w,new C.byc(A.T.ar(B.J(["W",0.95,"H",1.08,"f",[],"st",B.J(["id",this.c,"b",B.a([B.a([0.1,0.1,0.75,0.88],x.n)],x.m),"c",this.d],v,u)],v,u),w),w),A.aA),w)}}
+C.byc.prototype={
 a5(d,e){return C.hxj(d,e,this.b)},
 aD(d){return d.b!==this.b}}
 C.b3B.prototype={
 C(d){var w=null
 return B.fJ(B.aE(!1,A.a3,!0,w,B.aN(!1,w,!0,B.q(w,D.bYY,A.f,w,w,new B.p(A.c,w,B.K(D.kG,A.r,2),w,B.a([new B.ac(0,A.G,D.kG.j(0.3),A.J,10)],x.V),w,A.a6),w,44,w,w,w,w,w,44),A.cz,!0,w,w,w,w,D.hR6,w,w,w,w,w,w,this.c,w,w,w,w,w,w,w),A.f,A.L,0,w,w,A.cz,w,w,A.ai),w,"Stamp design",w,w,w)}}
 C.a39.prototype={
-R(){return new C.byc()},
+R(){return new C.byd()},
 vx(){return this.c.$0()},
 yc(d){return this.d.$1(d)}}
-C.byc.prototype={
-C(d){return C.cho(new C.asx(12,0.74,new C.fnf(this,C.iEI(this.a.vx())),null),D.a4s,null,440,A.I7,!0,"NGMY stamp designs for the stamp box. They print dark and clear.","Stamp")}}
+C.byd.prototype={
+C(d){return C.chp(new C.asx(12,0.74,new C.fnf(this,C.iEI(this.a.vx())),null),D.a4s,null,440,A.I7,!0,"NGMY stamp designs for the stamp box. They print dark and clear.","Stamp")}}
 C.vB.prototype={}
 C.CI.prototype={
 geY(d){var w=C.aU5(this.a)
 return w==null?A.d.gH(D.xP):w},
 gkc(){var w=this
-return A.d.aR(w.geY(0).d,new C.chr(w))?w.b:A.d.gH(w.geY(0).d).a},
+return A.d.aR(w.geY(0).d,new C.chs(w))?w.b:A.d.gH(w.geY(0).d).a},
 gDM(){var w=this.d
 return w==null?this.geY(0).r:w},
 Hj(d,e,f,g,h,i,j){var w,v,u=this,t=h==null?u.a:h,s=i==null?u.b:i,r=e==null?u.c:e
@@ -14801,13 +14801,13 @@ if(d)w=null
 else w=f==null?u.d:f
 v=A.h.D(g==null?u.e:g,0.5,1.8)
 return new C.CI(t,s,r,w,v,A.h.D(j==null?u.f:j,0.3,2.5))},
-aJ2(d){var w=null
+aJ0(d){var w=null
 return this.Hj(!1,w,w,w,w,w,d)},
 cVm(d,e){var w=null
 return this.Hj(!1,w,w,d,w,w,e)},
 xD(d){var w=null
 return this.Hj(!1,w,w,d,w,w,w)},
-aIU(d){var w=null
+aIS(d){var w=null
 return this.Hj(!1,w,d,w,w,w,w)},
 biN(d){var w=null
 return this.Hj(!1,d,w,w,w,w,w)},
@@ -14832,11 +14832,11 @@ return e instanceof C.CI&&e.a===w.a&&e.gkc()===w.gkc()&&e.c===w.c&&e.gDM()===w.g
 ga_(d){var w=this
 return B.bC(w.a,w.gkc(),w.c,w.gDM(),w.e,w.f,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j,A.j)},
 ga0(d){return this.e}}
-C.dpm.prototype={
+C.dpn.prototype={
 ga0(d){return this.b.e},
 fa(d){var w=this.d,v=w?16777215:this.a.b&16777215,u=w?Math.min(255,d+18):d
 return(A.n.D(A.h.S(u*this.b.f),0,255)<<24|v)>>>0},
-XO(d,e){var w=this.b.gDM(),v=new C.dpq(),u=this.r,t=this.w
+XO(d,e){var w=this.b.gDM(),v=new C.dpr(),u=this.r,t=this.w
 return new B.m(v.$3(A.n.F(w,3),u,Math.min(d,u-0.3)),v.$3(A.n.ao(w,3),t,Math.min(e,t-0.3)))},
 zu(d,e,f,g,h,i){var w=this,v=e-w.r/2,u=f-w.w/2,t=w.c,s=Math.cos(t),r=Math.sin(t)
 d.c=(w.e+v*s-u*r-g/2)/8.5
@@ -14857,7 +14857,7 @@ AP(d,e,f,g,h,i,j,k){return this.Id(0,e,f,g,h,i,j,!0,null,!1,!1,k)},
 bpB(d,e,f,g,h,i,j,k,l){return this.Id(0,e,f,g,h,i,j,k,null,!1,!1,l)},
 a9v(d,e,f,g,h,i,j){return this.Id(0,e,f,g,h,i,j,!0,null,!1,!1,0)},
 bpA(d,e,f,g,h,i,j,k){return this.Id(0,e,f,g,h,i,j,k,null,!1,!1,0)},
-aNG(d,e,f,g,h,i,j,k){return this.Id(0,e,f,g,h,i,j,!0,k,!1,!1,0)},
+aNE(d,e,f,g,h,i,j,k){return this.Id(0,e,f,g,h,i,j,!0,k,!1,!1,0)},
 bpD(d,e,f,g,h,i,j,k,l){return this.Id(0,e,f,g,h,i,j,!0,k,!1,!1,l)},
 d7T(d,e,f,g,h,i,j,k,l){return this.Id(0,e,f,g,h,i,j,!0,null,!1,k,l)},
 atK(d,e,f,g,h,i,j,k,l,m){this.zu(C.eg(A.aU,!1,4279310375,A.aF,"paper_craft_wm",j,24,A.bm,A.a7,"",0.2,"craft_wm_"+C.cC(),null,"","",0,!1,"",0,e,l,m,"",0,0,"",D.c2,D.dZ,0.84,0.08,0.12),f,g,h,i,k)},
@@ -14865,21 +14865,21 @@ ux(d,e,f,g,h,i,j,k){return this.atK(0,e,f,g,h,i,j,k,0,0)},
 uy(d,e,f,g,h,i,j,k){return this.atK(0,e,f,g,h,i,0,0,j,k)},
 aaY(d,e,f,g,h,i,j,k,l){return this.atK(0,e,f,g,h,i,0,j,k,l)}}
 C.a3C.prototype={
-R(){return new C.bBg()},
+R(){return new C.bBh()},
 vx(){return this.c.$0()},
 yc(d){return this.d.$1(d)}}
-C.bBg.prototype={
+C.bBh.prototype={
 glr(){var w=this.d
 return w===$?this.d=C.aU6(this.a.vx()):w},
 Z(){this.a4()
-if($.bFZ==null)C.aka().bB(new C.fwm(this),x.b)},
-aCb(d,e){this.l(new C.fwd(this,d))
+if($.bG_==null)C.aka().bB(new C.fwm(this),x.b)},
+aCa(d,e){this.l(new C.fwd(this,d))
 if(e)this.a.yc(d)},
-KO(d){return this.aCb(d,!0)},
-aCa(d,e){var w=null,v=B.a([B.c(d,w,w,w,w,w,w,A.Me,w,w,w),A.aX],x.p)
+KN(d){return this.aCa(d,!0)},
+aC9(d,e){var w=null,v=B.a([B.c(d,w,w,w,w,w,w,A.Me,w,w,w),A.aX],x.p)
 if(e!=null)v.push(e)
 return new B.C(D.bGu,B.A(v,A.l,w,A.e,A.i,0,w,w),w)},
-ai0(d){return this.aCa(d,null)},
+ai0(d){return this.aC9(d,null)},
 ciu(d,e,f,g){var w,v,u,t,s,r,q,p,o,n=null,m=B.a([],x.p)
 for(w=d.length,v=x.W,u=0;u<d.length;d.length===w||(0,B.I)(d),++u){t={}
 s=d[u]
@@ -14889,7 +14889,7 @@ q=s.c
 p=B.v(r)
 o=q==null?n:B.V(q,n,n,n,n,14)
 m.push(new B.C(A.eW,B.iB(o,n,n,new B.b9(g+p,v),B.c(s.b,n,n,n,n,n,n,D.adL,n,n,n),n,new C.fwb(t,f),J.z(r,e),D.kG.j(0.35),n,n,n),n))}return new B.a4(n,36,B.ck(m,n,n,n,n,n,A.aJ,!1),n)},
-aC9(d,e,f,g){return this.ciu(d,e,f,g,x.z)},
+aC8(d,e,f,g){return this.ciu(d,e,f,g,x.z)},
 cu7(){var w,v,u,t,s,r,q,p=null,o=this.glr().gDM(),n=B.a([],x.p)
 for(w=x.W,v=0;v<9;++v){u=D.JT[v]
 t=new B.aP(6,6)
@@ -14904,36 +14904,36 @@ v=l.glr().f===1
 u=l.ai0("STYLE")
 t=B.a([],x.ci)
 for(s=0;s<9;++s){r=D.xP[s]
-t.push(new B.aV(r.a,r.b,r.c))}t=l.aC9(t,l.glr().a,new C.fwe(l),"craft_wmp_style_")
+t.push(new B.aV(r.a,r.b,r.c))}t=l.aC8(t,l.glr().a,new C.fwe(l),"craft_wmp_style_")
 q=l.ai0("DESIGN")
 p=B.a([],x.aS)
 for(o=j.d,n=o.length,s=0;s<n;++s){m=o[s]
 p.push(new B.aV(m.a,m.b,k))}o=x.p
-p=B.a([u,t,q,l.aC9(p,l.glr().gkc(),new C.fwf(l),"craft_wmp_variant_")],o)
+p=B.a([u,t,q,l.aC8(p,l.glr().gkc(),new C.fwf(l),"craft_wmp_variant_")],o)
 if(j.e){u=l.ai0("HOW MANY")
-A.d.u(p,B.a([u,l.aC9(B.a([new B.aV(!1,j.a==="border"?"All round":"Many",A.rA),D.foq],x.eH),l.glr().c,new C.fwg(l),"craft_wmp_one_")],o))}if(w)A.d.u(p,B.a([l.ai0("WHERE"),B.A(B.a([l.cu7(),A.bd,B.E(B.c(D.JT[l.glr().gDM()],k,k,k,k,k,k,A.ae_,k,k,k),1)],o),A.l,k,A.e,A.i,0,k,k)],o))
-p.push(l.aCa("SIZE",B.c(""+A.h.S(l.glr().e*100)+"%",k,k,k,k,k,k,A.BI,k,k,k)))
+A.d.u(p,B.a([u,l.aC8(B.a([new B.aV(!1,j.a==="border"?"All round":"Many",A.rA),D.foq],x.eH),l.glr().c,new C.fwg(l),"craft_wmp_one_")],o))}if(w)A.d.u(p,B.a([l.ai0("WHERE"),B.A(B.a([l.cu7(),A.bd,B.E(B.c(D.JT[l.glr().gDM()],k,k,k,k,k,k,A.ae_,k,k,k),1)],o),A.l,k,A.e,A.i,0,k,k)],o))
+p.push(l.aC9("SIZE",B.c(""+A.h.S(l.glr().e*100)+"%",k,k,k,k,k,k,A.BI,k,k,k)))
 p.push(B.kT(D.kG,k,D.hR9,k,1.8,0.5,new C.fwh(l),new C.fwi(l),l.glr().e))
 u=v&&l.glr().e===1?k:new C.fwj(l)
-p.push(l.aCa("VISIBILITY",B.bG(!1,B.c(v?"Default":"Reset to default",k,k,k,k,k,k,D.adL,k,k,k),k,k,!0,D.hR8,k,k,u,k,k)))
+p.push(l.aC9("VISIBILITY",B.bG(!1,B.c(v?"Default":"Reset to default",k,k,k,k,k,k,D.adL,k,k,k),k,k,!0,D.hR8,k,k,u,k,k)))
 p.push(B.A(B.a([D.hn7,B.E(B.kT(D.kG,k,D.hRa,k,2.5,0.3,new C.fwk(l),new C.fwl(l),l.glr().f),1),D.hjX],o),A.l,k,A.e,A.i,0,k,k))
-return C.cho(B.w(p,A.al,k,A.e,A.P,0,A.p),D.arV,k,520,D.bJv,!0,"Style, design, where it goes, size and how strong it prints.","NGMY watermark")}}
+return C.chp(B.w(p,A.al,k,A.e,A.P,0,A.p),D.arV,k,520,D.bJv,!0,"Style, design, where it goes, size and how strong it prints.","NGMY watermark")}}
 C.b3D.prototype={
 C(d){var w=null
 return B.fJ(B.aE(!1,A.a3,!0,w,B.aN(!1,w,!0,B.q(w,D.c0q,A.f,w,w,new B.p(A.c,w,B.K(D.kG,A.r,2),w,B.a([new B.ac(0,A.G,D.kG.j(0.3),A.J,10)],x.V),w,A.a6),w,44,w,w,w,w,w,44),A.cz,!0,w,w,w,w,D.hR7,w,w,w,w,w,w,this.c,w,w,w,w,w,w,w),A.f,A.L,0,w,w,A.cz,w,w,A.ai),w,"NGMY watermark",w,w,w)}}
 C.asz.prototype={
-R(){return new C.bp1(B.S(x.N,x.B))},
+R(){return new C.bp2(B.S(x.N,x.B))},
 nP(d){return this.e.$1(d)}}
-C.bp1.prototype={
+C.bp2.prototype={
 Z(){this.a4()
-if($.bFZ==null)C.aka().bB(new C.e3w(this),x.b)},
+if($.bG_==null)C.aka().bB(new C.e3x(this),x.b)},
 cpS(d){var w,v=this,u=v.a.c,t=C.a59(u)
 t=t==null?null:t.b.a
 w=u.a+"|"+B.v(t)
 if(w!==v.e){v.d.a7(0)
 v.e=w}u=v.d
 t=u.h(0,d)
-if(t==null){t=new C.e3t(v,d).$0()
+if(t==null){t=new C.e3u(v,d).$0()
 u.n(0,d,t)
 u=t}else u=t
 return u},
@@ -14941,7 +14941,7 @@ C(d){var w,v,u,t,s,r,q,p,o,n=this,m=null,l=x.p,k=B.a([],l)
 for(w=x.W,v=0;v<9;++v){u=D.xP[v]
 t=u.a
 s=n.a
-r=s.f?new C.e3u(n,u):m
+r=s.f?new C.e3v(n,u):m
 q=new B.aP(8,8)
 s=s.d===t
 p=s?D.kG:A.aS
@@ -14952,7 +14952,7 @@ s=n.a.d===t?A.ek:A.ab
 k.push(new B.C(A.i5,B.aA(m,B.w(B.a([q,A.at,B.c(u.b,m,m,m,m,m,m,new B.G(!0,s,m,m,m,m,10.5,A.O,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,m,m)],l),A.l,m,A.e,A.i,0,A.p),A.y,!1,new B.b9("craft_wm_"+t,w),m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,r,m,m,m,m,m,m,!1,A.a4),m))}return new B.a4(m,132,B.ck(k,m,m,m,m,m,A.aJ,!1),m)}}
 C.Lv.prototype={}
 C.aCr.prototype={}
-C.wW.prototype={}
+C.wV.prototype={}
 C.f9c.prototype={
 ea(d){var w,v,u=x.n,t=B.a([],u)
 for(w=J.aL(d);w.A();){v=w.gO(w)
@@ -14980,7 +14980,7 @@ t=r.b
 v=i?8:11
 u=i?"craft_from_":"craft_to_"
 this.d7P(0,d,s,t,r.c-s,r.d-t,w.a,u,v)},
-aHB(d,e,f,g,h){return this.bgY(d,e,f,g,h,!1)},
+aHz(d,e,f,g,h){return this.bgY(d,e,f,g,h,!1)},
 bnw(d,e,f,g,h){var w=A.h.b8(d*1000),v=A.h.b8(e*1000)
 w=B.a([w/1000,v/1000,f,this.a.f,h],x.G)
 if(g)w.push(1)
@@ -15047,17 +15047,17 @@ yn(d,e,f,g,h,i,j,k){return this.pI(0,e,f,g,h,i,A.K,!1,null,"craft_t_",j,k,0)},
 WO(d,e,f,g,h,i,j,k){return this.pI(0,e,f,g,h,i,A.K,!1,null,"craft_t_",!1,j,k)},
 AO(d,e,f,g,h,i,j){return this.pI(0,e,f,g,h,i,A.K,!1,null,"craft_t_",!1,j,0)},
 bpC(d,e,f,g,h,i,j,k,l){return this.pI(0,e,f,g,h,i,A.K,!1,j,"craft_t_",k,l,0)},
-aNH(d,e,f,g,h,i,j,k,l,m){return this.pI(0,e,f,g,h,i,j,k,l,"craft_t_",!1,m,0)},
+aNF(d,e,f,g,h,i,j,k,l,m){return this.pI(0,e,f,g,h,i,j,k,l,"craft_t_",!1,m,0)},
 d7Q(d,e,f,g,h,i,j,k,l){return this.pI(0,e,f,g,h,i,j,!1,null,"craft_t_",k,l,0)},
 WP(d,e,f,g,h,i,j,k,l,m){return this.pI(0,e,f,g,h,i,A.K,!1,j,"craft_t_",k,l,m)},
-aNF(d,e,f,g,h,i,j,k){return this.pI(0,e,f,g,h,i,A.K,!1,j,"craft_t_",!1,k,0)},
+aND(d,e,f,g,h,i,j,k){return this.pI(0,e,f,g,h,i,A.K,!1,j,"craft_t_",!1,k,0)},
 d7O(d,e,f,g,h,i,j,k){return this.pI(0,e,f,g,h,i,A.K,j,null,"craft_t_",!1,k,0)},
 d7R(d,e,f,g,h,i,j,k,l){return this.pI(0,e,f,g,h,i,A.K,j,null,"craft_t_",!1,k,l)},
 d7S(d,e,f,g,h,i,j,k,l){return this.pI(0,e,f,g,h,i,A.K,!1,j,"craft_t_",!1,k,l)},
 a9u(d,e,f,g,h,i,j,k,l,m,n,o){return this.pI(0,e,f,g,h,i,j,k,l,"craft_t_",m,n,o)},
 d7U(d,e,f,g,h,i,j,k,l,m){return this.pI(0,e,f,g,h,i,A.K,j,k,"craft_t_",!1,l,m)},
 d7X(d,e,f,g,h,i,j,k,l){return this.a9u(0,d,e-g/2,f-h/2,g,h,A.K,i,j,!1,k,l)},
-aI5(d,e,f){var w,v,u,t,s,r,q=this
+aI3(d,e,f){var w,v,u,t,s,r,q=this
 if(e!=null)q.r.push(B.a([A.n.b8(400)/1000,A.h.b8(f*1000)/1000,e],x.G))
 w=x.N
 v=x.K
@@ -15085,44 +15085,44 @@ w=C.cC()
 v=B.a([r],x.u)
 A.d.u(v,q.w)
 return C.ri(4294967295,null,0,0,v,w,D.qq,"","",d,D.dx)},
-C(d){return this.aI5(d,null,10.62)},
-kJ(d,e){return this.aI5(d,e,10.62)}}
+C(d){return this.aI3(d,null,10.62)},
+kJ(d,e){return this.aI3(d,e,10.62)}}
 C.aDB.prototype={
 a9(){return"_EnvStyle."+this.b}}
 C.Y6.prototype={}
 C.asy.prototype={
-C(d){return B.cg(new C.chq(this))}}
+C(d){return B.cg(new C.chr(this))}}
 C.a0o.prototype={
-R(){return new C.bhi(B.S(x.S,x.iJ))}}
-C.bhi.prototype={
+R(){return new C.bhj(B.S(x.S,x.iJ))}}
+C.bhj.prototype={
 Z(){this.a4()
 C.aka()},
 C(d){var w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=null,i=B.R(d).ax.a===A.I,h=i?D.Os:A.akG,g=i?D.tu:A.c,f=i?A.c:A.a_,e=i?A.aR:A.ao
 if(k.e==="All")w=$.a5v()
 else{v=$.a5v()
 u=B.T(v).k("X<1>")
-w=B.B(new B.X(v,new C.des(k),u),u.k("L.E"))}v=x.p
-u=B.eR(B.a([new B.C(A.Pv,B.at(B.aE(!1,A.a3,!0,j,B.aN(!1,B.n(99),!0,B.eK(D.fxk,j,new B.p(j,j,j,B.n(99),j,D.a68,A.m),32,A.ez,j),j,!0,j,j,j,j,D.hR0,j,j,j,j,j,j,new C.det(k,d),j,j,j,j,j,j,j),A.f,A.L,0,j,j,j,j,j,A.ai),j,j,j),j)],v),j,j,!0,!0,h,j,1,j,j,0,!1,j,!1,f,j,j,j,!0,j,j,j,j,j,D.hlT,j,j,j,1,j,!0)
+w=B.B(new B.X(v,new C.det(k),u),u.k("L.E"))}v=x.p
+u=B.eR(B.a([new B.C(A.Pv,B.at(B.aE(!1,A.a3,!0,j,B.aN(!1,B.n(99),!0,B.eK(D.fxk,j,new B.p(j,j,j,B.n(99),j,D.a68,A.m),32,A.ez,j),j,!0,j,j,j,j,D.hR0,j,j,j,j,j,j,new C.deu(k,d),j,j,j,j,j,j,j),A.f,A.L,0,j,j,j,j,j,A.ai),j,j,j),j)],v),j,j,!0,!0,h,j,1,j,j,0,!1,j,!1,f,j,j,j,!0,j,j,j,j,j,D.hlT,j,j,j,1,j,!0)
 t=B.c("Print, cut on the thin solid lines, fold on the light dashed lines and glue the grey tabs. Every design is a Letter page; print it at Actual size (100%).",j,j,j,j,j,j,B.l(j,j,e,j,j,j,j,j,j,j,j,12.5,j,j,j,j,1.35,!0,j,j,j,j,j,j,j,j),j,j,j)
 s=B.a([],v)
 for(r=x.O,q=0;q<6;++q){p=k.d
-s.push(new B.C(A.i5,B.iB(B.q(j,j,A.f,j,j,new B.p(j,j,j,j,j,new B.a7(A.a5,A.a9,A.w,B.a([B.b0(D.me[q].b),B.b0(D.me[q].c)],r),j,j),A.a6),j,16,j,j,j,j,j,16),j,j,j,B.c(D.me[q].a,j,j,j,j,j,j,A.nF,j,j,j),j,new C.deu(k,q),p===q,j,j,j,j),j))}s=B.ck(s,j,j,A.ez,j,j,A.aJ,!1)
+s.push(new B.C(A.i5,B.iB(B.q(j,j,A.f,j,j,new B.p(j,j,j,j,j,new B.a7(A.a5,A.a9,A.w,B.a([B.b0(D.me[q].b),B.b0(D.me[q].c)],r),j,j),A.a6),j,16,j,j,j,j,j,16),j,j,j,B.c(D.me[q].a,j,j,j,j,j,j,A.nF,j,j,j),j,new C.dev(k,q),p===q,j,j,j,j),j))}s=B.ck(s,j,j,A.ez,j,j,A.aJ,!1)
 r=B.a([],v)
 for(p=B.a(["All"],x.s),A.d.u(p,D.dy_),o=p.length,n=0;n<p.length;p.length===o||(0,B.I)(p),++n){m=p[n]
 l=k.e
-r.push(new B.C(A.i5,B.iB(j,j,j,j,B.c(m,j,j,j,j,j,j,A.nF,j,j,j),j,new C.dev(k,m),l===m,j,j,j,j),j))}return B.c6(u,h,B.bm(!0,B.w(B.a([new B.C(A.vn,t,j),new B.a4(j,40,s,j),A.aj,new B.a4(j,40,B.ck(r,j,j,A.ez,j,j,A.aJ,!1),j),A.N,B.E(B.at(new B.cO(A.Gx,B.ip(!0,j,j,A.y,D.fED,new C.dew(k,w,g,f,e),w.length,U.aox,j,A.ah,!1),j),j,j,j),1)],v),A.B,j,A.e,A.i,0,A.p),!0,!1,A.ag,!0,!1),j,!1,!1,j,j)}}
+r.push(new B.C(A.i5,B.iB(j,j,j,j,B.c(m,j,j,j,j,j,j,A.nF,j,j,j),j,new C.dew(k,m),l===m,j,j,j,j),j))}return B.c6(u,h,B.bm(!0,B.w(B.a([new B.C(A.vn,t,j),new B.a4(j,40,s,j),A.aj,new B.a4(j,40,B.ck(r,j,j,A.ez,j,j,A.aJ,!1),j),A.N,B.E(B.at(new B.cO(A.Gx,B.ip(!0,j,j,A.y,D.fED,new C.dex(k,w,g,f,e),w.length,U.aox,j,A.ah,!1),j),j,j,j),1)],v),A.B,j,A.e,A.i,0,A.p),!0,!1,A.ag,!0,!1),j,!1,!1,j,j)}}
 C.Y7.prototype={
 R(){return new C.aIg()}}
 C.aIg.prototype={
 Z(){var w=this
 w.a4()
-B.fVK(w.a.c,null).bB(new C.eDe(),x.aH).bB(new C.eDf(w),x.b)
+B.fVK(w.a.c,null).bB(new C.eDf(),x.aH).bB(new C.eDg(w),x.b)
 w.a.toString},
-gaSV(){var w=D.aCT[this.e].b
+gaST(){var w=D.aCT[this.e].b
 if(w==null){w=this.d
 w=w==null?1:w.c/w.d}return w},
-gaCc(){var w,v,u,t,s,r=this,q=r.d,p=q.c,o=q.d
-q=r.gaSV()
+gaCb(){var w,v,u,t,s,r=this,q=r.d,p=q.c,o=q.d
+q=r.gaST()
 w=r.f
 v=r.r
 u=r.w
@@ -15140,9 +15140,9 @@ a1M(){var w=0,v=B.j(x.H),u,t=2,s=[],r=this,q,p,o,n,m,l,k,j,i,h,g,f
 var $async$a1M=B.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:g=r.d
 if(g==null||r.y){w=1
-break}r.l(new C.eD1(r))
+break}r.l(new C.eD2(r))
 t=4
-q=r.gaCc()
+q=r.gaCb()
 j=q
 p=Math.min(1600,j.c-j.a)
 j=q
@@ -15169,7 +15169,7 @@ w=6
 break
 case 4:t=3
 f=s.pop()
-if(r.c!=null){r.l(new C.eD2(r))
+if(r.c!=null){r.l(new C.eD3(r))
 r.c.M(x.q).f.T(D.fHN)}w=6
 break
 case 3:w=2
@@ -15177,14 +15177,14 @@ break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$a1M,v)},
-C(d){var w,v,u,t=this,s=null,r=t.d,q=B.aI(s,s,s,s,A.lJ,s,s,s,new C.eD8(d),s,s,s,s,s,s),p=x.p
+C(d){var w,v,u,t=this,s=null,r=t.d,q=B.aI(s,s,s,s,A.lJ,s,s,s,new C.eD9(d),s,s,s,s,s,s),p=x.p
 q=B.eR(B.a([B.bG(!1,D.hn4,s,s,!0,s,s,s,t.y||r==null?s:t.gciv(),s,s)],p),s,s,!0,!0,A.D4,s,1,!0,s,0,!1,s,!1,s,s,q,s,!0,s,s,s,s,s,D.hrd,s,s,s,1,s,!0)
 if(r==null)p=A.l5
-else{w=B.E(new B.C(A.bR,B.at(new B.fD(t.gaSV(),B.cg(new C.eD9(t,r)),s),s,s,s),s),1)
+else{w=B.E(new B.C(A.bR,B.at(new B.fD(t.gaST(),B.cg(new C.eDa(t,r)),s),s,s,s),s),1)
 v=B.a([],p)
-for(u=0;u<6;++u)v.push(new B.C(A.i5,B.iB(s,s,s,s,B.c(D.aCT[u].a,s,s,s,s,s,s,A.adI,s,s,s),s,new C.eDa(t,u),t.e===u,s,s,s,s),s))
-p=B.w(B.a([w,B.q(s,B.bm(!0,B.w(B.a([new B.a4(s,40,B.ck(v,s,s,s,s,s,A.aJ,!1),s),B.A(B.a([D.c5w,B.E(B.kT(s,s,s,s,6,1,s,new C.eDb(t),t.f),1),D.c52],p),A.l,s,A.e,A.i,0,s,s),D.hke,A.aj,B.bG(!1,D.hjV,s,s,!0,s,s,s,new C.eDc(t,d),s,s)],p),A.l,s,A.e,A.P,0,A.p),!0,!1,A.ag,!0,!1),A.f,D.Os,s,s,s,s,s,s,D.bIT,s,s,s)],p),A.l,s,A.e,A.i,0,A.p)}return B.c6(q,A.D4,p,s,!1,!1,s,s)}}
-C.bhm.prototype={
+for(u=0;u<6;++u)v.push(new B.C(A.i5,B.iB(s,s,s,s,B.c(D.aCT[u].a,s,s,s,s,s,s,A.adI,s,s,s),s,new C.eDb(t,u),t.e===u,s,s,s,s),s))
+p=B.w(B.a([w,B.q(s,B.bm(!0,B.w(B.a([new B.a4(s,40,B.ck(v,s,s,s,s,s,A.aJ,!1),s),B.A(B.a([D.c5w,B.E(B.kT(s,s,s,s,6,1,s,new C.eDc(t),t.f),1),D.c52],p),A.l,s,A.e,A.i,0,s,s),D.hke,A.aj,B.bG(!1,D.hjV,s,s,!0,s,s,s,new C.eDd(t,d),s,s)],p),A.l,s,A.e,A.P,0,A.p),!0,!1,A.ag,!0,!1),A.f,D.Os,s,s,s,s,s,s,D.bIT,s,s,s)],p),A.l,s,A.e,A.i,0,A.p)}return B.c6(q,A.D4,p,s,!1,!1,s,s)}}
+C.bhn.prototype={
 a5(d,e){var w
 $.U()
 w=B.M()
@@ -15196,8 +15196,8 @@ R(){var w=$.ay(),v=x.ft
 return new C.aJL(new B.au(A.aw,w),new B.au(new B.bd("NGMY",A.bb,A.aP),w),new B.cB(null,v),new B.cB(null,v),A.d.gH(D.a8y),"quote"+1000*Date.now(),B.a([],x.t),B.aR(x.S),A.K)}}
 C.pq.prototype={}
 C.aJL.prototype={
-gb0a(){var w,v,u=this
-if(u.p1)w=new B.rZ(1,u.p2,0.9,u.p3).jq().m()&16777215
+gb09(){var w,v,u=this
+if(u.p1)w=new B.rY(1,u.p2,0.9,u.p3).jq().m()&16777215
 else{v=u.k4
 w=v==null?null:v&16777215}if(w==null)return 0
 return(A.n.D(A.h.S(u.ok*255),0,255)<<24|w)>>>0},
@@ -15270,7 +15270,7 @@ break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$S5,v)},
-b9G(){var w=this
+b9F(){var w=this
 w.RG=w.R8=0
 w.ry=w.rx=1
 w.xr=w.x2=w.x1=w.to=0
@@ -15283,9 +15283,9 @@ w.bG=0.5
 w.aX=1
 w.bJ=w.bZ=w.bw=0
 w.ck=w.cR=!1},
-b20(d,e,f,g,h,i,j,a0,a1){var w,v,u,t,s,r,q,p,o,n=1-g,m=n*0.2126,l=n*0.7152,k=n*0.0722
+b2_(d,e,f,g,h,i,j,a0,a1){var w,v,u,t,s,r,q,p,o,n=1-g,m=n*0.2126,l=n*0.7152,k=n*0.0722
 n=x.n
-w=C.bGd(B.a([m+g,l,k,0,0,m,l+g,k,0,0,m,l,k+g,0,0,0,0,0,1,0],n),D.dEw)
+w=C.bGe(B.a([m+g,l,k,0,0,m,l+g,k,0,0,m,l,k+g,0,0,0,0,0,1,0],n),D.dEw)
 if(Math.abs(j)>0.5){v=j*3.141592653589793/180
 u=Math.cos(v)
 t=Math.sin(v)
@@ -15293,18 +15293,18 @@ s=0.715-u*0.715
 r=t*0.715
 q=0.072-u*0.072
 p=0.213-u*0.213
-w=C.bGd(B.a([0.213+u*0.787-t*0.213,s-r,q+t*0.928,0,0,p+t*0.143,0.715+u*0.285+t*0.14,q-t*0.283,0,0,p-t*0.787,s+r,0.072+u*0.928+t*0.072,0,0,0,0,0,1,0],n),w)}o=128*(1-f)+d*255
+w=C.bGe(B.a([0.213+u*0.787-t*0.213,s-r,q+t*0.928,0,0,p+t*0.143,0.715+u*0.285+t*0.14,q-t*0.283,0,0,p-t*0.787,s+r,0.072+u*0.928+t*0.072,0,0,0,0,0,1,0],n),w)}o=128*(1-f)+d*255
 n=h*25
-w=C.bGd(C.huA(Math.pow(2,e)*f,o+n,o-i*25,o-n+i*12),w)
+w=C.bGe(C.huA(Math.pow(2,e)*f,o+n,o-i*25,o-n+i*12),w)
 if(a0>0){n=a0*255*0.25
-w=C.bGd(C.huA(1-a0*0.5,n,n,n),w)}return a1?C.bGd(C.huA(-1,255,255,255),w):w},
-aGa(){var w,v,u=B.ag("\\S+",!0,!1,!1,!1).l6(0,this.d.a.a),t=B.B(u,B.a3(u).k("L.E"))
+w=C.bGe(C.huA(1-a0*0.5,n,n,n),w)}return a1?C.bGe(C.huA(-1,255,255,255),w):w},
+aG8(){var w,v,u=B.ag("\\S+",!0,!1,!1,!1).l6(0,this.d.a.a),t=B.B(u,B.a3(u).k("L.E"))
 for(u=this.db;w=u.length,v=t.length,w<v;)u.push(0)
 if(w>v)A.d.ym(u,v,w)
 this.dx.q_(new C.feQ(t),!0)
 return t},
 bci(a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=e.w
-e.aGa()
+e.aG8()
 w=C.iI_(e.d.a.a,e.db)
 v=e.e.a.a
 u=e.y
@@ -15323,7 +15323,7 @@ i=e.go
 h=e.k1
 g=e.k2
 f=e.k3
-return C.iDU(d,k,v,a0,j,e.gb0a(),e.ax,i,u,q,p,r,t,s,w,g,h,f,n,l,o,m)},
+return C.iDU(d,k,v,a0,j,e.gb09(),e.ax,i,u,q,p,r,t,s,w,g,h,f,n,l,o,m)},
 cGJ(){return this.bci(null)},
 EO(){var w=0,v=B.j(x.nh),u,t=this,s,r,q
 var $async$EO=B.e(function(d,e){if(d===1)return B.f(e,v)
@@ -15431,15 +15431,15 @@ return B.i($async$C2,v)},
 ct7(){var w=this.p4
 w.toString
 return B.cg(new C.fez(this,w))},
-b59(d,e){var w=null
+b58(d,e){var w=null
 return B.bB(w,w,w,w,w,D.fSU,w,w,!0,new B.b6(4,B.n(16),S.wH),w,w,w,w,w,D.tu,!0,w,w,w,w,new B.b6(4,B.n(16),D.b9W),w,w,w,w,w,w,w,w,A.G0,e,w,w,w,w,w,w,w,D.fYF,d,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w)},
 zl(d,e){var w=null,v=x.p,u=B.a([],v)
 A.d.u(u,B.a([B.V(e,A.b4,w,w,w,15),A.b6],v))
 u.push(B.c(d,w,w,w,w,w,w,D.b_u,w,w,w))
 return new B.C(H.aoc,B.A(u,A.l,w,A.e,A.i,0,w,w),w)},
-b58(d,e){var w=null,v=B.n(18),u=B.K(A.bz,A.r,1)
+b57(d,e){var w=null,v=B.n(18),u=B.K(A.bz,A.r,1)
 return B.q(w,B.aE(!1,A.a3,!0,w,d,A.f,w,0,w,w,w,w,w,A.hU),A.f,w,w,new B.p(D.tu,w,u,v,w,w,A.m),w,w,w,w,e,w,w,1/0)},
-wR(d){return this.b58(d,A.bE)},
+wR(d){return this.b57(d,A.bE)},
 p6(d,e,f,g){var w,v,u,t,s,r=null,q=g!=null,p=f?A.u7:r
 if(f)w=r
 else w=A.c.j(q?0.07:0.03)
@@ -15451,12 +15451,12 @@ if(e!=null)A.d.u(s,B.a([B.V(e,q?A.c:A.jY,r,r,r,16),A.b6],t))
 s.push(B.c(d,r,r,r,r,r,r,B.l(r,r,q?A.c:A.jY,r,r,r,r,r,r,r,r,12.5,r,r,A.C,r,r,!0,r,r,r,r,r,r,r,r),r,r,r))
 return B.aA(r,B.cY(r,B.A(s,A.l,r,A.e,A.P,0,r,r),r,r,A.b0,new B.p(w,r,u,v,r,p,A.m),A.hg,r,r,r,r,A.Dp,r,r,r),A.y,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,g,r,r,r,r,r,r,!1,A.a4)},
 ajZ(d,e,f){return this.p6(d,null,e,f)},
-aCg(d,e,f,g,h,i,j){var w=null,v=B.n(12),u=g?A.b4.j(0.28):A.c.j(0.05),t=g?A.eQ:A.bz,s=x.p
+aCf(d,e,f,g,h,i,j){var w=null,v=B.n(12),u=g?A.b4.j(0.28):A.c.j(0.05),t=g?A.eQ:A.bz,s=x.p
 v=B.a([B.cY(w,d,w,w,A.b0,new B.p(u,w,B.K(t,A.r,g?2:1),v,w,w,A.m),A.hg,w,e,w,w,new B.Q(i,i,i,i),w,w,j)],s)
 u=g?A.c:A.aE
 A.d.u(v,B.a([A.at,B.c(f,w,1,A.a2,w,w,w,B.l(w,w,u,w,w,w,w,w,w,w,w,j<54?8.5:10.5,w,w,A.O,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],s))
 return B.aA(w,new B.a4(j,w,B.w(v,A.l,w,A.e,A.P,0,A.p),w),A.y,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,h,w,w,w,w,w,w,!1,A.a4)},
-b5c(d,e,f,g,h,i){return this.aCg(d,e,f,g,h,5,i)},
+b5b(d,e,f,g,h,i){return this.aCf(d,e,f,g,h,5,i)},
 kG(d,e,f,g,h,i,j){var w,v,u=null,t=x.p,s=B.a([B.E(B.c(d,u,u,u,u,u,u,F.aZf,u,u,u),1)],t)
 if(i!=null&&Math.abs(e-i)>0.001)s.push(B.aA(u,D.eLD,A.y,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,new C.feM(this,h,i),u,u,u,u,u,u,!1,A.a4))
 w=A.c.j(0.08)
@@ -15480,14 +15480,14 @@ n.push(B.aA(o,B.q(o,t,A.f,o,o,new B.p(s,o,new B.bE(p,p,p,p),o,o,o,A.a6),o,34,o,o
 bTy(){var w,v,u,t,s,r,q,p,o=this,n=null
 if(o.x==="All")w=D.a8y
 else{v=x.hH
-w=B.B(new B.X(D.a8y,new C.fdS(o),v),v.k("L.E"))}v=B.aO(n,A.M,!1,n,!0,A.t,n,B.aQ(),o.d,n,n,n,n,n,2,o.b59("Your quote",o.w.y),A.y,!0,n,!0,n,!1,n,A.am,n,n,n,n,n,n,n,280,n,4,2,n,!1,"\u2022",n,new C.fdT(o),n,n,n,!1,n,n,!1,n,!0,n,A.ad,n,n,n,n,n,n,n,n,n,n,n,A.ae1,!0,A.a8,n,A.an,n,n,n,n)
-u=B.aO(n,A.M,!1,n,!0,A.t,n,B.aQ(),o.e,n,n,n,n,n,2,o.b59("Who said it","NGMY"),A.y,!0,n,!0,n,!1,n,A.am,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,new C.fdU(o),n,n,n,!1,n,n,!1,n,!0,n,A.ad,n,n,n,n,n,n,n,n,n,n,n,A.dr,!0,A.a8,n,A.an,n,n,n,n)
+w=B.B(new B.X(D.a8y,new C.fdS(o),v),v.k("L.E"))}v=B.aO(n,A.M,!1,n,!0,A.t,n,B.aQ(),o.d,n,n,n,n,n,2,o.b58("Your quote",o.w.y),A.y,!0,n,!0,n,!1,n,A.am,n,n,n,n,n,n,n,280,n,4,2,n,!1,"\u2022",n,new C.fdT(o),n,n,n,!1,n,n,!1,n,!0,n,A.ad,n,n,n,n,n,n,n,n,n,n,n,A.ae1,!0,A.a8,n,A.an,n,n,n,n)
+u=B.aO(n,A.M,!1,n,!0,A.t,n,B.aQ(),o.e,n,n,n,n,n,2,o.b58("Who said it","NGMY"),A.y,!0,n,!0,n,!1,n,A.am,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,new C.fdU(o),n,n,n,!1,n,n,!1,n,!0,n,A.ad,n,n,n,n,n,n,n,n,n,n,n,A.dr,!0,A.a8,n,A.an,n,n,n,n)
 t=o.zl("DESIGNS",A.vA)
 s=x.p
 r=B.a([],s)
-for(q=0;q<6;++q){p=D.d9Z[q]
-r.push(new B.C(A.i5,o.ajZ(p,o.x===p,new C.fdV(o,p)),n))}return B.w(B.a([v,A.S,u,t,B.cb(B.A(r,A.l,n,A.e,A.i,0,n,n),A.t,n,A.y,n,n,n,n,n,A.aJ),A.ae,new B.a4(n,118,B.i_(A.t,n,new C.fdW(o,w),w.length,n,n,A.aJ,new C.fdX(),!1),n),A.N,o.b58(B.w(B.a([B.ji(A.b4,n,n,A.ag,!0,new C.fdY(o),n,D.haO,n,D.h6U,o.k3),B.ji(A.b4,n,n,A.ag,!0,new C.fdZ(o),n,n,n,D.h3V,o.k2)],s),A.l,n,A.e,A.i,0,A.p),A.aoM)],s),A.B,n,A.e,A.i,0,A.p)},
-cQ_(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5=this,a6=null,a7=a5.aGa()
+for(q=0;q<6;++q){p=D.da_[q]
+r.push(new B.C(A.i5,o.ajZ(p,o.x===p,new C.fdV(o,p)),n))}return B.w(B.a([v,A.S,u,t,B.cb(B.A(r,A.l,n,A.e,A.i,0,n,n),A.t,n,A.y,n,n,n,n,n,A.aJ),A.ae,new B.a4(n,118,B.i_(A.t,n,new C.fdW(o,w),w.length,n,n,A.aJ,new C.fdX(),!1),n),A.N,o.b57(B.w(B.a([B.ji(A.b4,n,n,A.ag,!0,new C.fdY(o),n,D.haO,n,D.h6U,o.k3),B.ji(A.b4,n,n,A.ag,!0,new C.fdZ(o),n,n,n,D.h3V,o.k2)],s),A.l,n,A.e,A.i,0,A.p),A.aoM)],s),A.B,n,A.e,A.i,0,A.p)},
+cQ_(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5=this,a6=null,a7=a5.aG8()
 if(a7.length===0)return a5.wR(B.c("Type your quote on the Design tab. Every word will show up here so you can make it bigger, normal or smaller.",a6,a6,a6,a6,a6,a6,D.M7,a6,a6,a6))
 w=a5.d.a.a
 v=B.a([],x.t)
@@ -15540,7 +15540,7 @@ k=q.amr(k,new C.ff0(q),D.dmY)
 w=q.p1
 v=w?A.c:A.aS
 n=B.a([n,A.S,m,l,B.bV(A.bF,B.a([k,B.aA(p,B.q(p,D.c16,A.f,p,p,new B.p(p,p,B.K(v,A.r,w?3:1),p,p,D.fKr,A.a6),p,34,p,p,p,p,p,34),A.y,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,new C.ff3(q),p,p,p,p,p,p,!1,A.a4)],o),A.wB,p,10,10),A.aj,B.c("Add a coloured band behind the words, with any word design. The first circle turns it off.",p,p,p,p,p,p,D.M7,p,p,p)],o)
-if(q.gb0a()!==0){m=B.a([],o)
+if(q.gb09()!==0){m=B.a([],o)
 if(q.p1){l=q.p2
 l=q.am1("Colour",l,0,360,new C.ff4(q),""+A.h.S(l)+"\xb0")
 k=q.p3
@@ -15549,7 +15549,7 @@ m.push(q.kG("Strength",l,0.15,1,new C.ff6(q),1,""+A.h.S(l*100)+"%"))
 A.d.u(n,B.a([A.S,q.wR(B.w(m,A.l,p,A.e,A.i,0,A.p))],o))}n.push(q.zl("LOOK",A.xF))
 m=B.a([q.p6("Bold",I.asS,q.fy,new C.ff7(q)),q.p6("Italic",I.asT,q.go,new C.ff8(q))],o)
 for(u=0;u<3;++u){l={}
-k=D.dbn[u]
+k=D.dbo[u]
 l.a=null
 t=k.a
 l.a=t
@@ -15573,8 +15573,8 @@ ct8(){var w,v,u,t,s,r=this,q=null,p=r.p4
 if(p==null){w=B.n(22)
 v=B.K(A.b4.j(0.6),A.r,1.6)
 u=B.a([A.b4.j(0.18),A.bH.j(0.12)],x.O)
-return B.aA(q,B.q(q,B.w(B.a([B.q(q,D.c72,A.f,q,q,L.ahp,q,62,q,q,q,q,q,62),A.az,D.h8f,A.aj,D.hd8],x.p),A.l,q,A.e,A.i,0,A.p),A.f,q,q,new B.p(D.tu,q,v,w,q,new B.a7(A.a5,A.a9,A.w,u,q,q),A.m),q,q,q,q,D.bKa,q,q,1/0),A.y,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,r.gb5b(),q,q,q,q,q,q,!1,A.a4)}w=x.p
-v=B.A(B.a([B.bv(B.n(12),new B.a4(46,62,B.ha(p,A.z,120,q,A.cr,A.c1,!1,q,!1,q,q),q),A.ap),A.bd,B.E(B.w(B.a([D.h7K,A.N,B.bV(A.bF,B.a([r.p6("Change",A.k4,!1,r.gb5b()),r.p6("Remove",A.es,!1,new C.feD(r))],w),A.bp,q,6,6)],w),A.B,q,A.e,A.i,0,A.p),1)],w),A.l,q,A.e,A.i,0,q,q)
+return B.aA(q,B.q(q,B.w(B.a([B.q(q,D.c72,A.f,q,q,L.ahp,q,62,q,q,q,q,q,62),A.az,D.h8f,A.aj,D.hd8],x.p),A.l,q,A.e,A.i,0,A.p),A.f,q,q,new B.p(D.tu,q,v,w,q,new B.a7(A.a5,A.a9,A.w,u,q,q),A.m),q,q,q,q,D.bKa,q,q,1/0),A.y,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,r.gb5a(),q,q,q,q,q,q,!1,A.a4)}w=x.p
+v=B.A(B.a([B.bv(B.n(12),new B.a4(46,62,B.ha(p,A.z,120,q,A.cr,A.c1,!1,q,!1,q,q),q),A.ap),A.bd,B.E(B.w(B.a([D.h7K,A.N,B.bV(A.bF,B.a([r.p6("Change",A.k4,!1,r.gb5a()),r.p6("Remove",A.es,!1,new C.feD(r))],w),A.bp,q,6,6)],w),A.B,q,A.e,A.i,0,A.p),1)],w),A.l,q,A.e,A.i,0,q,q)
 u=B.a([],w)
 for(t=0;t<5;++t){s=D.dw5[t]
 u.push(r.p6(s.b,s.a,r.at===t,new C.feE(r,t)))}u=B.bV(A.bF,u,A.bp,q,8,8)
@@ -15656,7 +15656,7 @@ u=D.Ew[w]
 v.a=null
 t=v.a=u.a
 if(t.length!==0){s=p.cx
-i.push(p.b5c(n.$2(t,p.cy),62,u.b,s===t,new C.fen(v,p),62))}}i=B.bV(A.bF,i,A.bp,o,8,8)
+i.push(p.b5b(n.$2(t,p.cy),62,u.b,s===t,new C.fen(v,p),62))}}i=B.bV(A.bF,i,A.bp,o,8,8)
 v=p.zl("RING",A.q6)
 u=B.a([],m)
 for(w=0;w<11;++w){s={}
@@ -15664,10 +15664,10 @@ r=D.Ep[w]
 s.a=null
 t=s.a=r.a
 q=p.cy
-u.push(p.b5c(n.$2(p.cx,t),62,r.b,q===t,new C.feo(s,p),62))}u=B.bV(A.bF,u,A.bp,o,8,8)
+u.push(p.b5b(n.$2(p.cx,t),62,r.b,q===t,new C.feo(s,p),62))}u=B.bV(A.bF,u,A.bp,o,8,8)
 s=p.CW
 return B.w(B.a([l,A.at,k,j,i,v,u,A.ae,p.wR(p.kG("Size",s,0.12,0.4,new C.fep(p),0.22,""+A.h.S(s*100)))],m),A.B,o,A.e,A.i,0,A.p)},
-b8i(d){return new B.a4(null,d,new B.fD(0.5625,B.cg(new C.feJ(this)),null),null)},
+b8h(d){return new B.a4(null,d,new B.fD(0.5625,B.cg(new C.feJ(this)),null),null)},
 cJU(){var w,v,u,t,s,r,q=null,p=A.c.j(0.05),o=B.n(18),n=B.K(A.bz,A.r,1),m=x.p,l=B.a([],m)
 for(w=0;w<6;++w){v=this.as===w
 u=v?A.u7:q
@@ -15677,7 +15677,7 @@ r=v?A.c:A.aE
 r=B.V(s.a,r,q,q,q,19)
 v=v?A.c:A.aE
 l.push(new B.bu(1,A.b9,B.aA(A.c0,B.cY(q,B.w(B.a([r,A.cR,new B.d8(A.dn,A.z,A.f,B.c(s.b,q,q,q,q,q,q,new B.G(!0,v,q,q,q,q,10.5,A.C,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q),q,q,q),q)],m),A.l,q,A.e,A.P,0,A.p),q,q,A.b0,new B.p(q,q,q,new B.bc(t,t,t,t),q,u,A.m),D.bFx,q,q,q,q,A.hD,q,q,q),A.y,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,new C.feS(this,w),q,q,q,q,q,q,!1,A.a4),q))}return B.q(q,B.A(l,A.l,q,A.e,A.i,0,q,q),A.f,q,q,new B.p(p,q,n,o,q,q,A.m),q,q,q,D.bHE,A.m7,q,q,q)},
-aVQ(){var w,v,u=this,t=null,s=u.cJU()
+aVO(){var w,v,u=this,t=null,s=u.cJU()
 switch(u.as){case 0:w=u.bTy()
 break
 case 1:w=u.cQ_()
@@ -15691,7 +15691,7 @@ break
 default:w=u.ccY()
 break}v=x.p
 return B.bv(A.t8,B.en(B.w(B.a([s,B.E(B.ck(B.a([w],v),t,t,D.bIU,t,t,A.ah,!1),1)],v),A.l,t,A.e,A.i,0,A.p),D.Os,!0),A.ap)},
-aRN(){var w,v,u,t,s=this,r=null,q=s.Q?r:s.gciW(),p=B.n(16)
+aRL(){var w,v,u,t,s=this,r=null,q=s.Q?r:s.gciW(),p=B.n(16)
 q=B.E(B.aA(r,B.q(r,D.fxU,A.f,r,r,new B.p(A.c.j(0.08),r,B.K(A.aS,A.r,1),p,r,r,A.m),r,50,r,r,r,r,r,r),A.y,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,q,r,r,r,r,r,r,!1,A.a4),1)
 p=s.Q?r:s.gbVq()
 w=B.n(16)
@@ -15703,11 +15703,11 @@ else t.push(D.c09)
 t.push(A.aa)
 t.push(D.bR6)
 return B.q(r,B.A(B.a([q,A.ar,B.E(B.aA(r,B.q(r,B.A(t,A.l,r,A.ba,A.i,0,r,r),A.f,r,r,new B.p(r,r,r,w,v,A.u7,A.m),r,50,r,r,r,r,r,r),A.y,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p,r,r,r,r,r,r,!1,A.a4),1)],u),A.l,r,A.e,A.i,0,r,r),A.f,r,r,D.bbY,r,r,r,r,A.a2v,r,r,r)},
-b5a(){var w=null
+b59(){var w=null
 return new B.C(U.a33,B.A(B.a([B.aI(w,w,w,w,A.nu,w,w,w,new C.fe8(this),w,w,w,w,w,w),D.hq6,A.aX,D.c9w],x.p),A.l,w,A.e,A.i,0,w,w),w)},
 C(d){var w=null
 return B.c6(w,A.D4,B.bm(!0,B.cg(new C.ffp(this)),!0,!1,A.ag,!0,!0),w,!1,!1,w,w)}}
-C.bl1.prototype={
+C.bl2.prototype={
 a5(d,e){var w,v,u,t,s,r,q,p,o,n=new B.e7()
 n.cV(7)
 w=e.a
@@ -15724,14 +15724,14 @@ p=n.ai()*v
 o=(q&1)===0?t:r
 d.aE(new B.a5(s,p,s+1.1,p+1.1),o)}},
 aD(d){return d.b!==this.b}}
-C.tm.prototype={
+C.tl.prototype={
 a9(){return"NgmyQuoteDeco."+this.b}}
 C.mR.prototype={}
 C.AD.prototype={
 ak(){var w=this
 return B.J(["at",w.a.aa().ag(),"outline",w.b,"extras",w.c,"request",w.d],x.N,x.z)}}
 C.oA.prototype={}
-C.x0.prototype={
+C.x_.prototype={
 a9(){return"NgmySlidesAiExtra."+this.b}}
 C.aaL.prototype={}
 C.auZ.prototype={}
@@ -15773,7 +15773,7 @@ if(i<=0){w=1
 break}t=4
 n=i>1?i:null
 w=7
-return B.b(new B.ig().aMQ(78,n,1100,1100),$async$a3k)
+return B.b(new B.ig().aMO(78,n,1100,1100),$async$a3k)
 case 7:q=e
 if(J.ch(q)){w=1
 break}p=B.bs(r.y,!0,x.N)
@@ -15807,12 +15807,12 @@ bag(d){var w,v,u=null
 if(d!=null&&A.a.q(d,","))try{w=B.ha(A.cM.aM(A.d.gal(d.split(","))),A.z,u,u,A.cr,A.c1,!0,u,!1,u,u)
 return w}catch(v){}return D.bDG},
 ca7(d,e,f,g){var w=e.length===0&&f.length===0?"rounded":e
-return B.cEd(C.h2G(w,this.bag(d),f),g)},
+return B.cEe(C.h2G(w,this.bag(d),f),g)},
 afZ(d,e,f,g,h){var w=null,v=new C.flV(f,e),u=new C.flW(f,e),t=A.c.j(0.05),s=B.n(12),r=B.n(12),q=B.n(12),p=h==null,o=B.K(p?A.bz:A.b4.j(0.6),A.r,1)
 if(p)p=new B.a4(34,30,new B.am(A.a0,w,A.ac,A.f,B.a([B.at(B.V(f?A.An:A.QS,A.bX,w,w,w,26),w,w,w),D.eRV],x.p),w),w)
 else p=this.ca7(g,v.$1(h),u.$1(h),34)
 return B.aE(!1,A.a3,!0,s,B.aN(!1,r,!0,B.q(w,B.A(B.a([B.E(B.at(p,w,w,w),1),D.c_R],x.p),A.l,w,A.e,A.i,0,w,w),A.f,w,w,new B.p(w,w,o,q,w,w,A.m),w,44,w,w,A.mB,w,w,w),w,!0,w,w,w,w,w,w,w,w,w,w,w,new C.flU(this,f,h,g,v,u,d),w,w,w,w,w,w,w),A.f,t,0,w,w,w,w,w,A.ai)},
-b26(d,e,f,g,h){var w,v,u,t,s,r,q,p=null,o=null,n=h==null
+b25(d,e,f,g,h){var w,v,u,t,s,r,q,p=null,o=null,n=h==null
 if(!n&&A.a.q(h,","))try{o=B.bv(B.n(8),B.ha(A.cM.aM(A.d.gal(h.split(","))),A.z,p,p,A.cr,A.c1,!1,30,!1,p,30),A.ap)}catch(w){}v=A.c.j(0.05)
 u=B.n(14)
 t=B.n(14)
@@ -15915,7 +15915,7 @@ s=i.x
 r=s==null
 q=r?"Add your logo":"Logo added"
 r=r?h:new C.fmc(i)
-s=i.b26(A.kU,q,r,i.gctD(),s)
+s=i.b25(A.kU,q,r,i.gctD(),s)
 r=i.z
 r=B.E(i.afZ(new C.fme(i),i.Q,!1,i.x,r),1)
 q=i.Q
@@ -15928,7 +15928,7 @@ else{o=r===1?"":"s"
 o=""+r+" picture"+o
 r=o}s=p?h:A.d.gH(s)
 p=i.y.length===0?h:new C.fmg(i)
-s=i.b26(A.vz,r,p,i.gctM(),s)
+s=i.b25(A.vz,r,p,i.gctM(),s)
 p=i.as
 r=i.at
 o=i.y
@@ -16042,7 +16042,7 @@ j=C.hxx(j)
 h=C.hxy(r.a.c)
 e=C.hxz(r.a.c)
 w=7
-return B.b(C.bIC(k,r.a.c.a,j,h,new C.flA(r),i,e,a0),$async$aia)
+return B.b(C.bID(k,r.a.c.a,j,h,new C.flA(r),i,e,a0),$async$aia)
 case 7:m=a3
 k=r.c
 if(k!=null)B.a6(k,!1).N(m)
@@ -16090,19 +16090,19 @@ w.push(B.aE(!1,A.a3,!0,j,B.aN(!1,s,!0,B.eK(B.A(B.a([n,A.ar,B.c(m?k.f:"Make the c
 return new B.C(new B.Q(0,0,0,h.f.d),B.q(j,B.bm(!0,B.cb(B.w(w,A.al,j,A.e,A.i,0,A.p),A.t,j,A.y,j,j,A.vp,j,j,A.ah),!0,!1,A.ag,!0,!1),A.f,j,new B.aY(0,680,0,i.a.b*0.85),D.ZD,j,j,j,j,j,j,j,j),j)}}
 C.b6m.prototype={}
 C.aI7.prototype={
-R(){return new C.bpT(null,null)}}
-C.bpT.prototype={
-gaCn(){var w,v=this,u=v.d
+R(){return new C.bpU(null,null)}}
+C.bpU.prototype={
+gaCm(){var w,v=this,u=v.d
 if(u===$){w=B.br(null,A.ri,null,1,null,v)
 w.cT(0)
 v.d!==$&&B.bF()
 v.d=w
 u=w}return u},
-t(){this.gaCn().t()
+t(){this.gaCm().t()
 this.bDI()},
 C(d){var w=null,v=this.a.d
-return B.aA(w,B.ca(this.gaCn(),new C.eyV(this),w),A.y,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,v,w,w,w,w,w,w,!1,A.a4)}}
-C.bnk.prototype={
+return B.aA(w,B.ca(this.gaCm(),new C.eyW(this),w),A.y,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,v,w,w,w,w,w,w,!1,A.a4)}}
+C.bnl.prototype={
 a5(d,e){var w,v,u,t,s,r,q,p,o
 for(w=this.b*2,v=e.a,u=e.b,t=0;t<7;++t){s=0.5+0.5*Math.sin(w+t*1.7)
 r=D.dsf[t]
@@ -16131,9 +16131,9 @@ gBI(){var w=this.e
 return w===$?this.e=C.hxx(this.a.c).q(0,D.Ff):w},
 abK(){var w=0,v=B.j(x.H),u=1,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d
 var $async$abK=B.e(function(a0,a1){if(a0===1){t.push(a1)
-w=u}for(;;)switch(w){case 0:s.l(new C.dzQ(s))
+w=u}for(;;)switch(w){case 0:s.l(new C.dzR(s))
 u=3
-r=A.d.f9(D.xU,new C.dzR(s))
+r=A.d.f9(D.xU,new C.dzS(s))
 q=B.d9(C.hxx(s.a.c),x.c)
 l=q
 J.fO(l,D.Ff)
@@ -16148,7 +16148,7 @@ h=i.d
 i=C.hxy(i.c)
 g=C.hxz(s.a.c)
 w=6
-return B.b(C.bIC(h,s.a.c.a,p,i,null,q,g,'Change the look: use the style "'+k+'"'+j+". Keep every word, slide, bullet, picture and the logo exactly as they are."),$async$abK)
+return B.b(C.bID(h,s.a.c.a,p,i,null,q,g,'Change the look: use the style "'+k+'"'+j+". Keep every word, slide, bullet, picture and the logo exactly as they are."),$async$abK)
 case 6:o=a1
 j=o.CW
 q=j==null?"":j
@@ -16164,7 +16164,7 @@ break
 case 3:u=2
 d=t.pop()
 m=B.ad(d)
-if(s.c!=null)s.l(new C.dzS(s,m))
+if(s.c!=null)s.l(new C.dzT(s,m))
 w=5
 break
 case 2:w=1
@@ -16172,13 +16172,13 @@ break
 case 5:return B.h(null,v)
 case 1:return B.f(t.at(-1),v)}})
 return B.i($async$abK,v)},
-C(d){var w,v,u,t,s,r,q,p,o=this,n=null,m=B.R(d).ax.a===A.I,l=m?A.c:A.a_,k=m?A.aR:A.ao,j=m?A.a_:A.c,i=B.n(28),h=B.K(m?A.bz:A.bo,A.r,1),g=x.p,f=B.E(B.w(B.a([B.c("Look and feel",n,n,n,n,n,n,B.l(n,n,l,n,n,n,n,n,n,n,n,20,n,n,A.u,n,n,!0,n,n,n,n,n,n,n,n),n,n,n),A.bs,B.c("Your words, pictures and logo stay the same.",n,n,n,n,n,n,B.l(n,n,k,n,n,n,n,n,n,n,n,12.5,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)],g),A.B,n,A.e,A.i,0,A.p),1),e=o.f?n:new C.dzV(d)
+C(d){var w,v,u,t,s,r,q,p,o=this,n=null,m=B.R(d).ax.a===A.I,l=m?A.c:A.a_,k=m?A.aR:A.ao,j=m?A.a_:A.c,i=B.n(28),h=B.K(m?A.bz:A.bo,A.r,1),g=x.p,f=B.E(B.w(B.a([B.c("Look and feel",n,n,n,n,n,n,B.l(n,n,l,n,n,n,n,n,n,n,n,20,n,n,A.u,n,n,!0,n,n,n,n,n,n,n,n),n,n,n),A.bs,B.c("Your words, pictures and logo stay the same.",n,n,n,n,n,n,B.l(n,n,k,n,n,n,n,n,n,n,n,12.5,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)],g),A.B,n,A.e,A.i,0,A.p),1),e=o.f?n:new C.dzW(d)
 e=B.A(B.a([f,B.aI(n,n,n,n,B.V(A.cE,k,n,n,n,n),n,n,n,e,n,n,n,n,n,n)],g),A.l,n,A.e,A.i,0,n,n)
 f=B.a([],g)
 for(w=0;w<11;++w){v=D.xU[w]
 u=o.gamo()
-t=o.f?n:new C.dzW(o,v)
-f.push(new C.byJ(v,u===v.a,t,n))}f=B.lk(1.25,f,3,10,10,n,A.e9,!0)
+t=o.f?n:new C.dzX(o,v)
+f.push(new C.byK(v,u===v.a,t,n))}f=B.lk(1.25,f,3,10,10,n,A.e9,!0)
 u=B.n(18)
 t=o.gBI()?D.cgD:n
 if(o.gBI())s=n
@@ -16187,7 +16187,7 @@ r=B.V(A.eb,o.gBI()?A.c:k,n,n,n,n)
 q=B.c("Luxury FX",n,n,n,n,n,n,B.l(n,n,o.gBI()?A.c:l,n,n,n,n,n,n,n,n,n,n,n,A.C,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)
 q=B.E(B.w(B.a([q,B.c("Moving light and ornaments, a new royal look each time",n,n,n,n,n,n,B.l(n,n,o.gBI()?A.ab:k,n,n,n,n,n,n,n,n,11.5,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)],g),A.B,n,A.e,A.i,0,A.p),1)
 p=o.gBI()
-f=B.a([f,A.az,B.q(n,B.A(B.a([r,A.ar,q,B.azC(n,A.c,n,A.bO,!1,A.y,n,n,n,n,n,n,o.f?n:new C.dzX(o),n,n,n,n,n,n,n,n,p)],g),A.l,n,A.e,A.i,0,n,n),A.f,n,n,new B.p(s,n,n,u,n,t,A.m),n,n,n,n,Z.aoF,n,n,n)],g)
+f=B.a([f,A.az,B.q(n,B.A(B.a([r,A.ar,q,B.azC(n,A.c,n,A.bO,!1,A.y,n,n,n,n,n,n,o.f?n:new C.dzY(o),n,n,n,n,n,n,n,n,p)],g),A.l,n,A.e,A.i,0,n,n),A.f,n,n,new B.p(s,n,n,u,n,t,A.m),n,n,n,n,Z.aoF,n,n,n)],g)
 u=o.r
 if(u!=null)A.d.u(f,B.a([A.S,B.c(u,n,n,n,n,n,n,D.fXA,n,n,n)],g))
 f=B.cb(B.w(f,A.B,n,A.e,A.i,0,A.p),A.t,n,A.y,n,n,A.I5,n,n,A.ah)
@@ -16195,15 +16195,15 @@ u=o.f?n:o.gbJ_()
 t=B.bp(A.L,n,n,n,n,n,A.ag,n,new B.bb(B.n(16),A.a1),n,n,n)
 s=B.n(16)
 return B.bm(!0,B.q(n,B.w(B.a([new B.C(D.bKF,e,n),new B.cZ(1,A.c6,f,n),new B.C(A.I4,new B.a4(1/0,50,B.bI(B.eK(B.at(o.f?A.uz:D.heX,n,n,n),n,new B.p(n,n,n,s,n,D.cf5,A.m),n,n,n),n,u,t),n),n)],g),A.l,n,A.e,A.P,0,A.p),A.f,n,n,new B.p(j,n,h,i,n,n,A.m),n,n,n,A.vl,n,n,n,n),!0,!1,A.ag,!0,!0)}}
-C.byJ.prototype={
+C.byK.prototype={
 C(d){var w=null,v=this.c,u=A.d.gH(v.d),t=B.n(16),s=u.a,r=B.a([B.b0(s),B.b0(u.b)],x.O),q=this.d,p=B.K(q?A.c:A.L,A.r,2.5)
 s=q?B.a([new B.ac(0,A.G,B.b0(s).j(0.5),A.J,12)],x.V):w
 v=B.a([new B.bK(A.lV,w,w,B.V(v.c,A.ab,w,w,w,18),w),new B.bK(A.lt,w,w,B.c(v.b,w,w,w,w,w,w,D.fXx,w,w,w),w)],x.p)
 if(q)v.push(D.b6A)
 return B.aA(w,B.cY(w,new B.am(A.a0,w,A.ac,A.t,v,w),w,w,A.b0,new B.p(w,w,p,t,s,new B.a7(A.ax,A.aC,A.w,r,w,w),A.m),A.eM,w,w,w,w,A.ct,w,w,w),A.y,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,this.e,w,w,w,w,w,w,!1,A.a4)}}
-C.eyS.prototype={
-aKj(d,e,f){return e+"@"+A.a.b1(A.n.fQ(f==null?this.a.c:f,16),8,"0").toUpperCase()},
-xV(d,e){return this.aKj(0,e,null)}}
+C.eyT.prototype={
+aKh(d,e,f){return e+"@"+A.a.b1(A.n.fQ(f==null?this.a.c:f,16),8,"0").toUpperCase()},
+xV(d,e){return this.aKh(0,e,null)}}
 C.aQp.prototype={
 t(){var w=this,v=w.ab$
 if(v!=null)v.a8(0,w.gbE())
@@ -16217,14 +16217,14 @@ C(d){var w,v,u=null,t=C.hw8(this.c)
 if(t==null)w=D.bC8
 else{w=B.aH(d,u,x.w).w.cVi(D.bGQ,D.fCX)
 v=this.d
-w=B.qz(new B.dp(!v,B.aru(!1,t,!1,v,!1,390,u),u),w)}return new B.d8(A.dE,A.z,A.f,new B.a4(416,870,new C.bru(w,u),u),u)}}
-C.bru.prototype={
+w=B.qz(new B.dp(!v,B.aru(!1,t,!1,v,!1,390,u),u),w)}return new B.d8(A.dE,A.z,A.f,new B.a4(416,870,new C.brv(w,u),u),u)}}
+C.brv.prototype={
 C(d){var w,v,u,t=null,s=B.a([],x.p)
 for(w=0;w<3;++w){v=D.dGG[w]
 u=new B.aP(3,3)
 s.push(new B.cS(v.a,v.b,t,t,t,t,B.q(t,t,A.f,t,t,new B.p(t,t,t,new B.bc(u,u,u,u),t,D.aws,A.m),t,v.c,t,t,t,t,t,5),t))}for(w=0;w<2;++w){v=D.dI8[w]
 u=new B.aP(3,3)
-s.push(new B.cS(t,v.a,-3,t,t,t,B.q(t,t,A.f,t,t,new B.p(t,t,t,new B.bc(u,u,u,u),t,D.aws,A.m),t,v.b,t,t,t,t,t,5),t))}s.push(B.bT(0,new B.bP(new B.p(t,t,t,B.n(64),D.d8b,D.cds,A.m),A.bn,t,t),0,0,0))
+s.push(new B.cS(t,v.a,-3,t,t,t,B.q(t,t,A.f,t,t,new B.p(t,t,t,new B.bc(u,u,u,u),t,D.aws,A.m),t,v.b,t,t,t,t,t,5),t))}s.push(B.bT(0,new B.bP(new B.p(t,t,t,B.n(64),D.d8c,D.cds,A.m),A.bn,t,t),0,0,0))
 s.push(B.bT(3,new B.bP(new B.p(A.v,t,t,B.n(61),t,t,A.m),A.bn,t,t),3,3,3))
 s.push(B.bT(13,B.bv(B.n(51),B.en(this.c,A.v,!0),A.ap),13,13,13))
 u=B.n(20)
@@ -16268,23 +16268,23 @@ aj(d){return this.e.$1(d)}}
 C.eL.prototype={}
 C.jy.prototype={}
 C.FS.prototype={
-gaQp(){var w=this.c
+gaQn(){var w=this.c
 if(!(A.a.i(w).length!==0)){w=C.ajO(this.a)
 w=w==null?null:w.c
 if(w==null)w=""}return w},
 a6K(d,e,f,g){var w=this,v=e==null?w.a:e,u=g==null?w.b:g,t=f==null?w.c:f
 return new C.FS(v,u,t,d==null?w.d:d)},
 Hf(d){return this.a6K(null,d,null,null)},
-aJ1(d){return this.a6K(null,null,null,d)},
+aJ_(d){return this.a6K(null,null,null,d)},
 cVg(d,e){return this.a6K(d,e,null,null)},
 biL(d){return this.a6K(d,null,null,null)},
 biS(d){return this.a6K(null,null,d,null)}}
 C.Pa.prototype={
-R(){return new C.bpd(new B.eP(0,$.ay()),null,null)}}
-C.bpd.prototype={
+R(){return new C.bpe(new B.eP(0,$.ay()),null,null)}}
+C.bpe.prototype={
 Z(){var w,v=this
 v.a4()
-w=v.qr(new C.ebQ(v))
+w=v.qr(new C.ebR(v))
 v.e!==$&&B.aU()
 v.e=w
 if(v.a.e)w.fY(0)
@@ -16298,12 +16298,12 @@ w.W$=0
 this.bDd()},
 C(d){var w=C.ajO(this.a.c.a)
 if(w==null)w=A.d.gH(D.Jo)
-return B.cg(new C.ebP(this,w,C.hN5(this.a.c.d)))}}
-C.bxd.prototype={
+return B.cg(new C.ebQ(this,w,C.hN5(this.a.c.d)))}}
+C.bxe.prototype={
 C(d){return B.oH(A.Zq,this.e,new C.fkF(this,A.h.F(this.d*0.35,1.6)-0.3))}}
-C.bk4.prototype={
+C.bk5.prototype={
 a5(d,e){var w=this,v=w.c.a
-switch(w.b){case"fireworks":w.aYz(d,e,v)
+switch(w.b){case"fireworks":w.aYx(d,e,v)
 break
 case"confetti":w.bPL(d,e,v)
 break
@@ -16388,7 +16388,7 @@ d.P(e,f*0.18,v)},
 mk(d,e,f,g,h,i){var w,v,u,t,s,r,q,p,o=e.a,n=e.b,m=Math.min(o,n)
 for(w=Math.max(4,A.h.S(g*this.d)),v=i+3,u=i+4,t=i+1,s=i+2,r=i+5,q=0;q<w;++q){p=(Math.sin(f*(1.2+C.db(q,v)*2.5)+C.db(q,u)*6.28)+1)/2
 this.tI(d,new B.m(C.db(q,t)*o,C.db(q,s)*n),m*(0.006+0.014*C.db(q,r))*(0.5+p),h,p*p)}},
-aYz(c0,c1,c2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7=c1.a,b8=c1.b,b9=Math.min(b7,b8)
+aYx(c0,c1,c2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7=c1.a,b8=c1.b,b9=Math.min(b7,b8)
 this.mk(c0,c1,c2,40,A.c,10)
 w=x.O
 v=[B.a([A.bO,A.as],w),B.a([A.iL,A.bH],w),B.a([A.f0,A.aH],w),B.a([A.c,A.aG],w)]
@@ -17602,7 +17602,7 @@ b1.ah(a6,new B.m(a4+Math.cos(g)*a2*0.15,a5+Math.sin(g)*a2*0.15),a7)
 g=a1-0.7
 b1.ah(a6,new B.m(a4+Math.cos(g)*a2*0.15,a5+Math.sin(g)*a2*0.15),a7)}}}this.mk(b1,b2,b3,35,A.bO,310)},
 bOo(a7,a8,a9){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5=a8.a,a6=a8.b
-this.aYz(a7,new B.aw(a5,a6*0.75),a9*0.9)
+this.aYx(a7,new B.aw(a5,a6*0.75),a9*0.9)
 w=Math.min(a5,a6)
 for(v=w*0.01,u=w*0.008,t=w*0.012,s=w*0.016,r=w*0.025,q=w*0.035,p=0,o=0;p<a5;){n=w*(0.08+0.1*C.db(o,1))
 m=a6*(0.14+0.24*C.db(o,2))
@@ -17622,7 +17622,7 @@ a4.r=A.bO.j(0.85).gp(0)
 a7.aE(new B.a5(e,a3,d,a3+s),a4)}p+=n+v;++o}},
 aD(d){return d.b!==this.b||d.d!==this.d}}
 C.b4b.prototype={
-C(d){var w,v=null,u=new C.cjn(),t=new C.cjp(this,u,d),s=B.a([u.$4$child$label$onTap$selected(B.q(v,D.avt,A.f,A.c.j(0.05),v,v,v,v,v,v,v,v,v,v),"None",new C.cjo(this),this.c.a.length===0)],x.p)
+C(d){var w,v=null,u=new C.cjo(),t=new C.cjq(this,u,d),s=B.a([u.$4$child$label$onTap$selected(B.q(v,D.avt,A.f,A.c.j(0.05),v,v,v,v,v,v,v,v,v,v),"None",new C.cjp(this),this.c.a.length===0)],x.p)
 for(w=0;w<32;++w)s.push(t.$1(D.Jo[w]))
 return B.bV(A.bF,s,A.bp,v,12,10)}}
 C.a0R.prototype={
@@ -17630,18 +17630,18 @@ R(){return new C.aDT()}}
 C.aDT.prototype={
 gwT(){var w=this.d
 return w===$?this.d=this.a.c:w},
-gb5j(d){var w,v=this.e
+gb5i(d){var w,v=this.e
 if(v===$){w=this.a.c
 v=this.e=new B.au(new B.bd(w.b,A.bb,A.aP),$.ay())}return v},
-gaCo(){var w,v,u=this,t=u.f
-if(t===$){w=u.a.c.gaQp()
+gaCn(){var w,v,u=this,t=u.f
+if(t===$){w=u.a.c.gaQn()
 v=$.ay()
 u.f!==$&&B.bF()
 t=u.f=new B.au(new B.bd(w,A.bb,A.aP),v)}return t},
-t(){var w=this.gb5j(0),v=$.ay()
+t(){var w=this.gb5i(0),v=$.ay()
 w.V$=v
 w.W$=0
-w=this.gaCo()
+w=this.gaCn()
 w.V$=v
 w.W$=0
 this.a3()},
@@ -17657,7 +17657,7 @@ return B.b(q.fF(),$async$a2_)
 case 8:p=e
 o=q.b.toLowerCase()
 n=J.akU(o,".png")?"image/png":"image/jpeg"
-r.l(new C.dod(r,n,p))
+r.l(new C.doe(r,n,p))
 t=2
 w=6
 break
@@ -17670,24 +17670,24 @@ break
 case 6:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$a2_,v)},
-b5i(d){var w=null,v=A.c.j(0.07)
+b5h(d){var w=null,v=A.c.j(0.07)
 return B.bB(w,new B.b6(4,B.n(12),A.a1),w,w,w,w,w,w,!0,w,w,w,w,w,w,v,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,!0,w,A.FW,d,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w)},
 C(d){var w,v,u,t,s,r,q,p=this,o=null,n=C.ajO(p.gwT().a)
 if(n==null)n=A.d.gH(D.Jo)
 w=p.gwT()
 v=p.r
 u=x.p
-v=B.E(new B.am(A.a0,o,A.ac,A.t,B.a([B.bT(0,new C.Pa(p.gwT(),!1,!0,new B.b9(w.a+v,x.W)),0,0,0),B.ao(o,B.Ja(A.nu,new C.doi(d),B.nu(o,A.bc,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o),o,o,8,o,8,o),B.ao(o,B.Ja(A.auh,new C.doj(p),B.nu(o,A.bc,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),"Play again"),o,o,o,8,8,o)],u),o),1)
+v=B.E(new B.am(A.a0,o,A.ac,A.t,B.a([B.bT(0,new C.Pa(p.gwT(),!1,!0,new B.b9(w.a+v,x.W)),0,0,0),B.ao(o,B.Ja(A.nu,new C.doj(d),B.nu(o,A.bc,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o),o,o,8,o,8,o),B.ao(o,B.Ja(A.auh,new C.dok(p),B.nu(o,A.bc,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),"Play again"),o,o,o,8,8,o)],u),o),1)
 w=B.c(n.b,o,o,o,o,o,o,F.aZR,o,o,o)
-t=B.E(B.aO(o,A.M,!1,o,!0,A.t,o,B.aQ(),p.gb5j(0),o,o,o,o,o,2,p.b5i("Big words"),A.y,!0,o,!0,o,!1,o,A.am,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,new C.dok(p),o,o,o,!1,o,o,!1,o,!0,o,A.ad,o,o,o,o,o,o,o,o,o,o,o,A.h8,!0,A.a8,o,A.an,o,o,o,o),1)
+t=B.E(B.aO(o,A.M,!1,o,!0,A.t,o,B.aQ(),p.gb5i(0),o,o,o,o,o,2,p.b5h("Big words"),A.y,!0,o,!0,o,!1,o,A.am,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,new C.dol(p),o,o,o,!1,o,o,!1,o,!0,o,A.ad,o,o,o,o,o,o,o,o,o,o,o,A.h8,!0,A.a8,o,A.an,o,o,o,o),1)
 s=A.c.j(0.07)
 r=B.K(A.ir.j(0.6),A.r,1)
 if(p.gwT().d.length===0)q=D.c1C
 else{q=C.hN5(p.gwT().d)
 if(q==null)q=new Uint8Array(0)
 q=B.id(B.ha(q,A.z,o,o,A.cr,A.c1,!1,o,!1,o,o),A.ap)}r=B.a([t,A.aa,B.aA(o,B.q(o,q,A.f,o,o,new B.p(s,o,r,o,o,o,A.a6),o,48,o,o,o,o,o,48),A.y,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,p.gcj6(),o,o,o,o,o,o,!1,A.a4)],u)
-if(p.gwT().d.length!==0)r.push(B.aI(o,o,o,o,H.RM,o,o,o,new C.dol(p),o,o,o,o,"Remove logo",o))
-return B.c6(o,A.v,B.bm(!0,B.w(B.a([v,B.q(o,B.w(B.a([w,A.S,B.A(r,A.l,o,A.e,A.i,0,o,o),A.N,B.aO(o,A.M,!1,o,!0,A.t,o,B.aQ(),p.gaCo(),o,o,o,o,o,2,p.b5i("Line under it"),A.y,!0,o,!0,o,!1,o,A.am,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,new C.dom(p),o,o,o,!1,o,o,!1,o,!0,o,A.ad,o,o,o,o,o,o,o,o,o,o,o,A.dr,!0,A.a8,o,A.an,o,o,o,o),A.ae,B.dg(D.c0r,o,D.hpb,new C.don(p,d),B.bp(A.aG,o,o,o,A.v,o,A.cq,o,new B.bb(B.n(14),A.a1),o,o,o))],u),A.al,o,A.e,A.P,0,A.p),A.f,o,o,D.bc7,o,o,o,o,A.I1,o,o,o)],u),A.l,o,A.e,A.i,0,A.p),!0,!1,A.ag,!0,!0),o,!1,!1,o,o)}}
+if(p.gwT().d.length!==0)r.push(B.aI(o,o,o,o,H.RM,o,o,o,new C.dom(p),o,o,o,o,"Remove logo",o))
+return B.c6(o,A.v,B.bm(!0,B.w(B.a([v,B.q(o,B.w(B.a([w,A.S,B.A(r,A.l,o,A.e,A.i,0,o,o),A.N,B.aO(o,A.M,!1,o,!0,A.t,o,B.aQ(),p.gaCn(),o,o,o,o,o,2,p.b5h("Line under it"),A.y,!0,o,!0,o,!1,o,A.am,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,new C.don(p),o,o,o,!1,o,o,!1,o,!0,o,A.ad,o,o,o,o,o,o,o,o,o,o,o,A.dr,!0,A.a8,o,A.an,o,o,o,o),A.ae,B.dg(D.c0r,o,D.hpb,new C.doo(p,d),B.bp(A.aG,o,o,o,A.v,o,A.cq,o,new B.bb(B.n(14),A.a1),o,o,o))],u),A.al,o,A.e,A.P,0,A.p),A.f,o,o,D.bc7,o,o,o,o,A.I1,o,o,o)],u),A.l,o,A.e,A.i,0,A.p),!0,!1,A.ag,!0,!0),o,!1,!1,o,o)}}
 C.aPW.prototype={
 t(){var w=this,v=w.ab$
 if(v!=null)v.a8(0,w.gbE())
@@ -17697,29 +17697,29 @@ b0(){this.b9()
 this.b7()
 this.bF()}}
 C.a1c.prototype={
-R(){return new C.blD(new B.au(A.aw,$.ay()))}}
-C.blD.prototype={
+R(){return new C.blE(new B.au(A.aw,$.ay()))}}
+C.blE.prototype={
 t(){var w=this.d
 w.V$=$.ay()
 w.W$=0
 this.a3()},
-C(d){var w,v,u,t,s,r,q,p,o=null,n=B.R(d).ax.a===A.I,m=n?A.c:A.a_,l=n?A.aR:A.ao,k=B.aH(d,A.bZ,x.w).w,j=n?A.a_:A.c,i=B.n(28),h=B.K(n?A.bz:A.bo,A.r,1),g=x.p,f=B.A(B.a([B.E(B.c("Choose an icon",o,o,o,o,o,o,B.l(o,o,m,o,o,o,o,o,o,o,o,19,o,o,A.u,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),1),B.aI(o,o,o,o,B.V(A.cE,l,o,o,o,o),o,o,o,new C.dv9(d),o,o,o,o,o,o)],g),A.l,o,A.e,A.i,0,o,o),e=B.a([],g)
-for(w=0;w<5;++w){v=D.d7s[w]
+C(d){var w,v,u,t,s,r,q,p,o=null,n=B.R(d).ax.a===A.I,m=n?A.c:A.a_,l=n?A.aR:A.ao,k=B.aH(d,A.bZ,x.w).w,j=n?A.a_:A.c,i=B.n(28),h=B.K(n?A.bz:A.bo,A.r,1),g=x.p,f=B.A(B.a([B.E(B.c("Choose an icon",o,o,o,o,o,o,B.l(o,o,m,o,o,o,o,o,o,o,o,19,o,o,A.u,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),1),B.aI(o,o,o,o,B.V(A.cE,l,o,o,o,o),o,o,o,new C.dva(d),o,o,o,o,o,o)],g),A.l,o,A.e,A.i,0,o,o),e=B.a([],g)
+for(w=0;w<5;++w){v=D.d7t[w]
 u=B.c(v.a.toUpperCase(),o,o,o,o,o,o,new B.G(!0,l,o,o,o,o,10.5,A.u,o,1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,o,o)
 t=B.a([],g)
 for(v=J.aL(v.b);v.A();){s=v.gO(v)
 r=new B.aP(12,12)
 q=new B.aP(12,12)
 p=n?A.c.j(0.06):A.cm
-t.push(B.aN(!1,new B.bc(r,r,r,r),!0,B.q(A.z,B.c(s,o,o,o,o,o,o,A.qE,o,o,o),A.f,o,o,new B.p(p,o,o,new B.bc(q,q,q,q),o,o,A.m),o,44,o,o,o,o,o,44),o,!0,o,o,o,o,o,o,o,o,o,o,o,new C.dva(this,s),o,o,o,o,o,o,o))}A.d.u(e,B.a([new B.C(A.hD,u,o),new B.Du(A.bF,6,6,A.bp,t,o)],g))}e.push(A.az)
+t.push(B.aN(!1,new B.bc(r,r,r,r),!0,B.q(A.z,B.c(s,o,o,o,o,o,o,A.qE,o,o,o),A.f,o,o,new B.p(p,o,o,new B.bc(q,q,q,q),o,o,A.m),o,44,o,o,o,o,o,44),o,!0,o,o,o,o,o,o,o,o,o,o,o,new C.dvb(this,s),o,o,o,o,o,o,o))}A.d.u(e,B.a([new B.C(A.hD,u,o),new B.Du(A.bF,6,6,A.bp,t,o)],g))}e.push(A.az)
 e.push(B.c("YOUR OWN",o,o,o,o,o,o,B.l(o,o,l,o,o,o,o,o,o,o,o,10.5,o,o,A.u,o,o,!0,o,1,o,o,o,o,o,o),o,o,o))
 e.push(A.N)
 v=B.l(o,o,m,o,o,o,o,o,o,o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o)
 u=n?A.bt:A.aT
-e.push(B.A(B.a([B.E(B.aO(o,A.M,!1,o,!0,A.t,o,B.aQ(),this.d,o,o,o,o,o,2,B.bB(o,new B.b6(4,B.n(14),A.a1),o,o,o,o,o,o,!0,o,o,o,o,o,o,u,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,"Type or paste any icon",o,o,o,o,o,!0,o,o,o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o),A.y,!0,o,!0,o,!1,o,A.am,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,A.ad,o,o,o,o,o,o,o,o,o,o,o,v,!0,A.a8,o,A.an,o,o,o,o),1),A.aa,B.bI(A.b_S,o,new C.dvb(this),o)],g),A.l,o,A.e,A.i,0,o,o))
+e.push(B.A(B.a([B.E(B.aO(o,A.M,!1,o,!0,A.t,o,B.aQ(),this.d,o,o,o,o,o,2,B.bB(o,new B.b6(4,B.n(14),A.a1),o,o,o,o,o,o,!0,o,o,o,o,o,o,u,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,"Type or paste any icon",o,o,o,o,o,!0,o,o,o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o),A.y,!0,o,!0,o,!1,o,A.am,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,A.ad,o,o,o,o,o,o,o,o,o,o,o,v,!0,A.a8,o,A.an,o,o,o,o),1),A.aa,B.bI(A.b_S,o,new C.dvc(this),o)],g),A.l,o,A.e,A.i,0,o,o))
 e.push(A.N)
 return B.bm(!0,B.q(o,B.w(B.a([f,new B.cZ(1,A.c6,B.ck(e,o,o,o,o,o,A.ah,!0),o)],g),A.B,o,A.e,A.P,0,A.p),A.f,o,new B.aY(0,1/0,0,k.a.b*0.8),new B.p(j,o,h,i,o,o,A.m),o,o,o,A.vl,A.a2L,o,o,o),!0,!1,A.ag,!0,!0)}}
-C.bkX.prototype={
+C.bkY.prototype={
 a5(a2,a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=new B.e7()
 a1.cV(this.c)
 w=this.b
@@ -17752,7 +17752,7 @@ a0.c=1
 a2.ah(new B.m(l-d,h),new B.m(l+d,h+0),a0)
 a2.ah(new B.m(l,h-d),new B.m(l+0,h+d),a0)}}},
 aD(d){return d.b!==this.b}}
-C.bkE.prototype={
+C.bkF.prototype={
 a5(a2,a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=null,f=B.bx(new B.a5(0,0,0+a3.a,0+a3.b),A.k7),e=this.b,d=Math.sin(e*2),a0=$.U(),a1=B.M()
 a1.b=A.af
 a1.c=6
@@ -17799,7 +17799,7 @@ l=new B.ar(A.V,A.R,A.X,A.Y,A.W)
 l.r=A.c.gp(0)
 a2.P(h,2,l)}},
 aD(d){return d.b!==this.b}}
-C.btR.prototype={
+C.btS.prototype={
 a5(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=null,f=new B.e7()
 f.cV(this.c)
 w=e.a*(0.2+f.ai()*0.6)
@@ -17837,7 +17837,7 @@ k.san(new B.anB(u,t,j,g,A.w,g,g,0))
 k.y=A.le
 d.af(i,k)}},
 aD(d){return d.b!==this.b}}
-C.bfo.prototype={
+C.bfp.prototype={
 a5(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=new B.e7()
 e.cV(this.c*7+3)
 for(w=this.d,v=a0.a,u=Math.abs(v),t=a0.b,s=Math.abs(t),r=this.b,q=r*0.8,p=r*2,o=0;o<16;++o){n=e.ai()
@@ -17861,7 +17861,7 @@ f.c=1
 f.r=B.ap(g,A.c,0.5).j(h*0.9).gp(0)
 d.P(new B.m(j,i),l,f)}},
 aD(d){return d.b!==this.b}}
-C.bf1.prototype={
+C.bf2.prototype={
 a5(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=new B.e7()
 e.cV(this.c+11)
 for(w=this.b,v=a0.b,u=v*0.04,t=this.d,s=v*0.08,r=a0.a,q=r/24,p=w*2,o=x.h,n=0;n<3;++n){m=v*(0.25+n*0.25+(e.ai()-0.5)*0.1)
@@ -17888,7 +17888,7 @@ j.r=i.j(0.07+0.04*Math.sin(w+n)).gp(0)
 j.y=new B.h4(A.G,u)
 d.af(h,j)}},
 aD(d){return d.b!==this.b}}
-C.bB5.prototype={
+C.bB6.prototype={
 a5(d,e){var w,v,u=new B.a5(0,0,0+e.a,0+e.b),t=Math.sin(this.b)
 $.U()
 w=B.M()
@@ -17903,7 +17903,7 @@ v.r=this.c.j(0.1+t).gp(0)
 v.y=A.le
 d.aE(w,v)},
 aD(d){return d.b!==this.b}}
-C.by1.prototype={
+C.by2.prototype={
 a5(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=this.b/6.283185307179586*3
 for(w=e.a,v=Math.abs(w),u=e.b,t=Math.abs(u),s=this.d,r=this.c*31+A.h.ba(f)*7,q=0;q<7;++q){p=new B.e7()
 p.cV(r+q)
@@ -17933,7 +17933,7 @@ i.r=A.c.j(m*0.9).gp(0)
 i.y=new B.h4(A.G,l*0.3)
 d.P(new B.m(o,n),l*0.35,i)}},
 aD(d){return d.b!==this.b}}
-C.bx9.prototype={
+C.bxa.prototype={
 a5(d,e){var w,v,u=this.b/6.283185307179586*2.2-0.6
 if(u<-0.3||u>1.3)return
 w=new B.a5(0,0,0+e.a,0+e.b)
@@ -17943,7 +17943,7 @@ v.a=A.pH
 v.san(new B.a7(A.ax,A.aC,A.w,B.a([A.L,B.ap(this.c,A.c,0.6).j(0.16),A.L],x.O),B.a([A.h.D(u-0.15,0,1),A.h.D(u,0,1),A.h.D(u+0.15,0,1)],x.n),null).az(0,w))
 d.aE(w,v)},
 aD(d){return d.b!==this.b}}
-C.bjY.prototype={
+C.bjZ.prototype={
 a5(d,e){var w,v,u,t,s,r=e.gdl(),q=0.55+0.45*Math.sin(this.b)
 $.U()
 w=B.M()
@@ -17957,7 +17957,7 @@ u.b=A.af
 u.c=4
 u.r=v.j(0.12*q).gp(0)
 u.y=A.vs
-r=new C.dnV(this,r*0.16,d,u,w)
+r=new C.dnW(this,r*0.16,d,u,w)
 t=e.gdl()*0.045
 r.$3(new B.m(t,t),1,1)
 v=e.a-t
@@ -18021,10 +18021,10 @@ if(w!==0)u.n(0,"textBg",w)
 return u}}
 C.l1.prototype={
 hM(){var w=this,v=w.c,u=w.d,t=w.e,s=w.f,r=w.r,q=w.w,p=w.x,o=w.y,n=w.z,m=B.T(n).k("O<1,e5>")
-n=B.B(new B.O(n,new C.cpi(),m),m.k("aj.E"))
+n=B.B(new B.O(n,new C.cpj(),m),m.k("aj.E"))
 return C.ri(t,s,o,q,n,w.a,u,v,p,w.b,r)},
 ak(){var w=this,v=w.c,u=w.d,t=w.e,s=w.f,r=w.r,q=w.w,p=w.x,o=w.y,n=w.z,m=B.T(n).k("O<1,a9<o,@>>")
-n=B.B(new B.O(n,new C.cpj(),m),m.k("aj.E"))
+n=B.B(new B.O(n,new C.cpk(),m),m.k("aj.E"))
 return B.J(["id",w.a,"title",w.b,"notes",v,"layout",u.b,"background",t,"backgroundEnd",s,"transition",r.b,"durationSeconds",q,"slideDesignId",p,"designRevision",o,"elements",n],x.N,x.z)}}
 C.hu.prototype={
 gbgZ(){var w=this.Q,v=w==null?null:A.a.i(w)
@@ -18035,7 +18035,7 @@ gUD(){if(!C.k7(this.w))return!1
 var w=this.gbgZ()
 if(w==null)return!1
 return new B.W(Date.now(),0,!1).cY(w.bU())},
-gaHS(){var w=this.fx
+gaHQ(){var w=this.fx
 if(w==null)w=this.d===D.qp?0.5625:1.7777777777777777
 return w},
 hM(){var w,v,u,t,s,r,q,p=this,o=p.b,n=p.c,m=p.d,l=p.e,k=p.f,j=p.w,i=p.y,h=p.z,g=p.Q,f=p.as,e=p.at,d=p.ax,a0=p.ay,a1=p.ch,a2=p.CW,a3=p.cx
@@ -18049,7 +18049,7 @@ u=p.dx
 t=p.dy
 s=p.fr
 r=p.fx
-q=J.b8(p.r,new C.cp6(),x.B)
+q=J.b8(p.r,new C.cp7(),x.B)
 q=B.B(q,q.$ti.k("aj.E"))
 return C.AC(g,w,a2,a3,m,l,a0,j,s,v,t,u,p.a,d,a1,p.x,o,r,e,f,q,n,i,h,k)},
 ak(){var w,v=this,u=B.S(x.N,x.z)
@@ -18092,25 +18092,25 @@ w=v.fr
 if((w==null?"":w).length!==0)u.n(0,"finaleLogo",w)
 w=v.fx
 if(w!=null)u.n(0,"paperAspect",w)
-w=J.b8(v.r,new C.cp7(),x.P)
+w=J.b8(v.r,new C.cp8(),x.P)
 w=B.B(w,w.$ti.k("aj.E"))
 u.n(0,"slides",w)
 return u}}
 C.ki.prototype={}
 C.b6l.prototype={
-C(d){return B.cg(new C.cpd(this))}}
+C(d){return B.cg(new C.cpe(this))}}
 C.arQ.prototype={
-R(){return new C.boW(null,null)}}
-C.boW.prototype={
-gb5k(){var w,v=this,u=v.d
+R(){return new C.boX(null,null)}}
+C.boX.prototype={
+gb5j(){var w,v=this,u=v.d
 if(u===$){w=B.br(null,A.fr,null,1,null,v)
 w.cT(0)
 v.d!==$&&B.bF()
 v.d=w
 u=w}return u},
-t(){this.gb5k().t()
+t(){this.gb5j().t()
 this.bCW()},
-C(d){return B.ca(this.gb5k(),new C.dXQ(),this.a.c)}}
+C(d){return B.ca(this.gb5j(),new C.dXR(),this.a.c)}}
 C.aPF.prototype={
 t(){var w=this,v=w.ab$
 if(v!=null)v.a8(0,w.gbE())
@@ -18275,19 +18275,19 @@ u=d==null?w:n
 l=l.k3
 l=l!==0?B.b0(l):e
 return B.l(n,l,u,n,g,n,n,n,a1,n,n,v*o.d,h,n,i,d,1.25,!0,n,f,n,n,n,a0,n,n)},
-aEp(d,e,f,g,h){var w,v,u,t,s,r=null,q=this.c
+aEo(d,e,f,g,h){var w,v,u,t,s,r=null,q=this.c
 if(D.fzN.q(0,q.k1))w=d.toUpperCase()
 else w=q.k1==="lowercase"?d.toLowerCase():d
-v=new C.cpa(h)
+v=new C.cpb(h)
 u=q.k2?C.iIe(w,e,v):r
 if(u==null){v=v.$1(e)
 q=q.as
 t=g?1:r
 s=g?A.f6:A.FQ
 return B.c(w,r,t,s,r,!g,f,v,q,r,r)}return B.GK(B.cX(u,r,r,r,r,r,r,r,r,r,r),r,r,v.$1(e),q.as)},
-cAE(d,e,f,g){return this.aEp(d,e,f,!1,g)},
-cAC(d,e,f){return this.aEp(d,e,f,!1,null)},
-cAD(d,e,f,g){return this.aEp(d,e,f,g,null)},
+cAE(d,e,f,g){return this.aEo(d,e,f,!1,g)},
+cAC(d,e,f){return this.aEo(d,e,f,!1,null)},
+cAD(d,e,f,g){return this.aEo(d,e,f,g,null)},
 cKH(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=h.r,e=h.d
 if(f){w=2*e
 v=new B.Q(w,e,w,e)}else{w=6*e
@@ -18329,7 +18329,7 @@ j=w.r
 e=new B.am(A.a0,g,A.ac,A.t,B.a([i,h.cAC(j,u,k?A.X2:t)],x.p),g)}else e=h.cAD(o,u,w.k2?A.X2:t,l)
 s=new B.mo(e,new B.b9("slide_txt_"+w.a+"_"+f+"_"+s,x.W))
 f=s}p=B.aA(A.c0,f,A.y,!1,g,h.Q,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,h.z,g,g,g,g,g,g,!1,A.a4)}if(q)return new B.C(v,new B.bK(r,g,g,p,g),g)
-return B.cg(new C.cpb(h,v,r,p))},
+return B.cg(new C.cpc(h,v,r,p))},
 bIA(d){switch(d.a){case 2:return A.z
 case 1:case 5:return A.a9
 default:return A.a5}},
@@ -18338,16 +18338,16 @@ if(r==null||!A.a.Y(r,"data:image")){if(!u.as)return A.bL
 return B.at(B.V(s.b===D.lN?A.J1:A.DP,A.aE,t,t,t,32),t,t,t)}w=u.bLI(r)
 if(s.b===D.lN){s=B.n(6)
 v=2*u.d
-return B.q(t,w,A.f,t,t,new B.p(A.c,t,B.K(A.cG,A.r,1),s,B.a([new B.ac(0,A.G,A.v.j(0.08),A.dQ,6)],x.V),t,A.m),t,1/0,t,t,new B.Q(v,v,v,v),t,t,1/0)}if(s.go.length!==0||s.id.length!==0){v=u.aTA(r,!0)
+return B.q(t,w,A.f,t,t,new B.p(A.c,t,B.K(A.cG,A.r,1),s,B.a([new B.ac(0,A.G,A.v.j(0.08),A.dQ,6)],x.V),t,A.m),t,1/0,t,t,new B.Q(v,v,v,v),t,t,1/0)}if(s.go.length!==0||s.id.length!==0){v=u.aTy(r,!0)
 return C.h2G(s.go,v,s.id)}return w},
-aTA(d,e){var w,v,u,t,s
+aTy(d,e){var w,v,u,t,s
 try{w=C.hWd(d)
 t=this.c.db
 v=t==="marriage_locked_bg"||A.a.c3(t,"_bg")
 u=A.a.c3(t,"_fill")
-t=B.cg(new C.cp9(this,w,u,v,e))
+t=B.cg(new C.cpa(this,w,u,v,e))
 return t}catch(s){return D.ai_}},
-bLI(d){return this.aTA(d,!1)},
+bLI(d){return this.aTy(d,!1)},
 cs1(){var w=this.c,v=w.at
 if(v==null||v.length===0)return D.bhM
 return C.iIZ(v,w.db,w.dx)}}
@@ -18430,8 +18430,8 @@ d.af(p,u)
 break}},
 aD(d){return d.b!==this.b}}
 C.aNa.prototype={
-R(){return new C.bAA(null,null)}}
-C.bAA.prototype={
+R(){return new C.bAB(null,null)}}
+C.bAB.prototype={
 Z(){var w,v=this
 v.a4()
 w=B.br(null,A.hC,null,1,null,v)
@@ -18442,9 +18442,9 @@ t(){var w=this.d
 w===$&&B.d()
 w.t()
 this.bFb()},
-aTL(d,e){var w=null,v=B.a([e,e.j(0.7)],x.O)
+aTJ(d,e){var w=null,v=B.a([e,e.j(0.7)],x.O)
 return new B.bP(new B.p(w,w,w,B.n(8),w,new B.a7(A.a5,A.a9,A.w,v,w,w),A.m),A.bn,B.at(B.c(d,w,w,w,w,w,w,A.dw,w,w,w),w,w,w),w)},
-bIO(){var w,v=this,u=null,t=v.aTL("Slide A",A.bq),s=v.aTL("Slide B",A.b8)
+bIO(){var w,v=this,u=null,t=v.aTJ("Slide A",A.bq),s=v.aTJ("Slide B",A.b8)
 if(v.a.c===D.c2)return new B.am(A.a0,u,A.b7,A.t,B.a([t,B.at(B.c("No transition",u,u,u,u,u,u,B.l(u,u,A.c.j(0.7),u,u,u,u,u,u,u,u,16,u,u,A.O,u,u,!0,u,u,u,u,u,u,u,u),u,u,u),u,u,u)],x.p),u)
 w=v.d
 w===$&&B.d()
@@ -18454,8 +18454,8 @@ C.aNT.prototype={
 jC(d){return new B.a5(0,0,0+d.a*A.h.D(this.b,0,1),0+d.b)},
 ki(d){return d.b!==this.b}}
 C.Xi.prototype={
-R(){return new C.bp9(null,null)}}
-C.bp9.prototype={
+R(){return new C.bpa(null,null)}}
+C.bpa.prototype={
 Z(){var w,v,u=this
 u.a4()
 w=B.br(null,A.Dd,null,1,null,u)
@@ -18463,7 +18463,7 @@ u.d!==$&&B.aU()
 u.d=w
 v=u.a
 if(!v.e||v.c.dy===D.c2){w.sp(0,1)
-return}B.bN(B.dy(0,0,0,v.c.fr+v.f*120,0,0),new C.e8Q(u),x.b)},
+return}B.bN(B.dy(0,0,0,v.c.fr+v.f*120,0,0),new C.e8R(u),x.b)},
 bA(d){var w,v,u,t=this
 t.bK(d)
 w=d.c
@@ -18474,7 +18474,7 @@ w===$&&B.d()
 w.sp(0,w.a)
 v=t.a
 if(!v.e||v.c.dy===D.c2)w.sp(0,1)
-else B.bN(B.dy(0,0,0,v.c.fr+v.f*120,0,0),new C.e8P(t),x.b)}},
+else B.bN(B.dy(0,0,0,v.c.fr+v.f*120,0,0),new C.e8Q(t),x.b)}},
 t(){var w=this.d
 w===$&&B.d()
 w.t()
@@ -18483,16 +18483,16 @@ C(d){var w,v=this.a
 if(v.c.dy===D.c2||!v.e)return v.d
 w=this.d
 w===$&&B.d()
-return B.ca(w,new C.e8O(this),v.d)}}
+return B.ca(w,new C.e8P(this),v.d)}}
 C.auY.prototype={
 fc(d){return!1}}
 C.G0.prototype={
-C(d){return B.cg(new C.cp2(this))}}
+C(d){return B.cg(new C.cp3(this))}}
 C.aDw.prototype={
-R(){return new C.bjn()}}
-C.bjn.prototype={
+R(){return new C.bjo()}}
+C.bjo.prototype={
 Z(){this.a4()
-if(this.a.c!==D.c2)B.bN(A.Pk,new C.dl0(this),x.b)},
+if(this.a.c!==D.c2)B.bN(A.Pk,new C.dl1(this),x.b)},
 C(d){var w,v,u,t,s,r,q=this,p=null,o=4280172719,n=q.a.c
 if(n===D.c2)n=B.at(B.c("No animation on elements",p,p,p,p,p,p,B.l(p,p,A.c.j(0.75),p,p,p,p,p,p,p,p,16,p,p,A.O,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p,p,p)
 else{n=n.v(0)
@@ -18508,15 +18508,15 @@ r=B.n(14)
 v=new B.am(A.a0,p,A.ac,A.t,B.a([w,B.ao(32,new C.Xi(t,B.q(p,D.h9Z,A.f,p,p,new B.p(s,p,B.K(A.aS,A.r,1),r,p,p,A.m),p,p,p,p,A.jG,p,p,1/0),!0,1,new B.b9("text_"+u+"_"+n,v)),p,p,24,24,p,p)],x.p),p)
 n=v}return new B.bP(D.bcH,A.bn,n,p)}}
 C.aat.prototype={
-R(){return new C.bpR(null,null)}}
-C.bpR.prototype={
-gb5Y(){var w=this.a
+R(){return new C.bpS(null,null)}}
+C.bpS.prototype={
+gb5X(){var w=this.a
 if(w.e)w=D.fzZ.q(0,w.c)||D.aWK.q(0,A.d.gH(this.a.c.split("@")))
 else w=!1
 return w},
 Z(){var w,v=this
 v.a4()
-if(v.gb5Y()){w=C.iGJ(v.a.c)
+if(v.gb5X()){w=C.iGJ(v.a.c)
 if(w==null){w=v.a.c
 if(w==="drift")w=9000
 else w=w==="pulse"?2600:4200}w=B.br(null,B.dy(0,0,0,w,0,0),null,1,null,v)
@@ -18526,17 +18526,17 @@ t(){var w=this.d
 if(w!=null)w.t()
 this.bDG()},
 C(d){var w,v=this,u=v.d
-if(!v.gb5Y()||u==null)return v.a.d
+if(!v.gb5X()||u==null)return v.a.d
 w=v.a
-return B.ca(u,new C.eyB(v,u,A.n.F(w.f,7)/7*3.141592653589793*2),w.d)}}
+return B.ca(u,new C.eyC(v,u,A.n.F(w.f,7)/7*3.141592653589793*2),w.d)}}
 C.b4e.prototype={
 C(d){var w=null
 return B.at(C.auX(!0,w,!1,C.eg(A.K,!1,this.e.m(),A.aF,"",4280640491,this.f,A.bm,A.a7,"",0.2,"fx",w,"","",0,!1,"",0,D.aV,4280172719,2,"Aa",0,0,this.c,D.c2,D.cV,0.84,0.08,0.12),w,!1,w,w,w,1,!1,!0),w,w,w)},
 ga0(d){return this.f}}
-C.bkB.prototype={
+C.bkC.prototype={
 jC(d){return C.a5g(this.b,new B.a5(0,0,0+d.a,0+d.b).ct(-this.c))},
 ki(d){return d.b!==this.b||d.c!==this.c}}
-C.bw1.prototype={
+C.bw2.prototype={
 a5(d,e){var w,v,u,t,s,r,q,p,o,n,m,l=new B.a5(0,0,0+e.a,0+e.b).ct(-this.d),k=this.b,j=C.a5g(k,l),i=e.gdl(),h=new C.fi3()
 switch(this.c){case"gold":w=h.$1(i*0.045)
 w.san(D.aYn.az(0,l))
@@ -18630,7 +18630,7 @@ w.r=A.pN.gp(0)
 d.af(k,w)
 break}},
 aD(d){return d.b!==this.b||d.c!==this.c||d.d!==this.d}}
-C.bx6.prototype={
+C.bx7.prototype={
 a5(d,e){d.Hx(C.a5g(this.b,new B.a5(0,0,0+e.a,0+e.b).ct(-this.c)),A.v,e.gdl()*0.05,!1)},
 aD(d){return d.b!==this.b||d.c!==this.c}}
 C.aPV.prototype={
@@ -18664,7 +18664,7 @@ return new C.aIA(B.a([],x.F),B.a([],w),B.a([],w),B.S(v,u),B.S(v,x.af),B.S(v,u),B
 ge8(){return this.c},
 gW_(){return this.r},
 gW0(){return this.w},
-gNz(){return this.x}}
+gNy(){return this.x}}
 C.aIA.prototype={
 Z(){var w,v,u,t=this
 t.a4()
@@ -18683,23 +18683,23 @@ if(v!=null){w=B.B(v,x.I)
 t.d=w
 t.x=!1}else{u=C.hHM(t.a.c)
 if(u!=null){t.d=u
-if(!t.gJY())A.d.bs(u,new C.eUj())}}t.QT()},
+if(!t.gJY())A.d.bs(u,new C.eUj())}}t.QS()},
 bA(d){var w,v,u=this
 u.bK(d)
 w=A.a.i(d.y)
 v=u.a
 if(w.toLowerCase()!==A.a.i(v.y).toLowerCase()||A.a.i(d.z).toLowerCase()!==A.a.i(v.z).toLowerCase()||d.c!==v.c){w=d.c
-u.Qv(w)
+u.Qu(w)
 v=u.a.c
 if(w!==v){u.e=null
 u.db=!1
 u.w=u.r=null
 w=C.hHM(v)
 u.d=w==null?B.a([],x.F):w
-u.x=!0}u.QT()}},
+u.x=!0}u.QS()}},
 jj(d){if(d===A.Cb||d===A.uN||d===A.uM||d===A.qP)this.tg()},
 t(){var w,v,u,t=this
-$.aS.hS(t)
+$.aS.hT(t)
 if(!t.x){w=t.a.c
 v=B.B(t.d,x.I)
 $.aSA.n(0,w,v)}w=t.at
@@ -18748,17 +18748,17 @@ t=A.a.i(v==null?"":v).toLowerCase()
 s=A.a.i(u.z).toLowerCase()
 return t.length!==0&&s.length!==0&&t===s},
 Bj(){return this.avB(null)},
-QT(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o
-var $async$QT=B.e(function(d,e){if(d===1)return B.f(e,v)
+QS(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o
+var $async$QS=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b(t.QU(),$async$QT)
+return B.b(t.QT(),$async$QS)
 case 3:o=e
 if(o==null||t.c==null||o!==t.dx){w=1
 break}if(!t.gJY()){w=1
 break}s=t.gK7()
 if(s.length===0){w=1
 break}w=4
-return B.b(C.XA(s,!0),$async$QT)
+return B.b(C.XA(s,!0),$async$QS)
 case 4:r=e
 if(t.c==null||o!==t.dx||r==null){w=1
 break}q=t.e
@@ -18768,16 +18768,16 @@ q=t.a.c
 p=B.B(t.d,x.I)
 $.aSA.n(0,q,p)
 case 1:return B.h(u,v)}})
-return B.i($async$QT,v)},
-QU(){var w=0,v=B.j(x.aV),u,t=this,s,r,q,p,o,n,m,l,k,j,i
-var $async$QU=B.e(function(d,e){if(d===1)return B.f(e,v)
+return B.i($async$QS,v)},
+QT(){var w=0,v=B.j(x.aV),u,t=this,s,r,q,p,o,n,m,l,k,j,i
+var $async$QT=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:k=++t.dx
 j=t.a.c
 w=3
-return B.b(C.aaN(j),$async$QU)
+return B.b(C.aaN(j),$async$QT)
 case 3:i=e
 w=4
-return B.b(C.b4t(j),$async$QU)
+return B.b(C.b4t(j),$async$QT)
 case 4:t.dy=e
 if(t.c==null||k!==t.dx){u=null
 w=1
@@ -18788,7 +18788,7 @@ case 5:r=t.gK7()
 w=r.length!==0?8:9
 break
 case 8:w=10
-return B.b(C.XA(r,!1),$async$QU)
+return B.b(C.XA(r,!1),$async$QT)
 case 10:q=e
 if(t.c==null||k!==t.dx){u=null
 w=1
@@ -18811,7 +18811,7 @@ u=k
 w=1
 break
 case 1:return B.h(u,v)}})
-return B.i($async$QU,v)},
+return B.i($async$QT,v)},
 c9Q(){var w,v,u,t,s,r,q="hati_kiapo_uongozi",p=B.a([],x.F)
 for(w=this.d,v=w.length,u=0;u<w.length;w.length===v||(0,B.I)(w),++u){t=w[u]
 s=t.w
@@ -18836,19 +18836,19 @@ w=B.T(s)
 v=w.k("cQ<1,hu>")
 s=B.B(new B.cQ(new B.X(s,new C.eRZ(),w.k("X<1>")),new C.eS_(),v),v.k("L.E"))
 return s},
-Qv(d){return this.bYm(d)},
-tg(){return this.Qv(null)},
+Qu(d){return this.bYm(d)},
+tg(){return this.Qu(null)},
 bYm(d){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o
-var $async$Qv=B.e(function(e,f){if(e===1)return B.f(f,v)
+var $async$Qu=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:if(t.x&&d==null){w=1
 break}s=t.csZ()
 w=3
-return B.b(C.uk(d==null?t.a.c:d,s),$async$Qv)
+return B.b(C.uk(d==null?t.a.c:d,s),$async$Qu)
 case 3:r=t.e
 w=r!=null&&r.w==="hati_kiapo_uongozi"&&t.avB(r)?4:5
 break
 case 4:w=6
-return B.b(C.Ph(r),$async$Qv)
+return B.b(C.Ph(r),$async$Qu)
 case 6:q=r.x
 p=A.a.i(q==null?t.gK7():q)
 if(t.dy.q(0,A.a.i(p).toLowerCase())){w=1
@@ -18857,13 +18857,13 @@ q=t.d
 if(o>=0)q[o]=r.hM()
 else A.d.cl(q,0,r.hM())
 case 5:case 1:return B.h(u,v)}})
-return B.i($async$Qv,v)},
+return B.i($async$Qu,v)},
 qb(){var w,v=this,u=v.at
 if(u!=null)u.a2(0)
 u=v.e
 w=(u==null?null:C.k7(u.w))===!0?A.hg:A.m5
 v.at=B.cE(w,new C.eTj(v))},
-b5l(){var w,v=this,u=v.e
+b5k(){var w,v=this,u=v.e
 if(u==null)return
 w=v.ax
 w.push(new C.ai5(u.hM(),v.f,v.r))
@@ -18898,7 +18898,7 @@ for(w=this.CW,v=new B.ds(w,w.r,w.e);v.A();){u=v.d
 t=u.ax
 if(t!=null)t.bQ(0)
 u.hv()}w.a7(0)},
-M8(){var w,v,u,t,s,r,q,p,o,n,m,l=this.gdC()
+M7(){var w,v,u,t,s,r,q,p,o,n,m,l=this.gdC()
 if(l==null)return
 w=l.z
 v=B.T(w)
@@ -18981,9 +18981,9 @@ if(t.b===D.cV&&t.w<28)return B.b0(t.Q)}return A.aM},
 a2u(d){var w=this,v=d.w
 if(v==="hati_kiapo_uongozi"){if(!w.gJY()){w.c.M(x.q).f.T(D.fHe)
 return}w.adK(d)
-w.b6E(C.bID(d))
-return}if(C.cq1(v)){w.adK(d)
-w.b6E(d)
+w.b6D(C.bIE(d))
+return}if(C.cq2(v)){w.adK(d)
+w.b6D(d)
 return}w.l(new C.eR3(w,d))},
 aw8(){var w,v,u,t,s,r,q=this
 q.Cw(!0)
@@ -18995,24 +18995,24 @@ s=A.a.i(t==null?"":t)
 r=!v&&C.k7(w.w)&&u!=="hati_kiapo_uongozi"&&s.length!==0
 q.l(new C.eP_(q))
 if(r&&q.c!=null){u.toString
-q.LE(u,s)}return}q.tg()
+q.LD(u,s)}return}q.tg()
 q.l(new C.eP0(q))},
-b6D(d){this.adK(d)
+b6C(d){this.adK(d)
 this.C8(d,!0)},
 adK(d){if(!C.k7(d.w))return
 C.h8T(d,this.d)},
 C8(d,e){return this.coH(d,e)},
-b6E(d){return this.C8(d,!1)},
+b6D(d){return this.C8(d,!1)},
 coH(a0,a1){var w=0,v=B.j(x.H),u,t=2,s=[],r=this,q,p,o,n,m,l,k,j,i,h,g,f,e,d
 var $async$C8=B.e(function(a2,a3){if(a2===1){s.push(a3)
 w=t}for(;;)switch(w){case 0:e={}
 e.a=a0
-if(a0.w==="hati_kiapo_uongozi"){o=e.a=C.bID(a0)
+if(a0.w==="hati_kiapo_uongozi"){o=e.a=C.bIE(a0)
 if(a1){n=o.x
 m=A.a.i(n==null?r.gK7():n)
 r.dy.X(0,m.toLowerCase())
 C.aa_(r.a.c,m)}n=o}else n=a0
-w=C.cq1(n.w)?3:4
+w=C.cq2(n.w)?3:4
 break
 case 3:w=5
 return B.b(r.adL(n),$async$C8)
@@ -19036,7 +19036,7 @@ t=12
 n=r.c
 n.toString
 w=15
-return B.b(C.bJn(n,q,p,null).d4(0,A.Pm),$async$C8)
+return B.b(C.bJo(n,q,p,null).d4(0,A.Pm),$async$C8)
 case 15:t=2
 w=14
 break
@@ -19053,16 +19053,16 @@ if(g>=0){r.d[g]=k.hM()
 r.tg()}}w=!l&&!r.a_Q(e.a)&&C.hV_(k)?16:18
 break
 case 16:w=19
-return B.b(r.R6(),$async$C8)
+return B.b(r.R5(),$async$C8)
 case 19:f=r.gdC()
 n=r.c
 w=n!=null&&f!=null&&r.e===k?20:21
 break
 case 20:w=22
-return B.b(C.bIJ(n,k,f,new C.eRt(r),!0),$async$C8)
+return B.b(C.bIK(n,k,f,new C.eRt(r),!0),$async$C8)
 case 22:case 21:w=17
 break
-case 18:if(!r.a_Q(e.a))r.R6()
+case 18:if(!r.a_Q(e.a))r.R5()
 case 17:n=!1
 if(r.c!=null)if(!r.a_Q(e.a)){n=e.a
 e=n.w==="hati_kiapo_uongozi"&&!r.avB(n)&&C.h4i(e.a)}else e=n
@@ -19096,14 +19096,14 @@ oX(){var w=0,v=B.j(x.y),u,t=this,s,r
 var $async$oX=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:s=t.e
 r=s==null
-if(C.cq1(r?null:s.w)){u=!0
+if(C.cq2(r?null:s.w)){u=!0
 w=1
 break}if((r?null:s.w)==="hati_kiapo_uongozi"){u=!0
 w=1
 break}s=t.c
 s.toString
 r=t.a
-u=C.cpl(s,r.c,r.d)
+u=C.cpm(s,r.c,r.d)
 w=1
 break
 case 1:return B.h(u,v)}})
@@ -19129,22 +19129,22 @@ break}t.l(new C.eR0())
 t.aw8()
 case 1:return B.h(u,v)}})
 return B.i($async$aiB,v)},
-R6(){var w=0,v=B.j(x.H),u,t=this,s,r
-var $async$R6=B.e(function(d,e){if(d===1)return B.f(e,v)
+R5(){var w=0,v=B.j(x.H),u,t=this,s,r
+var $async$R5=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b(B.aB(),$async$R6)
+return B.b(B.aB(),$async$R5)
 case 3:r=e
 if(B.kn(J.t(r.a,"ngmy_marriage_hint_seen"))===!0){w=1
 break}w=4
-return B.b(r.aA("Bool","ngmy_marriage_hint_seen",!0),$async$R6)
+return B.b(r.aA("Bool","ngmy_marriage_hint_seen",!0),$async$R5)
 case 4:s=t.c
 if(s==null){w=1
 break}s.M(x.q).f.T(D.fFO)
 case 1:return B.h(u,v)}})
-return B.i($async$R6,v)},
-LE(d,e){return this.czt(d,e)},
+return B.i($async$R5,v)},
+LD(d,e){return this.czt(d,e)},
 czt(d,e){var w=0,v=B.j(x.H),u,t=this,s
-var $async$LE=B.e(function(f,g){if(f===1)return B.f(g,v)
+var $async$LD=B.e(function(f,g){if(f===1)return B.f(g,v)
 for(;;)switch(w){case 0:s=t.c
 if(s==null){w=1
 break}case 3:switch(d){case"hati_kuhowa":w=5
@@ -19158,23 +19158,23 @@ break
 default:w=4
 break}break
 case 5:w=9
-return B.b(C.ajo(s,t.gG_(),t.gFZ(),!0,e,t.d),$async$LE)
+return B.b(C.ajo(s,t.gG_(),t.gFZ(),!0,e,t.d),$async$LD)
 case 9:w=4
 break
 case 6:w=10
-return B.b(C.ajp(s,t.gG_(),t.gFZ(),!0,e,t.d),$async$LE)
+return B.b(C.ajp(s,t.gG_(),t.gFZ(),!0,e,t.d),$async$LD)
 case 10:w=4
 break
 case 7:w=11
-return B.b(C.ajq(s,t.gG_(),t.gFZ(),!0,e,t.d),$async$LE)
+return B.b(C.ajq(s,t.gG_(),t.gFZ(),!0,e,t.d),$async$LD)
 case 11:w=4
 break
 case 8:w=12
-return B.b(C.ajr(s,t.gG_(),t.gFZ(),!0,e,t.d),$async$LE)
+return B.b(C.ajr(s,t.gG_(),t.gFZ(),!0,e,t.d),$async$LD)
 case 12:w=4
 break
 case 4:case 1:return B.h(u,v)}})
-return B.i($async$LE,v)},
+return B.i($async$LD,v)},
 a_X(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o
 var $async$a_X=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:if(!t.gJY()){t.c.M(x.q).f.T(D.fG0)
@@ -19219,7 +19219,7 @@ C.ajq(s,u.gG_(),u.gFZ(),!1,null,u.d)}else if(t==="hati_kiapo_uongozi")u.a_X()
 return B.h(null,v)}})
 return B.i($async$aiU,v)},
 cnI(d,e){var w,v,u=this,t=null
-if(u.e!=null)u.b5l()
+if(u.e!=null)u.b5k()
 w=C.cC()
 v=C.AC(t,t,t,t,D.Fb,5,!1,t,t,t,t,t,w,t,!1,t,d==null?"Untitled Presentation":d,t,t,t,t,"office_blue",t,!1,t)
 u.l(new C.eRa(u,v))},
@@ -19367,9 +19367,9 @@ s="Done \u2014 added "+n+" slide"+s+". Undo brings back the old version."}else s
 m.T(B.b2(null,null,null,null,null,A.t,null,B.c(s,null,null,null,null,null,null,null,null,null,null),null,A.Z,null,null,null,null,null,null,null,null,null,null))
 case 1:return B.h(u,v)}})
 return B.i($async$adE,v)},
-aW2(d,e){if(e){this.ajP()
+aW0(d,e){if(e){this.ajP()
 return}this.cnI(d,!1)},
-bR1(){return this.aW2(null,!1)},
+bR1(){return this.aW0(null,!1)},
 ajP(){var w=0,v=B.j(x.H),u,t=this,s,r
 var $async$ajP=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:r=t.c
@@ -19384,23 +19384,23 @@ return B.i($async$ajP,v)},
 cW(d){var w=this
 if(w.rb())return
 w.Jr()
-w.b5l()
+w.b5k()
 w.l(d)
-w.M8()
+w.M7()
 w.od()
 w.qb()},
 abB(){this.cW(new C.eNX(this,D.ny))},
-aXB(){var w=this.gdC()
+aXz(){var w=this.gdC()
 if(w==null)return
 this.cW(new C.ePi(this,w))},
-aWE(){var w=this.e
+aWC(){var w=this.e
 if(w==null||J.ab(w.r)<=1)return
 this.cW(new C.ePg(this))},
-b9B(d,e){if(this.e==null||d===e)return
+b9A(d,e){if(this.e==null||d===e)return
 this.cW(new C.eSc(this,d,e))},
-Q1(d){return this.bT7(d)},
+Q0(d){return this.bT7(d)},
 bT7(d){var w=0,v=B.j(x.H),u,t=this,s,r,q
-var $async$Q1=B.e(function(e,f){if(e===1)return B.f(f,v)
+var $async$Q0=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:w=d.w==="hati_kiapo_uongozi"?3:4
 break
 case 3:if(!t.a.d){s=t.c
@@ -19409,7 +19409,7 @@ w=1
 break}s=d.x
 r=A.a.i(s==null?t.gK7():s)
 w=5
-return B.b(C.aa1(r),$async$Q1)
+return B.b(C.aa1(r),$async$Q0)
 case 5:q=f
 t.dy.X(0,r.toLowerCase())
 C.aa_(t.a.c,r)
@@ -19418,13 +19418,13 @@ if(s!=null){s=s.M(x.q).f
 s.T(B.b2(null,null,null,null,null,A.t,null,B.c(q?"Hati ya Kiapo cha Uongozi of "+r+' is deleted for everyone. Tap "Create Hati ya Kiapo" to make a new one.':"Deleted on this phone. It will be deleted for everyone as soon as the app is online.",null,null,null,null,null,null,null,null,null,null),null,A.Z,null,null,null,null,null,null,null,null,null,null))}case 4:s=d.a
 C.av0(s)
 w=6
-return B.b(C.b6p(t.a.c,s),$async$Q1)
+return B.b(C.b6p(t.a.c,s),$async$Q0)
 case 6:if(t.c==null){w=1
 break}t.l(new C.ePc(t,d))
 w=7
-return B.b(t.tg(),$async$Q1)
+return B.b(t.tg(),$async$Q0)
 case 7:case 1:return B.h(u,v)}})
-return B.i($async$Q1,v)},
+return B.i($async$Q0,v)},
 czq(d,e){var w=this
 if(d.z){w.amF()
 return}w.l(new C.eSb(w,d,e))
@@ -19453,8 +19453,8 @@ u.Z7(w).sb_(0,"")}u.l(new C.eTZ(u,d))
 $.aS.U$.push(new C.eU_(u,d,w))},
 bdN(d){var w=this
 if(d.b===D.cV&&!w.jU()&&w.Bj()){w.a5f(d.a)
-return}w.aES(d.a)},
-aES(d){var w,v,u,t,s,r=this
+return}w.aEQ(d.a)},
+aEQ(d){var w,v,u,t,s,r=this
 if(r.jU())return
 w=r.r
 if(w!=null&&w!==d){v=r.a_9(w)
@@ -19464,7 +19464,7 @@ s=t!=null&&t!==d
 r.l(new C.eTk(r,s,d))
 if(s||d==null){t=$.aS.bo$.d.c
 if(t!=null)t.iW()}},
-aS3(){this.cW(new C.eNY(this))},
+aS1(){this.cW(new C.eNY(this))},
 pT(d){return this.bHQ(d)},
 bHQ(d){var w=0,v=B.j(x.H),u,t=this,s
 var $async$pT=B.e(function(e,f){if(e===1)return B.f(f,v)
@@ -19518,10 +19518,10 @@ bPf(){var w=this.km(),v=w==null
 if((v?null:w.b)===D.dZ)return"Tap a design shape, then pick a color to fill it."
 if((v?null:w.b)===D.cV)return"Selected text \u2014 color applies to this text box."
 return"No selection \u2014 color applies to the slide background."},
-aSM(d,e){var w=this,v=w.km(),u=w.gdC(),t=w.e
+aSK(d,e){var w=this,v=w.km(),u=w.gdC(),t=w.e
 if(t==null)return
 w.cW(new C.eOp(w,v,d,e,t,u))},
-bJr(d){return this.aSM(d,null)},
+bJr(d){return this.aSK(d,null)},
 abR(d){return this.bJz(d)},
 bJz(d){var w=0,v=B.j(x.H),u,t=this,s,r,q
 var $async$abR=B.e(function(e,f){if(e===1)return B.f(f,v)
@@ -19539,7 +19539,7 @@ break}s=t.km()
 if(s!=null){r=s.b
 if(r===D.cV)t.bJr(s.w>=28||s.x.gdY(0)>=A.C.gdY(0)?d.d:d.e)
 else if(r===D.dZ){r=d.c
-t.aSM(r.j(0.88),r)}w=1
+t.aSK(r.j(0.88),r)}w=1
 break}t.cW(new C.eOu(t,d))
 case 1:return B.h(u,v)}})
 return B.i($async$abR,v)},
@@ -19752,23 +19752,23 @@ s=B.a([d,s],x.O)
 w=B.a([new B.ac(0,A.G,d.j(0.28),A.dv,18)],x.V)
 v=x.p
 return B.A(B.a([B.q(u,B.V(e,A.c,u,u,u,28),A.f,u,u,new B.p(u,u,u,t,w,new B.a7(A.ax,A.aC,A.w,s,u,u),A.m),u,54,u,u,u,u,u,54),A.eD,B.E(B.w(B.a([B.c(g,u,u,u,u,u,u,D.fV_,u,u,u),A.aj,B.c(f,u,u,u,u,u,u,B.l(u,u,A.c.j(0.58),u,u,u,u,u,u,u,u,13.5,u,u,A.a7,u,1.35,!0,u,u,u,u,u,u,u,u),u,u,u)],v),A.B,u,A.e,A.i,0,A.p),1)],v),A.B,u,A.e,A.i,0,u,u)},
-b_U(d,e){var w=null,v=e.j(0.14),u=B.n(12),t=B.K(e.j(0.22),A.r,1)
+b_T(d,e){var w=null,v=e.j(0.14),u=B.n(12),t=B.K(e.j(0.22),A.r,1)
 return B.q(w,B.c(d,w,2,A.a2,w,w,w,A.XK,A.K,w,w),A.f,w,w,new B.p(v,w,t,u,w,w,A.m),w,w,w,w,A.bS,w,w,w)},
-b_X(d,e,f,g,h,i,j){var w=null,v=B.n(16),u=B.n(16),t=g?new B.a7(A.ax,A.aC,A.w,B.a([d.j(0.22),d.j(0.08)],x.O),w,w):w,s=g?w:A.c.j(0.05),r=B.K(g?d.j(0.45):A.c.j(0.08),A.r,1),q=d.j(g?0.22:0.14),p=B.n(13),o=x.p
+b_W(d,e,f,g,h,i,j){var w=null,v=B.n(16),u=B.n(16),t=g?new B.a7(A.ax,A.aC,A.w,B.a([d.j(0.22),d.j(0.08)],x.O),w,w):w,s=g?w:A.c.j(0.05),r=B.K(g?d.j(0.45):A.c.j(0.08),A.r,1),q=d.j(g?0.22:0.14),p=B.n(13),o=x.p
 return B.aE(!1,A.a3,!0,w,B.aN(!1,v,!0,B.q(w,B.A(B.a([B.q(w,B.V(f,d,w,w,w,22),A.f,w,w,new B.p(q,w,w,p,w,w,A.m),w,44,w,w,w,w,w,44),A.bd,B.E(B.w(B.a([B.c(i,w,w,w,w,w,w,A.nH,w,w,w),A.cR,B.c(h,w,w,w,w,w,w,B.l(w,w,A.c.j(0.5),w,w,w,w,w,w,w,w,12.5,w,w,A.a7,w,1.25,!0,w,w,w,w,w,w,w,w),w,w,w)],o),A.B,w,A.e,A.i,0,A.p),1),B.V(A.A6,A.c.j(0.35),w,w,w,14)],o),A.l,w,A.e,A.i,0,w,w),A.f,w,w,new B.p(s,w,r,u,w,t,A.m),w,w,w,w,A.bE,w,w,w),w,!0,w,w,w,w,w,w,w,w,w,w,w,new C.eQ9(e,j),w,w,w,w,w,w,w),A.f,A.L,0,w,w,w,w,w,A.ai)},
-c5I(d,e,f,g,h,i){return this.b_X(d,e,f,!1,g,h,i)},
-azj(d,e){var w=null,v=A.c.j(0.05),u=B.n(14),t=B.K(A.c.j(0.08),A.r,1)
+c5I(d,e,f,g,h,i){return this.b_W(d,e,f,!1,g,h,i)},
+azi(d,e){var w=null,v=A.c.j(0.05),u=B.n(14),t=B.K(A.c.j(0.08),A.r,1)
 return B.q(w,B.w(B.a([B.c(e,w,w,w,w,w,w,A.dw,w,w,w),A.bs,B.c(d,w,w,w,w,w,w,B.l(w,w,A.c.j(0.45),w,w,w,w,w,w,w,w,11,w,w,A.O,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],x.p),A.l,w,A.e,A.i,0,A.p),A.f,w,w,new B.p(v,w,t,u,w,w,A.m),w,w,w,w,A.a36,w,w,w)},
-b_W(d,e,f){var w=null,v=B.bp(A.c.j(0.08),w,w,w,A.c,w,A.cq,w,new B.bb(B.n(14),A.a1),w,w,w)
+b_V(d,e,f){var w=null,v=B.bp(A.c.j(0.08),w,w,w,A.c,w,A.cq,w,new B.bb(B.n(14),A.a1),w,w,w)
 return B.bI(B.c(e,w,w,w,w,w,w,A.mW,w,w,w),w,new C.eQ8(d,f),v)},
-b_V(d,e){return this.b_W(d,e,null)},
-M_(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o,n,m
-var $async$M_=B.e(function(d,e){if(d===1)return B.f(e,v)
+b_U(d,e){return this.b_V(d,e,null)},
+LZ(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o,n,m
+var $async$LZ=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:m=t.c
 m.toString
 s=t.a
 w=3
-return B.b(K.pZ(m,s.c,s.d),$async$M_)
+return B.b(K.pZ(m,s.c,s.d),$async$LZ)
 case 3:if(!e||t.c==null){w=1
 break}r=t.e
 if(r==null){w=1
@@ -19784,12 +19784,12 @@ if(A.a.i(n).length!==0){n="  \u2022 "+B.aD(n,"\n"," ")+"\n"
 q.a+=n}}m=o.c
 if(A.a.i(m).length!==0)q.a+="  Notes: "+m+"\n"
 m=q.a+="\n"}w=4
-return B.b(B.acF(m.charCodeAt(0)==0?m:m,r.b),$async$M_)
+return B.b(B.acF(m.charCodeAt(0)==0?m:m,r.b),$async$LZ)
 case 4:m=t.a
 w=5
-return B.b(K.pY(m.c,m.d),$async$M_)
+return B.b(K.pY(m.c,m.d),$async$LZ)
 case 5:case 1:return B.h(u,v)}})
-return B.i($async$M_,v)},
+return B.i($async$LZ,v)},
 JN(){var w=0,v=B.j(x.H),u,t=this,s,r,q
 var $async$JN=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:q=t.c
@@ -19837,21 +19837,21 @@ w=1
 break}if(p==="split")t.cW(new C.eNS(t,r,s))
 case 1:return B.h(u,v)}})
 return B.i($async$J0,v)},
-Pk(){var w=0,v=B.j(x.H),u,t=this,s,r
-var $async$Pk=B.e(function(d,e){if(d===1)return B.f(e,v)
+Pj(){var w=0,v=B.j(x.H),u,t=this,s,r
+var $async$Pj=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:if(t.rb()){w=1
 break}w=3
-return B.b(t.oX(),$async$Pk)
+return B.b(t.oX(),$async$Pj)
 case 3:if(!e){w=1
 break}s=t.c
 if(s==null){w=1
 break}w=4
-return B.b(C.aUR(s,null,null),$async$Pk)
+return B.b(C.aUR(s,null,null),$async$Pj)
 case 4:r=e
 if(r==null||t.gdC()==null){w=1
 break}t.cW(new C.eNW(t,r))
 case 1:return B.h(u,v)}})
-return B.i($async$Pk,v)},
+return B.i($async$Pj,v)},
 bS0(){var w,v,u=this.e,t=u==null?null:u.at
 if(t!=null)return B.b0(t)
 w=this.gdC()
@@ -19862,11 +19862,11 @@ u=0.299*(A.n.aH(u,16)&255)+0.587*(A.n.aH(u,8)&255)+0.114*(u&255)<90}else u=v
 else u=v
 if(u)return D.bql
 return null},
-b9n(d){var w=this.e
+b9m(d){var w=this.e
 if(w==null||!C.k7(w.w)||w.as!=null)return
 w.as=d.b
 w.at=d.c.m()},
-aU9(){var w,v=this.c
+aU7(){var w,v=this.c
 v.toString
 w=this.e
 w=w==null?null:w.as
@@ -19880,7 +19880,7 @@ if(s==null){w=1
 break}s.M(x.q).f.T(D.fJV)
 w=1
 break}w=3
-return B.b(t.aU9(),$async$abz)
+return B.b(t.aU7(),$async$abz)
 case 3:r=f
 if(r==null||t.gdC()==null){w=1
 break}t.cW(new C.eNN(t,r,d))
@@ -19895,7 +19895,7 @@ if(s==null){w=1
 break}s.M(x.q).f.T(D.fJ1)
 w=1
 break}w=3
-return B.b(t.aU9(),$async$aky)
+return B.b(t.aU7(),$async$aky)
 case 3:r=f
 if(r==null||t.gdC()==null){w=1
 break}t.cW(new C.eS9(t,r,d))
@@ -19949,9 +19949,9 @@ w=d.db
 if(w==="__kiapo_video__"||A.a.Y(w,"__kiapo_video___"))return!1
 if(d.b===D.lN&&A.a.Y(w,"marriage_sign_"))return!1
 return A.a.Y(w,"marriage_field_")},
-Ps(d){return this.bK0(d)},
+Pr(d){return this.bK0(d)},
 bK0(d){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o,n,m,l,k
-var $async$Ps=B.e(function(e,f){if(e===1)return B.f(f,v)
+var $async$Pr=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:if(t.rb()){w=1
 break}if(!t.Bj()){s=t.c
 if(s==null){w=1
@@ -19963,7 +19963,7 @@ q=s?null:r.x
 p=A.a.i(q==null?"":q)
 if(s||p.length===0){w=1
 break}w=3
-return B.b(C.ats(p),$async$Ps)
+return B.b(C.ats(p),$async$Pr)
 case 3:o=f
 s=t.c
 if(s==null){w=1
@@ -19982,7 +19982,7 @@ break}t.l(new C.eOy(t,d,o))
 t.od()
 $.aS.U$.push(new C.eOz(t))
 case 1:return B.h(u,v)}})
-return B.i($async$Ps,v)},
+return B.i($async$Pr,v)},
 Y6(){var w=0,v=B.j(x.H),u,t=this,s
 var $async$Y6=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
@@ -19990,16 +19990,16 @@ return B.b(t.oX(),$async$Y6)
 case 3:if(!e){w=1
 break}if(t.c==null){w=1
 break}w=4
-return B.b(C.bJp(),$async$Y6)
+return B.b(C.bJq(),$async$Y6)
 case 4:s=e
 if(s==null||t.gdC()==null){w=1
 break}t.cW(new C.eNK(t,s))
 case 1:return B.h(u,v)}})
 return B.i($async$Y6,v)},
-Qg(){var w=0,v=B.j(x.H),u,t=this,s,r,q
-var $async$Qg=B.e(function(d,e){if(d===1)return B.f(e,v)
+Qf(){var w=0,v=B.j(x.H),u,t=this,s,r,q
+var $async$Qf=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=3
-return B.b(t.oX(),$async$Qg)
+return B.b(t.oX(),$async$Qf)
 case 3:if(!e){w=1
 break}if(t.c==null){w=1
 break}s=t.km()
@@ -20007,12 +20007,12 @@ if(s==null||s.at==null){w=1
 break}r=s.at
 r.toString
 w=4
-return B.b(C.h8X(r),$async$Qg)
+return B.b(C.h8X(r),$async$Qf)
 case 4:q=e
 if(q==null){w=1
 break}t.cW(new C.ePE(s,q))
 case 1:return B.h(u,v)}})
-return B.i($async$Qg,v)},
+return B.i($async$Qf,v)},
 jw(d){this.cW(new C.eNT(this,d))},
 r0(d){return this.bJa(d)},
 bJa(d){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o,n,m
@@ -20031,13 +20031,13 @@ break}if(t.c==null){w=1
 break}switch(d){case"upload_pdf":t.J0()
 w=1
 break A
-case"sign_paper":t.Pk()
+case"sign_paper":t.Pj()
 w=1
 break A
 case"hd_photo":t.Y6()
 w=1
 break A
-case"sharpen":t.Qg()
+case"sharpen":t.Qf()
 w=1
 break A
 case"print":t.Bt()
@@ -20047,7 +20047,7 @@ case"rotate":s=t.km()
 if(s!=null)t.cW(new C.eO1(s))
 w=1
 break A
-case"text_box":t.aS3()
+case"text_box":t.aS1()
 w=1
 break A
 case"picture":t.Y8()
@@ -20062,7 +20062,7 @@ break A
 case"export_json":t.JN()
 w=1
 break A
-case"outline_share":t.M_()
+case"outline_share":t.LZ()
 w=1
 break A
 case"flashcard_tool":t.wp(D.Kx)
@@ -20104,7 +20104,7 @@ case"align_right":s=t.km()
 if(s!=null)t.cW(new C.eOj(s))
 w=1
 break A
-case"grayscale":case"brighten":t.Qg()
+case"grayscale":case"brighten":t.Qf()
 w=1
 break A
 case"flip_h":s=t.km()
@@ -20156,7 +20156,7 @@ break A
 case"citation":t.jw(C.js(A.aU,!1,4284773515,A.aF,14,A.bm,A.a7,0.1,C.cC(),"Author, Title (Year). Publisher.",0,D.w6,0.8,0.1,0.78))
 w=1
 break A
-case"date_stamp":t.jw(C.js(A.dL,!1,4279310375,A.aF,14,A.bm,A.a7,0.08,C.cC(),C.bJr(),0,D.dx,0.24,0.72,0.04))
+case"date_stamp":t.jw(C.js(A.dL,!1,4279310375,A.aF,14,A.bm,A.a7,0.08,C.cC(),C.bJs(),0,D.dx,0.24,0.72,0.04))
 w=1
 break A
 case"page_number":t.jw(C.js(A.dL,!1,4279310375,A.aF,13,A.bm,A.a7,0.06,C.cC(),"Page "+(t.f+1),0,D.dx,0.18,0.78,0.9))
@@ -20186,7 +20186,7 @@ break A
 case"memo":t.cW(new C.eO9(t))
 w=1
 break A
-case"letter":t.jw(C.js(A.aU,!1,4279179050,A.aF,17,A.bm,A.a7,0.82,C.cC(),C.bJr()+"\n\nDear [Name],\n\n[Letter body]\n\nSincerely,\n[Your name]",0,D.dx,0.8,0.1,0.08))
+case"letter":t.jw(C.js(A.aU,!1,4279179050,A.aF,17,A.bm,A.a7,0.82,C.cC(),C.bJs()+"\n\nDear [Name],\n\n[Letter body]\n\nSincerely,\n[Your name]",0,D.dx,0.8,0.1,0.08))
 w=1
 break A
 case"agenda":t.jw(C.js(A.aU,!1,4279310375,A.aF,22,A.bm,A.O,0.76,C.cC(),"AGENDA\n\n1. Welcome\n2. Updates\n3. Discussion\n4. Action items\n5. Next steps",0,D.w6,0.8,0.1,0.12))
@@ -20254,7 +20254,7 @@ break A
 case"resume":t.jw(C.js(A.aU,!1,4279179050,A.aF,17,A.bm,A.a7,0.84,C.cC(),"YOUR NAME\nJob Title\n\nExperience\n\u2022 Role at Company\n\nEducation\n\u2022 Degree",0,D.dx,0.8,0.1,0.08))
 w=1
 break A
-case"minutes":t.jw(C.js(A.aU,!1,4279310375,A.aF,16,A.bm,A.a7,0.88,C.cC(),"MEETING MINUTES\nDate: "+C.bJr()+"\nAttendees:\n\nDiscussion:\n\nDecisions:\n\nAction items:",0,D.dx,0.8,0.1,0.06))
+case"minutes":t.jw(C.js(A.aU,!1,4279310375,A.aF,16,A.bm,A.a7,0.88,C.cC(),"MEETING MINUTES\nDate: "+C.bJs()+"\nAttendees:\n\nDiscussion:\n\nDecisions:\n\nAction items:",0,D.dx,0.8,0.1,0.06))
 w=1
 break A
 case"lab_report":t.jw(C.js(A.aU,!1,4279310375,A.aF,17,A.bm,A.a7,0.88,C.cC(),"LAB REPORT\n\nHypothesis:\n\nProcedure:\n\nResults:\n\nConclusion:",0,D.dx,0.8,0.1,0.06))
@@ -20333,7 +20333,7 @@ l=B.a([],m)
 if(t){k=i.e
 k=k!=null&&k.gUD()}else k=!1
 if(k)l.push(new C.aau(i.a.c,!1,i.e.gbgZ(),i.gcke(),h))
-else if(t&&i.e!=null&&!i.jU()&&C.cq1(i.e.w)){k=i.a
+else if(t&&i.e!=null&&!i.jU()&&C.cq2(i.e.w)){k=i.a
 l.push(new C.aau(k.c,k.d,h,i.gcln(),h))}if(t)l.push(i.bVP(g,u,s))
 if(t&&i.jU()){g=u?A.hc:A.m2
 k=B.n(14)
@@ -20450,7 +20450,7 @@ case 17:j=r.c
 j.toString
 w=20
 return B.b(B.hT(D.a02,!0,"Dismiss",j,new C.eTo(),new C.eTp(d),A.a3,!0,x.y),$async$Cr)
-case 20:if(g===!0)r.Q1(d)
+case 20:if(g===!0)r.Q0(d)
 w=18
 break
 case 19:w=j?21:23
@@ -20468,7 +20468,7 @@ r.l(new C.eTq(r,k))
 r.qb()}case 22:case 18:case 14:case 5:case 1:return B.h(u,v)
 case 2:return B.f(s.at(-1),v)}})
 return B.i($async$Cr,v)},
-b7h(d,e){var w=null
+b7g(d,e){var w=null
 return B.bG(!1,D.hkG,w,w,!0,w,w,w,e,w,B.fu(w,w,w,w,w,w,w,w,w,w,w,A.bq,w,w,w,A.aA,w,A.m6,w,w,w,w,w,A.k5,w,w))},
 bID(d){var w,v=null
 if(!d)return B.q(v,D.bCn,A.f,v,v,B.a8U(A.aH,22),v,v,v,v,A.eA,v,v,1/0)
@@ -20476,8 +20476,8 @@ w=this.fy
 w===$&&B.d()
 return B.ca(w,new C.eNZ(this,!0),v)},
 bRZ(d,e,f){var w=new B.O(B.a(d.split(" \u2022 "),x.s),new C.eP5(),x.gQ).c1(0,new C.eP6()),v=B.B(w,w.$ti.k("L.E"))
-return new B.C(AN.Py,this.aSl(v,e,new C.eP7(),f),null)},
-aSl(d,e,f,g){var w,v,u,t,s,r,q,p,o,n=null,m=x.p,l=B.a([],m)
+return new B.C(AN.Py,this.aSj(v,e,new C.eP7(),f),null)},
+aSj(d,e,f,g){var w,v,u,t,s,r,q,p,o,n=null,m=x.p,l=B.a([],m)
 for(w=f!=null,v=0;v<d.length;++v){u=B.a([],m)
 if(v>0)u.push(A.dU)
 t=e.j(g?0.14:0.1)
@@ -20490,11 +20490,11 @@ o=g?A.c.j(0.85):A.aM
 q.push(B.c(p,n,1,n,n,n,n,new B.G(!0,o,n,n,n,n,9.5,A.C,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),n,n,n))
 u.push(B.q(n,new B.bZ(A.aJ,A.e,A.P,A.l,n,A.p,n,0,q,n),A.f,n,n,new B.p(t,n,new B.bE(r,r,r,r),new B.bc(s,s,s,s),n,n,A.m),n,n,n,n,A.np,n,n,n))
 A.d.u(l,u)}return new B.d8(A.dn,A.a5,A.f,B.A(l,A.l,n,A.e,A.P,0,n,n),n)},
-bIB(d,e,f){return this.aSl(d,e,null,f)},
+bIB(d,e,f){return this.aSj(d,e,null,f)},
 bS1(d,e,f){var w,v=d.w
 if(v==="hati_kuhowa")w=D.dFu
 else if(v==="hati_kuhoweya")w=D.dnZ
-else{if(v==="hati_kiapo_uongozi")v=D.d7l
+else{if(v==="hati_kiapo_uongozi")v=D.d7m
 else v=C.k7(v)?D.dgs:A.JI
 w=v}v=this.fy
 v===$&&B.d()
@@ -20536,7 +20536,7 @@ if(w===D.k6)p.push(o.baU(A.IX,"Shape & ring",new C.eQu(o),d,!0))
 p.push(o.vc(A.Ed,"Format",new C.eQv(o),d))
 if(v)A.d.u(p,B.a([o.vc(A.Qr,n,new C.eQw(o,m),d),o.vc(D.au4,n,new C.eQx(o,m),d),o.vc(D.au3,n,new C.eQy(o,m),d)],q))
 p.push(A.aX)
-p.push(o.cD5(A.es,n,o.gaWC(),d,!0))
+p.push(o.cD5(A.es,n,o.gaWA(),d,!0))
 p.push(o.vc(A.h3,"Done",new C.eQz(o),d))
 return B.q(n,B.A(p,A.l,n,A.e,A.i,0,n,n),A.f,n,n,new B.p(n,n,s,u,r,new B.a7(A.a5,A.a9,A.w,t,n,n),A.m),n,n,n,A.Dj,A.lF,n,n,n)},
 bIz(d){switch(d.a){case 2:return D.a5_
@@ -20545,7 +20545,7 @@ default:return D.a50}},
 cd_(d){switch(d.a){case 0:case 4:return A.K
 case 2:return A.dL
 default:return A.aU}},
-aEQ(d,e,f,g,h,i){var w,v,u,t,s,r,q,p,o,n=null
+aEO(d,e,f,g,h,i){var w,v,u,t,s,r,q,p,o,n=null
 if(i)w=A.aD
 else if(h)w=A.c
 else{v=g?A.ab:A.aM
@@ -20560,9 +20560,9 @@ p=x.p
 o=B.a([B.V(d,w,n,n,n,16)],p)
 if(!r)A.d.u(o,B.a([A.dU,B.c(e,n,n,n,n,n,n,B.l(n,n,w,n,n,n,n,n,n,n,n,12,n,n,A.C,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)],p))
 return new B.C(A.q1,B.aE(!1,A.a3,!0,n,B.aN(!1,v,!1,B.eK(new B.C(new B.Q(q,8,q,8),B.A(o,A.l,n,A.e,A.P,0,n,n),n),n,new B.p(s,n,n,u,n,t,A.m),n,n,n),n,!0,n,n,n,n,n,n,n,n,n,n,n,f,n,n,n,n,n,n,n),A.f,A.L,0,n,n,n,n,n,A.ai),n)},
-vc(d,e,f,g){return this.aEQ(d,e,f,g,!1,!1)},
-baU(d,e,f,g,h){return this.aEQ(d,e,f,g,h,!1)},
-cD5(d,e,f,g,h){return this.aEQ(d,e,f,g,!1,h)},
+vc(d,e,f,g){return this.aEO(d,e,f,g,!1,!1)},
+baU(d,e,f,g,h){return this.aEO(d,e,f,g,h,!1)},
+cD5(d,e,f,g,h){return this.aEO(d,e,f,g,!1,h)},
 bVP(d,e,f){var w,v,u,t,s,r,q,p,o=this,n=null,m=B.n(20),l=x.O
 l=e?B.a([A.bt,A.a_],l):B.a([A.c,A.oO],l)
 w=B.K(e?A.aM:A.pM,A.r,1.2)
@@ -20585,10 +20585,10 @@ s=A.v.j(0.35)
 q=B.n(20)
 p=e?D.a0o:A.bo
 r.push(B.D5(n,t,D.bb5,14,u,new C.ePy(o,d,e),D.eFk,new C.ePz(o,d),A.ag,s,new B.bb(q,new B.ax(p,1,A.r,-1)),A.L,"More",x.N))}r.push(A.da)
-r.push(B.aE(!1,A.a3,!0,n,B.aN(!1,B.n(14),!0,B.eK(D.eLX,n,new B.p(n,n,n,B.n(14),n,O.Je,A.m),n,n,n),n,!0,n,n,n,n,n,n,n,n,n,n,n,o.gaFF(),n,n,n,n,n,n,n),A.f,A.L,0,n,n,n,n,n,A.ai))
+r.push(B.aE(!1,A.a3,!0,n,B.aN(!1,B.n(14),!0,B.eK(D.eLX,n,new B.p(n,n,n,B.n(14),n,O.Je,A.m),n,n,n),n,!0,n,n,n,n,n,n,n,n,n,n,n,o.gaFD(),n,n,n,n,n,n,n),A.f,A.L,0,n,n,n,n,n,A.ai))
 return B.q(n,B.A(r,A.l,n,A.e,A.i,0,n,n),A.f,n,n,new B.p(n,n,w,m,v,new B.a7(A.ax,A.aC,A.w,l,n,n),A.m),n,n,n,D.bHm,D.bMU,n,n,n)},
 cMJ(d){var w=this,v=null,u=B.n(18),t=d?A.ay.j(0.92):A.c.j(0.96),s=B.K(d?A.cx:A.bo,A.r,1)
-return B.q(v,B.cb(B.A(B.a([w.je(A.vJ,"Print",new C.eUc(w),d),w.je(A.A4,"Download PDF",new C.eUd(w),d),w.je(A.rF,"Present",w.gaFF(),d)],x.p),A.l,v,A.e,A.i,0,v,v),A.t,v,A.y,v,v,v,v,v,A.aJ),A.f,v,v,new B.p(t,v,s,u,v,v,A.m),v,v,v,A.zz,A.aqh,v,v,v)},
+return B.q(v,B.cb(B.A(B.a([w.je(A.vJ,"Print",new C.eUc(w),d),w.je(A.A4,"Download PDF",new C.eUd(w),d),w.je(A.rF,"Present",w.gaFD(),d)],x.p),A.l,v,A.e,A.i,0,v,v),A.t,v,A.y,v,v,v,v,v,A.aJ),A.f,v,v,new B.p(t,v,s,u,v,v,A.m),v,v,v,A.zz,A.aqh,v,v,v)},
 Kk(d,e,f,g,h,i){var w,v=null,u=f.j(i?0.18:0.12),t=B.n(11)
 t=B.q(v,B.V(e,f,v,v,v,19),A.f,v,v,new B.p(u,v,v,t,v,v,A.m),v,36,v,v,v,v,v,36)
 u=B.c(g,v,1,A.a2,v,v,v,B.l(v,v,i?A.c:A.a_,v,v,v,v,v,v,v,v,14,v,v,A.C,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)
@@ -20633,13 +20633,13 @@ return B.A(w,A.l,d,A.e,A.i,0,d,d)
 case"Tools":w=B.a([],x.p)
 for(v=0;v<74;++v){r=D.dzf[v]
 w.push(e.mh(r.b,r.c,new C.eTf(e,r),a3,!D.aWN.q(0,A.a.i(r.a))))}return B.A(w,A.l,d,A.e,A.i,0,d,d)
-case"Insert":return B.A(B.a([e.je(A.xF,a0,e.gaS2(),a3),e.je(A.vF,"Picture",new C.eSy(e),a3),e.je(A.Ak,"Bio link",new C.eSz(e),a3),e.je(A.a5u,"Table",new C.eSA(e),a3),e.je(A.Rt,"Sticky",new C.eSB(e),a3),e.je(A.rB,"Divider",new C.eSC(e),a3),e.je(A.Au,"Header",new C.eSD(e),a3),e.mh(V.qa,"Rectangle",new C.eSE(e),a3,!0),e.mh(A.q6,"Circle",new C.eSF(e),a3,!0),e.mh(A.QT,"Triangle",new C.eSG(e),a3,!0),e.mh(A.jI,"Arrow",new C.eSH(e),a3,!0),e.mh(D.bW4,"Parallelogram",new C.eSJ(e),a3,!0),e.mh(D.bYH,"Hexagon",new C.eSK(e),a3,!0),e.mh(A.rB,"Line",new C.eSL(e),a3,!0),e.mh(A.A4,"PDF",new C.eSM(e),a3,!0),e.mh(A.a5E,"Signature",new C.eSN(e),a3,!0),e.je(A5.DZ,"Quote",new C.eSO(e),a3),e.je(D.a4m,a1,new C.eSP(e),a3)],x.p),A.l,d,A.e,A.i,0,d,d)
+case"Insert":return B.A(B.a([e.je(A.xF,a0,e.gaS0(),a3),e.je(A.vF,"Picture",new C.eSy(e),a3),e.je(A.Ak,"Bio link",new C.eSz(e),a3),e.je(A.a5u,"Table",new C.eSA(e),a3),e.je(A.Rt,"Sticky",new C.eSB(e),a3),e.je(A.rB,"Divider",new C.eSC(e),a3),e.je(A.Au,"Header",new C.eSD(e),a3),e.mh(V.qa,"Rectangle",new C.eSE(e),a3,!0),e.mh(A.q6,"Circle",new C.eSF(e),a3,!0),e.mh(A.QT,"Triangle",new C.eSG(e),a3,!0),e.mh(A.jI,"Arrow",new C.eSH(e),a3,!0),e.mh(D.bW4,"Parallelogram",new C.eSJ(e),a3,!0),e.mh(D.bYH,"Hexagon",new C.eSK(e),a3,!0),e.mh(A.rB,"Line",new C.eSL(e),a3,!0),e.mh(A.A4,"PDF",new C.eSM(e),a3,!0),e.mh(A.a5E,"Signature",new C.eSN(e),a3,!0),e.je(A5.DZ,"Quote",new C.eSO(e),a3),e.je(D.a4m,a1,new C.eSP(e),a3)],x.p),A.l,d,A.e,A.i,0,d,d)
 case"Design":w=e.c
 w.toString
 w=B.aH(w,A.bZ,x.w).w
 u=x.p
-t=B.A(B.a([e.aSW("Wide 16:9",D.Fb,a3),e.aSW("Short 9:16",D.qp,a3),new B.C(A.eW,B.lN(D.c_X,d,d,D.hc8,d,new C.eSQ(e),d,d,d,d),d),new B.C(A.eW,B.lN(D.c1o,d,D.hRd,D.hhS,d,new C.eSR(e),d,d,d,d),d)],u),A.l,d,A.e,A.i,0,d,d)
-q=B.A(B.a([e.bPe("This slide",!e.Q,a3,new C.eSS(e)),A.b6,e.aVf("All slides",e.Q,a3,new C.eSU(e),!0)],u),A.l,d,A.e,A.i,0,d,d)
+t=B.A(B.a([e.aSU("Wide 16:9",D.Fb,a3),e.aSU("Short 9:16",D.qp,a3),new B.C(A.eW,B.lN(D.c_X,d,d,D.hc8,d,new C.eSQ(e),d,d,d,d),d),new B.C(A.eW,B.lN(D.c1o,d,D.hRd,D.hhS,d,new C.eSR(e),d,d,d,d),d)],u),A.l,d,A.e,A.i,0,d,d)
+q=B.A(B.a([e.bPe("This slide",!e.Q,a3,new C.eSS(e)),A.b6,e.aVd("All slides",e.Q,a3,new C.eSU(e),!0)],u),A.l,d,A.e,A.i,0,d,d)
 p=e.bPf()
 p=B.c(p,d,d,d,d,d,d,B.l(d,d,a3?A.bX:A.bQ,d,d,d,d,d,d,d,d,10,d,d,A.a7,d,d,!0,d,d,d,d,d,d,d,d),d,d,d)
 o=B.c("COLORS",d,d,d,d,d,d,B.l(d,d,a3?A.aE:A.ao,d,d,d,d,d,d,d,d,10,d,d,A.C,d,d,!0,d,1,d,d,d,d,d,d),d,d,d)
@@ -20653,7 +20653,7 @@ j=B.b0(k)
 i=new B.ax(k===4294967295?A.dJ:A.aS,1.5,A.r,-1)
 l.push(new B.C(A.eW,B.aA(d,B.q(d,d,A.f,d,d,new B.p(j,d,new B.bE(i,i,i,i),d,d,d,A.a6),d,24,d,d,d,d,d,24),A.y,!1,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,new C.eSW(e,k),d,d,d,d,d,d,!1,A.a4),d))}l=B.cb(B.A(l,A.l,d,A.e,A.i,0,d,d),A.t,d,A.y,d,d,d,d,d,A.aJ)
 j=B.c("SLIDE DESIGNS \xb7 first 5 free",d,d,d,d,d,d,B.l(d,d,a3?A.aE:A.ao,d,d,d,d,d,d,d,d,10,d,d,A.C,d,d,!0,d,1,d,d,d,d,d,d),d,d,d)
-h=$.bKK()
+h=$.bKL()
 g=B.T(h).k("O<1,C>")
 h=B.B(new B.O(h,new C.eSX(e,a3),g),g.k("aj.E"))
 return new B.a4(w.a.a-20,d,B.w(B.a([t,A.N,q,A.aj,p,A.N,o,A.at,n,A.N,m,A.at,l,A.N,j,A.at,B.cb(B.A(h,A.l,d,A.e,A.i,0,d,d),A.t,d,A.y,d,d,d,d,d,A.aJ),A.aj,e.c8y(a3)],u),A.B,d,A.e,A.P,0,A.p),d)
@@ -20672,19 +20672,19 @@ q=q==null?d:q.r
 p.push(t.$4(D.Uk,q,new C.eSZ(e,u),A.bq))
 return new B.a4(w.a.a-20,d,B.w(p,A.B,d,A.e,A.P,0,A.p),d)
 case"View":w=e.y?"Hide Notes":"Show Notes"
-return B.A(B.a([e.je(A.lh,w,new C.eT_(e),a3),e.je(A.vJ,"Print deck",new C.eT0(e),a3),e.mh(D.as5,"Export JSON",new C.eT1(e),a3,!0),e.je(A.h4,"Duplicate Slide",e.gaXA(),a3),e.je(A.es,a2,e.gaWD(),a3),e.cGK(a3)],x.p),A.l,d,A.e,A.i,0,d,d)
+return B.A(B.a([e.je(A.lh,w,new C.eT_(e),a3),e.je(A.vJ,"Print deck",new C.eT0(e),a3),e.mh(D.as5,"Export JSON",new C.eT1(e),a3,!0),e.je(A.h4,"Duplicate Slide",e.gaXy(),a3),e.je(A.es,a2,e.gaWB(),a3),e.cGK(a3)],x.p),A.l,d,A.e,A.i,0,d,d)
 case"Home":default:f=e.km()
 w=x.p
-u=B.a([e.je(D.a4m,a1,new C.eT2(e),a3),e.je(A.h4,"Duplicate",e.gaXA(),a3),e.je(A.es,a2,e.gaWD(),a3),e.je(A.rF,"Present",e.gaFF(),a3),e.je(A.Eb,a0,e.gaS2(),a3),e.je(A.E6,"Fit Text",new C.eT4(e),a3),e.je(A.A4,"Download PDF",new C.eT5(e),a3)],w)
+u=B.a([e.je(D.a4m,a1,new C.eT2(e),a3),e.je(A.h4,"Duplicate",e.gaXy(),a3),e.je(A.es,a2,e.gaWB(),a3),e.je(A.rF,"Present",e.gaFD(),a3),e.je(A.Eb,a0,e.gaS0(),a3),e.je(A.E6,"Fit Text",new C.eT4(e),a3),e.je(A.A4,"Download PDF",new C.eT5(e),a3)],w)
 t=e.e
 if(t!=null){t=t.w
 t=t==="hati_kuhowa"||t==="hati_kuhoweya"}else t=!1
 if(t)u.push(e.je(A.k4,"Transfer",new C.eT6(e),a3))
 if(f!=null){w=B.a([A.aa,e.je(A.Qr,"Bold",new C.eT7(e,f),a3),e.je(A.a4e,"Italic",new C.eT8(e,f),a3),e.je(A.arF,"Underline",new C.eT9(e,f),a3),e.je(A.Qs,"Bullets",new C.eTa(e,f),a3),e.bYv(f,a3)],w)
 if(!A.a.Y(f.db,"__design__"))w.push(e.bVU(a3))
-w.push(e.je(D.bUD,"Delete",e.gaWC(),a3))
+w.push(e.je(D.bUD,"Delete",e.gaWA(),a3))
 A.d.u(u,w)}return B.A(u,A.l,d,A.e,A.i,0,d,d)}},
-aSW(d,e,f){var w,v,u,t=null,s=this.e
+aSU(d,e,f){var w,v,u,t=null,s=this.e
 s=s==null?t:s.d
 w=e===D.qp
 v=x.p
@@ -20774,7 +20774,7 @@ w=3
 return B.b(C.iMO(s,new C.eRC(t,r),new C.eRD(t)),$async$ajf)
 case 3:case 1:return B.h(u,v)}})
 return B.i($async$ajf,v)},
-bNb(d,e,f){var w=null,v=this.e,u=v==null?w:v.gaHS()
+bNb(d,e,f){var w=null,v=this.e,u=v==null?w:v.gaHQ()
 if(u==null)u=1.7777777777777777
 v=f?8:16
 return new B.C(new B.Q(v,v,v,v),new B.bK(A.aY,w,w,new B.fD(u,B.aA(w,B.cg(new C.eOY(this,d,e)),A.y,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,new C.eOZ(this),w,w,w,w,w,w,!1,A.a4),w),w),w)},
@@ -20846,7 +20846,7 @@ else b3=a2
 else b3=a2
 if(b3)a3.push(B.ao(-28,B.at(B.aA(b2,B.q(b2,D.hrl,A.f,b2,b2,new B.p(A.bq,b2,b2,B.n(999),B.a([new B.ac(0,A.G,A.v.j(0.2),A.J,8)],x.V),b2,A.m),b2,b2,b2,b2,A.kR,b2,b2,b2),A.y,!1,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,b2,new C.eOW(b1,b4),b2,b2,b2,b2,b2,b2,!1,A.a4),b2,b2,b2),b2,b2,0,0,b2,b2))
 return B.ao(b2,B.aA(f,B.eO(A.z,a1,new B.am(A.a0,b2,A.ac,A.f,a3,b2),b2),A.y,!1,b2,d,b2,b2,b2,b2,b2,b2,e,b2,b2,b2,b2,b2,b2,a0,b2,b2,b2,b2,b2,b2,b2,i,b2,b2,b2,b2,b2,b2,!1,A.a4),g*b6,new B.b9("el_"+w,x.W),v*b5,b2,u*b6,h*b5)},
-aVf(d,e,f,g,h){var w,v,u,t,s,r=null
+aVd(d,e,f,g,h){var w,v,u,t,s,r=null
 if(e)w=A.bq.j(0.25)
 else w=f?A.c.j(0.06):A.v.j(0.04)
 v=B.n(10)
@@ -20857,7 +20857,7 @@ s=x.p
 t=B.a([B.c(d,r,r,r,r,r,r,B.l(r,r,t,r,r,r,r,r,r,r,r,10,r,r,A.C,r,r,!0,r,r,r,r,r,r,r,r),r,r,r)],s)
 if(h)A.d.u(t,B.a([A.da,B.q(r,D.RA,A.f,r,r,D.Gz,r,12,r,r,r,r,r,12)],s))
 return B.aA(r,B.q(r,B.A(t,A.l,r,A.e,A.P,0,r,r),A.f,r,r,new B.p(w,r,u,v,r,r,A.m),r,r,r,r,A.hr,r,r,r),A.y,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,g,r,r,r,r,r,r,!1,A.a4)},
-bPe(d,e,f,g){return this.aVf(d,e,f,g,!1)},
+bPe(d,e,f,g){return this.aVd(d,e,f,g,!1)},
 ck0(d,e,f){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=d.a
 if(m.cy!==k){m.cy=k
 w=m.cx
@@ -20874,11 +20874,11 @@ if(f)s=new B.bE(new B.ax(e?A.bz:A.bo,1,A.r,-1),A.a1,A.a1,A.a1)
 else s=l
 r=f?B.a([new B.ac(0,A.G,A.v.j(0.12),A.um,16)],x.V):l
 q=x.p
-p=B.A(B.a([B.c("Speaker Notes",l,l,l,l,l,l,B.l(l,l,e?A.ab:A.bx,l,l,l,l,l,l,l,l,12,l,l,A.C,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),A.aX,m.b7h(e,new C.eQX(m))],q),A.l,l,A.e,A.i,0,l,l)
+p=B.A(B.a([B.c("Speaker Notes",l,l,l,l,l,l,B.l(l,l,e?A.ab:A.bx,l,l,l,l,l,l,l,l,12,l,l,A.C,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),A.aX,m.b7g(e,new C.eQX(m))],q),A.l,l,A.e,A.i,0,l,l)
 o=B.l(l,l,e?A.c:A.aM,l,l,l,l,l,l,l,l,12,l,l,l,l,l,!0,l,l,l,l,l,l,l,l)
 n=B.l(l,l,e?A.bX:A.bQ,l,l,l,l,l,l,l,l,l,l,l,l,l,l,!0,l,l,l,l,l,l,l,l)
 return B.q(l,B.w(B.a([p,A.aj,B.E(B.aO(l,A.M,!1,l,!0,A.t,l,B.aQ(),k,l,l,l,l,l,2,B.bB(l,new B.b6(4,B.n(10),A.dz),l,A.bS,l,l,l,l,!0,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,n,"Speaker notes for this slide\u2026",l,l,l,l,l,!0,l,l,l,!0,!0,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l),A.y,!0,l,!0,l,!1,l,A.am,l,l,l,l,l,l,l,l,l,2,l,l,!1,"\u2022",l,new C.eQY(m,d),l,l,l,!1,l,l,!1,l,!0,l,A.ad,l,l,l,l,l,l,l,l,l,l,l,o,!0,A.a8,l,A.an,l,l,l,l),1)],q),A.al,l,A.e,A.i,0,A.p),A.f,l,l,new B.p(u,l,s,t,r,l,A.m),l,96,l,l,new B.Q(12,w,12,v),l,l,l)},
-aYU(a3,a4,a5,a6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0=this,a1=null,a2=a0.km()
+aYS(a3,a4,a5,a6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0=this,a1=null,a2=a0.km()
 if(a2==null)return A.bL
 w=new C.ePX(a0,a6)
 v=B.a([4279310375,4294967295,4280640491,4278556265,4292617766,4286331629,4293548044,4281549141],x.t)
@@ -20890,7 +20890,7 @@ q=a5?A.e9:a1
 p=x.p
 o=B.a([],p)
 n=!a5
-if(n)o.push(B.A(B.a([B.c("Format",a1,a1,a1,a1,a1,a1,B.l(a1,a1,a3?A.c:A.a_,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,A.u,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1),A.aX,a0.b7h(a3,a0.gbTV())],p),A.l,a1,A.e,A.i,0,a1,a1))
+if(n)o.push(B.A(B.a([B.c("Format",a1,a1,a1,a1,a1,a1,B.l(a1,a1,a3?A.c:A.a_,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,A.u,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1),A.aX,a0.b7g(a3,a0.gbTV())],p),A.l,a1,A.e,A.i,0,a1,a1))
 if(n)o.push(A.S)
 o.push(B.c("Size",a1,a1,a1,a1,a1,a1,B.l(a1,a1,a3?A.aE:A.ao,a1,a1,a1,a1,a1,a1,a1,a1,11,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1))
 o.push(B.A(B.a([D.hcF,B.E(B.kT(a1,a1,a1,a1,u,0.05,a1,new C.ePY(w,a2),A.h.D(a2.e,0.05,u)),1)],p),A.l,a1,A.e,A.i,0,a1,a1))
@@ -20932,7 +20932,7 @@ p=a4?A.yP:a1
 if(a4)o=new B.bE(new B.ax(a3?A.bz:A.bo,1,A.r,-1),A.a1,A.a1,A.a1)
 else o=a1
 return B.q(a1,d,A.f,a1,a1,new B.p(q,a1,o,p,a4?B.a([new B.ac(0,A.G,A.v.j(0.12),A.um,16)],x.V):a1,a1,A.m),a1,a1,a1,a1,A.Dk,a1,a1,a1)},
-bYM(d){return this.aYU(d,!1,!1,null)},
+bYM(d){return this.aYS(d,!1,!1,null)},
 cj8(d,e,f,g,h,i){var w,v,u,t,s=this,r=null,q=s.fy
 q===$&&B.d()
 q=B.ca(q,new C.eQa(s,f,d,e),r)
@@ -20940,7 +20940,7 @@ w=B.c(i,r,r,r,r,r,r,D.fVV,r,r,r)
 v=s.c
 v.toString
 u=x.p
-v=B.a([q,A.bd,B.E(B.w(B.a([w,A.bs,A.cR,s.bIB(D.dde,d,B.R(v).ax.a===A.I)],u),A.B,r,A.e,A.i,0,A.p),1)],u)
+v=B.a([q,A.bd,B.E(B.w(B.a([w,A.bs,A.cR,s.bIB(D.ddf,d,B.R(v).ax.a===A.I)],u),A.B,r,A.e,A.i,0,A.p),1)],u)
 q=x.V
 A.d.u(v,B.a([A.aa,B.dQ(B.fJ(B.aE(!1,A.a3,!0,r,B.aN(!1,r,!0,B.eK(D.fE8,r,new B.p(r,r,B.K(A.c.j(0.55),A.r,1.3),r,B.a([new B.ac(0,A.G,A.c5.j(0.4),A.eJ,8)],q),D.awr,A.a6),r,r,r),A.cz,!0,r,r,r,r,r,r,r,r,r,r,r,g,r,r,r,r,r,r,r),A.f,A.L,0,r,r,r,r,r,A.ai),r,"Documents (Hati)",r,r,r),A.J)],u))
 t=B.A(v,A.l,r,A.e,A.i,0,r,r)
@@ -20981,8 +20981,8 @@ Sb(d){var w=d.bU()
 return""+B.bM(w)+"/"+B.bY(w)+"/"+B.bD(w)}}
 C.ai5.prototype={}
 C.aCT.prototype={
-R(){return new C.bi8(null,null)}}
-C.bi8.prototype={
+R(){return new C.bi9(null,null)}}
+C.bi9.prototype={
 gcJ7(){var w,v=this.a.c,u=v.f.bU(),t=""+B.bM(u)+"/"+B.bY(u)+"/"+B.bD(u),s=v.w
 if(s==="marriage_agreement")return"Hati ya Kuhowesha \xb7 "+t
 if(s==="hati_kuhowa")return"Hati ya Kuhowa \xb7 "+t
@@ -21007,7 +21007,7 @@ w=this.e
 w===$&&B.d()
 w.t()
 this.bBO()},
-KT(d){var w=0.12+d*0.09,v=A.h.D(w+0.55,0,1),u=this.e
+KS(d){var w=0.12+d*0.09,v=A.h.D(w+0.55,0,1),u=this.e
 u===$&&B.d()
 u=u.x
 u===$&&B.d()
@@ -21016,13 +21016,13 @@ C(d){var w,v=null,u=this.d
 u===$&&B.d()
 w=this.e
 w===$&&B.d()
-return B.at(new B.C(D.bLG,B.ca(new B.hD(B.a([u,w],x.cV)),new C.dgs(this),v),v),v,v,v)}}
-C.bin.prototype={
+return B.at(new B.C(D.bLG,B.ca(new B.hD(B.a([u,w],x.cV)),new C.dgt(this),v),v),v,v,v)}}
+C.bio.prototype={
 C(d){var w=null,v=B.n(22),u=B.K(A.aM,A.r,1),t=x.p
-return B.at(new B.C(D.bLW,B.aE(!1,A.a3,!0,w,B.q(w,B.bv(B.n(22),B.w(B.a([new B.C(D.bL9,B.w(B.a([B.q(w,D.c2W,A.f,w,w,new B.p(A.aD.j(0.12),w,w,B.n(16),w,w,A.m),w,52,w,w,w,w,w,52),A.aN,D.hn9,A.S,B.c('"'+this.c+'" will be permanently removed. This cannot be undone.',w,w,w,w,w,w,D.fXd,A.K,w,w)],t),A.l,w,A.e,A.i,0,A.p),w),A.ee,D.bEV,B.A(B.a([B.E(B.bG(!1,D.haM,w,w,!0,w,w,w,new C.dgQ(d),w,B.fu(w,w,w,w,w,w,w,w,w,w,w,A.bQ,w,w,w,w,w,A.o8,w,A.pt,w,w,w,w,w,w)),1),B.q(w,w,A.f,A.bt,w,w,w,48,w,w,w,w,w,1),B.E(B.bG(!1,D.hgi,w,w,!0,w,w,w,new C.dgR(d),w,B.fu(w,w,w,w,w,w,w,w,w,w,w,A.aD,w,w,w,w,w,A.o8,w,A.pt,w,w,w,w,w,w)),1)],t),A.l,w,A.e,A.i,0,w,w)],t),A.l,w,A.e,A.P,0,A.p),A.ap),A.f,w,Af.Zz,new B.p(A.ay,w,u,v,D.ddH,w,A.m),w,w,w,w,w,w,w,w),A.f,A.L,0,w,w,w,w,w,A.ai),w),w,w,w)}}
+return B.at(new B.C(D.bLW,B.aE(!1,A.a3,!0,w,B.q(w,B.bv(B.n(22),B.w(B.a([new B.C(D.bL9,B.w(B.a([B.q(w,D.c2W,A.f,w,w,new B.p(A.aD.j(0.12),w,w,B.n(16),w,w,A.m),w,52,w,w,w,w,w,52),A.aN,D.hn9,A.S,B.c('"'+this.c+'" will be permanently removed. This cannot be undone.',w,w,w,w,w,w,D.fXd,A.K,w,w)],t),A.l,w,A.e,A.i,0,A.p),w),A.ee,D.bEV,B.A(B.a([B.E(B.bG(!1,D.haM,w,w,!0,w,w,w,new C.dgR(d),w,B.fu(w,w,w,w,w,w,w,w,w,w,w,A.bQ,w,w,w,w,w,A.o8,w,A.pt,w,w,w,w,w,w)),1),B.q(w,w,A.f,A.bt,w,w,w,48,w,w,w,w,w,1),B.E(B.bG(!1,D.hgi,w,w,!0,w,w,w,new C.dgS(d),w,B.fu(w,w,w,w,w,w,w,w,w,w,w,A.aD,w,w,w,w,w,A.o8,w,A.pt,w,w,w,w,w,w)),1)],t),A.l,w,A.e,A.i,0,w,w)],t),A.l,w,A.e,A.P,0,A.p),A.ap),A.f,w,Af.Zz,new B.p(A.ay,w,u,v,D.ddI,w,A.m),w,w,w,w,w,w,w,w),A.f,A.L,0,w,w,w,w,w,A.ai),w),w,w,w)}}
 C.Lh.prototype={
-R(){return new C.bi7()}}
-C.bi7.prototype={
+R(){return new C.bi8()}}
+C.bi8.prototype={
 C(d){var w,v,u,t,s,r,q,p=this,o=null,n=p.a,m=n.f,l=n.w,k=n.r
 n=p.d
 w=n?0.96:1
@@ -21038,7 +21038,7 @@ r=B.n(9)
 q=p.a
 r=B.q(o,B.V(q.c,m,o,o,o,18),A.f,o,o,new B.p(s,o,o,r,o,o,A.m),o,32,o,o,o,o,o,32)
 q=q.d
-return B.dQ(B.d3(B.aA(o,B.wt(B.cY(o,B.A(B.a([r,A.ar,new B.cZ(1,A.c6,B.c(q,o,2,A.a2,o,o,o,B.l(o,o,l?A.f1:A.c,o,o,o,o,o,o,o,o,13,o,o,A.O,o,1.2,!0,o,o,o,o,o,o,o,o),A.K,o,o),o)],x.p),A.l,o,A.ba,A.P,0,o,o),o,o,A.b0,new B.p(n,o,u,v,t,o,A.m),A.eM,o,o,o,o,A.oa,o,o,1/0),A.cn,A.jC,w),A.y,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,new C.dgn(p,d),new C.dgo(p),new C.dgp(p),new C.dgq(p),o,o,o,!1,A.a4),k),new B.m(0,(1-k)*16))}}
+return B.dQ(B.d3(B.aA(o,B.ws(B.cY(o,B.A(B.a([r,A.ar,new B.cZ(1,A.c6,B.c(q,o,2,A.a2,o,o,o,B.l(o,o,l?A.f1:A.c,o,o,o,o,o,o,o,o,13,o,o,A.O,o,1.2,!0,o,o,o,o,o,o,o,o),A.K,o,o),o)],x.p),A.l,o,A.ba,A.P,0,o,o),o,o,A.b0,new B.p(n,o,u,v,t,o,A.m),A.eM,o,o,o,o,A.oa,o,o,1/0),A.cn,A.jC,w),A.y,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,new C.dgo(p,d),new C.dgp(p),new C.dgq(p),new C.dgr(p),o,o,o,!1,A.a4),k),new B.m(0,(1-k)*16))}}
 C.Rw.prototype={
 C(d){var w=this,v=null,u=A.c.j(0.04),t=B.n(16),s=B.n(16),r=B.n(14),q=B.K(A.c.j(0.5),A.r,1.2),p=x.p
 return B.aE(!1,A.a3,!0,t,B.aN(!1,s,!0,new B.C(A.f3,B.A(B.a([B.q(v,B.V(w.c,A.c,v,v,v,22),A.f,v,v,new B.p(v,v,q,r,v,new B.a7(A.ax,A.aC,A.w,w.d,v,v),A.m),v,46,v,v,v,v,v,46),A.eD,B.E(B.w(B.a([B.c(w.e,v,v,v,v,v,v,A.nH,v,v,v),A.bs,B.c(w.f,v,v,v,v,v,v,B.l(v,v,A.c.j(0.55),v,v,v,v,v,v,v,v,12,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],p),A.B,v,A.e,A.i,0,A.p),1),B.V(A.eO,A.c.j(0.4),v,v,v,v)],p),A.l,v,A.e,A.i,0,v,v),v),v,!0,v,v,v,v,v,v,v,v,v,v,v,w.r,v,v,v,v,v,v,v),A.f,u,0,v,v,v,v,v,A.ai)}}
@@ -21066,13 +21066,13 @@ w.ga0y().t()
 v=w.z
 if(v!=null)v.a2(0)
 A_.Dm(Q.LL)
-A_.bIE()
+A_.bIF()
 w.bDW()},
 cM4(){B.jJ()
 this.l(new C.eUU())
 var w=this.c.M(x.q).f
-w.Nr()
-if($.bqe)w.T(D.fHv)},
+w.Nq()
+if($.bqf)w.T(D.fHv)},
 TB(){var w,v=this,u=v.f
 if(u!=null)u.a2(0)
 if(!v.r||v.y)return
@@ -21085,7 +21085,7 @@ v.l(new C.eUT(v))
 if(v.r)v.TB()
 else{w=v.f
 if(w!=null)w.a2(0)}},
-gb_N(){var w=this.a.c.db
+gb_M(){var w=this.a.c.db
 return(w==null?"":w).length!==0},
 cFq(){var w=this,v=w.f
 if(v!=null)v.a2(0)
@@ -21093,14 +21093,14 @@ w.l(new C.eUL(w))
 v=w.z
 if(v!=null)v.a2(0)
 if(w.a.c.ch&&w.r)w.z=B.cE(A.mz,new C.eUM(w))},
-aCp(){var w,v,u=this,t=J.ab(u.a.c.r)
+aCo(){var w,v,u=this,t=J.ab(u.a.c.r)
 if(u.y){w=u.z
 if(w!=null)w.a2(0)
 if(u.a.c.ch){u.l(new C.eUG(u))
 u.TB()}return}w=u.d
 w===$&&B.d()
 v=t-1
-if(w===v&&u.gb_N()){u.cFq()
+if(w===v&&u.gb_M()){u.cFq()
 return}if(w>=v)v=u.a.c.ch&&t>1
 else v=!0
 if(v){u.l(new C.eUH(u,A.n.F(w+1,t)))
@@ -21153,7 +21153,7 @@ case 12:w=x.bA
 return new B.dc(s,!1,B.iz(A.z,e,t,new B.bj(s,new B.bq(1.03,1,w),w.k("bj<bS.T>"))),t)
 case 14:w=s.gp(0)
 v=x.Y
-return B.jn(B.k0(e,new B.bj(s,new B.bq(A.un,A.J,v),v.k("bj<bS.T>")),t,!0),A.t,new C.bxE(w,t))
+return B.jn(B.k0(e,new B.bj(s,new B.bq(A.un,A.J,v),v.k("bj<bS.T>")),t,!0),A.t,new C.bxF(w,t))
 case 15:w=x.Y
 return B.k0(e,new B.bj(s,new B.bq(A.VU,A.J,w),w.k("bj<bS.T>")),t,!0)
 case 19:w=B.dB()
@@ -21183,19 +21183,19 @@ if(p==null)p="NGMY"
 o=r.dy
 if(o==null)o=""
 r=r.fr
-l.push(B.bT(0,new C.Pa(new C.FS(q,p,o,r==null?"":r),!1,!0,m),0,0,0))}else l.push(B.at(new B.fD(q.c.gaHS(),B.jn(B.u8(A.ag,u,!0,4,1,!0,!0,m),A.t,m),m),m,m,m))
-if(!$.bqe){r=B.Ja(A.lJ,new C.eUW(d),B.nu(m,A.bc,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m)
+l.push(B.bT(0,new C.Pa(new C.FS(q,p,o,r==null?"":r),!1,!0,m),0,0,0))}else l.push(B.at(new B.fD(q.c.gaHQ(),B.jn(B.u8(A.ag,u,!0,4,1,!0,!0,m),A.t,m),m),m,m,m))
+if(!$.bqf){r=B.Ja(A.lJ,new C.eUW(d),B.nu(m,A.bc,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m)
 k=B.a([B.ao(m,B.bm(!0,B.A(B.a([r,A.aa,B.Ja(B.V(n.r?Au.vI:A.fT,m,m,m,m,m),n.gcLD(),B.nu(m,A.bc,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m)],k),A.l,m,A.e,A.i,0,m,m),!0,!1,A.ag,!0,!0),m,m,12,m,12,m)],k)
 if(!n.y){r=B.n(20)
-k.push(B.ao(16,B.bm(!0,B.q(m,B.c(""+(n.d+1)+" / "+J.ab(n.a.c.r),m,m,m,m,m,m,A.h8,m,m,m),A.f,m,m,new B.p(A.bc,m,m,r,m,m,A.m),m,m,m,m,A.h0,m,m,m),!0,!1,A.ag,!0,!0),m,m,m,16,m,m))}A.d.u(l,k)}l.push(B.ao(m,B.bm(!0,B.aA(A.c0,B.q(A.lV,$.bqe?A.bL:s,A.f,m,m,m,m,64,m,m,D.bGy,m,m,150),A.y,!1,m,n.gcM3(),m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,!1,A.a4),!0,!1,A.ag,!0,!0),m,m,m,0,0,m))
+k.push(B.ao(16,B.bm(!0,B.q(m,B.c(""+(n.d+1)+" / "+J.ab(n.a.c.r),m,m,m,m,m,m,A.h8,m,m,m),A.f,m,m,new B.p(A.bc,m,m,r,m,m,A.m),m,m,m,m,A.h0,m,m,m),!0,!1,A.ag,!0,!0),m,m,m,16,m,m))}A.d.u(l,k)}l.push(B.ao(m,B.bm(!0,B.aA(A.c0,B.q(A.lV,$.bqf?A.bL:s,A.f,m,m,m,m,64,m,m,D.bGy,m,m,150),A.y,!1,m,n.gcM3(),m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,!1,A.a4),!0,!1,A.ag,!0,!0),m,m,m,0,0,m))
 return B.c6(m,A.v,B.aA(m,new B.am(A.a0,m,A.b7,A.t,l,m),A.y,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,new C.eUX(n,d),m,m,m,!1,A.a4),m,!1,!1,m,m)}}
 C.Ln.prototype={
 C(d){var w=null
 return B.q(w,B.bm(!0,new B.C(F.apC,this.c,w),!0,!1,A.ag,!0,!1),A.f,w,w,D.bcp,w,w,w,w,w,w,w,w)}}
-C.bxE.prototype={
+C.bxF.prototype={
 jC(d){return new B.a5(0,0,0+d.a*A.h.D(this.b,0,1),0+d.b)},
 ki(d){return d.b!==this.b}}
-C.bnc.prototype={
+C.bnd.prototype={
 C(d){var w,v,u,t,s=this,r=null,q=s.c
 switch(q){case"circle":w=B.n(999)
 break
@@ -21210,7 +21210,7 @@ if(q==="circle")q=B.n(999)
 else{t=B.n(q==="rounded"?9:3)
 q=t}w=B.cY(r,B.at(B.q(r,r,A.f,r,r,new B.p(r,r,r,q,r,F.xO,A.m),r,30,r,r,r,r,r,30),r,r,r),r,r,A.b0,new B.p(s.f,r,u,w,r,r,A.m),A.hg,r,64,r,r,r,r,r,64)
 return B.aA(r,new B.a4(78,r,B.w(B.a([w,A.aj,B.c(s.d,r,1,A.a2,r,r,r,B.l(r,r,v?A.aB:s.r,r,r,r,r,r,r,r,r,11.5,r,r,A.C,r,r,!0,r,r,r,r,r,r,r,r),r,r,r)],x.p),A.l,r,A.e,A.i,0,A.p),r),A.y,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,s.w,r,r,r,r,r,r,!1,A.a4)}}
-C.bnb.prototype={
+C.bnc.prototype={
 C(d){var w,v,u,t,s,r=this,q=null,p=r.c,o=D.dPu.h(0,p)
 if(o==null)o=D.dzt
 p=p==="none"
@@ -21238,7 +21238,7 @@ w.a3()},
 b0(){this.b9()
 this.b7()
 this.bF()}}
-C.bDu.prototype={}
+C.bDv.prototype={}
 C.aQD.prototype={
 t(){var w=this,v=w.ab$
 if(v!=null)v.a8(0,w.gbE())
@@ -21261,7 +21261,7 @@ if(this.d==="all")return B.bs(this.a.d,!0,x.I)
 w=this.gbb_()
 v=x.F
 return w==null?B.a([],v):B.a([w],v)},
-gaTN(){if(this.d==="all")return"All presentations ("+this.a.d.length+")"
+gaTL(){if(this.d==="all")return"All presentations ("+this.a.d.length+")"
 var w=this.gbb_()
 w=w==null?null:w.b
 return w==null?"Pick a presentation":w},
@@ -21281,8 +21281,8 @@ if(t.c==null){w=1
 break}t.l(new C.eUm(t,!s))
 case 1:return B.h(u,v)}})
 return B.i($async$Td,v)},
-KV(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o
-var $async$KV=B.e(function(d,e){if(d===1)return B.f(e,v)
+KU(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o
+var $async$KU=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:p=t.gadU()
 o=p.length
 if(o===0){w=1
@@ -21292,20 +21292,20 @@ if(q==="marriage_agreement"||q==="hati_kuhowa"||q==="hati_kuhoweya"||q==="hati_m
 o.toString
 q=t.a
 w=3
-return B.b(K.pZ(o,q.c,q.f),$async$KV)
+return B.b(K.pZ(o,q.c,q.f),$async$KU)
 case 3:if(!e||t.c==null){w=1
 break}o=t.c
 o.toString
 q=B.e4(new C.eUp(t,p),!1,null,x.H)
 w=4
-return B.b(B.a6(o,!1).ca(q),$async$KV)
+return B.b(B.a6(o,!1).ca(q),$async$KU)
 case 4:q=t.a
 w=5
-return B.b(K.pY(q.c,q.f),$async$KV)
+return B.b(K.pY(q.c,q.f),$async$KU)
 case 5:w=6
-return B.b(t.Td(),$async$KV)
+return B.b(t.Td(),$async$KU)
 case 6:case 1:return B.h(u,v)}})
-return B.i($async$KV,v)},
+return B.i($async$KU,v)},
 Tz(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o
 var $async$Tz=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:o=t.c
@@ -21335,15 +21335,15 @@ o=o.gI(r)===1?"":"s"
 q.T(B.b2(null,null,null,null,null,A.t,null,B.c("Imported "+p+" presentation"+o,null,null,null,null,null,null,null,null,null,null),null,A.Z,null,null,null,null,null,null,null,null,null,null))
 case 1:return B.h(u,v)}})
 return B.i($async$Tz,v)},
-KU(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o,n
-var $async$KU=B.e(function(d,e){if(d===1)return B.f(e,v)
+KT(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o,n
+var $async$KT=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:n=t.gadU()
 if(n.length===0){w=1
 break}s=t.c
 s.toString
 r=t.a
 w=3
-return B.b(K.pZ(s,r.c,r.f),$async$KU)
+return B.b(K.pZ(s,r.c,r.f),$async$KT)
 case 3:if(!e||t.c==null){w=1
 break}s=n.length
 r=t.a
@@ -21353,23 +21353,23 @@ if(n.length===1){s=A.d.gH(n).b
 r=B.ag("[^\\w\\-.]+",!0,!1,!1,!1)
 p=B.aD(s,r,"_")}else p="ngmy_slides_library"
 w=4
-return B.b(B.HN(q,"ngmy_slides_"+p,!1),$async$KU)
+return B.b(B.HN(q,"ngmy_slides_"+p,!1),$async$KT)
 case 4:o=e
 s=t.a
 w=5
-return B.b(K.pY(s.c,s.f),$async$KU)
+return B.b(K.pY(s.c,s.f),$async$KT)
 case 5:w=6
-return B.b(t.Td(),$async$KU)
+return B.b(t.Td(),$async$KT)
 case 6:s=t.c
 if(s==null){w=1
 break}s.M(x.q).f.T(B.b2(null,null,null,null,null,A.t,null,B.c(o,null,null,null,null,null,null,null,null,null,null),null,A.Z,null,null,null,null,null,null,null,null,null,null))
 case 1:return B.h(u,v)}})
-return B.i($async$KU,v)},
+return B.i($async$KT,v)},
 a5T(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p
 var $async$a5T=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:t.l(new C.eUr(t))
 w=3
-return B.b(C.bJ7(),$async$a5T)
+return B.b(C.bJ8(),$async$a5T)
 case 3:s=e
 t.l(new C.eUs(t))
 if(s==null||J.ch(s)){w=1
@@ -21394,24 +21394,24 @@ t=A.c.j(0.18)
 s=B.n(16)
 s=B.a([u,B.A(B.a([B.q(n,D.c61,A.f,n,n,new B.p(t,n,B.K(A.c.j(0.35),A.r,1),s,n,n,A.m),n,56,n,n,n,n,n,56),A.eD,B.E(B.w(B.a([B.c("NGMY Slides Transfer",n,n,n,n,n,n,B.l(n,n,A.c.j(0.85),n,n,n,n,n,n,n,n,11,n,n,A.C,n,n,!0,n,1.1,n,n,n,n,n,n),n,n,n),A.at,D.bQP],h),A.B,n,A.e,A.i,0,A.p),1)],h),A.l,n,A.e,A.i,0,n,n)],h)
 if(o.a.f)s.push(B.ao(n,B.fJ(B.aA(A.c0,D.fEb,A.y,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,o.gcpp(),n,n,n,n,n,n,!1,A.a4),n,"Save presentations to the database",n,n,n),n,n,n,-17,-19,n))
-w=B.a([B.q(n,new B.am(A.a0,n,A.ac,A.f,s,n),A.ap,n,n,new B.p(n,n,n,w,v,D.a67,A.m),n,n,n,n,F.a2U,n,n,1/0),A.ee,o.aCq(m,"What to transfer"),A.ae,B.A(B.a([B.E(o.b2j(A.rF,m,new C.eUw(o),o.d==="one","Pick a single deck","One presentation"),1),A.ar,B.E(o.b2j(D.bVX,m,new C.eUx(o),o.d==="all",""+o.a.d.length+" saved","All presentations"),1)],h),A.l,n,A.e,A.i,0,n,n)],h)
-if(o.d==="one"){v=B.a([A.df,o.aCq(m,"Choose presentation"),A.S],h)
+w=B.a([B.q(n,new B.am(A.a0,n,A.ac,A.f,s,n),A.ap,n,n,new B.p(n,n,n,w,v,D.a67,A.m),n,n,n,n,F.a2U,n,n,1/0),A.ee,o.aCp(m,"What to transfer"),A.ae,B.A(B.a([B.E(o.b2i(A.rF,m,new C.eUw(o),o.d==="one","Pick a single deck","One presentation"),1),A.ar,B.E(o.b2i(D.bVX,m,new C.eUx(o),o.d==="all",""+o.a.d.length+" saved","All presentations"),1)],h),A.l,n,A.e,A.i,0,n,n)],h)
+if(o.d==="one"){v=B.a([A.df,o.aCp(m,"Choose presentation"),A.S],h)
 u=o.a.d
 if(u.length===0){u=m?A.ay:A.c
 t=B.n(16)
 s=B.K(m?A.bz:A.bo,A.r,1)
 v.push(B.q(n,B.c("Create a presentation first, then come back to transfer it.",n,n,n,n,n,n,B.l(n,n,m?A.aE:A.ao,n,n,n,n,n,n,n,n,12,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n),A.f,n,n,new B.p(u,n,s,t,n,n,A.m),n,n,n,n,A.bR,n,n,n))}else A.d.u(v,new B.O(u,new C.eUy(o,m),B.T(u).k("O<1,x>")))
 A.d.u(w,v)}w.push(A.nC)
-w.push(o.aCq(m,"Transfer options"))
+w.push(o.aCp(m,"Transfer options"))
 w.push(A.ae)
-w.push(B.A(B.a([B.E(o.auH(A.aH,k,!0,A.jJ,m,o.r,o.gcjc(),"Scan on another device","Show QR"),1),A.ar,B.E(o.aRM(A.jV,!0,A.jK,m,o.gcBZ(),"Receive presentations","Scan QR"),1)],h),A.l,n,A.e,A.i,0,n,n))
+w.push(B.A(B.a([B.E(o.auH(A.aH,k,!0,A.jJ,m,o.r,o.gcjc(),"Scan on another device","Show QR"),1),A.ar,B.E(o.aRK(A.jV,!0,A.jK,m,o.gcBZ(),"Receive presentations","Scan QR"),1)],h),A.l,n,A.e,A.i,0,n,n))
 w.push(A.S)
-w.push(B.A(B.a([B.E(o.bH2(A.aZ,k,A.hR,m,o.r,o.gcj9(),"Download .json","Backup file"),1),A.ar,B.E(o.aRM(A.as,!0,AM.At,m,o.gcOG(),"Import backup","Upload file"),1)],h),A.l,n,A.e,A.i,0,n,n))
+w.push(B.A(B.a([B.E(o.bH2(A.aZ,k,A.hR,m,o.r,o.gcj9(),"Download .json","Backup file"),1),A.ar,B.E(o.aRK(A.as,!0,AM.At,m,o.gcOG(),"Import backup","Upload file"),1)],h),A.l,n,A.e,A.i,0,n,n))
 if(k){v=A.bq.j(m?0.12:0.08)
 u=B.n(16)
 t=B.K(A.bq.j(0.28),A.r,1)
 s=B.V(A.kT,A.bq.j(0.9),n,n,n,18)
-r=o.gaTN()
+r=o.gaTL()
 q=o.gbcj()
 p=o.gbcj()===1?"":"s"
 A.d.u(w,B.a([A.by,B.q(n,B.A(B.a([s,A.ar,B.E(B.c("Ready to share "+r+" \xb7 "+q+" slide"+p,n,n,n,n,n,n,B.l(n,n,m?A.ab:A.bx,n,n,n,n,n,n,n,n,12,n,n,A.a7,n,n,!0,n,n,n,n,n,n,n,n),n,n,n),1)],h),A.l,n,A.e,A.i,0,n,n),A.f,n,n,new B.p(v,n,t,u,n,n,A.m),n,n,n,n,A.bE,n,n,n)],h))}j=B.a([j,B.bm(!0,B.w(B.a([new B.C(Am.PY,i,n),B.E(B.ck(w,n,n,D.bKg,n,n,A.ah,!1),1)],h),A.l,n,A.e,A.i,0,A.p),!0,!1,A.ag,!0,!0)],h)
@@ -21426,9 +21426,9 @@ w=2
 return B.b(C.iM4(s,t.d,t.e),$async$ajt)
 case 2:return B.h(null,v)}})
 return B.i($async$ajt,v)},
-aCq(d,e){var w=null,v=B.q(w,w,A.f,w,w,new B.p(A.bq,w,w,B.n(2),w,w,A.m),w,14,w,w,w,w,w,3)
+aCp(d,e){var w=null,v=B.q(w,w,A.f,w,w,new B.p(A.bq,w,w,B.n(2),w,w,A.m),w,14,w,w,w,w,w,3)
 return B.A(B.a([v,A.aa,B.c(e.toUpperCase(),w,w,w,w,w,w,B.l(w,w,d?A.aE:A.ao,w,w,w,w,w,w,w,w,11,w,w,A.u,w,w,!0,w,0.9,w,w,w,w,w,w),w,w,w)],x.p),A.l,w,A.e,A.i,0,w,w)},
-b2j(d,e,f,g,h,i){var w,v,u,t,s=null,r=B.n(18),q=B.n(18),p=e?A.ay:A.c
+b2i(d,e,f,g,h,i){var w,v,u,t,s=null,r=B.n(18),q=B.n(18),p=e?A.ay:A.c
 if(g)w=A.bq
 else w=e?A.bz:A.bo
 w=B.K(w,A.r,g?2:1)
@@ -21463,11 +21463,11 @@ u=B.a([B.q(s,B.V(g,d,s,s,s,22),A.f,s,s,new B.p(v,s,s,u,s,s,A.m),s,s,s,s,A.vr,s,s
 if(i)u.push(B.ao(s,B.q(s,D.auV,A.f,s,s,D.bcb,s,14,s,s,s,s,s,14),s,s,s,-4,-4,s))
 v=B.c(l,s,s,s,s,s,s,B.l(s,s,h?A.c:A.a_,s,s,s,s,s,s,s,s,14,s,s,A.u,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)
 return B.d3(B.aE(!1,A.a3,!0,s,B.aN(!1,p,!0,B.eK(new B.C(F.a2x,B.w(B.a([new B.am(A.a0,s,A.ac,A.f,u,s),A.ae,v,A.bs,B.c(k,s,s,s,s,s,s,B.l(s,s,h?A.aE:A.ao,s,s,s,s,s,s,s,s,11,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)],t),A.B,s,A.e,A.i,0,A.p),s),s,new B.p(n,s,w,o,s,s,A.m),s,s,s),s,!0,s,s,s,s,s,s,s,s,s,s,s,q,s,s,s,s,s,s,s),A.f,A.L,0,s,s,s,s,s,A.ai),r)},
-aRM(d,e,f,g,h,i,j){return this.auH(d,e,!1,f,g,!1,h,i,j)},
+aRK(d,e,f,g,h,i,j){return this.auH(d,e,!1,f,g,!1,h,i,j)},
 bH2(d,e,f,g,h,i,j,k){return this.auH(d,e,!1,f,g,h,i,j,k)}}
 C.Yj.prototype={
-R(){return new C.bqd()}}
-C.bqd.prototype={
+R(){return new C.bqe()}}
+C.bqe.prototype={
 Z(){this.a4()
 this.aib()},
 aib(){var w=0,v=B.j(x.H),u,t=2,s=[],r=this,q,p,o,n,m,l,k,j,i
@@ -21550,7 +21550,7 @@ w.V$=$.ay()
 w.W$=0
 this.e.t()
 this.a3()},
-b5n(){var w,v=this.c
+b5m(){var w,v=this.c
 v.toString
 w=C.zE(this.d.a.a.toUpperCase())
 if(w==null)w=""
@@ -21572,10 +21572,10 @@ m=new B.ax(n,q?2:1.2,A.r,-1)
 n=q?B.a([new B.ac(0,A.G,A.bq.j(0.28),A.J,12)],g):k
 t.push(new B.bu(1,A.b9,B.cY(A.z,B.c(p,k,k,k,k,k,k,D.fQF,k,k,k),k,k,A.b0,new B.p(s,k,new B.bE(m,m,m,m),new B.bc(o,o,o,o),n,k,A.m),A.hg,k,56,k,k,k,k,k,k),k))
 if(u!==4&&u!==1)t.push(A3.wn)
-A.d.u(d,t)}g=B.a([B.A(d,A.l,k,A.e,A.i,0,k,k),B.bT(0,B.d3(B.aO(k,A.M,!0,k,!0,A.t,k,B.aQ(),w,k,k,k,k,k,2,D.caM,A.y,!0,k,!0,k,!1,v,A.am,k,k,B.a([new B.vk(B.ag("[A-Za-z0-9]",!0,!1,!1,!1),!0,""),new B.Cv(5,k),new C.bAW()],x.iY),k,k,A.aYK,k,5,k,1,k,k,!1,"\u2022",k,new C.eNw(l),k,new C.eNx(l),k,!1,k,k,!1,k,!0,k,A.ad,k,k,k,k,k,k,k,k,k,k,k,k,!0,A.a8,k,A.mT,k,k,k,k),0),0,0,0)],a1)
+A.d.u(d,t)}g=B.a([B.A(d,A.l,k,A.e,A.i,0,k,k),B.bT(0,B.d3(B.aO(k,A.M,!0,k,!0,A.t,k,B.aQ(),w,k,k,k,k,k,2,D.caM,A.y,!0,k,!0,k,!1,v,A.am,k,k,B.a([new B.vk(B.ag("[A-Za-z0-9]",!0,!1,!1,!1),!0,""),new B.Cv(5,k),new C.bAX()],x.iY),k,k,A.aYK,k,5,k,1,k,k,!1,"\u2022",k,new C.eNw(l),k,new C.eNx(l),k,!1,k,k,!1,k,!0,k,A.ad,k,k,k,k,k,k,k,k,k,k,k,k,!0,A.a8,k,A.mT,k,k,k,k),0),0,0,0)],a1)
 d=C.zE(w.a.a.toUpperCase())==null?k:l.gcjd()
 return B.at(new B.C(new B.Q(24,24,24,24+j.f.d),B.aE(!1,A.a3,!0,k,new B.cO(Aj.Nl,B.q(k,B.bv(e,B.w(B.a([a0,new B.C(D.bKN,B.w(B.a([new B.am(A.a0,k,A.ac,A.t,g,k),A.S,D.h6t,A.by,new B.a4(1/0,50,B.bI(D.ho5,k,d,B.bp(A.bq,A.bt,A.ao,k,A.c,k,k,k,new B.bb(B.n(16),A.a1),k,k,k)),k),A.aj,B.bG(!1,A.oC,k,k,!0,k,k,k,new C.eNy(a2),k,B.fu(k,k,k,k,k,k,k,k,k,k,k,A.bQ,k,k,k,k,k,k,k,k,k,k,k,k,k,k))],a1),A.l,k,A.e,A.i,0,A.p),k)],a1),A.l,k,A.e,A.P,0,A.p),A.ap),A.f,k,k,new B.p(A.bA,k,h,i,f,k,A.m),k,k,k,k,k,k,k,k),k),A.f,A.L,0,k,k,k,k,k,A.ai),k),k,k,k)}}
-C.bAW.prototype={
+C.bAX.prototype={
 pw(d,e){var w=e.a.toUpperCase()
 return e.cVl(B.hn(A.bC,w.length),w)}}
 C.av1.prototype={
@@ -21583,7 +21583,7 @@ R(){return new C.aIC(B.Aj(A.Pe,A.oJ,A.vU))}}
 C.aIC.prototype={
 t(){this.d.t()
 this.a3()},
-b5m(d){var w,v=this
+b5l(d){var w,v=this
 if(v.e||v.c==null)return
 v.e=!0
 w=v.c
@@ -21598,13 +21598,13 @@ w=3
 return B.b(C.hiG(s),$async$adO)
 case 3:r=e
 if(r==null||t.c==null){w=1
-break}t.b5m("NGMYSLIDECODE|"+r)
+break}t.b5l("NGMYSLIDECODE|"+r)
 case 1:return B.h(u,v)}})
 return B.i($async$adO,v)},
 cjb(d){var w,v,u,t
 if(this.e)return
 for(w=d.a,v=w.length,u=0;u<w.length;w.length===v||(0,B.I)(w),++u){t=C.iJ1(w[u])
-if(t!=null){this.b5m(t)
+if(t!=null){this.b5l(t)
 return}}},
 C(d){var w,v,u,t=this,s=null,r=B.aI(s,s,s,s,A.xI,s,s,s,t.gbWr(),s,s,s,s,"Enter document code",s),q=t.f,p=q?"Flash off":"Flash on",o=x.p
 p=B.eR(B.a([r,B.aI(s,s,s,s,B.V(q?A.rz:Av.R3,s,s,s,s,s),s,s,s,new C.eUF(t),s,s,s,s,p,s)],o),s,s,!0,!0,A.bA,s,1,s,s,s,!1,s,!1,A.c,s,s,s,!0,s,s,s,s,s,D.hpj,s,s,s,1,s,!0)
@@ -21614,18 +21614,18 @@ w=B.at(B.q(s,s,A.f,s,s,new B.p(s,s,B.K(A.bq,A.r,3),w,B.a([new B.ac(2,A.G,A.bq.j(
 v=A.v.j(0.72)
 u=B.n(16)
 return B.c6(p,A.v,new B.am(A.a0,s,A.b7,A.t,B.a([r,w,B.ao(32,B.q(s,D.hcq,A.f,s,s,new B.p(v,s,B.K(A.bq.j(0.45),A.r,1),u,s,s,A.m),s,s,s,s,A.jG,s,s,s),s,s,20,20,s,s)],o),s),s,!1,!1,s,s)}}
-C.bB9.prototype={
+C.bBa.prototype={
 C(d){var w=null,v=B.n(24),u=B.K(A.aM,A.r,1)
 return B.aE(!1,A.a3,!0,w,B.q(w,B.w(B.a([B.q(w,H.auA,A.f,w,w,D.bcl,w,56,w,w,w,w,w,56),A.aN,D.hp0,A.aj,new B.km(this.c,new C.fw2(),w,w,x.mT),A.aN,new B.km(this.d,new C.fw3(),w,w,x.hR),A.ae,D.hoZ],x.p),A.l,w,A.e,A.P,0,A.p),A.f,w,Aj.Nl,new B.p(A.ay,w,u,v,w,w,A.m),w,w,w,O.a30,D.bLq,w,w,w),A.f,A.L,0,w,w,w,w,w,A.ai)}}
 C.aau.prototype={
-R(){return new C.bpW(A.bG)},
+R(){return new C.bpX(A.bG)},
 gd8(){return this.c}}
-C.bpW.prototype={
+C.bpX.prototype={
 Z(){var w=this
 w.a4()
 if(w.a.d)return
 w.a21()
-w.d=B.d5(A.fr,new C.ezs(w))},
+w.d=B.d5(A.fr,new C.ezt(w))},
 t(){var w=this.d
 if(w!=null)w.a2(0)
 this.a3()},
@@ -21634,7 +21634,7 @@ cye(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p
 var $async$a21=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:q={}
 p=t.a
-if(p.d){if(t.c!=null)t.l(new C.ezq(t))
+if(p.d){if(t.c!=null)t.l(new C.ezr(t))
 w=1
 break}s=p.e
 q.a=null
@@ -21644,11 +21644,11 @@ case 3:q.a=s.by(new B.W(Date.now(),0,!1))
 w=4
 break
 case 5:w=6
-return B.b(C.cq2(p.c),$async$a21)
+return B.b(C.cq3(p.c),$async$a21)
 case 6:r=e
 q.a=r==null?A.bG:r
 case 4:if(t.c==null){w=1
-break}t.l(new C.ezr(q,t))
+break}t.l(new C.ezs(q,t))
 if(q.a.a<=0&&!t.f){t.f=!0
 t.a.f.$0()}case 1:return B.h(u,v)}})
 return B.i($async$a21,v)},
@@ -21673,7 +21673,7 @@ w=t.cx
 v=t.c
 w.byi(t.cy,t,v)
 u=x.e
-v.a.n(0,"/A",B.q1(B.J(["/S",D.ePg,"/URI",new B.tn(B.YV(w.as),A.wg,!0)],x.N,u),u))}}
+v.a.n(0,"/A",B.q1(B.J(["/S",D.ePg,"/URI",new B.tm(B.YV(w.as),A.wg,!0)],x.N,u),u))}}
 C.abp.prototype={
 a9(){return"PdfAnnotFlags."+this.b}}
 C.b86.prototype={
@@ -21683,8 +21683,8 @@ this.w=w},
 gcYV(){var w=this.w
 w===$&&B.d()
 if(w.a===0)return 0
-return new B.ks(w,new C.cu1(),B.a3(w).k("ks<cl.E,F>")).eJ(0,new C.cu2())},
-aI4(d,e,f){var w,v,u,t=this,s=f.a
+return new B.ks(w,new C.cu2(),B.a3(w).k("ks<cl.E,F>")).eJ(0,new C.cu3())},
+aI2(d,e,f){var w,v,u,t=this,s=f.a
 s.n(0,"/Subtype",new B.hv(t.a))
 w=t.b
 v=w.a
@@ -21697,13 +21697,13 @@ w===$&&B.d()
 if(w.a!==0)s.n(0,"/F",new B.hm(t.gcYV()))
 w=t.z
 if(w.a!==0)s.n(0,"/AP",B.q1(w,x.e))}}
-C.cu3.prototype={}
+C.cu4.prototype={}
 C.a5I.prototype={}
 C.alj.prototype={}
 C.aW6.prototype={
 h5(d){var w,v,u,t,s,r,q=this,p=null
 q.lQ(d)
-q.NV(d)
+q.NU(d)
 w=q.a
 v=d.a
 v.toString
@@ -21711,7 +21711,7 @@ w.toString
 w=d.bn6(w)
 u=x.N
 t=x.e
-s=new C.cu3(q.d.a,"/Link",w,p,p,p,p,p,B.S(u,t))
+s=new C.cu4(q.d.a,"/Link",w,p,p,p,p,p,B.S(u,t))
 s.bG1(p,p,p,p,p,p,p,w,p,"/Link")
 w=v.x
 t=B.q1(B.J(["/Type",D.ePe],u,t),t)
@@ -21733,23 +21733,23 @@ u=d.b
 u.iI()
 t=s.a
 t.toString
-u.N7(t)
+u.N6(t)
 u.UT(0)
 u.pO(0,v)
 w.h5(d)
 u.nT(0)}}}
-var z=a.updateTypes(["az<~>()","ah<l1>(wW)","P(hu)","~(l1)","P(e5)","~()","P(ph)","P(l1)","~(hu)","hu()","P(e5,e5)","Ln(Z)","az<P>()","l1()","P(oA)","P(lX)","F(hu,hu)","o(hl)","o(vB)","o(wW)","cS(e5)","x(e5)","F(F,hu)","o(e5)","a9<o,@>(hu)","P(G1)","o(x0)","o(l1)","P(aaL)","~(i0)","x(i0)","o(oA)","ah<AD>()","WZ(F)","o(qC)","a0Y(Z)","az<~>([o?])","o(rd)","a39(Z)","a3C(Z)","F(ph,ph)","a0o(Z)","P(Y6)","Y7(Z)","a3y(Z)","ah<Dc>()","P(mR)","e5(o,H,H,H,H,H,F{align:qP,style:J2,weight:oq})","e5(o,H,F)","a0m(Z)","P(AD)","P(o,ah<AD>)","a9<o,@>(ph)","oA()","a0n(Z)","e5(o,H,H,H,H,H{align:qP,anim:i0,bullets:P,color:F?,delay:F,fx:o,key:o,style:J2,weight:oq})","e5(vK,H,H,H,H,F{fx:o,key:o,rotation:H})","e5(o,H,H,H,H{anim:i0,delay:F,fx:o,key:o})","o(ii)","P(ii)","Y5(Z)","a32(Z)","a31(Z)","a02(Z)","a1m(Z)","e5(vK,H,H,H,H,F,o,o{anim:i0,delay:F,rotation:H,stroke:F,strokeWidth:H})","a2u(Z)","e5(H,H,o,F{size:H})","az<~>(ph)","lX()","P(ne)","ahV(Z,F)","G1()","fs(e5)","x(jy)","a0R(Z)","~(FS)","a1c(Z)","F(e5,e5)","e5(e5)","a9<o,@>(e5)","e5(a9<@,@>)","l1(l1)","a9<o,@>(l1)","l1(a9<@,@>)","P(ki)","ki()","a00(Z)","F(o)","W(ah<hu>)","W(hu)","ah<hu>(o?)","aga(Z)","~(P(e5,e5))","Rk(Z)","ag7(Z)","u(l1,P)","~(ah<ph>)","agd(Z)","e5(e5,+(H,H,H,H){grow:P})","ah<hu>()","~(nh)","hu(hu)","H(e5)","e5?(hu)","x(tc,H,H)","a27(Z)","ph(a9<@,@>)","P(o,hu)","az<~>(ah<hu>)","ea(bw<F,hu>)","C(ki)","C(G1)","az<~>(i0,~())","x(ah<i0>,i0?,~(i0),u)","o(hu)","ah<jY<nh>>(Z)","jY<nh>(nh)","~(CI)","hu(a9<@,@>)","Yi(Z)","a0j(Z)","Yj(Z)","x(hu)","~(lP)","G0(Z,l1,x?)","F(abp)","az<ah<a9<o,@>>?>()","o(o)","az<AA>({paper:o?,photo:dG?,request:o,template!m0})","az<aaD>({doc!AA,history:ah<+(o,o)>,instruction!o,photo:dG?,template!m0})","~(vy)","e5(o,H,H,H,H,H,o,o,F)"])
-C.cTC.prototype={
+var z=a.updateTypes(["az<~>()","ah<l1>(wV)","P(hu)","~(l1)","P(e5)","~()","P(ph)","P(l1)","~(hu)","hu()","P(e5,e5)","Ln(Z)","az<P>()","l1()","P(oA)","P(lX)","F(hu,hu)","o(hl)","o(vB)","o(wV)","cS(e5)","x(e5)","F(F,hu)","o(e5)","a9<o,@>(hu)","P(G1)","o(x_)","o(l1)","P(aaL)","~(i0)","x(i0)","o(oA)","ah<AD>()","WZ(F)","o(qC)","a0Y(Z)","az<~>([o?])","o(rd)","a39(Z)","a3C(Z)","F(ph,ph)","a0o(Z)","P(Y6)","Y7(Z)","a3y(Z)","ah<Dc>()","P(mR)","e5(o,H,H,H,H,H,F{align:qP,style:J2,weight:oq})","e5(o,H,F)","a0m(Z)","P(AD)","P(o,ah<AD>)","a9<o,@>(ph)","oA()","a0n(Z)","e5(o,H,H,H,H,H{align:qP,anim:i0,bullets:P,color:F?,delay:F,fx:o,key:o,style:J2,weight:oq})","e5(vK,H,H,H,H,F{fx:o,key:o,rotation:H})","e5(o,H,H,H,H{anim:i0,delay:F,fx:o,key:o})","o(ii)","P(ii)","Y5(Z)","a32(Z)","a31(Z)","a02(Z)","a1m(Z)","e5(vK,H,H,H,H,F,o,o{anim:i0,delay:F,rotation:H,stroke:F,strokeWidth:H})","a2u(Z)","e5(H,H,o,F{size:H})","az<~>(ph)","lX()","P(ne)","ahV(Z,F)","G1()","fs(e5)","x(jy)","a0R(Z)","~(FS)","a1c(Z)","F(e5,e5)","e5(e5)","a9<o,@>(e5)","e5(a9<@,@>)","l1(l1)","a9<o,@>(l1)","l1(a9<@,@>)","P(ki)","ki()","a00(Z)","F(o)","W(ah<hu>)","W(hu)","ah<hu>(o?)","aga(Z)","~(P(e5,e5))","Rk(Z)","ag7(Z)","u(l1,P)","~(ah<ph>)","agd(Z)","e5(e5,+(H,H,H,H){grow:P})","ah<hu>()","~(nh)","hu(hu)","H(e5)","e5?(hu)","x(tb,H,H)","a27(Z)","ph(a9<@,@>)","P(o,hu)","az<~>(ah<hu>)","ea(bw<F,hu>)","C(ki)","C(G1)","az<~>(i0,~())","x(ah<i0>,i0?,~(i0),u)","o(hu)","ah<jY<nh>>(Z)","jY<nh>(nh)","~(CI)","hu(a9<@,@>)","Yi(Z)","a0j(Z)","Yj(Z)","x(hu)","~(lP)","G0(Z,l1,x?)","F(abp)","az<ah<a9<o,@>>?>()","o(o)","az<AA>({paper:o?,photo:dG?,request:o,template!m0})","az<aaD>({doc!AA,history:ah<+(o,o)>,instruction!o,photo:dG?,template!m0})","~(vy)","e5(o,H,H,H,H,H,o,o,F)"])
+C.cTD.prototype={
 $2(d,e){d=d+e&536870911
 d=d+((d&524287)<<10)&536870911
 return d^d>>>6},
 $S:61}
-C.cTD.prototype={
+C.cTE.prototype={
 $1(d){d=d+((d&67108863)<<3)&536870911
 d^=d>>>11
 return d+((d&16383)<<15)&536870911},
 $S:69}
-C.cTE.prototype={
+C.cTF.prototype={
 $1(d){var w,v,u,t,s,r,q
 for(w=this.a,v=this.b,u=v.c-1,v=v.b;t=w.a,t<d;){t=w.c
 if(t<0){w.c=t-1
@@ -21763,7 +21763,7 @@ w.b=v-A.n.e9(q,t)
 w.a=t
 return q},
 $S:69}
-C.cTF.prototype={
+C.cTG.prototype={
 $0(){var w,v,u,t,s
 for(w=this.a,v=w.$flags|0,u=1,t=0;t<8;++t){if(u===0)break
 s=w[t]+u
@@ -21778,16 +21778,16 @@ if((v&4)!==0)B.jl(w.b,d-f,e+g,w.c,h,w.d,!1,w.e,w.f)
 if((v&2)!==0)B.jl(w.b,d+f,e-g,w.c,h,w.d,!1,w.e,w.f)
 if((v&1)!==0)B.jl(w.b,d-f,e-g,w.c,h,w.d,!1,w.e,w.f)},
 $S:1742}
-C.c7N.prototype={
+C.c7O.prototype={
 $1(d){return B.a1(d,x.N,x.z)},
 $S:22}
-C.c7O.prototype={
+C.c7P.prototype={
 $2(d,e){var w,v=J.t(e,"savedAt")
 v=J.k(v==null?"":v)
 w=J.t(d,"savedAt")
 return A.a.aQ(v,J.k(w==null?"":w))},
 $S:39}
-C.c7Q.prototype={
+C.c7R.prototype={
 $1(d){var w=J.t(d,"id")
 return J.k(w==null?"":w)===this.a},
 $S:4}
@@ -21874,7 +21874,7 @@ C.fuC.prototype={
 $0(){return this.a.a0F(this.b)},
 $S:0}
 C.fuD.prototype={
-$0(){return this.a.Re(0,this.b)},
+$0(){return this.a.Rd(0,this.b)},
 $S:0}
 C.fuI.prototype={
 $0(){B.a6(this.a,!1).N(null)
@@ -21931,25 +21931,25 @@ $S:z+6}
 C.hcG.prototype={
 $1(d){return new C.a02(this.a,null)},
 $S:z+63}
-C.cUZ.prototype={
+C.cV_.prototype={
 $1(d){return A.a.i(d.b).length===0},
 $S:z+70}
-C.cV0.prototype={
+C.cV1.prototype={
 $0(){var w=this.a
 w.d=this.b
 w.e=!1},
 $S:0}
-C.cV3.prototype={
+C.cV4.prototype={
 $1(d){return d.a===this.a.a},
 $S:z+6}
-C.cV4.prototype={
+C.cV5.prototype={
 $0(){var w=this.a
-if(w.c!=null)w.l(new C.cV2())},
+if(w.c!=null)w.l(new C.cV3())},
 $S:12}
-C.cV2.prototype={
+C.cV3.prototype={
 $0(){},
 $S:0}
-C.cV5.prototype={
+C.cV6.prototype={
 $1(d){var w=0,v=B.j(x.b),u=this,t,s,r,q,p
 var $async$$1=B.e(function(e,f){if(e===1)return B.f(f,v)
 for(;;)switch(w){case 0:t=u.a
@@ -21958,7 +21958,7 @@ return B.b(C.a4D(t.a.c),$async$$1)
 case 2:s=f
 r=u.b
 q=J.cK(s)
-p=q.bl(s,new C.cV1(r))
+p=q.bl(s,new C.cV2(r))
 if(p<0)q.cl(s,0,r)
 else q.n(s,p,r)
 w=3
@@ -21966,37 +21966,37 @@ return B.b(C.aks(t.a.c,s),$async$$1)
 case 3:return B.h(null,v)}})
 return B.i($async$$1,v)},
 $S:298}
-C.cV1.prototype={
+C.cV2.prototype={
 $1(d){return d.a===this.a.a},
 $S:z+6}
-C.cV6.prototype={
+C.cV7.prototype={
 $1(d){},
 $S:32}
-C.cV_.prototype={
+C.cV0.prototype={
 $1(d){return new C.a00(this.b,this.a.gcIt(),null)},
 $S:z+87}
-C.cV7.prototype={
+C.cV8.prototype={
 $1(d){return D.hTL},
 $S:z+94}
-C.cUV.prototype={
+C.cUW.prototype={
 $1(d){var w=null,v=B.n(24),u=B.K(D.a0J,A.r,1),t=x.p
-return B.at(B.aE(!1,A.a3,!0,w,B.q(w,B.w(B.a([new B.C(D.bLc,B.w(B.a([B.q(w,D.c_Y,A.f,w,w,new B.p(A.aD.j(0.14),w,w,w,w,w,A.a6),w,56,w,w,w,w,w,56),A.aN,D.h8H,A.S,B.c("\u201c"+this.a.b.a+"\u201d is removed from this device. This cannot be undone.",w,w,w,w,w,w,D.fWv,A.K,w,w)],t),A.l,w,A.e,A.i,0,A.p),w),A.ee,new B.C(A.ro,B.A(B.a([B.E(B.dV(D.hfQ,new C.cUT(d),B.dj(w,w,w,w,w,w,w,w,w,F.nZ,w,w,A.cq,w,new B.bb(B.n(14),A.a1),D.b9G,w,w,w,w)),1),A.ar,B.E(B.bI(D.hmg,w,new C.cUU(d),B.bp(A.bD,w,w,w,w,w,A.cq,w,new B.bb(B.n(14),A.a1),w,w,w)),1)],t),A.l,w,A.e,A.i,0,w,w),w)],t),A.l,w,A.e,A.P,0,A.p),A.f,w,A.wI,new B.p(D.ajk,w,u,v,D.djk,w,A.m),w,w,w,O.a30,w,w,w,w),A.f,A.L,0,w,w,w,w,w,A.ai),w,w,w)},
+return B.at(B.aE(!1,A.a3,!0,w,B.q(w,B.w(B.a([new B.C(D.bLc,B.w(B.a([B.q(w,D.c_Y,A.f,w,w,new B.p(A.aD.j(0.14),w,w,w,w,w,A.a6),w,56,w,w,w,w,w,56),A.aN,D.h8H,A.S,B.c("\u201c"+this.a.b.a+"\u201d is removed from this device. This cannot be undone.",w,w,w,w,w,w,D.fWv,A.K,w,w)],t),A.l,w,A.e,A.i,0,A.p),w),A.ee,new B.C(A.ro,B.A(B.a([B.E(B.dV(D.hfQ,new C.cUU(d),B.dj(w,w,w,w,w,w,w,w,w,F.nZ,w,w,A.cq,w,new B.bb(B.n(14),A.a1),D.b9G,w,w,w,w)),1),A.ar,B.E(B.bI(D.hmg,w,new C.cUV(d),B.bp(A.bD,w,w,w,w,w,A.cq,w,new B.bb(B.n(14),A.a1),w,w,w)),1)],t),A.l,w,A.e,A.i,0,w,w),w)],t),A.l,w,A.e,A.P,0,A.p),A.f,w,A.wI,new B.p(D.ajk,w,u,v,D.djk,w,A.m),w,w,w,O.a30,w,w,w,w),A.f,A.L,0,w,w,w,w,w,A.ai),w,w,w)},
 $S:1743}
-C.cUT.prototype={
+C.cUU.prototype={
 $0(){B.a6(this.a,!1).N(!1)
 return null},
 $S:0}
-C.cUU.prototype={
+C.cUV.prototype={
 $0(){B.a6(this.a,!1).N(!0)
 return null},
 $S:0}
-C.cUW.prototype={
-$0(){return J.mI(this.a.d,new C.cUS(this.b))},
+C.cUX.prototype={
+$0(){return J.mI(this.a.d,new C.cUT(this.b))},
 $S:0}
-C.cUS.prototype={
+C.cUT.prototype={
 $1(d){return d.a===this.a.a},
 $S:z+6}
-C.cUR.prototype={
+C.cUS.prototype={
 $1(d){var w,v,u,t=null,s=B.n(28),r=B.K(D.a0J,A.r,1),q=x.p
 q=B.a([B.A(B.a([B.q(t,D.c5j,A.f,t,t,new B.p(t,t,t,B.n(14),t,D.awi,A.m),t,44,t,t,t,t,t,44),A.bd,B.E(B.w(B.a([B.c(this.a.b.a,t,1,A.a2,t,t,t,D.b_E,t,t,t),A.bs,D.hmb],q),A.B,t,A.e,A.i,0,A.p),1)],q),A.l,t,A.e,A.i,0,t,t),A.az],q)
 for(w=0;w<2;++w){v={}
@@ -22004,58 +22004,58 @@ u=D.dK6[w]
 v.a=null
 u=u.a
 v.a=u[0]
-q.push(new C.aBz(u[1],u[2],u[3],new C.cUP(v,d),!1,t))}q.push(A.aj)
+q.push(new C.aBz(u[1],u[2],u[3],new C.cUQ(v,d),!1,t))}q.push(A.aj)
 q.push(D.bEY)
 q.push(A.aj)
-q.push(new C.aBz(A.es,"Delete book","Remove it from this device",new C.cUQ(d),!0,t))
+q.push(new C.aBz(A.es,"Delete book","Remove it from this device",new C.cUR(d),!0,t))
 return B.bm(!0,B.q(t,B.w(q,A.B,t,A.e,A.P,0,A.p),A.f,t,t,new B.p(D.ajk,t,r,s,t,t,A.m),t,t,t,A.vl,A.I2,t,t,t),!0,!1,A.ag,!0,!0)},
 $S:28}
-C.cUP.prototype={
+C.cUQ.prototype={
 $0(){var w=this.a.a
 B.a6(this.b,!1).N(w)
 return null},
 $S:0}
-C.cUQ.prototype={
+C.cUR.prototype={
 $0(){B.a6(this.a,!1).N("delete")
 return null},
 $S:0}
-C.cUY.prototype={
+C.cUZ.prototype={
 $3(d,e,f){var w=null,v=B.n(4),u=B.a([new B.ac(0,A.G,A.v.j(0.45),A.aPv,12)],x.V)
 return B.dQ(B.eO(A.z,e,B.q(w,B.bv(B.n(4),new B.a4(62,95.81818181818181,new B.d8(A.dE,A.z,A.f,G.arB(d),w),w),A.ap),A.f,w,w,new B.p(w,w,w,v,u,w,A.m),w,w,w,w,w,w,w,w),w),new B.m(f,0))},
 $S:z+105}
-C.cUX.prototype={
+C.cUY.prototype={
 $0(){return this.a.ccP()},
 $S:0}
+C.cUP.prototype={
+$0(){return this.a.b3v(0,this.b)},
+$S:0}
 C.cUO.prototype={
-$0(){return this.a.b3w(0,this.b)},
+$0(){return this.a.EP(this.b)},
 $S:0}
 C.cUN.prototype={
 $0(){return this.a.EP(this.b)},
 $S:0}
-C.cUM.prototype={
-$0(){return this.a.EP(this.b)},
-$S:0}
-C.cV8.prototype={
+C.cV9.prototype={
 $2(d,e){var w=this.a
 return w.bKJ(J.t(w.d,e))},
 $S:40}
-C.cUf.prototype={
+C.cUg.prototype={
 $0(){var w=this.a
 if(w.c!=null)w.Cm()},
 $S:0}
-C.cUe.prototype={
+C.cUf.prototype={
 $0(){var w=this.a,v=w.w
-return v.push(w.b3x("Page "+(v.length+1),"",""))},
+return v.push(w.b3w("Page "+(v.length+1),"",""))},
 $S:0}
-C.cUh.prototype={
+C.cUi.prototype={
 $0(){var w=this.a.w,v=this.b,u=w[v],t=this.c
 w[v]=w[t]
 w[t]=u},
 $S:0}
-C.cUp.prototype={
+C.cUq.prototype={
 $0(){},
 $S:0}
-C.cUq.prototype={
+C.cUr.prototype={
 $1(d){var w=this.a,v=w.a,u=$.ay()
 v.V$=u
 v.W$=0
@@ -22064,39 +22064,39 @@ w.V$=u
 w.W$=0
 return null},
 $S:7}
-C.cUi.prototype={
+C.cUj.prototype={
 $0(){return this.a.c="data:"+this.b+";base64,"+A.cS.gcq().aM(this.c)},
 $S:0}
-C.cUg.prototype={
+C.cUh.prototype={
 $0(){return this.a.r=this.b},
-$S:0}
-C.cUk.prototype={
-$0(){return this.a.SL(this.b)},
 $S:0}
 C.cUl.prototype={
 $0(){return this.a.SL(this.b)},
 $S:0}
 C.cUm.prototype={
+$0(){return this.a.SL(this.b)},
+$S:0}
+C.cUn.prototype={
 $0(){var w=this.a
-w.l(new C.cUj(this.b))
+w.l(new C.cUk(this.b))
 w.FD()},
 $S:0}
-C.cUj.prototype={
+C.cUk.prototype={
 $0(){return this.a.c=""},
 $S:0}
-C.cUo.prototype={
+C.cUp.prototype={
 $1(d){var w=this.a
 if(w.c==null)return
-w.l(new C.cUn(w,d))
+w.l(new C.cUo(w,d))
 w.FD()},
 $S:z+131}
-C.cUn.prototype={
+C.cUo.prototype={
 $0(){return this.a.r=this.b},
 $S:0}
-C.cUv.prototype={
+C.cUw.prototype={
 $2(d,e){if(d)this.a.Cm()},
 $S:135}
-C.cUr.prototype={
+C.cUs.prototype={
 $0(){var w=0,v=B.j(x.H),u=this,t
 var $async$$0=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:w=2
@@ -22106,13 +22106,13 @@ if(t.e!=null)t.M(x.q).f.T(D.fIW)
 return B.h(null,v)}})
 return B.i($async$$0,v)},
 $S:1}
-C.cUs.prototype={
-$0(){return this.a.b2q(this.b,-1)},
-$S:0}
 C.cUt.prototype={
-$0(){return this.a.b2q(this.b,1)},
+$0(){return this.a.b2p(this.b,-1)},
 $S:0}
 C.cUu.prototype={
+$0(){return this.a.b2p(this.b,1)},
+$S:0}
+C.cUv.prototype={
 $0(){return this.a.ced(0,this.b)},
 $S:0}
 C.h30.prototype={
@@ -22120,16 +22120,16 @@ $1(d){var w=this,v=w.b
 v.toString
 return new C.a0j(w.a,C.hwG(v),w.c,w.d,w.e,null)},
 $S:z+121}
-C.dd2.prototype={
+C.dd3.prototype={
 $0(){var w=this.a
 w.d[this.b]=this.c
 w.w=null},
 $S:0}
-C.dd6.prototype={
+C.dd7.prototype={
 $0(){var w=this.a,v=++w.z,u=w.y
 if(v<u)w.r="The AI is painting the faces one by one ("+v+" of "+u+" done). This takes a minute or two."},
 $S:0}
-C.dcZ.prototype={
+C.dd_.prototype={
 $0(){var w,v=this.a
 v.x=!0
 v.w=null
@@ -22139,42 +22139,42 @@ v.y=w
 v.z=0
 v.r="The AI is painting the faces one by one (0 of "+w+" done). This takes a minute or two."},
 $S:0}
-C.dd_.prototype={
+C.dd0.prototype={
 $0(){return this.a.r="Putting the picture on your paper\u2026"},
 $S:0}
-C.dd0.prototype={
+C.dd1.prototype={
 $0(){return this.b.at=this.a.a},
 $S:0}
-C.dd1.prototype={
+C.dd2.prototype={
 $0(){var w=this.a
 w.x=!1
 w.r=null
 w.w=J.k(this.b)},
 $S:0}
-C.dd3.prototype={
+C.dd4.prototype={
 $1(d){return d.db==="marriage_locked_title"},
 $S:z+4}
-C.dd4.prototype={
+C.dd5.prototype={
 $0(){return this.a.at=this.b},
 $S:0}
-C.dd5.prototype={
+C.dd6.prototype={
 $0(){return this.a.ahI(this.b)},
 $S:0}
+C.dda.prototype={
+$1(d){var w=this.a
+return w.l(new C.dd9(w,d))},
+$S:8}
 C.dd9.prototype={
+$0(){return this.a.e=this.b},
+$S:0}
+C.ddb.prototype={
 $1(d){var w=this.a
 return w.l(new C.dd8(w,d))},
 $S:8}
 C.dd8.prototype={
-$0(){return this.a.e=this.b},
-$S:0}
-C.dda.prototype={
-$1(d){var w=this.a
-return w.l(new C.dd7(w,d))},
-$S:8}
-C.dd7.prototype={
 $0(){return this.a.f=this.b},
 $S:0}
-C.ddb.prototype={
+C.ddc.prototype={
 $0(){return B.a6(this.a,!1).e3()},
 $S:0}
 C.h2T.prototype={
@@ -22192,13 +22192,13 @@ $S:z+4}
 C.fFX.prototype={
 $1(d){return A.a.b1(A.n.v(d),2,"0")},
 $S:80}
-C.cjT.prototype={
+C.cjU.prototype={
 $1(d){return d.length!==0},
 $S:3}
-C.cjU.prototype={
+C.cjV.prototype={
 $2(d,e){return C.id3(d,e)},
 $S:z+108}
-C.cjW.prototype={
+C.cjX.prototype={
 $1(d){var w,v,u,t=this.a.h(0,d.a)
 if(x.f.b(t)){w=J.t(t,"at")
 v=B.bf(J.k(w==null?"":w))}else v=null
@@ -22238,20 +22238,20 @@ C.fXb.prototype={
 $0(){B.a6(this.a,!1).N(!0)
 return null},
 $S:0}
-C.euI.prototype={
+C.euJ.prototype={
 $0(){var w=this.a
 w.r=w.f=w.e=!1},
 $S:0}
-C.euG.prototype={
+C.euH.prototype={
 $0(){return this.a.e=!0},
 $S:0}
-C.euH.prototype={
+C.euI.prototype={
 $0(){return this.a.f=!0},
 $S:0}
-C.euJ.prototype={
+C.euK.prototype={
 $0(){return this.a.r=!1},
 $S:0}
-C.euK.prototype={
+C.euL.prototype={
 $0(){return this.a.r=!0},
 $S:0}
 C.h3_.prototype={
@@ -22265,19 +22265,19 @@ t=t.w
 if(f){v=C.cC()
 u.push(C.eg(A.K,!1,t,A.aF,"marriage_field_"+d+":"+A.h.a1(0.82,3),4280640491,30,A.bm,A.u,"",0.025199999999999997,v,null,"","",0,!1,"",0,D.aV,4280172719,2,e,0,0,"",D.c2,D.cV,0.82,0.09,w))}else u.push(C.ko(e,A.K,t,30,A.u,0.025199999999999997,0,"banner_t_"+e,0.82,0.09,w))},
 $S:1745}
-C.dlA.prototype={
+C.dlB.prototype={
 $1(d){return d},
 $S:5}
-C.dlw.prototype={
+C.dlx.prototype={
 $1(d){return C.iyV(this.a,d)},
 $S:5}
-C.dlx.prototype={
+C.dly.prototype={
 $1(d){return d+this.a.a[0]},
 $S:5}
-C.dly.prototype={
+C.dlz.prototype={
 $1(d){return C.hOg(this.a,d)},
 $S:5}
-C.dlz.prototype={
+C.dlA.prototype={
 $1(d){return d-this.a.a[0]},
 $S:5}
 C.fG4.prototype={
@@ -22340,22 +22340,22 @@ $S:12}
 C.hgm.prototype={
 $1(d){return new C.ag7(this.a,this.b,null)},
 $S:z+95}
-C.egB.prototype={
+C.egC.prototype={
 $1(d){return d.a},
 $S:z+17}
-C.egC.prototype={
+C.egD.prototype={
 $2(d,e){var w,v,u,t=this,s=null,r=t.b,q=r?D.bBB:A.OF,p=B.K(D.jW.j(0.25),A.r,1),o=B.at(B.q(s,s,A.f,s,s,new B.p(A.c5.j(0.45),s,s,B.n(2),s,s,A.m),s,4,s,s,s,s,s,40),s,s,s),n=B.n(15)
 n=B.q(s,D.auU,A.f,s,s,new B.p(s,s,B.K(A.c.j(0.5),A.r,1.2),n,B.a([new B.ac(0,A.G,D.jW.j(0.35),A.eJ,10)],x.V),D.cfD,A.m),s,s,s,s,A.zA,s,s,s)
 w=t.a
 v=x.p
 u=t.c
-return B.q(s,B.w(B.a([new B.C(Z.a2Q,B.w(B.a([o,A.az,B.A(B.a([n,A.bd,B.E(B.w(B.a([B.c("Chagua muundo wa hati",s,s,s,s,s,s,B.l(s,s,r?A.c:D.jW,s,s,s,s,s,s,s,s,17,s,s,A.u,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),A.bs,B.c(w.c+" \xb7 "+w.d.length+" miundo",s,s,s,s,s,s,D.fX2,s,s,s)],v),A.B,s,A.e,A.i,0,A.p),1)],v),A.l,s,A.e,A.i,0,s,s)],v),A.l,s,A.e,A.i,0,A.p),s),B.E(B.ip(!0,s,e,A.y,D.aXO,new C.egA(u,t.d),u.length,D.ape,s,A.ah,!1),1)],v),A.l,s,A.e,A.i,0,A.p),A.f,s,s,new B.p(q,s,p,A.n2,s,s,A.m),s,s,s,s,s,s,s,s)},
+return B.q(s,B.w(B.a([new B.C(Z.a2Q,B.w(B.a([o,A.az,B.A(B.a([n,A.bd,B.E(B.w(B.a([B.c("Chagua muundo wa hati",s,s,s,s,s,s,B.l(s,s,r?A.c:D.jW,s,s,s,s,s,s,s,s,17,s,s,A.u,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),A.bs,B.c(w.c+" \xb7 "+w.d.length+" miundo",s,s,s,s,s,s,D.fX2,s,s,s)],v),A.B,s,A.e,A.i,0,A.p),1)],v),A.l,s,A.e,A.i,0,s,s)],v),A.l,s,A.e,A.i,0,A.p),s),B.E(B.ip(!0,s,e,A.y,D.aXO,new C.egB(u,t.d),u.length,D.ape,s,A.ah,!1),1)],v),A.l,s,A.e,A.i,0,A.p),A.f,s,s,new B.p(q,s,p,A.n2,s,s,A.m),s,s,s,s,s,s,s,s)},
 $S:117}
-C.egA.prototype={
+C.egB.prototype={
 $2(d,e){var w=this.a[e]
-return new B.ea(new C.bli(w,new C.egz(this.b,w),null),null)},
+return new B.ea(new C.blj(w,new C.egA(this.b,w),null),null)},
 $S:1750}
-C.egz.prototype={
+C.egA.prototype={
 $0(){B.a6(this.a,!1).N(this.b.a)
 return null},
 $S:0}
@@ -22452,10 +22452,10 @@ w=u}for(;;)switch(w){case 0:u=3
 w=6
 return B.b(B.aB(),$async$$0)
 case 6:s=e
-r=$.bKJ()
+r=$.bKK()
 q=s.nX("ngmy_hati_pins")
 if(q==null)q=A.M
-r.sp(0,B.wL(q,x.N))
+r.sp(0,B.wK(q,x.N))
 u=1
 w=5
 break
@@ -22484,7 +22484,7 @@ $0(){var w=C.hQQ(this.a,this.b)
 return"data:image/png;base64,"+A.cS.gcq().aM(w)},
 $S:23}
 C.fLE.prototype={
-$0(){return E.bHP(this.a.$0())},
+$0(){return E.bHQ(this.a.$0())},
 $S:283}
 C.h7W.prototype={
 $0(){var w,v,u,t=null,s=B.h5(t,t,A.c_,0,A.e2,96,t,0,4,t,A.c_,4,!1),r=0
@@ -22637,22 +22637,22 @@ $S:216}
 C.hhW.prototype={
 $1(d){return D.hZk},
 $S:z+92}
-C.ezv.prototype={
+C.ezw.prototype={
 $2(d,e){var w,v=null,u=this.a,t=u?D.brF:A.OF,s=B.K(A.aG.j(0.25),A.r,1),r=B.at(B.q(v,v,A.f,v,v,new B.p(A.aG.j(0.45),v,v,B.n(2),v,v,A.m),v,4,v,v,v,v,v,40),v,v,v),q=B.n(15)
 q=B.q(v,D.c7Q,A.f,v,v,new B.p(v,v,B.K(A.c.j(0.5),A.r,1.2),q,B.a([new B.ac(0,A.G,A.c5.j(0.35),A.eJ,10)],x.V),D.awr,A.m),v,v,v,v,A.zA,v,v,v)
 w=x.p
-return B.q(v,B.w(B.a([new B.C(Z.a2Q,B.w(B.a([r,A.az,B.A(B.a([q,A.bd,B.E(B.w(B.a([B.c("Chagua muundo wa hati",v,v,v,v,v,v,B.l(v,v,u?A.c:M.Hr,v,v,v,v,v,v,v,v,17,v,v,A.u,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),A.bs,B.c("Hati ya Ndoa \xb7 19 miundo",v,v,v,v,v,v,D.fUm,v,v,v)],w),A.B,v,A.e,A.i,0,A.p),1)],w),A.l,v,A.e,A.i,0,v,v)],w),A.l,v,A.e,A.i,0,A.p),v),B.E(B.ip(!0,v,e,A.y,D.aXO,new C.ezu(this.b),19,D.ape,v,A.ah,!1),1)],w),A.l,v,A.e,A.i,0,A.p),A.f,v,v,new B.p(t,v,s,A.n2,v,v,A.m),v,v,v,v,v,v,v,v)},
+return B.q(v,B.w(B.a([new B.C(Z.a2Q,B.w(B.a([r,A.az,B.A(B.a([q,A.bd,B.E(B.w(B.a([B.c("Chagua muundo wa hati",v,v,v,v,v,v,B.l(v,v,u?A.c:M.Hr,v,v,v,v,v,v,v,v,17,v,v,A.u,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),A.bs,B.c("Hati ya Ndoa \xb7 19 miundo",v,v,v,v,v,v,D.fUm,v,v,v)],w),A.B,v,A.e,A.i,0,A.p),1)],w),A.l,v,A.e,A.i,0,v,v)],w),A.l,v,A.e,A.i,0,A.p),v),B.E(B.ip(!0,v,e,A.y,D.aXO,new C.ezv(this.b),19,D.ape,v,A.ah,!1),1)],w),A.l,v,A.e,A.i,0,A.p),A.f,v,v,new B.p(t,v,s,A.n2,v,v,A.m),v,v,v,v,v,v,v,v)},
 $S:117}
-C.ezu.prototype={
+C.ezv.prototype={
 $2(d,e){var w=D.UC[e]
-return new C.ahV(w,new C.ezt(this.a,w),null)},
+return new C.ahV(w,new C.ezu(this.a,w),null)},
 $S:z+71}
-C.ezt.prototype={
+C.ezu.prototype={
 $0(){B.a6(this.a,!1).N(this.b.a)
 return null},
 $S:0}
 C.h57.prototype={
-$0(){return E.bHP(C.iwd(this.a))},
+$0(){return E.bHQ(C.iwd(this.a))},
 $S:283}
 C.h56.prototype={
 $0(){var w=C.hx3(this.a)
@@ -22666,35 +22666,35 @@ $S:584}
 C.hi6.prototype={
 $1(d){return new C.Y5(this.a,null)},
 $S:z+60}
-C.eCs.prototype={
-$1(d){var w=this.a
-if(w.c!=null)w.l(new C.eCr())},
-$S:26}
-C.eCr.prototype={
-$0(){},
-$S:0}
 C.eCt.prototype={
 $1(d){var w=this.a
-if(w.c!=null)w.l(new C.eCq(w,d))},
-$S:1753}
-C.eCq.prototype={
-$0(){return this.a.x=J.eU(A.dN.gaS(this.b))},
+if(w.c!=null)w.l(new C.eCs())},
+$S:26}
+C.eCs.prototype={
+$0(){},
 $S:0}
 C.eCu.prototype={
+$1(d){var w=this.a
+if(w.c!=null)w.l(new C.eCr(w,d))},
+$S:1753}
+C.eCr.prototype={
+$0(){return this.a.x=J.eU(A.dN.gaS(this.b))},
+$S:0}
+C.eCv.prototype={
 $1(d){},
 $S:32}
-C.eC4.prototype={
+C.eC5.prototype={
 $0(){return this.a.w=this.b},
 $S:0}
-C.eC0.prototype={
+C.eC1.prototype={
 $0(){return this.a.w=this.b},
 $S:0}
-C.eCb.prototype={
+C.eCc.prototype={
 $0(){var w=this.a
 w.as=!0
 w.at="The editor is writing your newspaper\u2026"},
 $S:0}
-C.eCc.prototype={
+C.eCd.prototype={
 $0(){var w=this.a
 A.d.a7(w.ay)
 w.z=this.b
@@ -22702,104 +22702,104 @@ w=w.ax
 A.d.a7(w)
 w.push(D.f_u)},
 $S:0}
-C.eCd.prototype={
+C.eCe.prototype={
 $0(){return this.a.as=!1},
 $S:0}
-C.eC6.prototype={
+C.eC7.prototype={
 $0(){var w=this.a
 w.as=!0
 w.at="Working on it\u2026"
 w.ax.push(new B.y("you",this.b))
 w.f.bM(0,A.ck)},
 $S:0}
-C.eC7.prototype={
+C.eC8.prototype={
 $0(){var w,v=this.b
 if(v.c){w=this.a
 w.ay.push(w.z)
 w.z=v.b}this.a.ax.push(new B.y("ai",v.a))},
 $S:0}
-C.eC8.prototype={
+C.eC9.prototype={
 $0(){return this.a.ax.push(new B.y("ai",B.v(this.b)))},
 $S:0}
-C.eC9.prototype={
+C.eCa.prototype={
 $0(){return this.a.as=!1},
 $S:0}
-C.eCa.prototype={
+C.eCb.prototype={
 $1(d){var w=this.a.r,v=w.f
 if(v.length!==0){v=A.d.gd2(v).Q
 v.toString
 w.lW(v,A.ed,A.ig)}},
 $S:7}
-C.eC5.prototype={
+C.eC6.prototype={
 $0(){var w=this.a,v=w.z,u=C.h5Q(w.y),t=this.b
 w.y=t
 if(v.a===u)w.z=v.cUt(C.h5Q(t))},
 $S:0}
-C.eC2.prototype={
+C.eC3.prototype={
 $0(){var w=this.a
 w.as=!0
 w.at="Making your picture\u2026"},
 $S:0}
-C.eC3.prototype={
+C.eC4.prototype={
 $0(){return this.a.as=!1},
 $S:0}
-C.eCj.prototype={
-$0(){return B.a6(this.a,!1).i2()},
-$S:0}
 C.eCk.prototype={
-$0(){var w=this.a
-return w.l(new C.eCi(w))},
-$S:0}
-C.eCi.prototype={
-$0(){var w=this.a
-return w.z=w.ay.pop()},
+$0(){return B.a6(this.a,!1).hQ()},
 $S:0}
 C.eCl.prototype={
 $0(){var w=this.a
-return w.l(new C.eCh(w,this.b))},
+return w.l(new C.eCj(w))},
 $S:0}
-C.eCh.prototype={
+C.eCj.prototype={
+$0(){var w=this.a
+return w.z=w.ay.pop()},
+$S:0}
+C.eCm.prototype={
+$0(){var w=this.a
+return w.l(new C.eCi(w,this.b))},
+$S:0}
+C.eCi.prototype={
 $0(){var w=this.b.b
 this.a.e.sb_(0,w)
 return w},
 $S:0}
-C.eCm.prototype={
+C.eCn.prototype={
+$1(d){var w=this.a
+return w.l(new C.eCh(w))},
+$S:8}
+C.eCh.prototype={
+$0(){return this.a.Q="en"},
+$S:0}
+C.eCo.prototype={
 $1(d){var w=this.a
 return w.l(new C.eCg(w))},
 $S:8}
 C.eCg.prototype={
-$0(){return this.a.Q="en"},
-$S:0}
-C.eCn.prototype={
-$1(d){var w=this.a
-return w.l(new C.eCf(w))},
-$S:8}
-C.eCf.prototype={
 $0(){return this.a.Q="sw"},
 $S:0}
-C.eCo.prototype={
+C.eCp.prototype={
 $0(){var w=this.a
-return w.l(new C.eCe(w,this.b))},
+return w.l(new C.eCf(w,this.b))},
 $S:0}
-C.eCe.prototype={
+C.eCf.prototype={
 $0(){var w=this.b
 this.a.f.sb_(0,w)
 return w},
 $S:0}
-C.eCp.prototype={
+C.eCq.prototype={
 $1(d){return this.a.a1J()},
 $S:2}
-C.eC1.prototype={
+C.eC2.prototype={
 $0(){return this.a.cil(this.b)},
 $S:0}
-C.cnG.prototype={
+C.cnH.prototype={
 $1(d){var w=this.a
 return typeof w.h(0,d)=="string"?A.a.i(B.cW(w.h(0,d))):null},
 $S:285}
-C.cnE.prototype={
+C.cnF.prototype={
 $1(d){return A.a.i(d)},
 $S:13}
-C.cnF.prototype={
+C.cnG.prototype={
 $1(d){return d.length!==0},
 $S:3}
 C.h4I.prototype={
@@ -22845,7 +22845,7 @@ $S:192}
 C.fDC.prototype={
 $2(d,e){return d+this.a.$1(e)},
 $S:192}
-C.cnH.prototype={
+C.cnI.prototype={
 $2(a9,b0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5=this,a6=null,a7=y.g,a8=b0.b
 a8=isFinite(a8)?a8:824
 w=b0.d
@@ -22854,7 +22854,7 @@ v=a5.b
 u=a5.c
 t=u-1
 s=(a8-v*t)/u
-r=a5.d&&a5.a.gaFk()?Math.min(150,w*0.42):0
+r=a5.d&&a5.a.gaFi()?Math.min(150,w*0.42):0
 q=a5.e
 p=x.s
 o=B.a([],p)
@@ -22883,11 +22883,11 @@ m=B.a([],p)
 for(k=r>0,v=v/2-0.5,l=l.w,j=r-12,a4=0;a4<u;++a4){i=B.a([],p)
 if(a4>0)i.push(new B.C(new B.Q(v,0,v,0),B.q(a6,a6,A.f,B.b0(l).j(0.5),a6,a6,a6,a6,a6,a6,a6,a6,a6,1),a6))
 h=B.a([new B.bu(1,A.b9,B.c(o.length>a4?o[a4]:"",a6,a6,a6,a6,a6,a6,a3,A.rZ,a6,a6),a6)],p)
-if(k&&a4===t)h.push(n.aFj(s,j))
+if(k&&a4===t)h.push(n.aFh(s,j))
 i.push(new B.a4(s,a6,B.w(h,A.B,a6,A.e,A.i,0,A.p),a6))
 A.d.u(m,i)}return B.A(m,A.B,a6,A.e,A.i,0,a6,a6)},
 $S:297}
-C.cnI.prototype={
+C.cnJ.prototype={
 $2(a8,a9){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4=this,a5=null,a6=y.g,a7=a9.b
 a7=isFinite(a7)?a7:824
 w=a9.d
@@ -22900,7 +22900,7 @@ r=(a7-22*s)/t
 q=a4.d
 p=w-q-12
 o=a4.a
-n=o.gaFk()
+n=o.gaFi()
 m=n?Math.min(140,p*0.4):0
 n=x.s
 l=B.a([],n)
@@ -22911,18 +22911,18 @@ d=B.a([new B.y(u,q),new B.y(u,q)],k)
 for(a0=0;a0<t;++a0)d.push(new B.y(r,p-(a0===s?m:0)))
 l=C.hwE(f,new B.G(!0,e,a5,i,a5,a5,h,A.d4,A.bm,0,a5,a5,1.28,a5,a5,a5,a5,a5,a5,a5,a5,a5,a5,a5,a5,a5),d)
 if(C.hsV(g.length===0?B.a([a6],n):g,l))break}a1=o.ahY(i,h,1.28)
-a2=new C.cnJ(a1)
+a2=new C.cnK(a1)
 n=x.p
 v=B.A(B.a([a2.$2(l[0],u),A.LF,new B.a4(v,a5,a4.f,a5),A.LF,a2.$2(l[1],u)],n),A.B,a5,A.e,A.i,0,a5,a5)
 k=B.a([],n)
 for(i=m>0,j=j.w,g=m-12,a3=0;a3<t;++a3){f=B.a([],n)
 if(a3>0)f.push(new B.C(D.bNy,B.q(a5,a5,A.f,B.b0(j).j(0.5),a5,a5,a5,a5,a5,a5,a5,a5,a5,1),a5))
 e=B.a([new B.bu(1,A.b9,B.c(l[2+a3],a5,a5,a5,a5,a5,a5,a1,A.rZ,a5,a5),a5)],n)
-if(i&&a3===s)e.push(o.aFj(r,g))
+if(i&&a3===s)e.push(o.aFh(r,g))
 f.push(new B.a4(r,a5,B.w(e,A.B,a5,A.e,A.i,0,A.p),a5))
 A.d.u(k,f)}return B.w(B.a([new B.a4(a5,q,v,a5),A.ae,B.E(B.A(k,A.B,a5,A.e,A.i,0,a5,a5),1)],n),A.l,a5,A.e,A.i,0,A.p)},
 $S:161}
-C.cnJ.prototype={
+C.cnK.prototype={
 $2(d,e){var w=null
 return new B.a4(e,w,B.c(d,w,w,w,w,w,w,this.a,A.rZ,w,w),w)},
 $S:583}
@@ -22978,46 +22978,46 @@ $S:1757}
 C.hi8.prototype={
 $1(d){return new C.a0n(this.a,this.b,null)},
 $S:z+54}
-C.deh.prototype={
-$1(d){var w=this.a
-return w.l(new C.deg(w,d))},
-$S:2}
-C.deg.prototype={
-$0(){return this.a.w=this.b},
-$S:0}
 C.dei.prototype={
 $1(d){var w=this.a
-return w.l(new C.def(w,this.b))},
+return w.l(new C.deh(w,d))},
+$S:2}
+C.deh.prototype={
+$0(){return this.a.w=this.b},
+$S:0}
+C.dej.prototype={
+$1(d){var w=this.a
+return w.l(new C.deg(w,this.b))},
 $S:8}
-C.def.prototype={
+C.deg.prototype={
 $0(){return this.a.w=this.b.a},
 $S:0}
-C.ded.prototype={
-$1(d){return this.a.l(new C.dec())},
+C.dee.prototype={
+$1(d){return this.a.l(new C.ded())},
 $S:2}
-C.dec.prototype={
+C.ded.prototype={
 $0(){},
 $S:0}
-C.dee.prototype={
+C.def.prototype={
 $0(){return new B.au(A.aw,$.ay())},
 $S:232}
-C.de7.prototype={
+C.de8.prototype={
 $0(){return this.a.Q="Type a number, a design name or what you need first."},
 $S:0}
-C.de8.prototype={
+C.de9.prototype={
 $0(){var w=this.a
 w.y=!0
 w.Q=null
 w.z="Writing..."},
 $S:0}
-C.de9.prototype={
+C.dea.prototype={
 $1(d){var w=this.a
-if(w.c!=null)w.l(new C.de6(w,d))},
+if(w.c!=null)w.l(new C.de7(w,d))},
 $S:2}
-C.de6.prototype={
+C.de7.prototype={
 $0(){return this.a.z=this.b},
 $S:0}
-C.dea.prototype={
+C.deb.prototype={
 $0(){var w,v=this.a
 v.y=!1
 v.at=!0
@@ -23025,31 +23025,31 @@ w=this.b
 v.as=w.a
 v.ax=w.b},
 $S:0}
-C.deb.prototype={
+C.dec.prototype={
 $0(){var w=this.a
 w.y=!1
 w.Q=B.v(this.b)},
 $S:0}
-C.del.prototype={
+C.dem.prototype={
 $0(){return this.a.e.fO()},
 $S:0}
-C.dem.prototype={
+C.den.prototype={
 $0(){var w=this.a
-return w.l(new C.dek(w,this.b))},
+return w.l(new C.del(w,this.b))},
 $S:0}
-C.dek.prototype={
+C.del.prototype={
 $0(){var w=this.a
 w.d.sb_(0,this.b)
 w.Q=null},
 $S:0}
-C.den.prototype={
+C.deo.prototype={
 $1(d){var w=this.b
-return w.l(new C.dej(this.a,w))},
+return w.l(new C.dek(this.a,w))},
 $S:8}
-C.dej.prototype={
+C.dek.prototype={
 $0(){return this.b.r=this.a.a},
 $S:0}
-C.deo.prototype={
+C.dep.prototype={
 $0(){var w,v=this.a,u=v.a,t=u.d
 t.toString
 u=u.c
@@ -23061,44 +23061,44 @@ $S:0}
 C.hi7.prototype={
 $1(d){return new C.a0m(this.a,this.b,null)},
 $S:z+49}
-C.ddX.prototype={
+C.ddY.prototype={
 $0(){return B.a([],x.kv)},
 $S:1759}
-C.de2.prototype={
+C.de3.prototype={
 $1(d){var w=this.a.e,v=w.f
 if(v.length!==0){v=A.d.gd2(v).Q
 v.toString
 w.lW(v,A.ed,A.iw)}},
 $S:7}
-C.de1.prototype={
-$0(){var w=this.a.gR0()
+C.de2.prototype={
+$0(){var w=this.a.gR_()
 return J.bU(w,new B.y(!1,this.b?"Done: the watermark is now "+this.c.b+".":"That watermark is already on."))},
 $S:0}
-C.ddY.prototype={
+C.ddZ.prototype={
 $0(){var w=this.a
 w.f=!0
-J.bU(w.gR0(),new B.y(!0,this.b))
+J.bU(w.gR_(),new B.y(!0,this.b))
 w.d.bM(0,A.ck)},
 $S:0}
-C.ddZ.prototype={
-$0(){return J.bU(this.b.gR0(),new B.y(!1,this.a.a))},
-$S:0}
 C.de_.prototype={
-$0(){return J.bU(this.a.gR0(),new B.y(!1,B.v(this.b)))},
+$0(){return J.bU(this.b.gR_(),new B.y(!1,this.a.a))},
 $S:0}
 C.de0.prototype={
+$0(){return J.bU(this.a.gR_(),new B.y(!1,B.v(this.b)))},
+$S:0}
+C.de1.prototype={
 $0(){return this.a.f=!1},
 $S:0}
-C.de3.prototype={
+C.de4.prototype={
 $1(d){return this.a.cEk(this.b)},
 $S:8}
-C.de4.prototype={
+C.de5.prototype={
 $0(){var w=this.b
 this.a.d.sb_(0,w)
 return w},
 $S:0}
-C.de5.prototype={
-$1(d){return this.a.b52()},
+C.de6.prototype={
+$1(d){return this.a.b51()},
 $S:2}
 C.hfK.prototype={
 $3(d,e,f){return this.a.$1(d)},
@@ -23109,10 +23109,10 @@ C.hfL.prototype={
 $4(d,e,f,g){var w=B.cN(A.cn,e,A.pW),v=x.bA
 return new B.dc(w,!1,B.iz(A.z,g,null,new B.bj(w,new B.bq(0.92,1,v),v.k("bj<bS.T>"))),null)},
 $S:34}
-C.chp.prototype={
+C.chq.prototype={
 $0(){return B.a6(this.a,!1).e3()},
 $S:0}
-C.chn.prototype={
+C.cho.prototype={
 $2(d,e){return this.a.e.$1(e)},
 $S:40}
 C.fN_.prototype={
@@ -23123,7 +23123,7 @@ $S:599}
 C.h1b.prototype={
 $1(d){return d.a+" ("+d.b+")"},
 $S:z+34}
-C.chm.prototype={
+C.chn.prototype={
 $0(){var w,v=this,u=v.a,t=u.b,s=t.a,r=v.c,q=(t.c-s)*v.b[r]
 if(u.a===A.K)s=t.gbD().a-q/2
 w=v.d+r*0.2+0.05
@@ -23134,17 +23134,17 @@ $S:1760}
 C.hfI.prototype={
 $1(d){return new C.a0Y(this.a,this.b,null)},
 $S:z+35}
-C.dpp.prototype={
+C.dpq.prototype={
 $1(d){var w=null,v=D.EG[d],u=v.a,t=this.a,s=t.d
 if(s===$)s=t.d=C.hwq(t.a.vx())
-return new C.WZ(u===s,v.b,new C.dpo(t,v),B.at(new C.b3y(u,this.b,w),w,w,w),new B.b9("craft_frame_"+u,x.W))},
+return new C.WZ(u===s,v.b,new C.dpp(t,v),B.at(new C.b3y(u,this.b,w),w,w,w),new B.b9("craft_frame_"+u,x.W))},
 $S:z+33}
-C.dpo.prototype={
+C.dpp.prototype={
 $0(){var w=this.a,v=this.b
-w.l(new C.dpn(w,v))
+w.l(new C.dpo(w,v))
 w.a.yc(v.a)},
 $S:0}
-C.dpn.prototype={
+C.dpo.prototype={
 $0(){return this.a.d=this.b.a},
 $S:0}
 C.fEj.prototype={
@@ -23186,10 +23186,10 @@ $S:0}
 C.fnd.prototype={
 $0(){return this.a.d=this.b.a},
 $S:0}
-C.chr.prototype={
+C.chs.prototype={
 $1(d){return d.a===this.a.b},
 $S:185}
-C.dpq.prototype={
+C.dpr.prototype={
 $3(d,e,f){var w
 if(d===0)w=0.15+f/2
 else w=d===1?e/2:e-0.15-f/2
@@ -23235,54 +23235,54 @@ $1(d){return this.b.$1(this.a.a)},
 $S:8}
 C.fwc.prototype={
 $0(){var w=this.a
-return w.KO(w.glr().aIU(this.b))},
+return w.KN(w.glr().aIS(this.b))},
 $S:0}
 C.fwe.prototype={
 $1(d){var w=this.a,v=w.glr()
-return w.KO(new C.CI(d,"",!1,null,v.e,v.f))},
+return w.KN(new C.CI(d,"",!1,null,v.e,v.f))},
 $S:2}
 C.fwf.prototype={
 $1(d){var w=this.a
-return w.KO(w.glr().biT(d))},
+return w.KN(w.glr().biT(d))},
 $S:2}
 C.fwg.prototype={
 $1(d){var w=this.a
-return w.KO(w.glr().biN(d))},
+return w.KN(w.glr().biN(d))},
 $S:8}
 C.fwi.prototype={
 $1(d){var w=this.a
-return w.aCb(w.glr().xD(d),!1)},
+return w.aCa(w.glr().xD(d),!1)},
 $S:6}
 C.fwh.prototype={
 $1(d){var w=this.a
-return w.KO(w.glr().xD(d))},
+return w.KN(w.glr().xD(d))},
 $S:6}
 C.fwj.prototype={
 $0(){var w=this.a
-return w.KO(w.glr().cVm(1,1))},
+return w.KN(w.glr().cVm(1,1))},
 $S:0}
 C.fwl.prototype={
 $1(d){var w=this.a,v=w.glr()
-return w.aCb(v.aJ2(Math.abs(d-1)<0.06?1:d),!1)},
+return w.aCa(v.aJ0(Math.abs(d-1)<0.06?1:d),!1)},
 $S:6}
 C.fwk.prototype={
 $1(d){var w=this.a,v=w.glr()
-return w.KO(v.aJ2(Math.abs(d-1)<0.06?1:d))},
+return w.KN(v.aJ0(Math.abs(d-1)<0.06?1:d))},
 $S:6}
-C.e3w.prototype={
+C.e3x.prototype={
 $1(d){var w=this.a
-if(w.c!=null)w.l(new C.e3v(w))},
+if(w.c!=null)w.l(new C.e3w(w))},
 $S:26}
-C.e3v.prototype={
+C.e3w.prototype={
 $0(){return this.a.d.a7(0)},
 $S:0}
-C.e3t.prototype={
+C.e3u.prototype={
 $0(){var w=this.a.a.c.hM()
 w.r=B.a([J.ez(w.r)],x.v)
 C.fZC(w,this.b,null)
 return J.ez(w.r)},
 $S:z+13}
-C.e3u.prototype={
+C.e3v.prototype={
 $0(){return this.a.a.nP(this.b.a)},
 $S:0}
 C.fMx.prototype={
@@ -23399,7 +23399,7 @@ $4(d,e,f,g){var w,v,u,t,s,r,q=this.a
 q.rZ(B.qH(e))
 w=this.b
 q.rW(f*w)
-q.aPO(g==null?A.aFg:B.a([g[0]*w,g[1]*w],x.a))
+q.aPM(g==null?A.aFg:B.a([g[0]*w,g[1]*w],x.a))
 for(w=d.length,v=this.c,u=q.e,t=0;t<d.length;d.length===w||(0,B.I)(d),++t){s=d[t]
 if(J.ab(s)<4)continue
 v.$2(s,0)
@@ -23470,7 +23470,7 @@ $1(d){return B.a([C.hNc(d,2.9,2.6,4.5,1.2,"Square Envelope",2.3,2.15,4.5)],x.v)}
 $S:z+1}
 C.fWR.prototype={
 $1(d){var w=C.kV(d),v=d.d
-C.bFE(w,1.875,3.55,4.75,3.5,2.6,d.c,2.2,D.b4c,1.875,v,null,null,0.35,2.4,null,1.8,D.b4c)
+C.bFF(w,1.875,3.55,4.75,3.5,2.6,d.c,2.2,D.b4c,1.875,v,null,null,0.35,2.4,null,1.8,D.b4c)
 w.atW(5.675,3.77,0.75,0.88)
 w.pf(1.875,3.55,4.75,3.5)
 C.hse(w,1.875,3.55,4.75,3.5)
@@ -23496,9 +23496,9 @@ u.ne(s,C.hh(2.91,7.52,2.68,2.68),0.035,0.32)
 w.push(B.a([A.h.b8(1559.9999999999998)/1000,A.h.b8(7619.999999999999)/1000,"Lid"],v))
 u.x=B.a([6.55,5.85],x.n)
 u.l_(0,"For You",3.21,8.36,2.08,0.58,!0,t,20)
-u.aNF(0,"To: _________\nFrom: _______",3.3600000000000003,8.91,1.7800000000000002,0.55,t,8)
+u.aND(0,"To: _________\nFrom: _______",3.3600000000000003,8.91,1.7800000000000002,0.55,t,8)
 u.UG(2.91,7.52,2.68,2.68,!0)
-return B.a([u.aI5("Gift Box with Lid","Gift box 2.6 x 2.6 x 1.2 in with lid  -  Letter 8.5 x 11 in  -  print at Actual size (100%)",5.85)],x.v)},
+return B.a([u.aI3("Gift Box with Lid","Gift box 2.6 x 2.6 x 1.2 in with lid  -  Letter 8.5 x 11 in  -  print at Actual size (100%)",5.85)],x.v)},
 $S:z+1}
 C.fX_.prototype={
 $1(d){return B.a([C.ivA(d)],x.v)},
@@ -23560,7 +23560,7 @@ w=d.d
 v.vo(w,4.25,2.9,0.5)
 v.vo(u,4.25,2.9,0.16)
 v.l_(0,"My Mixtape",2.1125,0.75,4.275,0.6,!0,w,20)
-v.aNF(0,"Your Name  -  2026",2.1125,4.35,4.275,0.38,w,9)
+v.aND(0,"Your Name  -  2026",2.1125,4.35,4.275,0.38,w,9)
 v.dI(w,C.hh(1.8125,4.875,4.875,4.875))
 v.WO(0,"Track list\n1. Song title\n2. Song title\n3. Song title\n4. Song title\n5. Song title",2.2125,5.475,4.075,3.6,11,3.141592653589793)
 C.hRz(v,1.8125,0,4.875,4.875,0.55,0.6)
@@ -23641,7 +23641,7 @@ v.push(B.a([A.n.b8(450)/1000,A.n.b8(9450)/1000,"2. Fold the three pocket tabs un
 v.push(B.a([A.n.b8(450)/1000,A.n.b8(9650)/1000,"3. Slide a gift card into the pocket from the top."],w))
 return B.a([r.kJ("Gift Card Holder","Gift card holder 4.25 x 5.5 in, fits the A2 envelope  -  Letter 8.5 x 11 in  -  print at Actual size (100%)")],x.v)},
 $S:z+1}
-C.chq.prototype={
+C.chr.prototype={
 $2(d,e){var w,v,u,t,s,r=null,q=e.b,p=e.d,o=B.a([],x.p)
 for(w=this.a.c.z,v=w.length,u=q/960,t=0;t<w.length;w.length===v||(0,B.I)(w),++t){s=w[t]
 o.push(new B.cS(s.c*q,s.d*p,r,r,s.e*q,s.f*p,new B.ja(B.w7(s.cx),r,A.z,!0,r,new C.auW(s,u,!1,!1,r,r,r,r,r,!1,!1,r),r),r))}return B.jn(new B.am(A.a0,r,A.ac,A.t,o,r),A.t,r)},
@@ -23649,10 +23649,10 @@ $S:267}
 C.hi9.prototype={
 $1(d){return D.hUI},
 $S:z+41}
-C.des.prototype={
+C.det.prototype={
 $1(d){return d.d===this.a.e},
 $S:z+42}
-C.det.prototype={
+C.deu.prototype={
 $0(){var w=0,v=B.j(x.H),u=this,t,s,r,q
 var $async$$0=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:t=u.b
@@ -23665,21 +23665,21 @@ if(q!=null&&r.c!=null)s.N(q)
 return B.h(null,v)}})
 return B.i($async$$0,v)},
 $S:1}
-C.deu.prototype={
+C.dev.prototype={
+$1(d){var w=this.a
+return w.l(new C.des(w,this.b))},
+$S:8}
+C.des.prototype={
+$0(){return this.a.d=this.b},
+$S:0}
+C.dew.prototype={
 $1(d){var w=this.a
 return w.l(new C.der(w,this.b))},
 $S:8}
 C.der.prototype={
-$0(){return this.a.d=this.b},
-$S:0}
-C.dev.prototype={
-$1(d){var w=this.a
-return w.l(new C.deq(w,this.b))},
-$S:8}
-C.deq.prototype={
 $0(){return this.a.e=this.b},
 $S:0}
-C.dew.prototype={
+C.dex.prototype={
 $2(d,e){var w,v,u=this,t=null,s=u.b[e],r=B.n(14),q=s.b,p=x.W,o=u.a,n=B.n(6),m=o.f,l=o.d,k=m.h(0,l)
 if(k==null){k=B.S(x.N,x.B)
 m.n(0,l,k)}m=k.h(0,q)
@@ -23688,9 +23688,9 @@ k.n(0,q,m)}m=B.bT(0,new C.asy(m,t),0,0,0)
 l=""+s.a
 w=B.n(10)
 v=x.p
-return B.aE(!1,A.a3,!0,r,B.aN(!1,t,!0,new B.C(A.ct,B.w(B.a([B.E(B.at(new B.fD(0.7727272727272727,new B.bP(new B.p(A.c,t,t,n,D.djg,t,A.m),A.bn,new B.am(A.a0,t,A.ac,A.t,B.a([m,B.ao(t,B.q(A.z,B.c(l,t,t,t,t,t,t,H.b_8,t,t,t),A.f,t,A2.ahd,new B.p(D.byQ,t,t,w,t,t,A.m),t,20,new B.b9("craft_number_"+l,p),t,A.aq3,t,t,t),t,t,4,t,4,t)],v),t),t),t),t,t,t),1),A.N,B.A(B.a([B.V(s.f,B.b0(D.me[o.d].b),t,t,t,15),A.dU,B.E(B.c(s.c,t,1,A.a2,t,t,t,B.l(t,t,u.d,t,t,t,t,t,t,t,t,12.5,t,t,A.C,t,t,!0,t,t,t,t,t,t,t,t),t,t,t),1)],v),A.l,t,A.e,A.i,0,t,t),A.bs,B.c(s.e,t,2,A.a2,t,t,t,B.l(t,t,u.e,t,t,t,t,t,t,t,t,10.5,t,t,t,t,1.25,!0,t,t,t,t,t,t,t,t),t,t,t)],v),A.B,t,A.e,A.i,0,A.p),t),t,!0,t,t,t,t,new B.b9("craft_"+q,p),t,t,t,t,t,t,new C.dep(o,d,s),t,t,t,t,t,t,t),A.ap,u.c,0,t,t,t,t,t,A.ai)},
+return B.aE(!1,A.a3,!0,r,B.aN(!1,t,!0,new B.C(A.ct,B.w(B.a([B.E(B.at(new B.fD(0.7727272727272727,new B.bP(new B.p(A.c,t,t,n,D.djg,t,A.m),A.bn,new B.am(A.a0,t,A.ac,A.t,B.a([m,B.ao(t,B.q(A.z,B.c(l,t,t,t,t,t,t,H.b_8,t,t,t),A.f,t,A2.ahd,new B.p(D.byQ,t,t,w,t,t,A.m),t,20,new B.b9("craft_number_"+l,p),t,A.aq3,t,t,t),t,t,4,t,4,t)],v),t),t),t),t,t,t),1),A.N,B.A(B.a([B.V(s.f,B.b0(D.me[o.d].b),t,t,t,15),A.dU,B.E(B.c(s.c,t,1,A.a2,t,t,t,B.l(t,t,u.d,t,t,t,t,t,t,t,t,12.5,t,t,A.C,t,t,!0,t,t,t,t,t,t,t,t),t,t,t),1)],v),A.l,t,A.e,A.i,0,t,t),A.bs,B.c(s.e,t,2,A.a2,t,t,t,B.l(t,t,u.e,t,t,t,t,t,t,t,t,10.5,t,t,t,t,1.25,!0,t,t,t,t,t,t,t,t),t,t,t)],v),A.B,t,A.e,A.i,0,A.p),t),t,!0,t,t,t,t,new B.b9("craft_"+q,p),t,t,t,t,t,t,new C.deq(o,d,s),t,t,t,t,t,t,t),A.ap,u.c,0,t,t,t,t,t,A.ai)},
 $S:79}
-C.dep.prototype={
+C.deq.prototype={
 $0(){var w=0,v=B.j(x.H),u,t=this,s,r,q,p,o,n
 var $async$$0=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:s=t.b
@@ -23709,62 +23709,62 @@ $S:1}
 C.hic.prototype={
 $1(d){return new C.Y7(this.a,this.b,null)},
 $S:z+43}
-C.eDe.prototype={
+C.eDf.prototype={
 $1(d){return d.ll()},
 $S:1773}
-C.eDf.prototype={
+C.eDg.prototype={
 $1(d){var w=this.a
-if(w.c!=null)w.l(new C.eDd(w,d))},
+if(w.c!=null)w.l(new C.eDe(w,d))},
 $S:1774}
-C.eDd.prototype={
+C.eDe.prototype={
 $0(){return this.a.d=this.b.b},
 $S:0}
-C.eD1.prototype={
+C.eD2.prototype={
 $0(){return this.a.y=!0},
 $S:0}
-C.eD2.prototype={
+C.eD3.prototype={
 $0(){return this.a.y=!1},
 $S:0}
-C.eD8.prototype={
+C.eD9.prototype={
 $0(){return B.a6(this.a,!1).e3()},
 $S:0}
-C.eD9.prototype={
+C.eDa.prototype={
 $2(d,e){var w=null,v=this.a,u=this.b,t=B.K(A.bH,A.r,2.5)
-return B.aA(w,B.q(w,B.b5(w,w,w,new C.bhm(u,v.gaCc(),w),A.hk),A.f,w,w,new B.p(w,w,t,w,w,w,A.m),w,w,w,w,w,w,w,w),A.y,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,new C.eD6(v),new C.eD7(v,e,u),w,w,w,w,w,w,w,w,w,w,w,!1,A.a4)},
+return B.aA(w,B.q(w,B.b5(w,w,w,new C.bhn(u,v.gaCb(),w),A.hk),A.f,w,w,new B.p(w,w,t,w,w,w,A.m),w,w,w,w,w,w,w,w),A.y,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,new C.eD7(v),new C.eD8(v,e,u),w,w,w,w,w,w,w,w,w,w,w,!1,A.a4)},
 $S:35}
-C.eD6.prototype={
+C.eD7.prototype={
 $1(d){var w=this.a
 return w.x=w.f},
 $S:258}
-C.eD7.prototype={
+C.eD8.prototype={
 $1(d){var w=this.a
-w.l(new C.eD3(w,d,this.b,this.c))},
+w.l(new C.eD4(w,d,this.b,this.c))},
 $S:226}
-C.eD3.prototype={
+C.eD4.prototype={
 $0(){var w,v,u,t=this,s=t.a,r=t.b
 s.f=A.h.D(s.x*r.d,1,6)
-w=s.gaCc()
+w=s.gaCb()
 r=r.a
 v=t.c
 u=t.d
 s.r=A.h.D(s.r-r.a/v.b*(w.c-w.a)/u.c,0,1)
 s.w=A.h.D(s.w-r.b/v.d*(w.d-w.b)/u.d,0,1)},
 $S:0}
-C.eDa.prototype={
-$1(d){var w=this.a
-return w.l(new C.eD5(w,this.b))},
-$S:8}
-C.eD5.prototype={
-$0(){return this.a.e=this.b},
-$S:0}
 C.eDb.prototype={
 $1(d){var w=this.a
-return w.l(new C.eD4(w,d))},
-$S:6}
-C.eD4.prototype={
-$0(){return this.a.f=this.b},
+return w.l(new C.eD6(w,this.b))},
+$S:8}
+C.eD6.prototype={
+$0(){return this.a.e=this.b},
 $S:0}
 C.eDc.prototype={
+$1(d){var w=this.a
+return w.l(new C.eD5(w,d))},
+$S:6}
+C.eD5.prototype={
+$0(){return this.a.f=this.b},
+$S:0}
+C.eDd.prototype={
 $0(){return B.a6(this.b,!1).N(this.a.a.c)},
 $S:0}
 C.hit.prototype={
@@ -23800,9 +23800,9 @@ $0(){return this.a.Q=!1},
 $S:0}
 C.fez.prototype={
 $2(d,e){var w,v=null,u=e.d,t=this.a,s=new C.feA(t,this.b,u,e.b),r=s.$1(!0),q=t.y2
-q=B.a([B.jn(B.qN(q>0.2?G.c0i(r,new B.F1(q,q,A.w)):r),A.t,v)],x.p)
+q=B.a([B.jn(B.qN(q>0.2?G.c0j(r,new B.F1(q,q,A.w)):r),A.t,v)],x.p)
 w=t.bi
-if(w>0.02)q.push(B.jn(B.d3(B.qN(G.c0i(s.$1(!0),new B.F1(12,12,A.w))),w*0.75),A.t,v))
+if(w>0.02)q.push(B.jn(B.d3(B.qN(G.c0j(s.$1(!0),new B.F1(12,12,A.w))),w*0.75),A.t,v))
 s=t.b2
 if(s!=null&&t.aW>0)q.push(B.en(v,B.b0(s).j(t.aW),!0))
 s=t.bj
@@ -23819,11 +23819,11 @@ if(s>0)q.push(B.en(v,A.v.j(s),!0))
 s=t.bf
 if(s>0)q.push(new B.bP(new B.p(v,v,v,v,v,new B.bW(A.z,0.95,A.w,v,0,B.a([A.L,A.v.j(s)],x.O),D.drr,v),A.m),A.bn,v,v))
 t=t.aG
-if(t>0)q.push(B.b5(v,v,v,new C.bl1(t,v),A.aA))
+if(t>0)q.push(B.b5(v,v,v,new C.bl2(t,v),A.aA))
 return new B.am(A.a0,v,A.b7,A.t,q,v)},
 $S:63}
 C.feA.prototype={
-$1(d){var w,v,u,t,s,r=this,q=null,p=B.ha(r.b,A.z,q,q,A.cr,A.c1,!0,q,!1,q,q),o=r.a,n=o.b20(o.RG,o.R8,o.rx,o.ry,o.to,o.x1,o.x2,o.xr,o.y1),m=o.bJ,l=m*3.141592653589793/180
+$1(d){var w,v,u,t,s,r=this,q=null,p=B.ha(r.b,A.z,q,q,A.cr,A.c1,!0,q,!1,q,q),o=r.a,n=o.b2_(o.RG,o.R8,o.rx,o.ry,o.to,o.x1,o.x2,o.xr,o.y1),m=o.bJ,l=m*3.141592653589793/180
 if(m===0)w=1
 else{m=Math.cos(l)
 v=Math.sin(l)
@@ -23836,7 +23836,7 @@ v=o.aX
 u=v-1
 t=o.bZ
 s=o.cR?-1:1
-return B.dQ(B.e0(A.z,B.eO(A.z,l,B.fK(A.z,new B.C4(new B.ve(q,q,n,A.z1),p,q),q,B.wO(s,o.ck?-1:1,1),!0),q),v*w,q,q),new B.m(-m*r.d*u/2,-t*r.c*u/2))},
+return B.dQ(B.e0(A.z,B.eO(A.z,l,B.fK(A.z,new B.C4(new B.ve(q,q,n,A.z1),p,q),q,B.wN(s,o.ck?-1:1,1),!0),q),v*w,q,q),new B.m(-m*r.d*u/2,-t*r.c*u/2))},
 $S:592}
 C.feM.prototype={
 $0(){return this.a.l(new C.feL(this.b,this.c))},
@@ -23988,7 +23988,7 @@ n=new B.aP(9,9)
 m=B.a([B.b0(v.w.e),B.b0(v.w.f)],t)
 l=r.a
 k=v.fx
-h.push(v.aCg(new B.n3(new B.bc(n,n,n,n),A.ap,new B.bP(new B.p(j,j,j,j,j,new B.a7(A.a5,A.a9,A.w,m,j,j),A.m),A.bn,new C.b4e(l,B.b0(k==null?v.w.x:k),A.h.D(w,12,26),j),j),j),u,q.b,o===p,new C.feY(r,v),2,i))}return B.bV(A.bF,h,A.bp,j,7,7)},
+h.push(v.aCf(new B.n3(new B.bc(n,n,n,n),A.ap,new B.bP(new B.p(j,j,j,j,j,new B.a7(A.a5,A.a9,A.w,m,j,j),A.m),A.bn,new C.b4e(l,B.b0(k==null?v.w.x:k),A.h.D(w,12,26),j),j),j),u,q.b,o===p,new C.feY(r,v),2,i))}return B.bV(A.bF,h,A.bp,j,7,7)},
 $S:176}
 C.feY.prototype={
 $0(){var w=this.b
@@ -24057,7 +24057,7 @@ $S:0}
 C.feC.prototype={
 $0(){var w=this.a
 w.p4=null
-w.b9G()},
+w.b9F()},
 $S:0}
 C.feE.prototype={
 $0(){var w=this.a
@@ -24096,7 +24096,7 @@ for(w=n*1.25,v=this.a,u=this.b,t=0;t<18;++t){s=D.drU[t]
 r=s.b
 q=Math.abs(v.RG-r)<0.001&&Math.abs(v.rx-s.c)<0.001&&Math.abs(v.ry-s.d)<0.001&&Math.abs(v.to-s.e)<0.001&&Math.abs(v.x1-s.f)<0.001&&Math.abs(v.xr-s.r)<0.001&&Math.abs(v.x2)<0.5&&Math.abs(v.R8)<0.001&&!v.y1
 p=new B.aP(9,9)
-m.push(v.aCg(new B.n3(new B.bc(p,p,p,p),A.ap,new B.a4(1/0,1/0,new B.C4(new B.ve(o,o,v.b20(r,0,s.c,s.d,s.e,s.f,0,s.r,!1),A.z1),B.ha(u,A.z,140,o,A.cr,A.c1,!1,o,!1,o,o),o),o),o),w,s.a,q,new C.fes(v,s),3,n))}return B.bV(A.bF,m,A.bp,o,10,8)},
+m.push(v.aCf(new B.n3(new B.bc(p,p,p,p),A.ap,new B.a4(1/0,1/0,new B.C4(new B.ve(o,o,v.b2_(r,0,s.c,s.d,s.e,s.f,0,s.r,!1),A.z1),B.ha(u,A.z,140,o,A.cr,A.c1,!1,o,!1,o,o),o),o),o),w,s.a,q,new C.fes(v,s),3,n))}return B.bV(A.bF,m,A.bp,o,10,8)},
 $S:176}
 C.fes.prototype={
 $0(){var w=this.a
@@ -24290,27 +24290,27 @@ $S:0}
 C.fe8.prototype={
 $0(){var w=this.a.c
 w.toString
-return B.a6(w,!1).i2()},
+return B.a6(w,!1).hQ()},
 $S:0}
 C.ffp.prototype={
 $2(d,e){var w,v,u,t=null,s=e.b
 if(s>=860){w=this.a
 v=x.p
-return B.A(B.a([new B.a4(Math.min(s*0.4,460),t,B.w(B.a([w.b5a(),B.E(B.at(w.b8i(Math.max(240,e.d-110)),t,t,t),1)],v),A.l,t,A.e,A.i,0,A.p),t),B.E(B.w(B.a([B.E(w.aVQ(),1),w.aRN()],v),A.l,t,A.e,A.i,0,A.p),1)],v),A.l,t,A.e,A.i,0,t,t)}u=A.h.D(e.d*0.36,190,360)
+return B.A(B.a([new B.a4(Math.min(s*0.4,460),t,B.w(B.a([w.b59(),B.E(B.at(w.b8h(Math.max(240,e.d-110)),t,t,t),1)],v),A.l,t,A.e,A.i,0,A.p),t),B.E(B.w(B.a([B.E(w.aVO(),1),w.aRL()],v),A.l,t,A.e,A.i,0,A.p),1)],v),A.l,t,A.e,A.i,0,t,t)}u=A.h.D(e.d*0.36,190,360)
 s=this.a
-return B.w(B.a([s.b5a(),new B.C(A.hD,B.at(s.b8i(u),t,t,t),t),B.E(s.aVQ(),1),s.aRN()],x.p),A.l,t,A.e,A.i,0,A.p)},
+return B.w(B.a([s.b59(),new B.C(A.hD,B.at(s.b8h(u),t,t,t),t),B.E(s.aVO(),1),s.aRL()],x.p),A.l,t,A.e,A.i,0,A.p)},
 $S:757}
 C.h_H.prototype={
-$10$align$style$weight(d,e,f,g,h,i,j,k,l,m){return C.eg(k,!1,j,A.aF,"",4280640491,i,l,m,"",h,C.bGT(),null,"","",0,!1,"",0,D.aV,4280172719,2,d,0,0,"",D.c2,D.cV,g,e,f)},
+$10$align$style$weight(d,e,f,g,h,i,j,k,l,m){return C.eg(k,!1,j,A.aF,"",4280640491,i,l,m,"",h,C.bGU(),null,"","",0,!1,"",0,D.aV,4280172719,2,d,0,0,"",D.c2,D.cV,g,e,f)},
 $9$align$weight(d,e,f,g,h,i,j,k,l){return this.$10$align$style$weight(d,e,f,g,h,i,j,k,A.bm,l)},
 $8$weight(d,e,f,g,h,i,j,k){return this.$10$align$style$weight(d,e,f,g,h,i,j,A.K,A.bm,k)},
 $7(d,e,f,g,h,i,j){return this.$10$align$style$weight(d,e,f,g,h,i,j,A.K,A.bm,A.O)},
 $S:z+47}
 C.h_G.prototype={
-$3(d,e,f){var w=this,v=C.bGT(),u=w.b?A.C:A.cD,t=w.c?A.cN:A.bm
+$3(d,e,f){var w=this,v=C.bGU(),u=w.b?A.C:A.cD,t=w.c?A.cN:A.bm
 return C.eg(w.d,!1,f,A.aF,"",4280640491,e,t,u,"",0.36,v,null,"","",0,!0,"",0,D.aV,4280172719,2,d,0,w.f,w.e,D.c2,D.cV,0.82,0.09,w.a)},
 $S:z+48}
-C.cpk.prototype={
+C.cpl.prototype={
 $1(d){return B.v(d)},
 $S:15}
 C.h8I.prototype={
@@ -24406,7 +24406,7 @@ case 10:p=e
 w=8
 break
 case 9:p=null
-case 8:u=new B.bw(t.e,new B.bui(p,q),x.bq)
+case 8:u=new B.bw(t.e,new B.buj(p,q),x.bq)
 w=1
 break
 case 1:return B.h(u,v)}})
@@ -24417,7 +24417,7 @@ $0(){return G.aSd(this.a.w)},
 $S:197}
 C.h2o.prototype={
 $0(){var w=this.a.r,v=B.aD(w.toLowerCase()," ","_")
-return G.bFG("https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/"+B.hI(2,w,A.cd,!1)+"/3D/"+v+"_3d.png","image/png")},
+return G.bFH("https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/"+B.hI(2,w,A.cd,!1)+"/3D/"+v+"_3d.png","image/png")},
 $S:197}
 C.fDx.prototype={
 $1(d){return d.a==="bio"},
@@ -24689,25 +24689,25 @@ $S:0}
 C.fLk.prototype={
 $1(d){return d.a===this.a},
 $S:185}
-C.eyV.prototype={
-$2(d,e){var w,v,u,t,s,r,q=null,p=this.a,o=p.gaCn(),n=o.x
+C.eyW.prototype={
+$2(d,e){var w,v,u,t,s,r,q=null,p=this.a,o=p.gaCm(),n=o.x
 n===$&&B.d()
 w=B.n(16)
 v=p.a.c
-u=v?D.dab:D.duD
+u=v?D.dac:D.duD
 t=A.x6.j(v?1:0.55)
 v=p.a.c
 t=B.K(t,A.r,v?1.8:1.2)
 s=A.x6.j(v?0.35+0.15*o.x:0.12)
 v=B.a([new B.ac(0,A.G,s,A.J,p.a.c?16:8)],x.V)
 s=B.n(15)
-n=B.bT(0,B.b5(q,q,q,new C.bnk(n*6.283,q),A.aA),0,0,0)
+n=B.bT(0,B.b5(q,q,q,new C.bnl(n*6.283,q),A.aA),0,0,0)
 o=o.x
-o=B.bT(0,B.bY2(B.eO(A.z,0.5,B.q(q,q,A.f,q,q,new B.p(q,q,q,q,q,new B.a7(A.a5,A.a9,A.w,B.a([A.L,D.bpy.j(0.28),A.L],x.O),q,q),A.m),q,q,q,q,q,q,q,q),q),!0,new B.m(o*2.4-1.2,0)),0,0,0)
+o=B.bT(0,B.bY3(B.eO(A.z,0.5,B.q(q,q,A.f,q,q,new B.p(q,q,q,q,q,new B.a7(A.a5,A.a9,A.w,B.a([A.L,D.bpy.j(0.28),A.L],x.O),q,q),A.m),q,q,q,q,q,q,q,q),q),!0,new B.m(o*2.4-1.2,0)),0,0,0)
 r=x.p
-return B.q(q,B.bv(s,new B.am(A.a0,q,A.ac,A.t,B.a([n,o,B.at(B.w(B.a([B.V(p.a.c?A.e8:A.mJ,A.x6,q,q,q,20),A.at,new B.d8(A.dn,A.z,A.f,B.oH(A.kc,D.h5G,new C.eyU()),q)],r),A.l,q,A.e,A.P,0,A.p),q,q,q),B.ao(q,B.q(q,D.h1X,A.f,q,q,new B.p(A.x6,q,q,B.n(6),q,q,A.m),q,q,q,q,R.aq4,q,q,q),q,q,q,4,4,q)],r),q),A.ap),A.f,q,q,new B.p(q,q,t,w,v,new B.a7(A.ax,A.aC,A.w,u,q,q),A.m),q,64,q,q,q,q,q,q)},
+return B.q(q,B.bv(s,new B.am(A.a0,q,A.ac,A.t,B.a([n,o,B.at(B.w(B.a([B.V(p.a.c?A.e8:A.mJ,A.x6,q,q,q,20),A.at,new B.d8(A.dn,A.z,A.f,B.oH(A.kc,D.h5G,new C.eyV()),q)],r),A.l,q,A.e,A.P,0,A.p),q,q,q),B.ao(q,B.q(q,D.h1X,A.f,q,q,new B.p(A.x6,q,q,B.n(6),q,q,A.m),q,q,q,q,R.aq4,q,q,q),q,q,q,4,4,q)],r),q),A.ap),A.f,q,q,new B.p(q,q,t,w,v,new B.a7(A.ax,A.aC,A.w,u,q,q),A.m),q,64,q,q,q,q,q,q)},
 $S:85}
-C.eyU.prototype={
+C.eyV.prototype={
 $1(d){return D.cdK.az(0,d)},
 $S:73}
 C.h8P.prototype={
@@ -24738,38 +24738,38 @@ $S:z+26}
 C.hhO.prototype={
 $1(d){return new C.a1m(this.a,this.b,null)},
 $S:z+64}
-C.dzQ.prototype={
+C.dzR.prototype={
 $0(){var w=this.a
 w.f=!0
 w.r=null},
 $S:0}
-C.dzR.prototype={
+C.dzS.prototype={
 $1(d){return d.a===this.a.gamo()},
 $S:z+14}
-C.dzS.prototype={
+C.dzT.prototype={
 $0(){var w=this.a
 w.f=!1
 w.r=J.k(this.b)},
 $S:0}
-C.dzV.prototype={
+C.dzW.prototype={
 $0(){B.a6(this.a,!1).N(null)
 return null},
 $S:0}
-C.dzW.prototype={
+C.dzX.prototype={
 $0(){var w=this.a
-return w.l(new C.dzU(w,this.b))},
+return w.l(new C.dzV(w,this.b))},
 $S:0}
-C.dzU.prototype={
+C.dzV.prototype={
 $0(){return this.a.d=this.b.a},
 $S:0}
-C.dzX.prototype={
+C.dzY.prototype={
 $1(d){var w=this.a
-return w.l(new C.dzT(w,d))},
+return w.l(new C.dzU(w,d))},
 $S:8}
-C.dzT.prototype={
+C.dzU.prototype={
 $0(){return this.a.e=this.b},
 $S:0}
-C.eyT.prototype={
+C.eyU.prototype={
 $1$2(d,e,f){var w=B.bs(d,!0,f)
 A.d.e_(w,this.a)
 return B.cD(w,0,B.dw(e,"count",x.S),B.T(w).c).d9(0)},
@@ -24865,7 +24865,7 @@ d.f=4294047225},
 $S:z+3}
 C.h8B.prototype={
 $1(d){var w,v,u,t,s=4280171146
-for(w=0;w<4;++w){v=D.d8N[w]
+for(w=0;w<4;++w){v=D.d8O[w]
 u=Date.now()
 t=$.fz
 $.fz=t+1
@@ -25086,7 +25086,7 @@ C.fZG.prototype={
 $1(d){return d.a===this.a},
 $S:z+25}
 C.fZH.prototype={
-$0(){return A.d.gH($.bKK())},
+$0(){return A.d.gH($.bKL())},
 $S:z+72}
 C.fKD.prototype={
 $1(d){var w=A.a.i(d)
@@ -25101,19 +25101,19 @@ $1(d){var w=this,v=w.a,u=w.b
 return new B.h7(v,u,new C.amn(C.hQG(w.c,w.d,v,u)))},
 $S:329}
 C.h8Z.prototype={
-$1(d){var w=this,v=w.a,u=w.b,t=B.wO(1.0375,1.01875,1)
+$1(d){var w=this,v=w.a,u=w.b,t=B.wN(1.0375,1.01875,1)
 return new B.h7(v,u,new C.amn(B.ijH(A.wF,C.hQG(w.c,w.d,v,u),t)))},
 $S:329}
-C.ebQ.prototype={
+C.ebR.prototype={
 $1(d){var w=d.a/1e6
 this.a.d.sp(0,w)
 return w},
 $S:7}
-C.ebP.prototype={
+C.ebQ.prototype={
 $2(d,e){var w=null,v=Math.min(e.b,e.d),u=this.b,t=this.a,s=t.d,r=t.a.d?0.45:1
-return B.jn(new B.am(A.a0,w,A.b7,A.t,B.a([new B.bP(new B.p(w,w,w,w,w,new B.bW(A.C9,1.2,A.w,w,0,u.d,w,w),A.m),A.bn,w,w),new B.ea(B.b5(w,w,w,new C.bk4(u.a,s,r,s),A.aA),w),B.at(new B.km(s,new C.ebO(t,v,this.c,u),w,w,x.hR),w,w,w)],x.p),w),A.t,w)},
+return B.jn(new B.am(A.a0,w,A.b7,A.t,B.a([new B.bP(new B.p(w,w,w,w,w,new B.bW(A.C9,1.2,A.w,w,0,u.d,w,w),A.m),A.bn,w,w),new B.ea(B.b5(w,w,w,new C.bk5(u.a,s,r,s),A.aA),w),B.at(new B.km(s,new C.ebP(t,v,this.c,u),w,w,x.hR),w,w,w)],x.p),w),A.t,w)},
 $S:267}
-C.ebO.prototype={
+C.ebP.prototype={
 $3(d,e,f){var w,v,u,t,s=this,r=null,q=A.em.aB(0,A.h.D(e/1.4,0,1)),p=A.h.D(e/0.9,0,1),o=A.h.D((e-0.8)/0.9,0,1),n=Math.sin(e*1.6),m=s.b,l=m*0.08,k=x.p,j=B.a([],k),i=s.c
 if(i!=null){w=m*0.22
 v=m*0.008
@@ -25128,32 +25128,32 @@ u=v.length
 if(u===0)v="NGMY"
 u=u>12?0.1:0.17
 t=m*0.05
-j.push(new C.bxd(i,e,B.c(v,r,r,r,r,r,r,B.l(r,r,A.c,r,r,r,r,r,r,r,r,m*u,r,r,A.u,r,1.05,!0,r,m*0.012,r,r,r,B.a([new B.d4(i[1].j(0.6),A.J,t)],x.r),r,r),A.K,r,r),r))
+j.push(new C.bxe(i,e,B.c(v,r,r,r,r,r,r,B.l(r,r,A.c,r,r,r,r,r,r,r,r,m*u,r,r,A.u,r,1.05,!0,r,m*0.012,r,r,r,B.a([new B.d4(i[1].j(0.6),A.J,t)],x.r),r,r),A.K,r,r),r))
 j.push(new B.a4(r,m*0.025,r,r))
 u=Math.max(1.5,m*0.004)
-j.push(B.d3(B.dQ(B.w(B.a([B.q(r,r,A.f,r,r,new B.p(r,r,r,r,r,new B.a7(A.a5,A.a9,A.w,B.a([A.L,i[1],A.L],x.O),r,r),A.m),r,u,r,r,r,r,r,m*0.22),new B.a4(r,m*0.022,r,r),B.c(w.a.c.gaQp(),r,r,r,r,r,r,B.l(r,r,A.c.j(0.92),r,r,r,r,r,r,r,r,t,r,r,A.a7,r,r,!0,r,m*0.003,r,r,r,r,r,r),A.K,r,r)],k),A.l,r,A.e,A.P,0,A.p),new B.m(0,(1-o)*m*0.03)),o))
+j.push(B.d3(B.dQ(B.w(B.a([B.q(r,r,A.f,r,r,new B.p(r,r,r,r,r,new B.a7(A.a5,A.a9,A.w,B.a([A.L,i[1],A.L],x.O),r,r),A.m),r,u,r,r,r,r,r,m*0.22),new B.a4(r,m*0.022,r,r),B.c(w.a.c.gaQn(),r,r,r,r,r,r,B.l(r,r,A.c.j(0.92),r,r,r,r,r,r,r,r,t,r,r,A.a7,r,r,!0,r,m*0.003,r,r,r,r,r,r),A.K,r,r)],k),A.l,r,A.e,A.P,0,A.p),new B.m(0,(1-o)*m*0.03)),o))
 return B.d3(B.e0(A.z,new B.C(new B.Q(l,0,l,0),B.w(j,A.l,r,A.e,A.P,0,A.p),r),(0.6+0.4*q)*(1+n*0.012),r,r),p)},
 $S:95}
 C.fkF.prototype={
 $1(d){var w=this.b
 return new B.a7(A.ax,A.aC,A.w,this.a.c,B.a([0,A.h.D(w-0.1,0,1),A.h.D(w,0,1),A.h.D(w+0.1,0,1),1],x.n),null).az(0,d)},
 $S:73}
-C.cjn.prototype={
+C.cjo.prototype={
 $4$child$label$onTap$selected(d,e,f,g){var w,v=null,u=B.n(14),t=g?A.bO:A.bz
 t=B.K(t,A.r,g?2.5:1)
 w=g?B.a([new B.ac(0,A.G,A.ir.j(0.4),A.J,14)],x.V):v
 w=B.cY(v,B.bv(B.n(12),d,A.ap),v,v,A.b0,new B.p(v,v,t,u,w,v,A.m),A.eM,v,72,v,v,v,v,v,v)
 return B.aA(v,new B.a4(112,v,B.w(B.a([w,A.h7,B.c(e,v,1,A.a2,v,v,v,B.l(v,v,g?A.bO:A.ab,v,v,v,v,v,v,v,v,11,v,v,A.O,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],x.p),A.l,v,A.e,A.i,0,A.p),v),A.y,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,f,v,v,v,v,v,v,!1,A.a4)},
 $S:1781}
-C.cjo.prototype={
+C.cjp.prototype={
 $0(){var w=this.a
 return w.d.$1(w.c.Hf(""))},
 $S:0}
-C.cjp.prototype={
-$1(d){var w=this.a,v=w.c,u=d.a
-return this.b.$4$child$label$onTap$selected(new B.dp(!0,new C.Pa(v.Hf(u),!0,!1,null),null),d.b,new C.cjq(w,this.c,d),v.a===u)},
-$S:z+74}
 C.cjq.prototype={
+$1(d){var w=this.a,v=w.c,u=d.a
+return this.b.$4$child$label$onTap$selected(new B.dp(!0,new C.Pa(v.Hf(u),!0,!1,null),null),d.b,new C.cjr(w,this.c,d),v.a===u)},
+$S:z+74}
+C.cjr.prototype={
 $0(){var w=0,v=B.j(x.H),u=this,t,s
 var $async$$0=B.e(function(d,e){if(d===1)return B.f(e,v)
 for(;;)switch(w){case 0:t=u.a
@@ -25167,48 +25167,48 @@ $S:1}
 C.hg4.prototype={
 $1(d){return new C.a0R(this.a,null)},
 $S:z+75}
-C.dod.prototype={
+C.doe.prototype={
 $0(){var w=this.a
 w.d=w.gwT().biL("data:"+this.b+";base64,"+A.cS.gcq().aM(this.c));++w.r},
 $S:0}
-C.doi.prototype={
+C.doj.prototype={
 $0(){B.a6(this.a,!1).N(null)
 return null},
 $S:0}
-C.doj.prototype={
+C.dok.prototype={
 $0(){var w=this.a
-return w.l(new C.doh(w))},
+return w.l(new C.doi(w))},
 $S:0}
-C.doh.prototype={
+C.doi.prototype={
 $0(){return this.a.r++},
 $S:0}
-C.dok.prototype={
-$1(d){var w=this.a
-return w.l(new C.dog(w,d))},
-$S:2}
-C.dog.prototype={
-$0(){var w=this.a
-return w.d=w.gwT().aJ1(this.b)},
-$S:0}
 C.dol.prototype={
+$1(d){var w=this.a
+return w.l(new C.doh(w,d))},
+$S:2}
+C.doh.prototype={
 $0(){var w=this.a
-return w.l(new C.dof(w))},
+return w.d=w.gwT().aJ_(this.b)},
 $S:0}
-C.dof.prototype={
+C.dom.prototype={
+$0(){var w=this.a
+return w.l(new C.dog(w))},
+$S:0}
+C.dog.prototype={
 $0(){var w=this.a
 return w.d=w.gwT().biL("")},
 $S:0}
-C.dom.prototype={
+C.don.prototype={
 $1(d){var w=this.a
-return w.l(new C.doe(w,d))},
+return w.l(new C.dof(w,d))},
 $S:2}
-C.doe.prototype={
+C.dof.prototype={
 $0(){var w=this.a
 return w.d=w.gwT().biS(this.b)},
 $S:0}
-C.don.prototype={
+C.doo.prototype={
 $0(){var w=this.a
-w=w.gwT().biS(w.gaCo().a.a)
+w=w.gwT().biS(w.gaCn().a.a)
 B.a6(this.b,!1).N(w)
 return null},
 $S:0}
@@ -25231,17 +25231,17 @@ $S:0}
 C.hiD.prototype={
 $1(d){return D.hW7},
 $S:z+77}
-C.dv9.prototype={
+C.dva.prototype={
 $0(){B.a6(this.a,!1).N(null)
 return null},
 $S:0}
-C.dva.prototype={
+C.dvb.prototype={
 $0(){var w=this.a.c
 w.toString
 B.a6(w,!1).N(this.b)
 return null},
 $S:0}
-C.dvb.prototype={
+C.dvc.prototype={
 $0(){var w=this.a,v=A.a.i(w.d.a.a)
 if(v.length!==0){w=w.c
 w.toString
@@ -25251,7 +25251,7 @@ C.h50.prototype={
 $1(d){var w=this.b
 return new B.a7(A.ax,A.aC,A.w,B.a([A.L,B.ap(this.a,A.c,0.75).j(0.9),A.L],x.O),B.a([A.h.D(w-0.12,0,1),A.h.D(w,0,1),A.h.D(w+0.12,0,1)],x.n),null).az(0,d)},
 $S:73}
-C.dnV.prototype={
+C.dnW.prototype={
 $3(d,e,f){var w,v=this,u=new B.aK($.U().r,A.ak,null,null,B.a([],x.h)),t=d.a,s=v.b,r=e*s,q=d.b,p=f*s,o=q+p*0.12
 u.E(new B.b_(t+r*1.2,o))
 u.E(new B.co(t+r*0.25,o,t+r*0.18,q+p*0.5))
@@ -25283,13 +25283,13 @@ C.fXt.prototype={
 $0(){B.a6(this.a,!1).N("new")
 return null},
 $S:0}
-C.cpi.prototype={
+C.cpj.prototype={
 $1(d){return d.hM()},
 $S:z+79}
-C.cpj.prototype={
+C.cpk.prototype={
 $1(d){return d.ak()},
 $S:z+80}
-C.cph.prototype={
+C.cpi.prototype={
 $1(b5){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1=null,b2=B.a1(b5,x.N,x.z),b3=B.aJ(b2.h(0,"fontWeight")),b4=b3==null?b1:A.h.L(b3)
 if(b4==null)b4=A.a7.gdY(0)
 b3=B.aJ(b2.h(0,"fontStyle"))
@@ -25319,7 +25319,7 @@ o=B.aJ(b2.h(0,"fontSize"))
 if(o==null)o=b1
 if(o==null)o=24
 n=A.aGR[A.n.D(b4,0,8)]
-m=D.dcw[A.n.D(w,0,1)]
+m=D.dcx[A.n.D(w,0,1)]
 l=C.iun(b2.h(0,"decoration"))
 k=B.aJ(b2.h(0,"color"))
 k=k==null?b1:A.h.L(k)
@@ -25365,45 +25365,45 @@ b2=B.aJ(b2.h(0,"textBg"))
 b2=b2==null?b1:A.h.L(b2)
 return C.eg(j,a0,k,l,a1,g,o,m,n,a7,q,b3,i,a6,a5,a2,b0,a8,d,h,f,e,p,a4,b2==null?0:b2,a9,a3,u,r,t,s)},
 $S:z+81}
-C.cp6.prototype={
+C.cp7.prototype={
 $1(d){return d.hM()},
 $S:z+82}
-C.cp7.prototype={
+C.cp8.prototype={
 $1(d){return d.ak()},
 $S:z+83}
-C.cp3.prototype={
-$1(d){return B.v(d)},
-$S:15}
 C.cp4.prototype={
 $1(d){return B.v(d)},
 $S:15}
 C.cp5.prototype={
+$1(d){return B.v(d)},
+$S:15}
+C.cp6.prototype={
 $1(d){return C.hHJ(B.a1(d,x.N,x.z))},
 $S:z+84}
-C.cpF.prototype={
+C.cpG.prototype={
 $1(d){return d.a===this.a},
 $S:z+85}
-C.cpG.prototype={
+C.cpH.prototype={
 $0(){return A.d.gH(D.a7z)},
 $S:z+86}
-C.cpv.prototype={
+C.cpw.prototype={
 $1(d){var w,v="imageRef",u=J.a0(d),t=u.h(d,v)
 if(typeof t!="string")return
 w=C.iFx(t)
 if(w!=null)u.n(d,v,"ngmyart:"+w)},
 $S:368}
-C.cpp.prototype={
+C.cpq.prototype={
 $1(d){var w,v="imageRef",u=J.a0(d),t=u.h(d,v)
 if(typeof t=="string"&&A.a.Y(t,"ngmyart:")){w=$.zw.h(0,A.a.aV(t,8))
 u.n(d,v,w==null?t:w)}},
 $S:368}
-C.cpq.prototype={
+C.cpr.prototype={
 $1(d){var w,v="imageRef"
 if(x.f.b(d)){w=J.a0(d)
 w=typeof w.h(d,v)=="string"&&A.a.Y(B.cW(w.h(d,v)),"data:")&&B.cW(w.h(d,v)).length>1e5}else w=!1
 return w},
 $S:89}
-C.cpr.prototype={
+C.cps.prototype={
 $1(d){var w,v,u,t,s,r,q,p="elements",o=x.f
 if(!o.b(d)||!x.j.b(J.t(d,p)))return d
 w=x.z
@@ -25417,32 +25417,32 @@ q.n(0,"imageRef",null)}else q=r
 u.push(q)}v.n(0,p,u)
 return v},
 $S:336}
-C.cpA.prototype={
+C.cpB.prototype={
 $1(d){var w,v,u=d.a
 if(A.a.i(u).length===0)return
 w=this.a
 v=w.h(0,u)
 if(v==null||!v.f.cb(d.f))w.n(0,u,d.hM())},
 $S:z+8}
-C.cpz.prototype={
+C.cpA.prototype={
 $2(d,e){return e.f.aQ(0,d.f)},
 $S:z+16}
-C.cps.prototype={
-$1(d){return new B.O(d,new C.cpt(),B.T(d).k("O<1,W>")).eJ(0,new C.cpu())},
-$S:z+89}
 C.cpt.prototype={
+$1(d){return new B.O(d,new C.cpu(),B.T(d).k("O<1,W>")).eJ(0,new C.cpv())},
+$S:z+89}
+C.cpu.prototype={
 $1(d){return d.f},
 $S:z+90}
-C.cpu.prototype={
+C.cpv.prototype={
 $2(d,e){return d.cb(e)?d:e},
 $S:580}
-C.cpw.prototype={
+C.cpx.prototype={
 $1(d){return J.k(d)},
 $S:15}
-C.cpx.prototype={
+C.cpy.prototype={
 $1(d){return this.a.q(0,d.a)},
 $S:z+2}
-C.cpy.prototype={
+C.cpz.prototype={
 $1(d){var w,v
 if(d==null||A.a.i(d).length===0)return B.a([],x.F)
 w=d.length
@@ -25455,13 +25455,13 @@ w.n(0,d,v)
 w=v}else w=v
 return w},
 $S:z+91}
-C.cpB.prototype={
+C.cpC.prototype={
 $1(d){return!this.a.q(0,d.a)},
 $S:z+2}
-C.cpC.prototype={
+C.cpD.prototype={
 $2(d,e){return e.f.aQ(0,d.f)},
 $S:z+16}
-C.cpD.prototype={
+C.cpE.prototype={
 $1(d){return C.ifo(d.ak())},
 $S:z+24}
 C.h5I.prototype={
@@ -25493,19 +25493,19 @@ $S:z+10}
 C.h5H.prototype={
 $2(d,e){return d.b===D.dZ&&d.ax===e.ax&&d.fx.length===0&&e.fx.length===0},
 $S:z+10}
-C.cpd.prototype={
+C.cpe.prototype={
 $2(b6,b7){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8=null,a9=b7.b,b0=a9/960,b1=this.a,b2=b1.c,b3=b1.d,b4=C.iH0(b2,b3),b5=B.a3(b4).k("ba<2>")
-b5=B.ct(new B.ba(b4,b5),new C.cpc(),b5.k("L.E"),x.N)
+b5=B.ct(new B.ba(b4,b5),new C.cpd(),b5.k("L.E"),x.N)
 w=B.d9(b5,B.a3(b5).k("L.E"))
 b1=b1.e
 v=A.rf.aB(0,A.h.D(b1,0,1))
-u=new C.cpe()
+u=new C.cpf()
 b5=B.ap(u.$2(b2,!1),u.$2(b3,!1),v)
 b5.toString
 t=B.ap(u.$2(b2,!0),u.$2(b3,!0),v)
 t.toString
-s=new C.cpf(a9,b7.d)
-r=new C.cpg(b0)
+s=new C.cpg(a9,b7.d)
+r=new C.cph(b0)
 q=x.p
 p=B.a([],q)
 for(b2=b2.z,o=b2.length,n=b1/0.55,m=0;m<b2.length;b2.length===o||(0,B.I)(b2),++m){l=b2[m]
@@ -25535,31 +25535,31 @@ a7=i.dy
 if(a7===D.c2)a7=D.nz
 p.push(s.$5(i.c,i.d,i.e,i.f,C.hUL(a7,a6,r.$1(i))))}}return new B.bP(new B.p(a8,a8,a8,a8,a8,new B.a7(A.a5,A.a9,A.w,B.a([b5,t],x.O),a8,a8),A.m),A.bn,new B.am(A.a0,a8,A.ac,A.t,p,a8),a8)},
 $S:449}
-C.cpc.prototype={
+C.cpd.prototype={
 $1(d){return d.a},
 $S:z+23}
-C.cpe.prototype={
+C.cpf.prototype={
 $2(d,e){var w
 if(e){w=d.f
 if(w==null)w=d.e}else w=d.e
 return B.b0(w)},
 $S:z+96}
-C.cpf.prototype={
+C.cpg.prototype={
 $5(d,e,f,g,h){var w=this.a,v=this.b
 return B.ao(null,h,g*v,null,d*w,null,e*v,f*w)},
 $S:1784}
-C.cpg.prototype={
+C.cph.prototype={
 $1(d){var w=null,v=d.fy,u=A.a.ga_(d.a)
 return new C.aat(v,C.auX(!1,w,!1,d,w,!1,w,w,w,this.a,!1,!1),!0,u,w)},
 $S:z+21}
-C.dXQ.prototype={
+C.dXR.prototype={
 $2(d,e){var w=Date.now()/1000*2*3.141592653589793,v=Math.sin(w/18)
 return B.e0(new B.dl(Math.sin(w/23)*0.6,Math.cos(w/29)*0.5),e,1.035+v*0.03,null,null)},
 $S:47}
-C.cpm.prototype={
+C.cpn.prototype={
 $1(d){return d.a===this.a.a},
 $S:z+15}
-C.cpn.prototype={
+C.cpo.prototype={
 $1(d){return d.a===this.a.a},
 $S:z+25}
 C.h95.prototype={
@@ -25591,11 +25591,11 @@ C.eNF.prototype={
 $0(){A8.hUo()
 B.a6(this.a,!1).N(null)},
 $S:0}
-C.cpa.prototype={
+C.cpb.prototype={
 $1(d){var w=null,v=this.a
 return v==null?d:B.l(w,w,w,w,w,w,w,w,w,w,w,d.r,d.x,w,d.w,v,d.as,!0,w,d.y,w,w,w,w,w,w)},
 $S:1785}
-C.cpb.prototype={
+C.cpc.prototype={
 $2(d,e){var w,v=this,u=null,t=v.a,s=t.c,r=s.w
 t=t.d
 w=e.d
@@ -25604,7 +25604,7 @@ t=2*t
 s=v.c
 return new B.C(new B.Q(t,0,t,0),new B.bK(s,u,u,new B.d8(A.dn,s,A.f,v.d,u),u),u)},
 $S:1786}
-C.cp9.prototype={
+C.cpa.prototype={
 $2(d,e){var w,v,u,t=this,s=null,r=B.dU(d,A.nL),q=r==null?s:r.b,p=q==null?2:q,o=e.b,n=isFinite(o)?o:0
 r=d.M(x.hN)==null?s:1.6
 w=C.hWe(n,p,r)
@@ -25613,9 +25613,9 @@ v=t.c
 u=v?s:w
 if(v)v=A.uO
 else v=t.d||t.e?A.c1:A.dE
-return B.ha(r,A.z,u,new C.cp8(),A.cr,v,!0,s,!1,new B.b9("img_"+t.a.c.a+"_"+r.length,x.W),s)},
+return B.ha(r,A.z,u,new C.cp9(),A.cr,v,!0,s,!1,new B.b9("img_"+t.a.c.a+"_"+r.length,x.W),s)},
 $S:1787}
-C.cp8.prototype={
+C.cp9.prototype={
 $3(d,e,f){return D.ai_},
 $S:246}
 C.h5D.prototype={
@@ -25709,6 +25709,12 @@ s.kf(r,r,r,1)
 return B.fK(A.z,u.b,t,s,!0)
 case 20:return B.eO(A.z,(r-0.5)*0.35,new B.am(A.a0,t,A.b7,A.t,B.a([u.c,B.d3(u.b,r)],x.p),t),t)}},
 $S:70}
+C.e8R.prototype={
+$0(){var w=this.a
+if(w.c!=null){w=w.d
+w===$&&B.d()
+w.cv(0)}},
+$S:12}
 C.e8Q.prototype={
 $0(){var w=this.a
 if(w.c!=null){w=w.d
@@ -25716,12 +25722,6 @@ w===$&&B.d()
 w.cv(0)}},
 $S:12}
 C.e8P.prototype={
-$0(){var w=this.a
-if(w.c!=null){w=w.d
-w===$&&B.d()
-w.cv(0)}},
-$S:12}
-C.e8O.prototype={
 $2(d,e){var w,v=this.a
 e.toString
 w=v.d
@@ -25731,7 +25731,7 @@ w=w.x
 w===$&&B.d()
 return C.hUL(v,w,e)},
 $S:70}
-C.cp2.prototype={
+C.cp3.prototype={
 $2(d,e){var w,v,u,t,s,r=null,q={}
 q.a=0
 w=this.a
@@ -25744,23 +25744,23 @@ u=t}else u=r
 t=v.f==null?B.b0(v.e):r
 v=v.z
 s=B.T(v).k("O<1,cS>")
-q=B.B(new B.O(v,new C.cp1(q,w,e.b,e.d),s),s.k("aj.E"))
+q=B.B(new B.O(v,new C.cp2(q,w,e.b,e.d),s),s.k("aj.E"))
 return new B.bP(new B.p(t,r,r,r,r,u,A.m),A.bn,new B.am(A.a0,r,A.ac,A.f,q,r),r)},
 $S:449}
-C.cp1.prototype={
+C.cp2.prototype={
 $1(d){var w,v=this,u=null,t=d.dy!==D.c2?v.a.a++:0,s=d.c,r=v.c,q=d.d,p=v.d,o=d.e,n=d.f,m=d.fy,l=v.b,k=l.d
 l=k||l.e
 w=A.a.ga_(d.a)
 return B.ao(u,new C.aat(m,new C.Xi(d,C.auX(!1,u,!1,d,u,!1,u,u,u,r/960,!1,!1),k,t,u),l,w,u),n*p,u,s*r,u,q*p,o*r)},
 $S:z+20}
-C.dl0.prototype={
+C.dl1.prototype={
 $0(){var w=this.a
-if(w.c!=null)w.l(new C.dl_(w))},
+if(w.c!=null)w.l(new C.dl0(w))},
 $S:12}
-C.dl_.prototype={
+C.dl0.prototype={
 $0(){return this.a.d++},
 $S:0}
-C.eyB.prototype={
+C.eyC.prototype={
 $2(d,e){var w,v=null,u=A.n.ao(this.b.e.a,1000),t=A.n.F(Date.now(),u)/u*3.141592653589793*2+this.c,s=this.a
 if(D.aWK.q(0,A.d.gH(s.a.c.split("@")))){s=s.a
 w=s.c
@@ -25808,9 +25808,9 @@ p=q.length===0
 if(p)t=0
 else{w=v.gdl()
 t=w*(q==="framed"?0.07:0.05)}w=B.a([],x.p)
-if(q==="framed"||q==="gold")w.push(B.b5(r,r,r,new C.bx6(u,t,r),A.aA))
-w.push(B.ol(s.d,A.ap,new C.bkB(u,t,r)))
-if(!p)w.push(B.b5(r,r,r,new C.bw1(u,q,t,r),A.aA))
+if(q==="framed"||q==="gold")w.push(B.b5(r,r,r,new C.bx7(u,t,r),A.aA))
+w.push(B.ol(s.d,A.ap,new C.bkC(u,t,r)))
+if(!p)w.push(B.b5(r,r,r,new C.bw2(u,q,t,r),A.aA))
 return B.at(new B.a4(v.a,v.b,new B.am(A.a0,r,A.b7,A.t,w,r),r),r,r,r)},
 $S:243}
 C.fQR.prototype={
@@ -25903,7 +25903,7 @@ w.e=u
 w.f=A.n.D(v.b,0,J.ab(u.r)-1)
 w.r=v.c
 w.od()
-w.M8()},
+w.M7()},
 $S:0}
 C.eS8.prototype={
 $0(){var w=this.a,v=this.b,u=v.a
@@ -25911,7 +25911,7 @@ w.e=u
 w.f=A.n.D(v.b,0,J.ab(u.r)-1)
 w.r=v.c
 w.od()
-w.M8()},
+w.M7()},
 $S:0}
 C.eU0.prototype={
 $1(d){return d.a===this.a.e.a},
@@ -25944,7 +25944,7 @@ w.db=!1
 A.d.a7(w.ax)
 A.d.a7(w.ay)
 w.ww()
-w.M8()},
+w.M7()},
 $S:0}
 C.eP_.prototype={
 $0(){var w=this.a
@@ -25970,7 +25970,7 @@ w.db=!this.c
 A.d.a7(w.ax)
 A.d.a7(w.ay)
 w.ww()
-w.M8()
+w.M7()
 w.z="Home"},
 $S:0}
 C.eRs.prototype={
@@ -25999,13 +25999,13 @@ C.eR0.prototype={
 $0(){},
 $S:0}
 C.eQd.prototype={
-$1(d){return this.a.b6D(C.bID(d))},
+$1(d){return this.a.b6C(C.bIE(d))},
 $S:z+8}
 C.eQe.prototype={
-$1(d){return this.a.a2u(C.bID(d))},
+$1(d){return this.a.a2u(C.bIE(d))},
 $S:z+8}
 C.eR9.prototype={
-$1(d){var w=null,v=x.p,u=B.a([B.at(B.q(w,w,A.f,w,w,new B.p(A.aS,w,w,B.n(2),w,w,A.m),w,4,w,w,w,w,w,44),w,w,w),A.by,D.hmS,A.at,B.c("Chagua aina ya hati",w,w,w,w,w,w,B.l(w,w,A.c.j(0.55),w,w,w,w,w,w,w,w,13,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),A.by,new C.Rw(A.tV,D.aEw,"HATI YA KUHOWA","Hati ya mahari",new C.eR4(d),w),A.S,new C.Rw(A.h5,D.drW,"HATI YA KUHOWESHA","Hati ya kupokea",new C.eR5(d),w),A.S,new C.Rw(A.hS,D.dag,"HATI YA NDOA","Makubaliano \xb7 pete \xb7 picha za wanandoa",new C.eR6(d),w),A.S,new C.Rw(A.iy,D.d7T,"MALIPO YA AWAMU YA MAHARI","Makubaliano ya mahari iliyosalia",new C.eR7(d),w)],v)
+$1(d){var w=null,v=x.p,u=B.a([B.at(B.q(w,w,A.f,w,w,new B.p(A.aS,w,w,B.n(2),w,w,A.m),w,4,w,w,w,w,w,44),w,w,w),A.by,D.hmS,A.at,B.c("Chagua aina ya hati",w,w,w,w,w,w,B.l(w,w,A.c.j(0.55),w,w,w,w,w,w,w,w,13,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),A.by,new C.Rw(A.tV,D.aEw,"HATI YA KUHOWA","Hati ya mahari",new C.eR4(d),w),A.S,new C.Rw(A.h5,D.drW,"HATI YA KUHOWESHA","Hati ya kupokea",new C.eR5(d),w),A.S,new C.Rw(A.hS,D.dah,"HATI YA NDOA","Makubaliano \xb7 pete \xb7 picha za wanandoa",new C.eR6(d),w),A.S,new C.Rw(A.iy,D.d7U,"MALIPO YA AWAMU YA MAHARI","Makubaliano ya mahari iliyosalia",new C.eR7(d),w)],v)
 if(this.a.gJY())A.d.u(u,B.a([A.S,new C.Rw(A.ja,D.cTb,"HATI YA KIAPO CHA UONGOZI","Kiapo cha Rais \xb7 Civic Registry",new C.eR8(d),w)],v))
 return B.bm(!0,B.cb(B.w(u,A.al,w,A.e,A.P,0,A.p),A.t,w,A.y,w,w,F.zJ,w,w,A.ah),!0,!1,A.ag,!0,!0)},
 $S:28}
@@ -26078,14 +26078,14 @@ for(w=0;w<7;++w){v={}
 u=D.Ew[w]
 v.a=null
 t=v.a=u.a
-a1.push(new C.bnc(t,u.b,p.a===t,i,k,new C.eRg(v,m),q))}a1=B.bV(A.bF,a1,A.bp,q,10,10)
+a1.push(new C.bnd(t,u.b,p.a===t,i,k,new C.eRg(v,m),q))}a1=B.bV(A.bF,a1,A.bp,q,10,10)
 v=B.c("RING",q,q,q,q,q,q,B.l(q,q,j,q,q,q,q,q,q,q,q,11,q,q,A.u,q,q,!0,q,1,q,q,q,q,q,q),q,q,q)
 u=B.a([],e)
 for(w=0;w<11;++w){s={}
 r=D.Ep[w]
 s.a=null
 t=s.a=r.a
-u.push(new C.bnb(t,r.b,p.b===t,k,j,new C.eRh(s,m),q))}return B.bm(!0,B.q(q,B.cb(B.w(B.a([d,A.aN,a0,A.S,a1,A.by,v,A.S,B.bV(A.bF,u,A.bp,q,12,12),A.by,new B.a4(1/0,48,B.eo(D.c9D,q,D.hpl,new C.eRi(o,n),B.dj(q,q,q,q,q,q,q,q,q,A.aB,q,q,q,q,new B.bb(B.n(16),A.a1),D.baa,q,q,q,q)),q)],e),A.B,q,A.e,A.P,0,A.p),A.t,q,A.y,q,q,q,q,q,A.ah),A.f,q,q,new B.p(h,q,f,g,q,q,A.m),q,q,q,A.vl,D.bJW,q,q,q),!0,!1,A.ag,!0,!0)},
+u.push(new C.bnc(t,r.b,p.b===t,k,j,new C.eRh(s,m),q))}return B.bm(!0,B.q(q,B.cb(B.w(B.a([d,A.aN,a0,A.S,a1,A.by,v,A.S,B.bV(A.bF,u,A.bp,q,12,12),A.by,new B.a4(1/0,48,B.eo(D.c9D,q,D.hpl,new C.eRi(o,n),B.dj(q,q,q,q,q,q,q,q,q,A.aB,q,q,q,q,new B.bb(B.n(16),A.a1),D.baa,q,q,q,q)),q)],e),A.B,q,A.e,A.P,0,A.p),A.t,q,A.y,q,q,q,q,q,A.ah),A.f,q,q,new B.p(h,q,f,g,q,q,A.m),q,q,q,A.vl,D.bJW,q,q,q),!0,!1,A.ag,!0,!0)},
 $S:88}
 C.eRk.prototype={
 $2$f$r(d,e){var w=this
@@ -26281,7 +26281,7 @@ break
 case 3:s=t.c
 r=t.a.a
 w=5
-return B.b(C.cpl(s,r.c,r.d),$async$$0)
+return B.b(C.cpm(s,r.c,r.d),$async$$0)
 case 5:if(!e||s.e==null){w=1
 break}case 4:s=t.c
 if(s.e!=null)B.a6(s,!1).N(t.d.a)
@@ -26300,7 +26300,7 @@ w.ww()},
 $S:0}
 C.eNX.prototype={
 $0(){var w,v=this.a,u=v.grf(),t=C.ri(4294967295,null,0,0,null,C.cC(),D.ny,"","","",D.dx),s=this.b
-C.cpE(t,s,u)
+C.cpF(t,s,u)
 w=v.gdC()
 if(w!=null&&s!==D.Fc){t.e=w.e
 t.f=w.f}J.lu(v.e.r,v.f+1,t);++v.f
@@ -26476,7 +26476,7 @@ C.eOr.prototype={
 $1(d){return d.b===D.cV},
 $S:z+4}
 C.eOo.prototype={
-$0(){return C.cpE(this.b,this.c,this.a.grf())},
+$0(){return C.cpF(this.b,this.c,this.a.grf())},
 $S:0}
 C.eRO.prototype={
 $0(){return A.d.cl(this.a.d,0,this.b)},
@@ -26514,23 +26514,23 @@ t.db=!1
 A.d.a7(t.ax)
 A.d.a7(t.ay)
 t.ww()
-t.M8()}},
+t.M7()}},
 $S:0}
 C.eU6.prototype={
 $1(d){return d.a===this.a.b.a},
 $S:z+2}
 C.eTA.prototype={
 $1(d){var w=this,v=null,u=w.a,t=u.af_(),s=w.b,r=u.af0(A.fC,A.k4,"Copy filled names, date, mahari, witnesses, and signatures into "+s+".","Transfer details"),q=B.n(18),p=B.a([A.c.j(0.07),A.c.j(0.03)],x.O),o=B.K(A.c.j(0.08),A.r,1),n=x.p
-p=B.a([t,A.N,r,A.by,B.q(v,B.A(B.a([B.E(u.b_U(w.c,A.ao),1),new B.C(A.fF,B.q(v,D.c0l,A.f,v,v,new B.p(A.fC.j(0.18),v,v,v,v,v,A.a6),v,34,v,v,v,v,v,34),v),B.E(u.b_U(s,A.fC),1)],n),A.l,v,A.e,A.i,0,v,v),A.f,v,v,new B.p(v,v,o,q,v,new B.a7(A.ax,A.aC,A.w,p,v,v),A.m),v,v,v,v,A.bE,v,v,v),A.by,u.b_X(A.fC,d,D.bXf,!0,"Make a fresh "+s+" and fill it automatically","Create new & transfer","new")],n)
+p=B.a([t,A.N,r,A.by,B.q(v,B.A(B.a([B.E(u.b_T(w.c,A.ao),1),new B.C(A.fF,B.q(v,D.c0l,A.f,v,v,new B.p(A.fC.j(0.18),v,v,v,v,v,A.a6),v,34,v,v,v,v,v,34),v),B.E(u.b_T(s,A.fC),1)],n),A.l,v,A.e,A.i,0,v,v),A.f,v,v,new B.p(v,v,o,q,v,new B.a7(A.ax,A.aC,A.w,p,v,v),A.m),v,v,v,v,A.bE,v,v,v),A.by,u.b_W(A.fC,d,D.bXf,!0,"Make a fresh "+s+" and fill it automatically","Create new & transfer","new")],n)
 t=w.d
 if(t>0)A.d.u(p,B.a([A.S,u.c5I(A.aH,d,A.vC,t===1?"Update your saved "+s:"Choose among "+t+" saved documents","Use existing","existing")],n))
 p.push(A.az)
-p.push(u.b_V(d,"Not now"))
+p.push(u.b_U(d,"Not now"))
 return new C.Ln(B.w(p,A.al,v,A.e,A.P,0,A.p),v)},
 $S:z+11}
 C.eTz.prototype={
 $1(d){var w=null,v=this.a,u=this.c
-return new C.Ln(B.w(B.a([v.af_(),A.N,v.af0(A.aH,D.bWU,"Pick which saved document should receive the details.","Choose "+this.b),A.aN,new B.cO(new B.aY(0,1/0,0,B.aH(d,A.bZ,x.w).w.a.b*0.42),B.i_(A.t,w,new C.eTx(v,u,d),u.length,w,w,A.ah,new C.eTy(),!0),w),A.az,v.b_V(d,"Cancel")],x.p),A.al,w,A.e,A.P,0,A.p),w)},
+return new C.Ln(B.w(B.a([v.af_(),A.N,v.af0(A.aH,D.bWU,"Pick which saved document should receive the details.","Choose "+this.b),A.aN,new B.cO(new B.aY(0,1/0,0,B.aH(d,A.bZ,x.w).w.a.b*0.42),B.i_(A.t,w,new C.eTx(v,u,d),u.length,w,w,A.ah,new C.eTy(),!0),w),A.az,v.b_U(d,"Cancel")],x.p),A.al,w,A.e,A.P,0,A.p),w)},
 $S:z+11}
 C.eTy.prototype={
 $2(d,e){return A.S},
@@ -26559,8 +26559,8 @@ $0(){B.a6(this.a,!1).N(!0)
 return null},
 $S:0}
 C.eTv.prototype={
-$1(d){var w=this,v=null,u=w.a,t=u.af_(),s=w.b,r=u.af0(A.aZ,A.e8,"Everything that could be matched is now on "+s+".","Transfer complete"),q=x.p,p=B.A(B.a([B.E(u.azj("Names",""+w.c),1),A.aa,B.E(u.azj("Fields",""+w.d),1),A.aa,B.E(u.azj("Signatures",""+w.e),1)],q),A.l,v,A.e,A.i,0,v,v),o=B.bp(A.bq,v,v,v,A.c,v,A.zx,v,new B.bb(B.n(14),A.a1),v,v,v)
-return new C.Ln(B.w(B.a([t,A.N,r,A.aN,p,A.by,B.bI(B.c("Open "+s,v,v,v,v,v,v,A.mW,v,v,v),v,new C.eTu(d),o),A.S,u.b_W(d,"Stay here",!1)],q),A.al,v,A.e,A.P,0,A.p),v)},
+$1(d){var w=this,v=null,u=w.a,t=u.af_(),s=w.b,r=u.af0(A.aZ,A.e8,"Everything that could be matched is now on "+s+".","Transfer complete"),q=x.p,p=B.A(B.a([B.E(u.azi("Names",""+w.c),1),A.aa,B.E(u.azi("Fields",""+w.d),1),A.aa,B.E(u.azi("Signatures",""+w.e),1)],q),A.l,v,A.e,A.i,0,v,v),o=B.bp(A.bq,v,v,v,A.c,v,A.zx,v,new B.bb(B.n(14),A.a1),v,v,v)
+return new C.Ln(B.w(B.a([t,A.N,r,A.aN,p,A.by,B.bI(B.c("Open "+s,v,v,v,v,v,v,A.mW,v,v,v),v,new C.eTu(d),o),A.S,u.b_V(d,"Stay here",!1)],q),A.al,v,A.e,A.P,0,A.p),v)},
 $S:z+11}
 C.eTu.prototype={
 $0(){B.a6(this.a,!1).N(!0)
@@ -26630,7 +26630,7 @@ u.r=w.a},
 $S:0}
 C.eNN.prototype={
 $0(){var w,v,u,t,s,r,q,p=this.a,o=this.b
-p.b9n(o)
+p.b9m(o)
 w=C.cC()
 v=this.c
 u=v.c
@@ -26650,7 +26650,7 @@ $1(d){return d.a===this.a.a},
 $S:z+4}
 C.eS9.prototype={
 $0(){var w=this.a,v=this.b
-w.b9n(v)
+w.b9m(v)
 this.c.at=v.a
 w.r=null},
 $S:0}
@@ -26760,7 +26760,7 @@ $0(){var w,v=this.a,u=v.gdC().z,t=C.cC()
 A.d.K(u,C.Eb(v.grf().c.j(0.12).m(),0.1,t,D.aV,0,2,1,0,0.9))
 t=v.gdC().z
 u=C.cC()
-w=C.bJr()
+w=C.bJs()
 A.d.K(t,C.js(A.K,!1,v.grf().e.m(),A.aF,12,A.bm,A.a7,0.06,u,"Footer \xb7 "+w,0,D.dx,0.9,0.05,0.92))},
 $S:0}
 C.eO6.prototype={
@@ -26778,7 +26778,7 @@ $S:0}
 C.eO9.prototype={
 $0(){var w=this.a
 A.d.K(w.gdC().z,C.Eb(4294507260,0.78,C.cC(),D.aV,4291548641,1.5,0.84,0.08,0.1))
-A.d.K(w.gdC().z,C.js(A.aU,!1,4279179050,A.aF,16,A.bm,A.a7,0.7,C.cC(),"MEMO\n\nTo:\nFrom:\nDate: "+C.bJr()+"\n\nSubject:\n\nBody text\u2026",0,D.dx,0.76,0.12,0.14))},
+A.d.K(w.gdC().z,C.js(A.aU,!1,4279179050,A.aF,16,A.bm,A.a7,0.7,C.cC(),"MEMO\n\nTo:\nFrom:\nDate: "+C.bJs()+"\n\nSubject:\n\nBody text\u2026",0,D.dx,0.76,0.12,0.14))},
 $S:0}
 C.eOa.prototype={
 $0(){var w=this.a
@@ -26808,7 +26808,7 @@ A.d.K(v.gdC().z,C.Eb(4294967295,0.36,C.cC(),D.aV,w,2,0.24,0.38,0.28))
 A.d.K(v.gdC().z,C.js(A.K,!1,w,A.aF,14,A.bm,A.a7,0.12,C.cC(),"[ QR CODE ]",0,D.dx,0.24,0.38,0.4))},
 $S:0}
 C.eOg.prototype={
-$0(){return C.cpE(this.b,D.VI,this.a.grf())},
+$0(){return C.cpF(this.b,D.VI,this.a.grf())},
 $S:0}
 C.ePD.prototype={
 $1(d){var w=this.b,v=w.dy,u=!D.acz.q(0,d),t=this.a
@@ -26830,7 +26830,7 @@ break}s=t.a
 r=s.c
 if(r==null){w=1
 break}q=t.c
-C.bKb(r,new C.ePB(s,t.d,q),q)
+C.bKc(r,new C.ePB(s,t.d,q),q)
 case 1:return B.h(u,v)}})
 return B.i($async$$0,v)},
 $S:1}
@@ -26842,7 +26842,7 @@ $0(){return this.a.dy=this.b},
 $S:0}
 C.eNU.prototype={
 $0(){var w,v=this.a,u=v.grf(),t=C.ri(4294967295,null,0,0,null,C.cC(),D.ny,"","","",D.dx),s=this.b
-C.cpE(t,s,u)
+C.cpF(t,s,u)
 w=v.gdC()
 if(w!=null&&s!==D.Fc){t.e=w.e
 t.f=w.f}J.lu(v.e.r,v.f+1,t);++v.f
@@ -26851,13 +26851,13 @@ $S:0}
 C.eOH.prototype={
 $1(d){var w,v=this
 if(!v.b)return!1
-if(d instanceof B.x9){w=v.a.fy
+if(d instanceof B.x8){w=v.a.fy
 w===$&&B.d()
 w=w.r
 w=w!=null&&w.a!=null}else w=!1
 if(w){w=v.a.fy
 w===$&&B.d()
-w.yG(0,!1)}else{if(d instanceof B.rr){w=v.a.fy
+w.yG(0,!1)}else{if(d instanceof B.rq){w=v.a.fy
 w===$&&B.d()
 w=w.r
 w=!(w!=null&&w.a!=null)}else w=!1
@@ -26903,7 +26903,7 @@ C.eOD.prototype={
 $0(){return this.a.bR1()},
 $S:0}
 C.eOE.prototype={
-$0(){return this.a.aW2("Class Presentation",!0)},
+$0(){return this.a.aW0("Class Presentation",!0)},
 $S:0}
 C.eOF.prototype={
 $1(d){return d.w==="hati_kiapo_uongozi"},
@@ -26926,7 +26926,7 @@ $2(d,e){return B.on(new C.eRy(this.a,this.b,d,e),!1,0.52,0.9,0.34,!1,null)},
 $S:649}
 C.eRy.prototype={
 $2(d,e){var w=this,v=null,u=w.b,t=u?A.ay:A.c,s=B.K(u?A.bz:A.bo,A.r,1),r=B.q(v,v,A.f,v,v,new B.p(A.aS,v,v,B.n(99),v,v,A.m),v,4,v,v,v,v,v,40),q=x.p,p=w.a
-return B.q(v,B.w(B.a([A.S,r,new B.C(A.aoY,B.A(B.a([B.c("Format",v,v,v,v,v,v,B.l(v,v,u?A.c:A.a_,v,v,v,v,v,v,v,v,17,v,v,A.u,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),A.aX,B.bG(!1,Ak.BQ,v,v,!0,v,v,v,new C.eRw(w.c),v,v)],q),A.l,v,A.e,A.i,0,v,v),v),B.E(B.ck(B.a([p.aYU(u,!0,!0,new C.eRx(p,w.d))],q),e,v,D.bHr,v,v,A.ah,!1),1)],q),A.l,v,A.e,A.i,0,A.p),A.f,v,v,new B.p(t,v,s,A.lv,v,v,A.m),v,v,v,v,v,v,v,v)},
+return B.q(v,B.w(B.a([A.S,r,new B.C(A.aoY,B.A(B.a([B.c("Format",v,v,v,v,v,v,B.l(v,v,u?A.c:A.a_,v,v,v,v,v,v,v,v,17,v,v,A.u,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),A.aX,B.bG(!1,Ak.BQ,v,v,!0,v,v,v,new C.eRw(w.c),v,v)],q),A.l,v,A.e,A.i,0,v,v),v),B.E(B.ck(B.a([p.aYS(u,!0,!0,new C.eRx(p,w.d))],q),e,v,D.bHr,v,v,A.ah,!1),1)],q),A.l,v,A.e,A.i,0,A.p),A.f,v,v,new B.p(t,v,s,A.lv,v,v,A.m),v,v,v,v,v,v,v,v)},
 $S:117}
 C.eRw.prototype={
 $0(){B.a6(this.a,!1).N(null)
@@ -26959,7 +26959,7 @@ $R:3,
 $S:90}
 C.eTp.prototype={
 $4(d,e,f,g){var w=A.cn.aB(0,e.gp(0))
-return B.d3(B.e0(A.z,new C.bin(this.a.b,null),0.94+w*0.06,null,null),w)},
+return B.d3(B.e0(A.z,new C.bio(this.a.b,null),0.94+w*0.06,null,null),w)},
 $S:287}
 C.eTq.prototype={
 $0(){return A.d.cl(this.a.d,0,C.Yh(this.b))},
@@ -27141,7 +27141,7 @@ $0(){var w=this.a
 return w.w=A.h.D(w.w-2,10,96)},
 $S:0}
 C.eQz.prototype={
-$0(){return this.a.aES(null)},
+$0(){return this.a.aEQ(null)},
 $S:0}
 C.ePv.prototype={
 $0(){this.a.Bt()
@@ -27181,7 +27181,7 @@ if(r==null){w=1
 break}q=s.c
 q.toString
 w=12
-return B.b(C.bIJ(q,t.b,r,new C.ePp(s),!1),$async$$1)
+return B.b(C.bIK(q,t.b,r,new C.ePp(s),!1),$async$$1)
 case 12:w=4
 break
 case 6:p=C.ajP(t.b)
@@ -27205,7 +27205,7 @@ default:q=null}s.T(B.b2(null,null,null,null,null,A.t,null,B.c(q,null,null,null,n
 w=4
 break
 case 7:w=14
-return B.b(t.a.M_(),$async$$1)
+return B.b(t.a.LZ(),$async$$1)
 case 14:w=4
 break
 case 8:s=t.a
@@ -27296,7 +27296,7 @@ v=v.d
 w.fr=v.length===0?null:v},
 $S:0}
 C.ePy.prototype={
-$1(d){var w,v,u,t,s,r,q,p=null,o=this.b,n=C.ajP(o),m=n!=null,l=m&&J.ex($.bKJ().a,n),k=this.a,j=!k.jU(),i=this.c,h=x.jj,g=B.a([B.Q9(B.c("MORE",p,p,p,p,p,p,B.l(p,p,i?A.bX:A.bQ,p,p,p,p,p,p,p,p,11,p,p,A.u,p,p,!0,p,1.4,p,p,p,p,p,p),p,p,p),!1,34,p,p,x.N)],h)
+$1(d){var w,v,u,t,s,r,q,p=null,o=this.b,n=C.ajP(o),m=n!=null,l=m&&J.ex($.bKK().a,n),k=this.a,j=!k.jU(),i=this.c,h=x.jj,g=B.a([B.Q9(B.c("MORE",p,p,p,p,p,p,B.l(p,p,i?A.bX:A.bQ,p,p,p,p,p,p,p,p,11,p,p,A.u,p,p,!0,p,1.4,p,p,p,p,p,p),p,p,p),!1,34,p,p,x.N)],h)
 if(j){w=k.Kk("share",A.tX,A.bq,"Share text outline","Send the words of every slide",i)
 v=k.e
 v=v==null?p:v.e
@@ -27319,7 +27319,7 @@ C.eUc.prototype={
 $0(){var w=this.a,v=w.e
 if(v!=null){w=w.c
 w.toString
-C.bJo(w,v)}},
+C.bJp(w,v)}},
 $S:0}
 C.eUd.prototype={
 $0(){this.a.Bt()
@@ -27434,7 +27434,7 @@ $0(){this.a.J0()
 return null},
 $S:0}
 C.eSN.prototype={
-$0(){this.a.Pk()
+$0(){this.a.Pj()
 return null},
 $S:0}
 C.eSO.prototype={
@@ -27574,7 +27574,7 @@ C.eSq.prototype={
 $0(){var w,v=this.a,u=v.c
 u.toString
 w=this.b
-return C.bKb(u,new C.eSg(v,this.c,w),w)},
+return C.bKc(u,new C.eSg(v,this.c,w),w)},
 $S:0}
 C.eSg.prototype={
 $0(){return this.a.cW(new C.eSe(this.b,this.c))},
@@ -27611,7 +27611,7 @@ C.eT0.prototype={
 $0(){var w=this.a,v=w.e
 if(v!=null){w=w.c
 w.toString
-C.bJo(w,v)}},
+C.bJp(w,v)}},
 $S:0}
 C.eT1.prototype={
 $0(){this.a.JN()
@@ -27772,7 +27772,7 @@ C.eTJ.prototype={
 $0(){var w=this.a
 w.f=this.b
 w.r=null
-w.M8()},
+w.M7()},
 $S:0}
 C.eTN.prototype={
 $0(){var w=0,v=B.j(x.H),u,t=this,s,r,q
@@ -27785,10 +27785,10 @@ return B.b(B.bX(null,null,new C.eTK(s,q),t.c,!0,!0,!1,null,!1,!1,x.N),$async$$0)
 case 3:r=e
 if(r==="dup"){q=t.a
 q.l(new C.eTL(q,s))
-q.aXB()}else if(r==="del"){q=t.a
+q.aXz()}else if(r==="del"){q=t.a
 q.l(new C.eTM(q,s))
-q.aWE()}else if(r==="up")t.a.b9B(s,s-1)
-else if(r==="down")t.a.b9B(s,s+1)
+q.aWC()}else if(r==="up")t.a.b9A(s,s-1)
+else if(r==="down")t.a.b9A(s,s+1)
 case 1:return B.h(u,v)}})
 return B.i($async$$0,v)},
 $S:1}
@@ -27886,7 +27886,7 @@ $S:0}
 C.eOZ.prototype={
 $0(){var w=this.a
 w.bdc()
-w.aES(null)},
+w.aEQ(null)},
 $S:0}
 C.eOY.prototype={
 $2(d,e){var w,v,u,t,s,r,q,p=null,o=B.n(4),n=B.a([new B.ac(0,A.G,A.v.j(0.35),A.dv,24)],x.V),m=this.b
@@ -27917,13 +27917,13 @@ return w.a.bNa(d,w.b,w.c,w.d)},
 $S:z+21}
 C.eOM.prototype={
 $0(){var w=this
-if(w.b){w.a.Ps(w.c)
+if(w.b){w.a.Pr(w.c)
 return}if(w.d){w.a.abz(w.c)
 return}if(w.e){w.a.aky(w.c)
 return}if(w.f)w.a.bdN(w.c)},
 $S:0}
 C.eON.prototype={
-$0(){this.a.Ps(this.b)
+$0(){this.a.Pr(this.b)
 return null},
 $S:0}
 C.eOO.prototype={
@@ -27948,7 +27948,7 @@ $S:2}
 C.eOS.prototype={
 $0(){var w,v,u=this
 if(u.b){w=u.c
-if(!C.hwT(w))u.a.Ps(w)
+if(!C.hwT(w))u.a.Pr(w)
 return}if(!u.d)return
 w=u.a
 v=u.c
@@ -28102,7 +28102,7 @@ k=B.n(16)
 v=B.n(16)
 u=B.R(d).ax.a===A.dg?A.aY:A.ax
 t=B.R(d).ax.a===A.dg?A.b2:A.aC
-if(B.R(d).ax.a===A.dg)s=D.dbs
+if(B.R(d).ax.a===A.dg)s=D.dbt
 else{s=m.c
 r=B.ap(s,A.b5,0.35+w*0.15)
 r.toString
@@ -28145,7 +28145,7 @@ $0(){var w=this.b.a.a
 B.a6(this.a,!1).N(w)
 return null},
 $S:0}
-C.dgs.prototype={
+C.dgt.prototype={
 $2(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i=this.a,h=i.d
 h===$&&B.d()
 h=h.x
@@ -28180,81 +28180,81 @@ l=B.a([p,B.e0(A.z,B.q(j,B.V(C.k7(i.a.c.w)?A.tV:A.rF,A.c,j,j,j,22),A.f,j,j,new B.
 s=B.a([new B.am(A.z,j,A.ac,A.t,l,j),A.S,B.c("PRESENTATION",j,j,j,j,j,j,B.l(j,j,A.d.gH(C.k7(i.a.c.w)?D.w_:A.oo).j(0.85+w*0.15),j,j,j,j,j,j,j,j,10,j,j,A.C,j,j,!0,j,1.4,j,j,j,j,j,j),A.K,j,j),A.h7,B.c(i.a.c.b,j,2,A.a2,j,j,j,D.fWt,A.K,j,j),A.at,B.c(i.gcJ7(),j,j,j,j,j,j,D.h0A,A.K,j,j),A.az],m)
 p=i.a.c
 if(p.z){p=p.gUD()?"Shared by admin \xb7 editable for 4 hours":"Received copy \xb7 print or download only"
-A.d.u(s,B.a([B.c(p,j,j,j,j,j,j,B.l(j,j,A.d.gH(C.k7(i.a.c.w)?D.w_:A.oo).j(0.9),j,j,j,j,j,j,j,j,11,j,j,A.O,j,j,!0,j,j,j,j,j,j,j,j),A.K,j,j),A.ae],m))}s.push(new C.Lh(A.A4,"Download PDF","pdf",A.di,i.KT(0),!1,j))
+A.d.u(s,B.a([B.c(p,j,j,j,j,j,j,B.l(j,j,A.d.gH(C.k7(i.a.c.w)?D.w_:A.oo).j(0.9),j,j,j,j,j,j,j,j,11,j,j,A.O,j,j,!0,j,j,j,j,j,j,j,j),A.K,j,j),A.ae],m))}s.push(new C.Lh(A.A4,"Download PDF","pdf",A.di,i.KS(0),!1,j))
 p=i.a.c
 if(!p.z||p.gUD()){p=i.a.c.w
 p=p==="hati_kuhowa"||p==="hati_kuhoweya"}else p=!1
 if(p){p=i.a.c.w
-A.d.u(s,B.a([A.aj,new C.Lh(A.k4,"Transfer to "+C.hV3(p==null?"":p),"transfer_hati",A.aZ,i.KT(1),!1,j)],m))}p=i.a.c
+A.d.u(s,B.a([A.aj,new C.Lh(A.k4,"Transfer to "+C.hV3(p==null?"":p),"transfer_hati",A.aZ,i.KS(1),!1,j)],m))}p=i.a.c
 if(!p.z){p=p.w
-n=i.KT(p==="hati_kuhowa"||p==="hati_kuhoweya"?2:1)
+n=i.KS(p==="hati_kuhowa"||p==="hati_kuhoweya"?2:1)
 p=i.a.c.w
-A.d.u(s,B.a([A.aj,new C.Lh(D.bWh,"Rename presentation","rename",A.ci,n,!1,j),A.aj,new C.Lh(A.as0,"Duplicate","duplicate",A.b4,i.KT(p==="hati_kuhowa"||p==="hati_kuhoweya"?3:2),!1,j)],m))}p=i.a
+A.d.u(s,B.a([A.aj,new C.Lh(D.bWh,"Rename presentation","rename",A.ci,n,!1,j),A.aj,new C.Lh(A.as0,"Duplicate","duplicate",A.b4,i.KS(p==="hati_kuhowa"||p==="hati_kuhoweya"?3:2),!1,j)],m))}p=i.a
 n=p.c
 l=n.w
 k=l==="hati_kiapo_uongozi"
 if(!k||p.e){p=k?"Delete for everyone":"Delete presentation"
 if(n.z)n=1
 else n=l==="hati_kuhowa"||l==="hati_kuhoweya"?4:3
-A.d.u(s,B.a([A.N,new C.Lh(A.es,p,"delete",A.aD,i.KT(n),!0,j)],m))}s.push(A.at)
+A.d.u(s,B.a([A.N,new C.Lh(A.es,p,"delete",A.aD,i.KS(n),!0,j)],m))}s.push(A.at)
 p=i.a.c
 if(p.z)p=2
 else{p=p.w
-p=p==="hati_kuhowa"||p==="hati_kuhoweya"?5:4}p=i.KT(p)
+p=p==="hati_kuhowa"||p==="hati_kuhoweya"?5:4}p=i.KS(p)
 n=i.a.c
 if(n.z)n=2
 else{n=n.w
-n=n==="hati_kuhowa"||n==="hati_kuhoweya"?5:4}n=i.KT(n)
-s.push(B.dQ(B.d3(B.bG(!1,F.b_P,j,j,!0,j,j,j,new C.dgr(d),j,B.fu(j,j,j,j,j,j,j,j,j,j,j,A.bQ,j,j,j,A.aA,j,D.bKS,j,j,j,j,j,A.k5,j,j)),n),new B.m(0,(1-p)*8)))
+n=n==="hati_kuhowa"||n==="hati_kuhoweya"?5:4}n=i.KS(n)
+s.push(B.dQ(B.d3(B.bG(!1,F.b_P,j,j,!0,j,j,j,new C.dgs(d),j,B.fu(j,j,j,j,j,j,j,j,j,j,j,A.bQ,j,j,j,A.aA,j,D.bKS,j,j,j,j,j,A.k5,j,j)),n),new B.m(0,(1-p)*8)))
 return B.e0(A.z,B.d3(B.aE(!1,A.a3,!0,j,B.q(j,B.bv(q,new B.am(A.a0,j,A.ac,A.t,B.a([o,new B.C(D.bK0,B.w(s,A.l,j,A.e,A.P,0,A.p),j)],m),j),A.ap),A.f,j,A.Zy,new B.p(A.ay,j,t,v,r,j,A.m),j,j,j,j,j,j,j,j),A.f,A.L,0,j,j,j,j,j,A.ai),h),0.88+u*0.12,j,j)},
 $S:47}
-C.dgr.prototype={
+C.dgs.prototype={
 $0(){B.a6(this.a,!1).N(null)
 return null},
 $S:0}
-C.dgQ.prototype={
+C.dgR.prototype={
 $0(){B.a6(this.a,!1).N(!1)
 return null},
 $S:0}
-C.dgR.prototype={
+C.dgS.prototype={
 $0(){B.a6(this.a,!1).N(!0)
 return null},
 $S:0}
-C.dgp.prototype={
-$1(d){var w=this.a
-return w.l(new C.dgl(w))},
-$S:24}
-C.dgl.prototype={
-$0(){return this.a.d=!0},
-$S:0}
 C.dgq.prototype={
 $1(d){var w=this.a
-return w.l(new C.dgk(w))},
+return w.l(new C.dgm(w))},
+$S:24}
+C.dgm.prototype={
+$0(){return this.a.d=!0},
+$S:0}
+C.dgr.prototype={
+$1(d){var w=this.a
+return w.l(new C.dgl(w))},
 $S:55}
-C.dgk.prototype={
+C.dgl.prototype={
+$0(){return this.a.d=!1},
+$S:0}
+C.dgp.prototype={
+$0(){var w=this.a
+return w.l(new C.dgn(w))},
+$S:0}
+C.dgn.prototype={
 $0(){return this.a.d=!1},
 $S:0}
 C.dgo.prototype={
-$0(){var w=this.a
-return w.l(new C.dgm(w))},
-$S:0}
-C.dgm.prototype={
-$0(){return this.a.d=!1},
-$S:0}
-C.dgn.prototype={
 $0(){var w=this.a.a.e
 B.a6(this.b,!1).N(w)
 return null},
 $S:0}
 C.eUU.prototype={
-$0(){return $.bqe=!$.bqe},
+$0(){return $.bqf=!$.bqf},
 $S:0}
 C.eUK.prototype={
 $0(){var w,v=this.a
 if(v.c==null||!v.r)return
 w=v.d
 w===$&&B.d()
-if(w<J.ab(v.a.c.r)-1||v.a.c.ch||v.gb_N())v.aCp()},
+if(w<J.ab(v.a.c.r)-1||v.a.c.ch||v.gb_M())v.aCo()},
 $S:0}
 C.eUT.prototype={
 $0(){var w=this.a
@@ -28265,7 +28265,7 @@ $0(){return this.a.y=!0},
 $S:0}
 C.eUM.prototype={
 $0(){var w=this.a
-if(w.c!=null&&w.y)w.aCp()},
+if(w.c!=null&&w.y)w.aCo()},
 $S:0}
 C.eUG.prototype={
 $0(){var w=this.a
@@ -28347,7 +28347,7 @@ return new C.G0(v.c,t,!0,new B.b9("cine"+u,x.W))},
 $S:680}
 C.eUX.prototype={
 $1(d){var w=this.a
-if(d.b.a>B.aH(this.b,A.bZ,x.w).w.a.a*0.55)w.aCp()
+if(d.b.a>B.aH(this.b,A.bZ,x.w).w.a.a*0.55)w.aCo()
 else w.cuX()},
 $S:55}
 C.eUW.prototype={
@@ -28400,7 +28400,7 @@ $S:1}
 C.h8U.prototype={
 $1(d){return d.a!==this.a.a},
 $S:z+2}
-C.cpH.prototype={
+C.cpI.prototype={
 $2(d,e){var w
 if(x.f.b(e)){w=J.t(e,"bundleId")
 w=J.k(w==null?"":w)===this.a}else w=!1
@@ -28434,7 +28434,7 @@ $S:0}
 C.eUp.prototype={
 $1(d){var w=this.a,v=w.a,u=v.c
 v=v.f
-return new C.Yj(u,this.b,w.gaTN(),v,null)},
+return new C.Yj(u,this.b,w.gaTL(),v,null)},
 $S:z+122}
 C.eUn.prototype={
 $0(){return this.a.f=!0},
@@ -28522,7 +28522,7 @@ C.eNv.prototype={
 $0(){},
 $S:0}
 C.eNx.prototype={
-$1(d){return this.a.b5n()},
+$1(d){return this.a.b5m()},
 $S:2}
 C.eNy.prototype={
 $0(){B.a6(this.a,!1).N(null)
@@ -28551,7 +28551,7 @@ $3(d,e,f){return new C.G0(e,!1,!1,new B.b9(e.a,x.W))},
 $S:z+125}
 C.h28.prototype={
 $1(d){var w=null
-return B.pi(!1,B.at(new C.bB9(this.a,this.b,w),w,w,w),w,x.z)},
+return B.pi(!1,B.at(new C.bBa(this.a,this.b,w),w,w,w),w,x.z)},
 $S:295}
 C.h2c.prototype={
 $0(){var w=0,v=B.j(x.mo),u,t=this,s,r
@@ -28613,22 +28613,22 @@ C.fw3.prototype={
 $3(d,e,f){var w=null,v=B.n(99)
 return B.bv(v,B.jK(A.bt,w,A.e1,8,w,e===0?w:e,w),A.ap)},
 $S:493}
-C.ezs.prototype={
+C.ezt.prototype={
 $1(d){this.a.a21()
 return null},
 $S:10}
-C.ezq.prototype={
+C.ezr.prototype={
 $0(){return this.a.e=D.bFH},
 $S:0}
-C.ezr.prototype={
+C.ezs.prototype={
 $0(){var w=this.a.a
 if(w.a<0)w=A.bG
 return this.b.e=w},
 $S:0}
-C.cu1.prototype={
+C.cu2.prototype={
 $1(d){return A.n.dK(1,d.a)},
 $S:z+126}
-C.cu2.prototype={
+C.cu3.prototype={
 $2(d,e){return(d|e)>>>0},
 $S:61};(function aliases(){var w=C.aQp.prototype
 w.bDI=w.t
@@ -28649,29 +28649,29 @@ w.bDV=w.t
 w=C.aQD.prototype
 w.bDW=w.t
 w=C.b86.prototype
-w.byi=w.aI4})();(function installTearOffs(){var w=a._static_0,v=a._instance_0u,u=a._instance_1u,t=a._static_1,s=a.installStaticTearOff,r=a.installInstanceTearOff
+w.byi=w.aI2})();(function installTearOffs(){var w=a._static_0,v=a._instance_0u,u=a._instance_1u,t=a._static_1,s=a.installStaticTearOff,r=a.installInstanceTearOff
 w(C,"iJV","aqY",127)
 v(C.aNw.prototype,"gcdo","a0G",0)
 var q
 u(q=C.aBB.prototype,"gcIt","cIu",68)
 v(q,"gcee","agY",0)
-v(q=C.aBx.prototype,"gb3v","FD",5)
+v(q=C.aBx.prototype,"gb3u","FD",5)
 v(q,"gceb","cec",5)
-v(q,"gaBe","zb",0)
-v(q,"gaDy","Lc",0)
+v(q,"gaBd","zb",0)
+v(q,"gaDx","Lb",0)
 v(q=C.aCn.prototype,"gcaJ","a0h",0)
 v(q,"gcAc","cAd",5)
 t(C,"iKl","id_",128)
 v(C.aHX.prototype,"gchs","cht",5)
 s(C,"iKv",0,null,["$4$paper$photo$request$template"],["haq"],129,0)
-s(C,"iKu",0,null,["$5$doc$history$instruction$photo$template"],["bIB"],130,0)
-v(q=C.aId.prototype,"gcik","KN",0)
+s(C,"iKu",0,null,["$5$doc$history$instruction$photo$template"],["bIC"],130,0)
+v(q=C.aId.prototype,"gcik","KM",0)
 v(q,"gbRp","Zj",0)
 v(q,"gcin","ahV",0)
 v(q,"gcim","a1J",0)
-v(q,"gb4Y","FT",0)
+v(q,"gb4X","FT",0)
 v(C.aCq.prototype,"gcis","ai_",0)
-r(C.aCp.prototype,"gcit",0,0,null,["$1","$0"],["a1K","b52"],36,0,0)
+r(C.aCp.prototype,"gcit",0,0,null,["$1","$0"],["a1K","b51"],36,0,0)
 t(C,"iKy","iGh",4)
 t(C,"I2","iGg",4)
 t(C,"iKz","irI",1)
@@ -28679,9 +28679,9 @@ t(C,"iKC","iyQ",1)
 t(C,"iKA","ivL",1)
 t(C,"iKB","ivM",1)
 v(C.aIg.prototype,"gciv","a1M",0)
-v(q=C.aJL.prototype,"gb5b","S5",0)
-v(q,"gczS","b9G",5)
-v(q,"gcJS","aGa",45)
+v(q=C.aJL.prototype,"gb5a","S5",0)
+v(q,"gczS","b9F",5)
+v(q,"gcJS","aG8",45)
 v(q,"gbVq","adA",0)
 v(q,"gciW","C2",0)
 v(q=C.aLM.prototype,"gctD","a3g",0)
@@ -28699,7 +28699,7 @@ v(q=C.aIA.prototype,"gcNm","cNn",5)
 v(q,"gcy7","cy8",5)
 u(q,"gFZ","a2u",8)
 v(q,"gbP_","aw8",5)
-u(q,"gG_","b6D",8)
+u(q,"gG_","b6C",8)
 v(q,"gcln","aiC",0)
 v(q,"gcke","aiB",0)
 v(q,"gc8r","a_X",0)
@@ -28710,61 +28710,61 @@ v(q,"gcoF","ajb",0)
 v(q,"gcpd","ajm",0)
 v(q,"gcnS","aiX",0)
 v(q,"gbVC","adE",0)
-v(q,"gaXA","aXB",5)
-v(q,"gaWD","aWE",5)
-v(q,"gaS2","aS3",5)
-v(q,"gaWC","awZ",5)
+v(q,"gaXy","aXz",5)
+v(q,"gaWB","aWC",5)
+v(q,"gaS0","aS1",5)
+v(q,"gaWA","awZ",5)
 u(q,"gbJg","bJh",101)
-v(q,"gaFF","bcV",5)
+v(q,"gaFD","bcV",5)
 v(q,"gckg","ckh",5)
 v(q,"gc61","c62",5)
 v(q,"gbTV","bTW",5)
 v(q=C.aID.prototype,"gcM3","cM4",5)
 v(q,"gcLD","cLE",5)
 t(C,"iKN","iIR",2)
-v(q=C.aIB.prototype,"gcjc","KV",0)
+v(q=C.aIB.prototype,"gcjc","KU",0)
 v(q,"gcBZ","Tz",0)
-v(q,"gcj9","KU",0)
+v(q,"gcj9","KT",0)
 v(q,"gcOG","a5T",0)
 v(q,"gcpp","ajt",0)
-v(C.aIz.prototype,"gcjd","b5n",5)
+v(C.aIz.prototype,"gcjd","b5m",5)
 v(q=C.aIC.prototype,"gbWr","adO",0)
 u(q,"gcja","cjb",124)})();(function inheritance(){var w=a.mixinHard,v=a.mixin,u=a.inheritMany,t=a.inherit
-u(B.aG,[C.oL,C.TV,C.bOs,C.bME,C.cLe,C.cLc,C.bWM,C.bdT,C.cLd,C.bLe,C.ctW,C.ctU,C.ctV,C.ctT,C.awB,C.ctS,C.ph,C.aJc,C.hl,C.zi,C.RD,C.bje,C.oy,C.aaD,C.AA,C.m0,C.ii,C.b3A,C.qC,C.f9v,C.rd,C.dvq,C.vB,C.CI,C.dpm,C.Lv,C.aCr,C.wW,C.f9c,C.Y6,C.pq,C.mR,C.AD,C.oA,C.aaL,C.auZ,C.b6m,C.eyS,C.lX,C.G1,C.eL,C.jy,C.FS,C.yz,C.e5,C.l1,C.hu,C.ki,C.aaM,C.ai5,C.b6n,C.b86,C.a5I])
-u(B.j1,[C.cTC,C.c7O,C.fXR,C.cV8,C.cUv,C.h2S,C.cjU,C.fG2,C.egC,C.egA,C.ezv,C.ezu,C.h4I,C.fDB,C.fDC,C.cnH,C.cnI,C.cnJ,C.fCv,C.h6k,C.chn,C.h68,C.h69,C.h1c,C.h1d,C.h1h,C.chq,C.dew,C.eD9,C.fez,C.fdX,C.fdW,C.ff_,C.fex,C.feq,C.feJ,C.ffp,C.fM6,C.flT,C.flS,C.fml,C.eyV,C.h8R,C.ebP,C.hg2,C.h55,C.cpz,C.cpu,C.cpC,C.h5E,C.h5F,C.h5G,C.h5H,C.cpd,C.cpe,C.dXQ,C.cpb,C.cp9,C.h5D,C.ftn,C.e8O,C.cp2,C.eyB,C.fOX,C.h2H,C.eRj,C.eRW,C.eRT,C.eRS,C.eS2,C.eS1,C.eTy,C.eTx,C.eRz,C.eRy,C.eNZ,C.ePa,C.eSu,C.eTU,C.eTT,C.eOY,C.eQa,C.eNG,C.dgs,C.eUR,C.eUS,C.eUN,C.eUO,C.eUP,C.eUQ,C.eUV,C.cpH,C.eUq,C.eUB,C.cu2])
-u(B.hs,[C.cTD,C.cTE,C.fUd,C.c7N,C.c7Q,C.hck,C.fuz,C.fuq,C.fuG,C.fCk,C.fCl,C.fXS,C.fXQ,C.hbM,C.fTS,C.hcG,C.cUZ,C.cV3,C.cV5,C.cV1,C.cV6,C.cV_,C.cV7,C.cUV,C.cUS,C.cUR,C.cUY,C.cUq,C.cUo,C.h30,C.dd3,C.dd9,C.dda,C.h2T,C.h39,C.fFX,C.cjT,C.cjW,C.h1Q,C.h1R,C.fXe,C.fXf,C.h3_,C.fGa,C.dlA,C.dlw,C.dlx,C.dly,C.dlz,C.fG4,C.fG5,C.fG0,C.fG1,C.fG3,C.h2U,C.h2X,C.h2Y,C.h2W,C.hgk,C.hgm,C.egB,C.fXi,C.fXj,C.fXm,C.fXn,C.fXq,C.fXr,C.h37,C.h38,C.h33,C.h34,C.fIp,C.hhW,C.fE4,C.hi6,C.eCs,C.eCt,C.eCu,C.eCa,C.eCm,C.eCn,C.eCp,C.cnG,C.cnE,C.cnF,C.h2y,C.h2A,C.h2z,C.fDD,C.fDE,C.fPL,C.h6c,C.h6d,C.fQP,C.fQO,C.fQQ,C.h6b,C.h6l,C.h6e,C.h6f,C.hi8,C.deh,C.dei,C.ded,C.de9,C.den,C.hi7,C.de2,C.de3,C.de5,C.hfK,C.hfL,C.fN_,C.h1b,C.hfI,C.dpp,C.fBN,C.h1l,C.h1k,C.hfM,C.fnf,C.chr,C.dpq,C.fAT,C.fAS,C.fAR,C.hfN,C.fwm,C.fwb,C.fwe,C.fwf,C.fwg,C.fwi,C.fwh,C.fwl,C.fwk,C.e3w,C.fMx,C.h6a,C.h1e,C.h1f,C.h1g,C.h1i,C.fBM,C.f9f,C.fCF,C.fCG,C.fCP,C.fCO,C.fCN,C.fMg,C.fD7,C.fWE,C.fWF,C.fWG,C.fWR,C.fWX,C.fWY,C.fWZ,C.fX_,C.fX0,C.fX1,C.fX2,C.fWH,C.fWI,C.fWJ,C.fWK,C.fWL,C.fWM,C.fWN,C.fWO,C.fWP,C.fWQ,C.fWS,C.fWT,C.fWU,C.fWV,C.fWW,C.hi9,C.des,C.deu,C.dev,C.hic,C.eDe,C.eDf,C.eD6,C.eD7,C.eDa,C.eDb,C.hit,C.ffq,C.feQ,C.feA,C.feN,C.fdS,C.fdT,C.fdU,C.fdY,C.fdZ,C.fff,C.ffm,C.ffo,C.feZ,C.ff0,C.ff4,C.ff5,C.ff6,C.ffa,C.ff1,C.ff2,C.fe9,C.fea,C.feb,C.fec,C.fed,C.fee,C.fef,C.feg,C.feh,C.fdv,C.fdw,C.fdx,C.fdy,C.fdA,C.fdB,C.fe3,C.fe4,C.fe5,C.fe6,C.fe7,C.fdF,C.fdG,C.fdH,C.fdI,C.fep,C.feI,C.h_H,C.h_G,C.cpk,C.fM5,C.h8N,C.h8G,C.h8J,C.h6m,C.h6n,C.h6o,C.h_O,C.h_N,C.h_M,C.h_K,C.fDx,C.fDy,C.fDz,C.hiF,C.flV,C.flW,C.flP,C.flJ,C.fme,C.fmf,C.fmh,C.fmi,C.fmd,C.hiE,C.flA,C.fLk,C.eyU,C.h8P,C.h8Q,C.h8S,C.h8L,C.h8M,C.hhO,C.dzR,C.dzX,C.eyT,C.fzz,C.fzB,C.fzA,C.fzy,C.h0T,C.h0V,C.fBL,C.h8h,C.h8i,C.h8j,C.h8u,C.h8z,C.h8A,C.h8B,C.h8C,C.h8D,C.h8E,C.h8F,C.h8k,C.h8l,C.h8m,C.h8n,C.h8o,C.h8p,C.h8q,C.h8r,C.h8s,C.h8t,C.h8v,C.h8w,C.h8x,C.h8y,C.fZG,C.fKD,C.fKC,C.h8Y,C.h8Z,C.ebQ,C.ebO,C.fkF,C.cjn,C.cjp,C.hg4,C.dok,C.dom,C.hg3,C.hg1,C.hiD,C.h50,C.dnV,C.fXu,C.fXv,C.cpi,C.cpj,C.cph,C.cp6,C.cp7,C.cp3,C.cp4,C.cp5,C.cpF,C.cpv,C.cpp,C.cpq,C.cpr,C.cpA,C.cps,C.cpt,C.cpw,C.cpx,C.cpy,C.cpB,C.cpD,C.h5I,C.cpc,C.cpf,C.cpg,C.cpm,C.cpn,C.h95,C.h8b,C.cpa,C.cp8,C.h5C,C.fNy,C.cp1,C.fi3,C.fQR,C.h98,C.eUg,C.eUj,C.eQn,C.eQj,C.eQk,C.eQm,C.eSa,C.eRZ,C.eS_,C.ePF,C.eU0,C.eU1,C.eU2,C.eP1,C.eRq,C.eRs,C.eRt,C.eR2,C.eR_,C.eQd,C.eQe,C.eR9,C.eP3,C.eRl,C.eRm,C.eRk,C.eRo,C.eRn,C.eRU,C.eRV,C.eRX,C.eRQ,C.ePm,C.ePj,C.eS3,C.ePb,C.eU_,C.eNI,C.ePe,C.ePd,C.eOq,C.eOv,C.eOt,C.eOr,C.eU8,C.eU9,C.eUa,C.eU7,C.eU6,C.eTA,C.eTz,C.eTt,C.eTv,C.eTl,C.eTY,C.eTW,C.eNQ,C.eNM,C.eQb,C.eOz,C.eO0,C.eO_,C.eOm,C.eOn,C.ePD,C.eOH,C.eOB,C.eOF,C.eOG,C.eRA,C.eTm,C.eTn,C.eTo,C.eTp,C.eP5,C.eP6,C.eP7,C.eQJ,C.ePz,C.ePp,C.ePq,C.ePy,C.eQT,C.eQU,C.eSV,C.eSX,C.eTg,C.eTi,C.eSY,C.eSZ,C.eOx,C.eQg,C.eQf,C.eTK,C.eRJ,C.eRG,C.eRM,C.eRD,C.eOX,C.eOP,C.eOQ,C.eOT,C.eOU,C.eQY,C.ePX,C.ePY,C.ePZ,C.eQ_,C.eQ0,C.eQ1,C.eQ2,C.eQ3,C.eQ4,C.eQ5,C.eQ6,C.eS7,C.dgp,C.dgq,C.eUX,C.h8V,C.h94,C.h8U,C.h90,C.fCj,C.hiH,C.hiI,C.hiJ,C.eUp,C.eUy,C.eNB,C.eNw,C.eNx,C.h27,C.h26,C.h28,C.h2d,C.h29,C.h2a,C.fw2,C.fw3,C.ezs,C.cu1])
-u(B.j0,[C.cTF,C.fuv,C.fuA,C.fuB,C.fuw,C.fux,C.fuy,C.fuo,C.fup,C.fur,C.fus,C.fuF,C.fuE,C.fuu,C.fut,C.fuC,C.fuD,C.fuI,C.fuJ,C.fuH,C.cV0,C.cV4,C.cV2,C.cUT,C.cUU,C.cUW,C.cUP,C.cUQ,C.cUX,C.cUO,C.cUN,C.cUM,C.cUf,C.cUe,C.cUh,C.cUp,C.cUi,C.cUg,C.cUk,C.cUl,C.cUm,C.cUj,C.cUn,C.cUr,C.cUs,C.cUt,C.cUu,C.dd2,C.dd6,C.dcZ,C.dd_,C.dd0,C.dd1,C.dd4,C.dd5,C.dd8,C.dd7,C.ddb,C.fXc,C.fXd,C.fXa,C.fXb,C.euI,C.euG,C.euH,C.euJ,C.euK,C.h2V,C.h3a,C.hgl,C.egz,C.fXg,C.fXh,C.fXk,C.fXl,C.fXo,C.fXp,C.h32,C.h31,C.h35,C.fQm,C.fLE,C.h7W,C.h7V,C.h7T,C.h7Y,C.h7X,C.h7U,C.ezt,C.h57,C.h56,C.eCr,C.eCq,C.eC4,C.eC0,C.eCb,C.eCc,C.eCd,C.eC6,C.eC7,C.eC8,C.eC9,C.eC5,C.eC2,C.eC3,C.eCj,C.eCk,C.eCi,C.eCl,C.eCh,C.eCg,C.eCf,C.eCo,C.eCe,C.eC1,C.deg,C.def,C.dec,C.dee,C.de7,C.de8,C.de6,C.dea,C.deb,C.del,C.dem,C.dek,C.dej,C.deo,C.ddX,C.de1,C.ddY,C.ddZ,C.de_,C.de0,C.de4,C.chp,C.chm,C.dpo,C.dpn,C.fEj,C.fne,C.fnd,C.fwd,C.fwc,C.fwj,C.e3v,C.e3t,C.e3u,C.fMi,C.det,C.der,C.deq,C.dep,C.eDd,C.eD1,C.eD2,C.eD8,C.eD3,C.eD5,C.eD4,C.eDc,C.fei,C.feG,C.fe1,C.fe2,C.fe_,C.fe0,C.feM,C.feL,C.feK,C.feP,C.feO,C.fdR,C.fdV,C.fdQ,C.fdP,C.fdM,C.fdO,C.fdN,C.ffn,C.ffg,C.ffe,C.ffh,C.ffd,C.ffi,C.ffc,C.ffj,C.ffk,C.ffl,C.ffb,C.feY,C.feT,C.ff3,C.feX,C.ff7,C.feW,C.ff8,C.feV,C.ff9,C.feU,C.feD,C.feC,C.feE,C.feB,C.feF,C.fev,C.feu,C.few,C.fet,C.fes,C.fer,C.fdz,C.fdu,C.fdJ,C.fdE,C.fdK,C.fdD,C.fdL,C.fdC,C.fey,C.fem,C.fel,C.fen,C.fek,C.feo,C.fej,C.feH,C.feS,C.feR,C.fe8,C.h8I,C.h8K,C.h8O,C.h_L,C.h2p,C.h2n,C.h2o,C.flX,C.flY,C.flU,C.flO,C.flN,C.flQ,C.flR,C.flD,C.flE,C.flG,C.flH,C.flI,C.flF,C.flK,C.fma,C.fmb,C.fm9,C.fmc,C.fm8,C.fm7,C.fm6,C.fmg,C.fm5,C.fm4,C.fm3,C.fmj,C.fm2,C.fmk,C.fm1,C.fm0,C.flL,C.flM,C.fm_,C.flZ,C.flw,C.flx,C.fly,C.flz,C.flv,C.flB,C.flC,C.dzQ,C.dzS,C.dzV,C.dzW,C.dzU,C.dzT,C.h0U,C.fZH,C.cjo,C.cjq,C.dod,C.doi,C.doj,C.doh,C.dog,C.dol,C.dof,C.doe,C.don,C.hg0,C.dv9,C.dva,C.dvb,C.fXs,C.fXt,C.cpG,C.eNC,C.eND,C.eNE,C.eNF,C.fNw,C.fNx,C.e8Q,C.e8P,C.dl0,C.dl_,C.h99,C.eUi,C.eUh,C.eQo,C.eQl,C.eQh,C.eQi,C.eTj,C.eUe,C.eS8,C.eU3,C.eU4,C.eUf,C.eR3,C.eP_,C.eP0,C.eRr,C.eR1,C.eQZ,C.eR0,C.eR4,C.eR5,C.eR6,C.eR7,C.eR8,C.eRa,C.eP4,C.eRd,C.eRe,C.eRf,C.eRg,C.eRh,C.eRi,C.eRc,C.eRp,C.eRR,C.eRP,C.eRY,C.eRb,C.ePk,C.ePl,C.ePn,C.eS0,C.eS4,C.eNX,C.ePi,C.ePg,C.eSc,C.ePc,C.eSb,C.eP2,C.ePG,C.eTZ,C.eTk,C.eNY,C.eNV,C.eNL,C.eNH,C.eNJ,C.ePf,C.eOp,C.eOu,C.eOs,C.eOo,C.eRO,C.eRN,C.eUb,C.eTw,C.eTr,C.eTs,C.eTu,C.eQ9,C.eQ8,C.eTX,C.eNO,C.eNP,C.eNR,C.eNS,C.eNW,C.eNN,C.eS9,C.eU5,C.eQc,C.eOy,C.eNK,C.ePE,C.eNT,C.eO1,C.eO2,C.eO3,C.eOe,C.eOh,C.eOi,C.eOj,C.eOk,C.eOl,C.eO4,C.eO5,C.eO6,C.eO7,C.eO8,C.eO9,C.eOa,C.eOb,C.eOc,C.eOd,C.eOf,C.eOg,C.ePC,C.ePB,C.ePA,C.eNU,C.eOC,C.eOA,C.eOD,C.eOE,C.ePh,C.eRw,C.eRx,C.eRu,C.eRv,C.eTq,C.eP9,C.eP8,C.eQI,C.eQH,C.eQK,C.eQG,C.eQL,C.eQF,C.eQM,C.eQE,C.eQN,C.eQD,C.eQO,C.eQC,C.eQP,C.eQB,C.eQQ,C.eQA,C.eQt,C.eQu,C.eQv,C.eQs,C.eQw,C.eQr,C.eQx,C.eQq,C.eQy,C.eQp,C.eQz,C.ePv,C.ePw,C.ePx,C.ePo,C.ePr,C.ePs,C.ePt,C.ePu,C.eUc,C.eUd,C.eQS,C.eQR,C.eQV,C.eSv,C.eSw,C.eSx,C.eSI,C.eST,C.eT3,C.eTb,C.eTc,C.eTd,C.eTe,C.eTf,C.eSy,C.eSz,C.eSA,C.eSB,C.eSC,C.eSD,C.eSE,C.eSF,C.eSG,C.eSH,C.eSJ,C.eSK,C.eSL,C.eSM,C.eSN,C.eSO,C.eSP,C.eSQ,C.eSR,C.eSS,C.eSl,C.eSU,C.eSt,C.eSs,C.eSW,C.eSr,C.eSh,C.eTh,C.eSq,C.eSg,C.eSe,C.eSp,C.eSf,C.eSd,C.eT_,C.eSo,C.eT0,C.eT1,C.eT2,C.eT4,C.eSn,C.eT5,C.eT6,C.eT7,C.eSm,C.eT8,C.eSk,C.eT9,C.eSj,C.eTa,C.eSi,C.eOw,C.eTD,C.eTC,C.eTE,C.eTB,C.ePJ,C.ePI,C.ePK,C.ePH,C.eTP,C.eTQ,C.eTR,C.eTS,C.eTO,C.eTJ,C.eTN,C.eTF,C.eTG,C.eTH,C.eTI,C.eTL,C.eTM,C.eTV,C.eRI,C.eRH,C.eRF,C.eRE,C.eRL,C.eRK,C.eRC,C.eRB,C.eOZ,C.eOM,C.eON,C.eOO,C.eOL,C.eOS,C.eOR,C.eOK,C.eOJ,C.eOV,C.eOI,C.eOW,C.eQX,C.eQW,C.ePW,C.ePV,C.ePU,C.ePT,C.ePS,C.ePR,C.ePQ,C.ePP,C.ePM,C.ePO,C.ePN,C.ePL,C.eQ7,C.eS5,C.eS6,C.dgr,C.dgQ,C.dgR,C.dgl,C.dgk,C.dgo,C.dgm,C.dgn,C.eUU,C.eUK,C.eUT,C.eUL,C.eUM,C.eUG,C.eUH,C.eUI,C.eUJ,C.eUW,C.h91,C.h92,C.h93,C.eUm,C.eUn,C.eUo,C.eUr,C.eUs,C.eUv,C.eUw,C.eUu,C.eUx,C.eUt,C.eUl,C.eUk,C.eUz,C.eUA,C.eUC,C.eUD,C.eNA,C.eNz,C.eNv,C.eNy,C.eUF,C.eUE,C.h2c,C.h2b,C.ezq,C.ezr])
+u(B.aG,[C.oL,C.TV,C.bOt,C.bMF,C.cLf,C.cLd,C.bWN,C.bdU,C.cLe,C.bLf,C.ctX,C.ctV,C.ctW,C.ctU,C.awB,C.ctT,C.ph,C.aJc,C.hl,C.zi,C.RD,C.bjf,C.oy,C.aaD,C.AA,C.m0,C.ii,C.b3A,C.qC,C.f9v,C.rd,C.dvr,C.vB,C.CI,C.dpn,C.Lv,C.aCr,C.wV,C.f9c,C.Y6,C.pq,C.mR,C.AD,C.oA,C.aaL,C.auZ,C.b6m,C.eyT,C.lX,C.G1,C.eL,C.jy,C.FS,C.yz,C.e5,C.l1,C.hu,C.ki,C.aaM,C.ai5,C.b6n,C.b86,C.a5I])
+u(B.j1,[C.cTD,C.c7P,C.fXR,C.cV9,C.cUw,C.h2S,C.cjV,C.fG2,C.egD,C.egB,C.ezw,C.ezv,C.h4I,C.fDB,C.fDC,C.cnI,C.cnJ,C.cnK,C.fCv,C.h6k,C.cho,C.h68,C.h69,C.h1c,C.h1d,C.h1h,C.chr,C.dex,C.eDa,C.fez,C.fdX,C.fdW,C.ff_,C.fex,C.feq,C.feJ,C.ffp,C.fM6,C.flT,C.flS,C.fml,C.eyW,C.h8R,C.ebQ,C.hg2,C.h55,C.cpA,C.cpv,C.cpD,C.h5E,C.h5F,C.h5G,C.h5H,C.cpe,C.cpf,C.dXR,C.cpc,C.cpa,C.h5D,C.ftn,C.e8P,C.cp3,C.eyC,C.fOX,C.h2H,C.eRj,C.eRW,C.eRT,C.eRS,C.eS2,C.eS1,C.eTy,C.eTx,C.eRz,C.eRy,C.eNZ,C.ePa,C.eSu,C.eTU,C.eTT,C.eOY,C.eQa,C.eNG,C.dgt,C.eUR,C.eUS,C.eUN,C.eUO,C.eUP,C.eUQ,C.eUV,C.cpI,C.eUq,C.eUB,C.cu3])
+u(B.hs,[C.cTE,C.cTF,C.fUd,C.c7O,C.c7R,C.hck,C.fuz,C.fuq,C.fuG,C.fCk,C.fCl,C.fXS,C.fXQ,C.hbM,C.fTS,C.hcG,C.cV_,C.cV4,C.cV6,C.cV2,C.cV7,C.cV0,C.cV8,C.cUW,C.cUT,C.cUS,C.cUZ,C.cUr,C.cUp,C.h30,C.dd4,C.dda,C.ddb,C.h2T,C.h39,C.fFX,C.cjU,C.cjX,C.h1Q,C.h1R,C.fXe,C.fXf,C.h3_,C.fGa,C.dlB,C.dlx,C.dly,C.dlz,C.dlA,C.fG4,C.fG5,C.fG0,C.fG1,C.fG3,C.h2U,C.h2X,C.h2Y,C.h2W,C.hgk,C.hgm,C.egC,C.fXi,C.fXj,C.fXm,C.fXn,C.fXq,C.fXr,C.h37,C.h38,C.h33,C.h34,C.fIp,C.hhW,C.fE4,C.hi6,C.eCt,C.eCu,C.eCv,C.eCb,C.eCn,C.eCo,C.eCq,C.cnH,C.cnF,C.cnG,C.h2y,C.h2A,C.h2z,C.fDD,C.fDE,C.fPL,C.h6c,C.h6d,C.fQP,C.fQO,C.fQQ,C.h6b,C.h6l,C.h6e,C.h6f,C.hi8,C.dei,C.dej,C.dee,C.dea,C.deo,C.hi7,C.de3,C.de4,C.de6,C.hfK,C.hfL,C.fN_,C.h1b,C.hfI,C.dpq,C.fBN,C.h1l,C.h1k,C.hfM,C.fnf,C.chs,C.dpr,C.fAT,C.fAS,C.fAR,C.hfN,C.fwm,C.fwb,C.fwe,C.fwf,C.fwg,C.fwi,C.fwh,C.fwl,C.fwk,C.e3x,C.fMx,C.h6a,C.h1e,C.h1f,C.h1g,C.h1i,C.fBM,C.f9f,C.fCF,C.fCG,C.fCP,C.fCO,C.fCN,C.fMg,C.fD7,C.fWE,C.fWF,C.fWG,C.fWR,C.fWX,C.fWY,C.fWZ,C.fX_,C.fX0,C.fX1,C.fX2,C.fWH,C.fWI,C.fWJ,C.fWK,C.fWL,C.fWM,C.fWN,C.fWO,C.fWP,C.fWQ,C.fWS,C.fWT,C.fWU,C.fWV,C.fWW,C.hi9,C.det,C.dev,C.dew,C.hic,C.eDf,C.eDg,C.eD7,C.eD8,C.eDb,C.eDc,C.hit,C.ffq,C.feQ,C.feA,C.feN,C.fdS,C.fdT,C.fdU,C.fdY,C.fdZ,C.fff,C.ffm,C.ffo,C.feZ,C.ff0,C.ff4,C.ff5,C.ff6,C.ffa,C.ff1,C.ff2,C.fe9,C.fea,C.feb,C.fec,C.fed,C.fee,C.fef,C.feg,C.feh,C.fdv,C.fdw,C.fdx,C.fdy,C.fdA,C.fdB,C.fe3,C.fe4,C.fe5,C.fe6,C.fe7,C.fdF,C.fdG,C.fdH,C.fdI,C.fep,C.feI,C.h_H,C.h_G,C.cpl,C.fM5,C.h8N,C.h8G,C.h8J,C.h6m,C.h6n,C.h6o,C.h_O,C.h_N,C.h_M,C.h_K,C.fDx,C.fDy,C.fDz,C.hiF,C.flV,C.flW,C.flP,C.flJ,C.fme,C.fmf,C.fmh,C.fmi,C.fmd,C.hiE,C.flA,C.fLk,C.eyV,C.h8P,C.h8Q,C.h8S,C.h8L,C.h8M,C.hhO,C.dzS,C.dzY,C.eyU,C.fzz,C.fzB,C.fzA,C.fzy,C.h0T,C.h0V,C.fBL,C.h8h,C.h8i,C.h8j,C.h8u,C.h8z,C.h8A,C.h8B,C.h8C,C.h8D,C.h8E,C.h8F,C.h8k,C.h8l,C.h8m,C.h8n,C.h8o,C.h8p,C.h8q,C.h8r,C.h8s,C.h8t,C.h8v,C.h8w,C.h8x,C.h8y,C.fZG,C.fKD,C.fKC,C.h8Y,C.h8Z,C.ebR,C.ebP,C.fkF,C.cjo,C.cjq,C.hg4,C.dol,C.don,C.hg3,C.hg1,C.hiD,C.h50,C.dnW,C.fXu,C.fXv,C.cpj,C.cpk,C.cpi,C.cp7,C.cp8,C.cp4,C.cp5,C.cp6,C.cpG,C.cpw,C.cpq,C.cpr,C.cps,C.cpB,C.cpt,C.cpu,C.cpx,C.cpy,C.cpz,C.cpC,C.cpE,C.h5I,C.cpd,C.cpg,C.cph,C.cpn,C.cpo,C.h95,C.h8b,C.cpb,C.cp9,C.h5C,C.fNy,C.cp2,C.fi3,C.fQR,C.h98,C.eUg,C.eUj,C.eQn,C.eQj,C.eQk,C.eQm,C.eSa,C.eRZ,C.eS_,C.ePF,C.eU0,C.eU1,C.eU2,C.eP1,C.eRq,C.eRs,C.eRt,C.eR2,C.eR_,C.eQd,C.eQe,C.eR9,C.eP3,C.eRl,C.eRm,C.eRk,C.eRo,C.eRn,C.eRU,C.eRV,C.eRX,C.eRQ,C.ePm,C.ePj,C.eS3,C.ePb,C.eU_,C.eNI,C.ePe,C.ePd,C.eOq,C.eOv,C.eOt,C.eOr,C.eU8,C.eU9,C.eUa,C.eU7,C.eU6,C.eTA,C.eTz,C.eTt,C.eTv,C.eTl,C.eTY,C.eTW,C.eNQ,C.eNM,C.eQb,C.eOz,C.eO0,C.eO_,C.eOm,C.eOn,C.ePD,C.eOH,C.eOB,C.eOF,C.eOG,C.eRA,C.eTm,C.eTn,C.eTo,C.eTp,C.eP5,C.eP6,C.eP7,C.eQJ,C.ePz,C.ePp,C.ePq,C.ePy,C.eQT,C.eQU,C.eSV,C.eSX,C.eTg,C.eTi,C.eSY,C.eSZ,C.eOx,C.eQg,C.eQf,C.eTK,C.eRJ,C.eRG,C.eRM,C.eRD,C.eOX,C.eOP,C.eOQ,C.eOT,C.eOU,C.eQY,C.ePX,C.ePY,C.ePZ,C.eQ_,C.eQ0,C.eQ1,C.eQ2,C.eQ3,C.eQ4,C.eQ5,C.eQ6,C.eS7,C.dgq,C.dgr,C.eUX,C.h8V,C.h94,C.h8U,C.h90,C.fCj,C.hiH,C.hiI,C.hiJ,C.eUp,C.eUy,C.eNB,C.eNw,C.eNx,C.h27,C.h26,C.h28,C.h2d,C.h29,C.h2a,C.fw2,C.fw3,C.ezt,C.cu2])
+u(B.j0,[C.cTG,C.fuv,C.fuA,C.fuB,C.fuw,C.fux,C.fuy,C.fuo,C.fup,C.fur,C.fus,C.fuF,C.fuE,C.fuu,C.fut,C.fuC,C.fuD,C.fuI,C.fuJ,C.fuH,C.cV1,C.cV5,C.cV3,C.cUU,C.cUV,C.cUX,C.cUQ,C.cUR,C.cUY,C.cUP,C.cUO,C.cUN,C.cUg,C.cUf,C.cUi,C.cUq,C.cUj,C.cUh,C.cUl,C.cUm,C.cUn,C.cUk,C.cUo,C.cUs,C.cUt,C.cUu,C.cUv,C.dd3,C.dd7,C.dd_,C.dd0,C.dd1,C.dd2,C.dd5,C.dd6,C.dd9,C.dd8,C.ddc,C.fXc,C.fXd,C.fXa,C.fXb,C.euJ,C.euH,C.euI,C.euK,C.euL,C.h2V,C.h3a,C.hgl,C.egA,C.fXg,C.fXh,C.fXk,C.fXl,C.fXo,C.fXp,C.h32,C.h31,C.h35,C.fQm,C.fLE,C.h7W,C.h7V,C.h7T,C.h7Y,C.h7X,C.h7U,C.ezu,C.h57,C.h56,C.eCs,C.eCr,C.eC5,C.eC1,C.eCc,C.eCd,C.eCe,C.eC7,C.eC8,C.eC9,C.eCa,C.eC6,C.eC3,C.eC4,C.eCk,C.eCl,C.eCj,C.eCm,C.eCi,C.eCh,C.eCg,C.eCp,C.eCf,C.eC2,C.deh,C.deg,C.ded,C.def,C.de8,C.de9,C.de7,C.deb,C.dec,C.dem,C.den,C.del,C.dek,C.dep,C.ddY,C.de2,C.ddZ,C.de_,C.de0,C.de1,C.de5,C.chq,C.chn,C.dpp,C.dpo,C.fEj,C.fne,C.fnd,C.fwd,C.fwc,C.fwj,C.e3w,C.e3u,C.e3v,C.fMi,C.deu,C.des,C.der,C.deq,C.eDe,C.eD2,C.eD3,C.eD9,C.eD4,C.eD6,C.eD5,C.eDd,C.fei,C.feG,C.fe1,C.fe2,C.fe_,C.fe0,C.feM,C.feL,C.feK,C.feP,C.feO,C.fdR,C.fdV,C.fdQ,C.fdP,C.fdM,C.fdO,C.fdN,C.ffn,C.ffg,C.ffe,C.ffh,C.ffd,C.ffi,C.ffc,C.ffj,C.ffk,C.ffl,C.ffb,C.feY,C.feT,C.ff3,C.feX,C.ff7,C.feW,C.ff8,C.feV,C.ff9,C.feU,C.feD,C.feC,C.feE,C.feB,C.feF,C.fev,C.feu,C.few,C.fet,C.fes,C.fer,C.fdz,C.fdu,C.fdJ,C.fdE,C.fdK,C.fdD,C.fdL,C.fdC,C.fey,C.fem,C.fel,C.fen,C.fek,C.feo,C.fej,C.feH,C.feS,C.feR,C.fe8,C.h8I,C.h8K,C.h8O,C.h_L,C.h2p,C.h2n,C.h2o,C.flX,C.flY,C.flU,C.flO,C.flN,C.flQ,C.flR,C.flD,C.flE,C.flG,C.flH,C.flI,C.flF,C.flK,C.fma,C.fmb,C.fm9,C.fmc,C.fm8,C.fm7,C.fm6,C.fmg,C.fm5,C.fm4,C.fm3,C.fmj,C.fm2,C.fmk,C.fm1,C.fm0,C.flL,C.flM,C.fm_,C.flZ,C.flw,C.flx,C.fly,C.flz,C.flv,C.flB,C.flC,C.dzR,C.dzT,C.dzW,C.dzX,C.dzV,C.dzU,C.h0U,C.fZH,C.cjp,C.cjr,C.doe,C.doj,C.dok,C.doi,C.doh,C.dom,C.dog,C.dof,C.doo,C.hg0,C.dva,C.dvb,C.dvc,C.fXs,C.fXt,C.cpH,C.eNC,C.eND,C.eNE,C.eNF,C.fNw,C.fNx,C.e8R,C.e8Q,C.dl1,C.dl0,C.h99,C.eUi,C.eUh,C.eQo,C.eQl,C.eQh,C.eQi,C.eTj,C.eUe,C.eS8,C.eU3,C.eU4,C.eUf,C.eR3,C.eP_,C.eP0,C.eRr,C.eR1,C.eQZ,C.eR0,C.eR4,C.eR5,C.eR6,C.eR7,C.eR8,C.eRa,C.eP4,C.eRd,C.eRe,C.eRf,C.eRg,C.eRh,C.eRi,C.eRc,C.eRp,C.eRR,C.eRP,C.eRY,C.eRb,C.ePk,C.ePl,C.ePn,C.eS0,C.eS4,C.eNX,C.ePi,C.ePg,C.eSc,C.ePc,C.eSb,C.eP2,C.ePG,C.eTZ,C.eTk,C.eNY,C.eNV,C.eNL,C.eNH,C.eNJ,C.ePf,C.eOp,C.eOu,C.eOs,C.eOo,C.eRO,C.eRN,C.eUb,C.eTw,C.eTr,C.eTs,C.eTu,C.eQ9,C.eQ8,C.eTX,C.eNO,C.eNP,C.eNR,C.eNS,C.eNW,C.eNN,C.eS9,C.eU5,C.eQc,C.eOy,C.eNK,C.ePE,C.eNT,C.eO1,C.eO2,C.eO3,C.eOe,C.eOh,C.eOi,C.eOj,C.eOk,C.eOl,C.eO4,C.eO5,C.eO6,C.eO7,C.eO8,C.eO9,C.eOa,C.eOb,C.eOc,C.eOd,C.eOf,C.eOg,C.ePC,C.ePB,C.ePA,C.eNU,C.eOC,C.eOA,C.eOD,C.eOE,C.ePh,C.eRw,C.eRx,C.eRu,C.eRv,C.eTq,C.eP9,C.eP8,C.eQI,C.eQH,C.eQK,C.eQG,C.eQL,C.eQF,C.eQM,C.eQE,C.eQN,C.eQD,C.eQO,C.eQC,C.eQP,C.eQB,C.eQQ,C.eQA,C.eQt,C.eQu,C.eQv,C.eQs,C.eQw,C.eQr,C.eQx,C.eQq,C.eQy,C.eQp,C.eQz,C.ePv,C.ePw,C.ePx,C.ePo,C.ePr,C.ePs,C.ePt,C.ePu,C.eUc,C.eUd,C.eQS,C.eQR,C.eQV,C.eSv,C.eSw,C.eSx,C.eSI,C.eST,C.eT3,C.eTb,C.eTc,C.eTd,C.eTe,C.eTf,C.eSy,C.eSz,C.eSA,C.eSB,C.eSC,C.eSD,C.eSE,C.eSF,C.eSG,C.eSH,C.eSJ,C.eSK,C.eSL,C.eSM,C.eSN,C.eSO,C.eSP,C.eSQ,C.eSR,C.eSS,C.eSl,C.eSU,C.eSt,C.eSs,C.eSW,C.eSr,C.eSh,C.eTh,C.eSq,C.eSg,C.eSe,C.eSp,C.eSf,C.eSd,C.eT_,C.eSo,C.eT0,C.eT1,C.eT2,C.eT4,C.eSn,C.eT5,C.eT6,C.eT7,C.eSm,C.eT8,C.eSk,C.eT9,C.eSj,C.eTa,C.eSi,C.eOw,C.eTD,C.eTC,C.eTE,C.eTB,C.ePJ,C.ePI,C.ePK,C.ePH,C.eTP,C.eTQ,C.eTR,C.eTS,C.eTO,C.eTJ,C.eTN,C.eTF,C.eTG,C.eTH,C.eTI,C.eTL,C.eTM,C.eTV,C.eRI,C.eRH,C.eRF,C.eRE,C.eRL,C.eRK,C.eRC,C.eRB,C.eOZ,C.eOM,C.eON,C.eOO,C.eOL,C.eOS,C.eOR,C.eOK,C.eOJ,C.eOV,C.eOI,C.eOW,C.eQX,C.eQW,C.ePW,C.ePV,C.ePU,C.ePT,C.ePS,C.ePR,C.ePQ,C.ePP,C.ePM,C.ePO,C.ePN,C.ePL,C.eQ7,C.eS5,C.eS6,C.dgs,C.dgR,C.dgS,C.dgm,C.dgl,C.dgp,C.dgn,C.dgo,C.eUU,C.eUK,C.eUT,C.eUL,C.eUM,C.eUG,C.eUH,C.eUI,C.eUJ,C.eUW,C.h91,C.h92,C.h93,C.eUm,C.eUn,C.eUo,C.eUr,C.eUs,C.eUv,C.eUw,C.eUu,C.eUx,C.eUt,C.eUl,C.eUk,C.eUz,C.eUA,C.eUC,C.eUD,C.eNA,C.eNz,C.eNv,C.eNy,C.eUF,C.eUE,C.h2c,C.h2b,C.ezr,C.ezs])
 t(C.aWd,B.L)
-u(B.lo,[C.a6t,C.aB0,C.vF,C.aa2,C.yA,C.hR,C.ua,C.CA,C.aDB,C.tm,C.x0,C.avv,C.Kd,C.auV,C.vK,C.nh,C.i0,C.abp])
-u(C.bWM,[C.cLf,C.bWN])
-u(C.ctW,[C.cu_,C.awA])
+u(B.lo,[C.a6t,C.aB0,C.vF,C.aa2,C.yA,C.hR,C.ua,C.CA,C.aDB,C.tl,C.x_,C.avv,C.Kd,C.auV,C.vK,C.nh,C.i0,C.abp])
+u(C.bWN,[C.cLg,C.bWO])
+u(C.ctX,[C.cu0,C.awA])
+t(C.cu_,C.ctV)
 t(C.ctZ,C.ctU)
-t(C.ctY,C.ctT)
-t(C.cu0,C.ctY)
-t(C.ctX,C.ctV)
-t(C.ctR,C.ctS)
-t(C.bfw,B.pH)
-t(C.cEp,B.az8)
+t(C.cu1,C.ctZ)
+t(C.ctY,C.ctW)
+t(C.ctS,C.ctT)
+t(C.bfx,B.pH)
+t(C.cEq,B.az8)
 t(C.abb,B.yk)
 u(B.af,[C.a3y,C.a02,C.a00,C.a0j,C.atZ,C.Y5,C.a0n,C.a0m,C.a0Y,C.a39,C.a3C,C.asz,C.a0o,C.Y7,C.a2u,C.a32,C.a31,C.aI7,C.a1m,C.Pa,C.a0R,C.a1c,C.arQ,C.aNa,C.Xi,C.aDw,C.aat,C.PK,C.aCT,C.Lh,C.a27,C.Yi,C.Yj,C.aIy,C.av1,C.aau])
-u(B.ai,[C.aNw,C.aBB,C.aBx,C.aCn,C.aHX,C.aId,C.aCq,C.aCp,C.bkD,C.byc,C.bBg,C.bp1,C.bhi,C.aIg,C.aJL,C.aLM,C.aLL,C.aQp,C.aFz,C.aPW,C.aDT,C.blD,C.aPF,C.aRI,C.aPV,C.bjn,C.aQn,C.aQC,C.aOA,C.bi7,C.aQD,C.aIB,C.bqd,C.aIz,C.aIC,C.bpW])
-u(B.av,[C.aBz,C.ag7,C.bli,C.boU,C.aga,C.ahV,C.b5Z,C.b60,C.b3z,C.asx,C.WZ,C.b3y,C.b3x,C.b3C,C.b3B,C.b3D,C.asy,C.byJ,C.b6k,C.bru,C.bxd,C.b4b,C.b6l,C.agd,C.agu,C.auW,C.G0,C.b4e,C.bin,C.Rw,C.Ln,C.bnc,C.bnb,C.bB9])
-u(B.ID,[C.bhP,C.bA7,C.aNT,C.bkB,C.bxE])
-u(B.ml,[C.bhO,C.bed,C.bxB,C.aEc,C.byb,C.bhm,C.bl1,C.bnk,C.bk4,C.bkX,C.bkE,C.btR,C.bfo,C.bf1,C.bB5,C.by1,C.bx9,C.bjY,C.b6i,C.bw1,C.bx6])
-t(C.bpT,C.aQp)
-t(C.bpd,C.aPW)
-t(C.boW,C.aPF)
-t(C.bAA,C.aRI)
-t(C.bp9,C.aPV)
+u(B.ai,[C.aNw,C.aBB,C.aBx,C.aCn,C.aHX,C.aId,C.aCq,C.aCp,C.bkE,C.byd,C.bBh,C.bp2,C.bhj,C.aIg,C.aJL,C.aLM,C.aLL,C.aQp,C.aFz,C.aPW,C.aDT,C.blE,C.aPF,C.aRI,C.aPV,C.bjo,C.aQn,C.aQC,C.aOA,C.bi8,C.aQD,C.aIB,C.bqe,C.aIz,C.aIC,C.bpX])
+u(B.av,[C.aBz,C.ag7,C.blj,C.boV,C.aga,C.ahV,C.b5Z,C.b60,C.b3z,C.asx,C.WZ,C.b3y,C.b3x,C.b3C,C.b3B,C.b3D,C.asy,C.byK,C.b6k,C.brv,C.bxe,C.b4b,C.b6l,C.agd,C.agu,C.auW,C.G0,C.b4e,C.bio,C.Rw,C.Ln,C.bnd,C.bnc,C.bBa])
+u(B.ID,[C.bhQ,C.bA8,C.aNT,C.bkC,C.bxF])
+u(B.ml,[C.bhP,C.bee,C.bxC,C.aEc,C.byc,C.bhn,C.bl2,C.bnl,C.bk5,C.bkY,C.bkF,C.btS,C.bfp,C.bf2,C.bB6,C.by2,C.bxa,C.bjZ,C.b6i,C.bw2,C.bx7])
+t(C.bpU,C.aQp)
+t(C.bpe,C.aPW)
+t(C.boX,C.aPF)
+t(C.bAB,C.aRI)
+t(C.bpa,C.aPV)
 t(C.auY,B.dE)
-t(C.bpR,C.aQn)
-t(C.bDu,C.aQC)
-t(C.aIA,C.bDu)
-t(C.bi8,C.aOA)
+t(C.bpS,C.aQn)
+t(C.bDv,C.aQC)
+t(C.aIA,C.bDv)
+t(C.bi9,C.aOA)
 t(C.aID,C.aQD)
-t(C.bAW,B.jr)
+t(C.bAX,B.jr)
 t(C.abo,B.l4)
-t(C.cu3,C.b86)
+t(C.cu4,C.b86)
 t(C.alj,C.a5I)
 u(B.a__,[C.aW6,C.amn])
 t(C.aAB,C.aW6)
@@ -28776,12 +28776,12 @@ w(C.aQn,B.cm)
 w(C.aRI,B.cm)
 w(C.aOA,B.f_)
 w(C.aQC,B.cm)
-v(C.bDu,B.eI)
+v(C.bDv,B.eI)
 w(C.aQD,B.cm)})()
-B.jj(b.typeUniverse,JSON.parse('{"aWP":{"i6":["aWP"]},"oL":{"aWP":[],"i6":["aWP"]},"aWd":{"L":["TV"],"L.E":"TV"},"bfw":{"pH":[]},"abb":{"yk":[],"p8":[]},"a3y":{"af":[],"x":[]},"aNw":{"ai":["a3y"]},"a02":{"af":[],"x":[]},"a00":{"af":[],"x":[]},"aBB":{"ai":["a02"]},"aBx":{"ai":["a00"]},"aBz":{"av":[],"x":[]},"a0j":{"af":[],"x":[]},"aCn":{"ai":["a0j"]},"atZ":{"af":[],"x":[]},"aHX":{"ai":["atZ"]},"ag7":{"av":[],"x":[]},"bli":{"av":[],"x":[]},"aga":{"av":[],"x":[]},"ahV":{"av":[],"x":[]},"boU":{"av":[],"x":[]},"Y5":{"af":[],"x":[]},"aId":{"ai":["Y5"]},"b5Z":{"av":[],"x":[]},"bhP":{"aC":[]},"bhO":{"aC":[]},"bA7":{"aC":[]},"bed":{"aC":[]},"bxB":{"aC":[]},"a0n":{"af":[],"x":[]},"a0m":{"af":[],"x":[]},"aCq":{"ai":["a0n"]},"aCp":{"ai":["a0m"]},"b60":{"av":[],"x":[]},"WZ":{"av":[],"x":[]},"b3z":{"av":[],"x":[]},"asx":{"av":[],"x":[]},"a0Y":{"af":[],"x":[]},"b3y":{"av":[],"x":[]},"aEc":{"aC":[]},"b3x":{"av":[],"x":[]},"bkD":{"ai":["a0Y"]},"a39":{"af":[],"x":[]},"b3C":{"av":[],"x":[]},"byb":{"aC":[]},"b3B":{"av":[],"x":[]},"byc":{"ai":["a39"]},"a3C":{"af":[],"x":[]},"asz":{"af":[],"x":[]},"bBg":{"ai":["a3C"]},"b3D":{"av":[],"x":[]},"bp1":{"ai":["asz"]},"a0o":{"af":[],"x":[]},"asy":{"av":[],"x":[]},"bhi":{"ai":["a0o"]},"Y7":{"af":[],"x":[]},"aIg":{"ai":["Y7"]},"bhm":{"aC":[]},"a2u":{"af":[],"x":[]},"aJL":{"ai":["a2u"]},"bl1":{"aC":[]},"a32":{"af":[],"x":[]},"a31":{"af":[],"x":[]},"aI7":{"af":[],"x":[]},"a1m":{"af":[],"x":[]},"aLM":{"ai":["a32"]},"aLL":{"ai":["a31"]},"bpT":{"ai":["aI7"]},"bnk":{"aC":[]},"aFz":{"ai":["a1m"]},"byJ":{"av":[],"x":[]},"b6k":{"av":[],"x":[]},"bru":{"av":[],"x":[]},"Pa":{"af":[],"x":[]},"a0R":{"af":[],"x":[]},"bpd":{"ai":["Pa"]},"bxd":{"av":[],"x":[]},"bk4":{"aC":[]},"b4b":{"av":[],"x":[]},"aDT":{"ai":["a0R"]},"a1c":{"af":[],"x":[]},"blD":{"ai":["a1c"]},"bkX":{"aC":[]},"bkE":{"aC":[]},"btR":{"aC":[]},"bfo":{"aC":[]},"bf1":{"aC":[]},"bB5":{"aC":[]},"by1":{"aC":[]},"bx9":{"aC":[]},"bjY":{"aC":[]},"arQ":{"af":[],"x":[]},"b6l":{"av":[],"x":[]},"boW":{"ai":["arQ"]},"agd":{"av":[],"x":[]},"agu":{"av":[],"x":[]},"aNa":{"af":[],"x":[]},"Xi":{"af":[],"x":[]},"auY":{"dE":[],"dt":[],"x":[]},"G0":{"av":[],"x":[]},"aDw":{"af":[],"x":[]},"aat":{"af":[],"x":[]},"auW":{"av":[],"x":[]},"b6i":{"aC":[]},"bAA":{"ai":["aNa"]},"aNT":{"aC":[]},"bp9":{"ai":["Xi"]},"bjn":{"ai":["aDw"]},"bpR":{"ai":["aat"]},"b4e":{"av":[],"x":[]},"bkB":{"aC":[]},"bw1":{"aC":[]},"bx6":{"aC":[]},"aCT":{"af":[],"x":[]},"Lh":{"af":[],"x":[]},"a27":{"af":[],"x":[]},"Ln":{"av":[],"x":[]},"PK":{"af":[],"x":[]},"aIA":{"ai":["PK"],"eI":[]},"bi8":{"ai":["aCT"]},"bin":{"av":[],"x":[]},"bi7":{"ai":["Lh"]},"Rw":{"av":[],"x":[]},"aID":{"ai":["a27"]},"bxE":{"aC":[]},"bnc":{"av":[],"x":[]},"bnb":{"av":[],"x":[]},"Yi":{"af":[],"x":[]},"Yj":{"af":[],"x":[]},"aIy":{"af":[],"x":[]},"av1":{"af":[],"x":[]},"aIB":{"ai":["Yi"]},"bqd":{"ai":["Yj"]},"aIz":{"ai":["aIy"]},"bAW":{"jr":[]},"aIC":{"ai":["av1"]},"bB9":{"av":[],"x":[]},"aau":{"af":[],"x":[]},"bpW":{"ai":["aau"]},"abo":{"l4":["fI<f5>"],"kP":["fI<f5>"]},"alj":{"a5I":[]},"aW6":{"jA":[],"fs":[]},"aAB":{"jA":[],"fs":[]},"amn":{"jA":[],"fs":[]}}'))
+B.jj(b.typeUniverse,JSON.parse('{"aWP":{"i6":["aWP"]},"oL":{"aWP":[],"i6":["aWP"]},"aWd":{"L":["TV"],"L.E":"TV"},"bfx":{"pH":[]},"abb":{"yk":[],"p8":[]},"a3y":{"af":[],"x":[]},"aNw":{"ai":["a3y"]},"a02":{"af":[],"x":[]},"a00":{"af":[],"x":[]},"aBB":{"ai":["a02"]},"aBx":{"ai":["a00"]},"aBz":{"av":[],"x":[]},"a0j":{"af":[],"x":[]},"aCn":{"ai":["a0j"]},"atZ":{"af":[],"x":[]},"aHX":{"ai":["atZ"]},"ag7":{"av":[],"x":[]},"blj":{"av":[],"x":[]},"aga":{"av":[],"x":[]},"ahV":{"av":[],"x":[]},"boV":{"av":[],"x":[]},"Y5":{"af":[],"x":[]},"aId":{"ai":["Y5"]},"b5Z":{"av":[],"x":[]},"bhQ":{"aC":[]},"bhP":{"aC":[]},"bA8":{"aC":[]},"bee":{"aC":[]},"bxC":{"aC":[]},"a0n":{"af":[],"x":[]},"a0m":{"af":[],"x":[]},"aCq":{"ai":["a0n"]},"aCp":{"ai":["a0m"]},"b60":{"av":[],"x":[]},"WZ":{"av":[],"x":[]},"b3z":{"av":[],"x":[]},"asx":{"av":[],"x":[]},"a0Y":{"af":[],"x":[]},"b3y":{"av":[],"x":[]},"aEc":{"aC":[]},"b3x":{"av":[],"x":[]},"bkE":{"ai":["a0Y"]},"a39":{"af":[],"x":[]},"b3C":{"av":[],"x":[]},"byc":{"aC":[]},"b3B":{"av":[],"x":[]},"byd":{"ai":["a39"]},"a3C":{"af":[],"x":[]},"asz":{"af":[],"x":[]},"bBh":{"ai":["a3C"]},"b3D":{"av":[],"x":[]},"bp2":{"ai":["asz"]},"a0o":{"af":[],"x":[]},"asy":{"av":[],"x":[]},"bhj":{"ai":["a0o"]},"Y7":{"af":[],"x":[]},"aIg":{"ai":["Y7"]},"bhn":{"aC":[]},"a2u":{"af":[],"x":[]},"aJL":{"ai":["a2u"]},"bl2":{"aC":[]},"a32":{"af":[],"x":[]},"a31":{"af":[],"x":[]},"aI7":{"af":[],"x":[]},"a1m":{"af":[],"x":[]},"aLM":{"ai":["a32"]},"aLL":{"ai":["a31"]},"bpU":{"ai":["aI7"]},"bnl":{"aC":[]},"aFz":{"ai":["a1m"]},"byK":{"av":[],"x":[]},"b6k":{"av":[],"x":[]},"brv":{"av":[],"x":[]},"Pa":{"af":[],"x":[]},"a0R":{"af":[],"x":[]},"bpe":{"ai":["Pa"]},"bxe":{"av":[],"x":[]},"bk5":{"aC":[]},"b4b":{"av":[],"x":[]},"aDT":{"ai":["a0R"]},"a1c":{"af":[],"x":[]},"blE":{"ai":["a1c"]},"bkY":{"aC":[]},"bkF":{"aC":[]},"btS":{"aC":[]},"bfp":{"aC":[]},"bf2":{"aC":[]},"bB6":{"aC":[]},"by2":{"aC":[]},"bxa":{"aC":[]},"bjZ":{"aC":[]},"arQ":{"af":[],"x":[]},"b6l":{"av":[],"x":[]},"boX":{"ai":["arQ"]},"agd":{"av":[],"x":[]},"agu":{"av":[],"x":[]},"aNa":{"af":[],"x":[]},"Xi":{"af":[],"x":[]},"auY":{"dE":[],"dt":[],"x":[]},"G0":{"av":[],"x":[]},"aDw":{"af":[],"x":[]},"aat":{"af":[],"x":[]},"auW":{"av":[],"x":[]},"b6i":{"aC":[]},"bAB":{"ai":["aNa"]},"aNT":{"aC":[]},"bpa":{"ai":["Xi"]},"bjo":{"ai":["aDw"]},"bpS":{"ai":["aat"]},"b4e":{"av":[],"x":[]},"bkC":{"aC":[]},"bw2":{"aC":[]},"bx7":{"aC":[]},"aCT":{"af":[],"x":[]},"Lh":{"af":[],"x":[]},"a27":{"af":[],"x":[]},"Ln":{"av":[],"x":[]},"PK":{"af":[],"x":[]},"aIA":{"ai":["PK"],"eI":[]},"bi9":{"ai":["aCT"]},"bio":{"av":[],"x":[]},"bi8":{"ai":["Lh"]},"Rw":{"av":[],"x":[]},"aID":{"ai":["a27"]},"bxF":{"aC":[]},"bnd":{"av":[],"x":[]},"bnc":{"av":[],"x":[]},"Yi":{"af":[],"x":[]},"Yj":{"af":[],"x":[]},"aIy":{"af":[],"x":[]},"av1":{"af":[],"x":[]},"aIB":{"ai":["Yi"]},"bqe":{"ai":["Yj"]},"aIz":{"ai":["aIy"]},"bAX":{"jr":[]},"aIC":{"ai":["av1"]},"bBa":{"av":[],"x":[]},"aau":{"af":[],"x":[]},"bpX":{"ai":["aau"]},"abo":{"l4":["fI<f5>"],"kP":["fI<f5>"]},"alj":{"a5I":[]},"aW6":{"jA":[],"fs":[]},"aAB":{"jA":[],"fs":[]},"amn":{"jA":[],"fs":[]}}'))
 var y={w:'<!DOCTYPE html><html><head><meta charset="utf-8"><title>',L:"AI is not available right now. Please try again later.",z:"Amri ya kifalme \xb7 bendi za muhuri juu na chini.",M:"Dear Name,\n\nWrite your message here.\n\nWith love,\nYour Name",I:"Kichwa cha Mtu: Dollar elfu ishirini ($20,000)",f:"Mimi [Jina la Baba wa Binti], wa jamaa ya [Jina la Jamii ya Binti], Nyumba ya [Jina la Nyumba ya Binti]. Nimehowesha binti wangu aitwaye [Jina la Binti], na ndugu [Jina la Kijana], wa jamaa ya [Jina la Jamii ya Mume], Nyumba ya [Jina la Nyumba ya Mume], kijana wa [Jina la Baba wa Mume]. Makubaliano haya yanathibitishwa rasmi na pande zote mbili ili kuweka kumbukumbu na kuimarisha uhusiano mwema kati ya familia zote mbili.",O:"Mimi [Jina la Baba wa Mume], wa jamaa ya [Jina la Jamii ya Mume], Nyumba ya [Jina la Nyumba ya Mume]. Nimetowa mahali ya kuhoweya kijana wangu aitwaye [Jina la Kijana] na [Jina la Binti], binti wa [Jina la Baba wa Binti], wa jamaa ya [Jina la Jamii ya Binti], Nyumba ya [Jina la Nyumba ya Binti]. Makubaliano haya yanathibitishwa rasmi na pande zote mbili ili kuweka kumbukumbu na kuimarisha uhusiano mwema kati ya familia zote mbili.",s:"Mpaka mwembamba wa dhahabu \xb7 vichwa vya bluu ya kifalme.",Q:"Mpaka mwembamba wa dhahabu \xb7 vichwa vya dhahabu.",H:"Nguo ya kente yenye dirisha la karatasi katikati.",n:"Nguo ya udongo yenye alama \xb7 karatasi ndani.",T:"No internet connection. Try again when you are online.",K:"Open Blank or Class Template to start \u2014 nothing is saved until you edit.",N:'PathMetricIterator is not pointing to a PathMetric. This can happen in two situations:\n- The iteration has not started yet. If so, call "moveNext" to start iteration.\n- The iterator ran out of elements. If so, check that "moveNext" returns true prior to calling "current".',r:"Recipient Name\nStreet Address\nCity, State ZIP",S:"The AI sent something I could not read. Try again.",g:"Your story appears here. Add a picture, then ask the AI to write it."}
 var x=(function rtii(){var w=B.as
-return{hM:w("Ng"),l1:w("wv<qP>"),aZ:w("u"),A:w("bl<o,ah<+(H,H,H,H)>>"),aq:w("bl<o,+dx,dy,height,rows,width(F,F,F,ah<H>,F)>"),M:w("df<o>"),af:w("kc"),aH:w("Vg"),oU:w("az<iR?>"),p8:w("az<~>"),mo:w("vq"),hQ:w("Fe"),bW:w("Cr"),mV:w("N<TV>"),ds:w("N<a5R>"),aa:w("N<aWP>"),lN:w("N<nN>"),V:w("N<ac>"),O:w("N<u>"),cW:w("N<mm>"),dY:w("N<az<bw<F,+icon3d,picture(o?,o?)>>>"),bb:w("N<az<cr>>"),f1:w("N<az<dG>>"),iw:w("N<az<~>>"),fq:w("N<mO>"),mg:w("N<ah<hl>>"),bo:w("N<ah<aG>>"),m:w("N<ah<H>>"),U:w("N<ah<ci>>"),ic:w("N<a9<o,aG>>"),hq:w("N<a9<o,o>>"),bV:w("N<a9<o,@>>"),jD:w("N<ne>"),E:w("N<ii>"),i0:w("N<b3A>"),Q:w("N<hl>"),jS:w("N<AA>"),l:w("N<ph>"),v:w("N<l1>"),F:w("N<hu>"),u:w("N<e5>"),gF:w("N<vK>"),i:w("N<i0>"),p4:w("N<aaL>"),lJ:w("N<AD>"),G:w("N<aG>"),g:w("N<m>"),h:w("N<h6>"),ks:w("N<jf>"),J:w("N<fU>"),jj:w("N<qI<o>>"),ep:w("N<+(a_,o)>"),L:w("N<+(o,o)>"),cb:w("N<+(o,P)>"),fa:w("N<+data,mimeType(o,o)>"),kv:w("N<+(P,o)>"),Z:w("N<+(H,H)>"),fR:w("N<+(F,o)>"),x:w("N<+(F,F)>"),ci:w("N<+(o,o,a_)>"),aS:w("N<+(o,o,cr)>"),eH:w("N<+(P,o,a_?)>"),C:w("N<+(H,H,H)>"),D:w("N<+(H,H,H,H)>"),fV:w("N<+(H,H,o,F,H,P)>"),r:w("N<d4>"),dy:w("N<av>"),s:w("N<o>"),iY:w("N<jr>"),p:w("N<x>"),le:w("N<fs>"),kZ:w("N<bdT>"),l_:w("N<Lv>"),iy:w("N<aJc>"),ig:w("N<ai5>"),n:w("N<H>"),t:w("N<F>"),cV:w("N<aC?>"),nV:w("N<m?>"),lD:w("N<+art,asset,h,w,x,y(o,o,H,H,H,H)?>"),d:w("N<F?>"),a:w("N<ci>"),ft:w("cB<ai<af>>"),m1:w("ah<ph>"),k:w("ah<hu>"),j:w("ah<@>"),f4:w("ah<F>"),oT:w("ah<ci>"),bq:w("bw<F,+icon3d,picture(o?,o?)>"),iJ:w("a9<o,l1>"),P:w("a9<o,@>"),f:w("a9<@,@>"),g8:w("a9<F,+icon3d,picture(o?,o?)>"),mR:w("O<qC,o>"),c2:w("O<wW,o>"),iq:w("O<rd,o>"),m0:w("O<vB,o>"),jF:w("O<i0,x>"),m_:w("O<oA,o>"),hv:w("O<ki,C>"),bi:w("O<m,m>"),gQ:w("O<o,o>"),bh:w("O<o,x>"),iu:w("O<o,F>"),nO:w("O<F,qw>"),oH:w("O<nh,jY<nh>>"),w:w("it"),aU:w("iR"),jw:w("tc"),p1:w("qC"),hJ:w("FS"),eP:w("hl"),gM:w("aa2"),fn:w("AA"),nY:w("aaD"),di:w("m0"),at:w("ph"),B:w("l1"),I:w("hu"),_:w("e5"),n9:w("nh"),hN:w("auY"),aB:w("vK"),eN:w("i0"),c:w("x0"),iO:w("auZ"),nU:w("j9<rt>"),b:w("cr"),K:w("aG"),o:w("m"),dl:w("awB"),dH:w("abp"),e:w("f5"),ot:w("+(o,o)"),h8:w("+(P,o)"),gn:w("+(F,F)"),fs:w("+claimCode,qrPayload(o?,o)"),nI:w("+icon3d,picture(o?,o?)"),j_:w("+ask,craft,deck(o?,Y6?,hu?)"),jO:w("+ask,design,fields,frame,palette,reply,stamp,watermark,wm(o?,F,a9<o,o>,o?,o?,o?,o?,o?,aG?)"),lu:w("Dc"),jR:w("dn<m>"),hF:w("dn<o>"),gi:w("eb<o>"),N:w("o"),oG:w("ib<m>"),iC:w("qP"),jV:w("au"),Y:w("bq<m>"),bA:w("bq<H>"),R:w("dG"),W:w("b9<o>"),gI:w("b9<F>"),dT:w("km<l1>"),mT:w("km<o>"),hR:w("km<H>"),gd:w("X<lX>"),hH:w("X<mR>"),g3:w("X<+(o,o)>"),i8:w("eh<m>"),nd:w("eh<+art,asset,h,w,x,y(o,o,H,H,H,H)>"),l9:w("x"),ou:w("cc<~>"),bz:w("qb<e8>"),cU:w("bo<~>"),q:w("l7"),y:w("P"),dx:w("H"),z:w("@"),S:w("F"),dW:w("bh?"),nH:w("ah<a9<o,@>>?"),hw:w("ah<hu>?"),X:w("ah<@>?"),jW:w("iR?"),dc:w("hu?"),kd:w("b6n?"),aC:w("aaM?"),c3:w("+bytes,dataUrl,fileName(dG,o,o)?"),aX:w("+claimCode,qrPayload,token(o?,o,o)?"),T:w("o?"),nh:w("dG?"),aV:w("F?"),H:w("~")}})();(function constants(){var w=a.makeConstList
+return{hM:w("Ng"),l1:w("wu<qP>"),aZ:w("u"),A:w("bl<o,ah<+(H,H,H,H)>>"),aq:w("bl<o,+dx,dy,height,rows,width(F,F,F,ah<H>,F)>"),M:w("df<o>"),af:w("kc"),aH:w("Vg"),oU:w("az<iR?>"),p8:w("az<~>"),mo:w("vq"),hQ:w("Fe"),bW:w("Cr"),mV:w("N<TV>"),ds:w("N<a5R>"),aa:w("N<aWP>"),lN:w("N<nN>"),V:w("N<ac>"),O:w("N<u>"),cW:w("N<mm>"),dY:w("N<az<bw<F,+icon3d,picture(o?,o?)>>>"),bb:w("N<az<cr>>"),f1:w("N<az<dG>>"),iw:w("N<az<~>>"),fq:w("N<mO>"),mg:w("N<ah<hl>>"),bo:w("N<ah<aG>>"),m:w("N<ah<H>>"),U:w("N<ah<ci>>"),ic:w("N<a9<o,aG>>"),hq:w("N<a9<o,o>>"),bV:w("N<a9<o,@>>"),jD:w("N<ne>"),E:w("N<ii>"),i0:w("N<b3A>"),Q:w("N<hl>"),jS:w("N<AA>"),l:w("N<ph>"),v:w("N<l1>"),F:w("N<hu>"),u:w("N<e5>"),gF:w("N<vK>"),i:w("N<i0>"),p4:w("N<aaL>"),lJ:w("N<AD>"),G:w("N<aG>"),g:w("N<m>"),h:w("N<h6>"),ks:w("N<jf>"),J:w("N<fU>"),jj:w("N<qI<o>>"),ep:w("N<+(a_,o)>"),L:w("N<+(o,o)>"),cb:w("N<+(o,P)>"),fa:w("N<+data,mimeType(o,o)>"),kv:w("N<+(P,o)>"),Z:w("N<+(H,H)>"),fR:w("N<+(F,o)>"),x:w("N<+(F,F)>"),ci:w("N<+(o,o,a_)>"),aS:w("N<+(o,o,cr)>"),eH:w("N<+(P,o,a_?)>"),C:w("N<+(H,H,H)>"),D:w("N<+(H,H,H,H)>"),fV:w("N<+(H,H,o,F,H,P)>"),r:w("N<d4>"),dy:w("N<av>"),s:w("N<o>"),iY:w("N<jr>"),p:w("N<x>"),le:w("N<fs>"),kZ:w("N<bdU>"),l_:w("N<Lv>"),iy:w("N<aJc>"),ig:w("N<ai5>"),n:w("N<H>"),t:w("N<F>"),cV:w("N<aC?>"),nV:w("N<m?>"),lD:w("N<+art,asset,h,w,x,y(o,o,H,H,H,H)?>"),d:w("N<F?>"),a:w("N<ci>"),ft:w("cB<ai<af>>"),m1:w("ah<ph>"),k:w("ah<hu>"),j:w("ah<@>"),f4:w("ah<F>"),oT:w("ah<ci>"),bq:w("bw<F,+icon3d,picture(o?,o?)>"),iJ:w("a9<o,l1>"),P:w("a9<o,@>"),f:w("a9<@,@>"),g8:w("a9<F,+icon3d,picture(o?,o?)>"),mR:w("O<qC,o>"),c2:w("O<wV,o>"),iq:w("O<rd,o>"),m0:w("O<vB,o>"),jF:w("O<i0,x>"),m_:w("O<oA,o>"),hv:w("O<ki,C>"),bi:w("O<m,m>"),gQ:w("O<o,o>"),bh:w("O<o,x>"),iu:w("O<o,F>"),nO:w("O<F,qw>"),oH:w("O<nh,jY<nh>>"),w:w("it"),aU:w("iR"),jw:w("tb"),p1:w("qC"),hJ:w("FS"),eP:w("hl"),gM:w("aa2"),fn:w("AA"),nY:w("aaD"),di:w("m0"),at:w("ph"),B:w("l1"),I:w("hu"),_:w("e5"),n9:w("nh"),hN:w("auY"),aB:w("vK"),eN:w("i0"),c:w("x_"),iO:w("auZ"),nU:w("j9<rs>"),b:w("cr"),K:w("aG"),o:w("m"),dl:w("awB"),dH:w("abp"),e:w("f5"),ot:w("+(o,o)"),h8:w("+(P,o)"),gn:w("+(F,F)"),fs:w("+claimCode,qrPayload(o?,o)"),nI:w("+icon3d,picture(o?,o?)"),j_:w("+ask,craft,deck(o?,Y6?,hu?)"),jO:w("+ask,design,fields,frame,palette,reply,stamp,watermark,wm(o?,F,a9<o,o>,o?,o?,o?,o?,o?,aG?)"),lu:w("Dc"),jR:w("dn<m>"),hF:w("dn<o>"),gi:w("eb<o>"),N:w("o"),oG:w("ib<m>"),iC:w("qP"),jV:w("au"),Y:w("bq<m>"),bA:w("bq<H>"),R:w("dG"),W:w("b9<o>"),gI:w("b9<F>"),dT:w("km<l1>"),mT:w("km<o>"),hR:w("km<H>"),gd:w("X<lX>"),hH:w("X<mR>"),g3:w("X<+(o,o)>"),i8:w("eh<m>"),nd:w("eh<+art,asset,h,w,x,y(o,o,H,H,H,H)>"),l9:w("x"),ou:w("cc<~>"),bz:w("qb<e8>"),cU:w("bo<~>"),q:w("l7"),y:w("P"),dx:w("H"),z:w("@"),S:w("F"),dW:w("bh?"),nH:w("ah<a9<o,@>>?"),hw:w("ah<hu>?"),X:w("ah<@>?"),jW:w("iR?"),dc:w("hu?"),kd:w("b6n?"),aC:w("aaM?"),c3:w("+bytes,dataUrl,fileName(dG,o,o)?"),aX:w("+claimCode,qrPayload,token(o?,o,o)?"),T:w("o?"),nh:w("dG?"),aV:w("F?"),H:w("~")}})();(function constants(){var w=a.makeConstList
 D.b6A=new B.bK(A.ax,null,null,H.avD,null)
 D.b6J=new B.dl(0,-0.15)
 D.b6K=new B.dl(0.62,0)
@@ -28837,8 +28837,8 @@ D.bdc=new B.p(An.alj,null,null,null,null,null,A.a6)
 D.bpr=new B.u(0.5647058823529412,0,0,0,A.q)
 D.ahv=new B.ac(0,A.G,D.bpr,A.KN,28)
 D.bfx=new B.b0_()
-D.bg5=new C.cEp()
-D.bgi=new C.bfw()
+D.bg5=new C.cEq()
+D.bgi=new C.bfx()
 D.ai_=new B.cq(A.z,null,null,An.a5Y,null)
 D.bj_=new B.fp(null,null,null,null,null,F.nZ,null,null,null,null)
 D.bgS=new B.cq(A.z,null,null,D.bj_,null)
@@ -28999,10 +28999,10 @@ D.aqk=new B.Q(9,9,9,6)
 D.bNx=new B.iP(2.5,2.5,2.5,2.5)
 D.bNy=new B.Q(10.5,0,10.5,0)
 D.bNz=new B.Q(7,1.5,7,1.5)
-D.dci=w([0.393,0.769,0.189,0,0,0.349,0.686,0.168,0,0,0.272,0.534,0.131,0,0,0,0,0,1,0],x.n)
-D.bNP=new B.ve(null,null,D.dci,A.z1)
-D.d8u=w([0.2126,0.7152,0.0722,0,0,0.2126,0.7152,0.0722,0,0,0.2126,0.7152,0.0722,0,0,0,0,0,1,0],x.n)
-D.bNQ=new B.ve(null,null,D.d8u,A.z1)
+D.dcj=w([0.393,0.769,0.189,0,0,0.349,0.686,0.168,0,0,0.272,0.534,0.131,0,0,0,0,0,1,0],x.n)
+D.bNP=new B.ve(null,null,D.dcj,A.z1)
+D.d8v=w([0.2126,0.7152,0.0722,0,0,0.2126,0.7152,0.0722,0,0,0.2126,0.7152,0.0722,0,0,0,0,0,1,0],x.n)
+D.bNQ=new B.ve(null,null,D.d8v,A.z1)
 D.b_u=new B.G(!0,A.aE,null,null,null,null,11,A.u,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.hpP=new B.D("WORD DESIGN",null,D.b_u,null,null,null,null,null,null,null,null,null)
 D.bOv=new B.bu(1,A.b9,D.hpP,null)
@@ -29222,8 +29222,8 @@ D.bAi=new B.u(1,0.2901960784313726,0.050980392156862744,0.11764705882352941,A.q)
 D.bs0=new B.u(1,0.07058823529411765,0.011764705882352941,0.0392156862745098,A.q)
 D.dfX=w([D.bAi,D.bs0],x.O)
 D.e7x=new C.jy("confetti","Golden Confetti","Together we rise",D.dfX,D.lj)
-D.dcp=w([A.nO,A.a_j],x.O)
-D.e7y=new C.jy("crown","Crown of Glory","Built for our community",D.dcp,D.lj)
+D.dcq=w([A.nO,A.a_j],x.O)
+D.e7y=new C.jy("crown","Crown of Glory","Built for our community",D.dcq,D.lj)
 D.bnU=new B.u(1,0.011764705882352941,0.10588235294117647,0.1803921568627451,A.q)
 D.brH=new B.u(1,0.00392156862745098,0.023529411764705882,0.058823529411764705,A.q)
 D.dkV=w([D.bnU,D.brH],x.O)
@@ -29241,8 +29241,8 @@ D.ch1=w([A.fB,A.ze],x.O)
 D.aiL=new B.u(1,0.615686274509804,0.3058823529411765,0.3607843137254902,A.q)
 D.Tv=w([A.pT,A.iL,A.x7,A.pL,D.aiL],x.O)
 D.e7R=new C.jy("balloons","Luxury Balloons","Let's celebrate",D.ch1,D.Tv)
-D.dbw=w([A.a_A,A.v],x.O)
-D.e7F=new C.jy("galaxy","Galaxy Spiral","The sky is not the limit",D.dbw,D.vR)
+D.dbx=w([A.a_A,A.v],x.O)
+D.e7F=new C.jy("galaxy","Galaxy Spiral","The sky is not the limit",D.dbx,D.vR)
 D.bxX=new B.u(1,0.047058823529411764,0.00392156862745098,0.00392156862745098,A.q)
 D.dtq=w([A.kK,D.bxX],x.O)
 D.e7A=new C.jy("redcarpet","Red Carpet","Tonight we shine",D.dtq,D.lj)
@@ -29253,8 +29253,8 @@ D.e7p=new C.jy("coins","Gold Coin Rain","Every contribution counts",D.dyG,D.lj)
 D.dH9=w([A.dD,A.iq],x.O)
 D.e7v=new C.jy("lanterns","Sky Lanterns","Lighting the way together",D.dH9,D.lj)
 D.bpb=new B.u(1,0.0784313725490196,0.00784313725490196,0.0392156862745098,A.q)
-D.d8U=w([A.zg,D.bpb],x.O)
-D.e7r=new C.jy("hearts","Floating Hearts","Made with love",D.d8U,D.Tv)
+D.d8V=w([A.zg,D.bpb],x.O)
+D.e7r=new C.jy("hearts","Floating Hearts","Made with love",D.d8V,D.Tv)
 D.blA=new B.u(1,0.23137254901960785,0.0392156862745098,0.10980392156862745,A.q)
 D.bmz=new B.u(1,0.058823529411764705,0.00784313725490196,0.027450980392156862,A.q)
 D.dIZ=w([D.blA,D.bmz],x.O)
@@ -29263,8 +29263,8 @@ D.bz4=new B.u(1,0.00784313725490196,0.06274509803921569,0.0392156862745098,A.q)
 D.dEi=w([A.lB,D.bz4],x.O)
 D.e7m=new C.jy("butterflies","Golden Butterflies","New beginnings",D.dEi,D.lj)
 D.buA=new B.u(1,0.0392156862745098,0.0392156862745098,0.12156862745098039,A.q)
-D.dae=w([D.buA,A.v],x.O)
-D.e7I=new C.jy("neon","Neon Night","Let's go!",D.dae,D.vR)
+D.daf=w([D.buA,A.v],x.O)
+D.e7I=new C.jy("neon","Neon Night","Let's go!",D.daf,D.vR)
 D.bqH=new B.u(1,0.0196078431372549,0.00392156862745098,0.050980392156862744,A.q)
 D.dBf=w([A.Od,D.bqH],x.O)
 D.e7L=new C.jy("disco","Disco Ball","Party time",D.dBf,D.vR)
@@ -29282,8 +29282,8 @@ D.dHI=w([D.bk3,D.blm],x.O)
 D.e7E=new C.jy("laurel","Laurel Victory","We did it together",D.dHI,D.lj)
 D.bjS=new B.u(1,0.12156862745098039,0.06274509803921569,0.2,A.q)
 D.brD=new B.u(1,0.027450980392156862,0.011764705882352941,0.050980392156862744,A.q)
-D.d7F=w([D.bjS,D.brD],x.O)
-D.e7O=new C.jy("ribbons","Silk Ribbons","Elegance in every step",D.d7F,D.lj)
+D.d7G=w([D.bjS,D.brD],x.O)
+D.e7O=new C.jy("ribbons","Silk Ribbons","Elegance in every step",D.d7G,D.lj)
 D.bsL=new B.u(1,0.023529411764705882,0.01568627450980392,0.00784313725490196,A.q)
 D.cT5=w([Ag.CV,D.bsL],x.O)
 D.e7B=new C.jy("kente","Kente Pride","Proud of our roots",D.cT5,D.lj)
@@ -29309,8 +29309,8 @@ D.dGA=w([D.bkn,D.blb],x.O)
 D.e7t=new C.jy("music","Music Party","Celebrate with us",D.dGA,D.vR)
 D.bmd=new B.u(1,0.16470588235294117,0.0392156862745098,0.22745098039215686,A.q)
 D.bzW=new B.u(1,0.027450980392156862,0.00784313725490196,0.047058823529411764,A.q)
-D.d9b=w([D.bmd,D.bzW],x.O)
-D.e7N=new C.jy("mandala","Royal Mandala","Harmony and unity",D.d9b,D.lj)
+D.d9c=w([D.bmd,D.bzW],x.O)
+D.e7N=new C.jy("mandala","Royal Mandala","Harmony and unity",D.d9c,D.lj)
 D.dql=w([Ag.CV,D.amO],x.O)
 D.e7H=new C.jy("sparklers","Golden Sparklers","Light up the night",D.dql,D.lj)
 D.e7D=new C.jy("city","City Lights","The whole city celebrates",D.aFF,D.lj)
@@ -29389,14 +29389,14 @@ D.i7j=w([D.bsf,D.bk9,D.a_m],x.O)
 D.aaj=new C.hl("royal_teal","Bahari ya Kifalme","Ukanda wa bahari juu wenye almasi \xb7 baa za bahari.",D.ecb,4294507511,4279510570,4279194199,D.Be)
 D.cCh=w([D.aa8,D.aa3,D.aa7,D.aa1,D.aa9,D.aac,D.aaj],x.Q)
 D.c4U=new B.ae(A.arE,16,null,null,null,null)
-D.beV=new B.wv(A.aU,D.c4U,null,x.l1)
+D.beV=new B.wu(A.aU,D.c4U,null,x.l1)
 D.bTW=new B.a_(58027,"MaterialIcons",!1)
 D.bZ5=new B.ae(D.bTW,16,null,null,null,null)
-D.beT=new B.wv(A.K,D.bZ5,null,x.l1)
+D.beT=new B.wu(A.K,D.bZ5,null,x.l1)
 D.bTX=new B.a_(58030,"MaterialIcons",!1)
 D.c2o=new B.ae(D.bTX,16,null,null,null,null)
-D.beW=new B.wv(A.dL,D.c2o,null,x.l1)
-D.cIk=w([D.beV,D.beT,D.beW],B.as("N<wv<qP>>"))
+D.beW=new B.wu(A.dL,D.c2o,null,x.l1)
+D.cIk=w([D.beV,D.beT,D.beW],B.as("N<wu<qP>>"))
 D.cNY=w([0,2.4,4.8,7.199999999999999],x.n)
 D.cQg=w([A.D1,A.hM],x.O)
 D.cQh=w([A.bf,A.bk,A.eu],x.O)
@@ -29423,8 +29423,8 @@ D.fg3=new B.y("plain","Plain")
 D.fbp=new B.y("framed","Framed")
 D.eXO=new B.y("web","With ngmy.org")
 D.f9o=new B.y("badge","Badge")
-D.d9S=w([D.fg3,D.fbp,D.eXO,D.f9o],x.L)
-D.e7c=new C.vB("logo","NGMY logo",A.q8,D.d9S,!1,!0,4)
+D.d9T=w([D.fg3,D.fbp,D.eXO,D.f9o],x.L)
+D.e7c=new C.vB("logo","NGMY logo",A.q8,D.d9T,!1,!0,4)
 D.bW2=new B.a_(63107,"MaterialIcons",!1)
 D.faf=new B.y("dashed","Dashed")
 D.f9X=new B.y("corners","Corners")
@@ -29465,8 +29465,8 @@ D.eWt=new B.y(4278326799,4278598442)
 D.eWv=new B.y(4278395929,4278258953)
 D.eWC=new B.y(4278599728,4278327826)
 D.dH_=w([D.eWt,D.eWv,D.eWC],x.x)
-D.da6=w(["\u269c","\u2756","\u2727"],x.s)
-D.ebV=new C.yz("Imperial Emerald",D.dH_,4293050997,4294699968,4294180856,3872254170,D.da6)
+D.da7=w(["\u269c","\u2756","\u2727"],x.s)
+D.ebV=new C.yz("Imperial Emerald",D.dH_,4293050997,4294699968,4294180856,3872254170,D.da7)
 D.eWw=new B.y(4278455076,4278918747)
 D.eWB=new B.y(4278587439,4278322714)
 D.eWP=new B.y(4279051376,4278455076)
@@ -29477,8 +29477,8 @@ D.eX2=new B.y(4279894534,4283041554)
 D.eXe=new B.y(4281008906,4279042307)
 D.eXm=new B.y(4284221976,4279894534)
 D.dLH=w([D.eX2,D.eXe,D.eXm],x.x)
-D.dbH=w(["\u265b","\u2766","\u2726"],x.s)
-D.ebR=new C.yz("Ruby Throne",D.dLH,4293378685,4294963145,4294964466,3874213833,D.dbH)
+D.dbI=w(["\u265b","\u2766","\u2726"],x.s)
+D.ebR=new C.yz("Ruby Throne",D.dLH,4293378685,4294963145,4294964466,3874213833,D.dbI)
 D.eWX=new B.y(4279371039,4281995100)
 D.eX6=new B.y(4280092723,4278714896)
 D.eXj=new B.y(4283045242,4279371039)
@@ -29506,15 +29506,15 @@ D.ebU=new C.yz("Midnight Brass",D.d_h,4291405148,4293975208,4294439914,387283756
 D.eXz=new B.y(4294703086,4293780428)
 D.eXv=new B.y(4294307549,4293187253)
 D.eXA=new B.y(4294966517,4293977807)
-D.dej=w([D.eXz,D.eXv,D.eXA],x.x)
+D.dek=w([D.eXz,D.eXv,D.eXA],x.x)
 D.dur=w(["\u269c","\u265b","\u2726"],x.s)
-D.ebX=new C.yz("Ivory Marble & Gold",D.dej,4289760572,4286209048,4280951062,3863625518,D.dur)
+D.ebX=new C.yz("Ivory Marble & Gold",D.dek,4289760572,4286209048,4280951062,3863625518,D.dur)
 D.eWK=new B.y(4278978566,4280555024)
 D.eX_=new B.y(4279504137,4278518530)
 D.eXg=new B.y(4281211923,4278978566)
-D.dbv=w([D.eWK,D.eX_,D.eXg],x.x)
+D.dbw=w([D.eWK,D.eX_,D.eXg],x.x)
 D.dG6=w(["\u2742","\u2726","\u265c"],x.s)
-D.ebS=new C.yz("Onyx & Copper",D.dbv,4291856987,4294365880,4294964718,3873885630,D.dG6)
+D.ebS=new C.yz("Onyx & Copper",D.dbw,4291856987,4294365880,4294964718,3873885630,D.dG6)
 D.cTT=w([D.ebY,D.ebV,D.ebP,D.ebR,D.ebW,D.ebT,D.ebQ,D.ebU,D.ebX,D.ebS],B.as("N<yz>"))
 D.a6W=w([0.8,1.6],x.n)
 D.cWn=w([A.aG,D.CW,A.ir],x.O)
@@ -29531,6 +29531,7 @@ D.fic=new B.y("triangle","Triangle")
 D.fc3=new B.y("hexagon","Hexagon")
 D.f91=new B.y("arch","Arch")
 D.Ew=w([D.f7L,D.aV5,D.fh_,D.fic,D.fc3,D.aV6,D.f91],x.L)
+D.d5u=w(["HOME: the first tab. It has the NGMY brand, the Helper AI, loans, and the tech frames: Neural Link, Signal Grid, Core Protocol and the Vault Channel arcade.","SIGNAL GRID FOR MEMBERS AND SIGNAL ALERTS: admins tapping Signal Grid get the paper trading agent; every other member gets the Trading Academy (lessons, live signals and the tutor). Each lesson has a 10 question quiz drawn from 14 questions, with the answers in a new order each time. For members a wrong answer gets one more try; wrong twice and that question locks for 5 minutes, then a different question with different answers takes its place (admins can always retry). All 10 questions right finishes the lesson, and progress is saved on the server. Finishing all 10 lessons unlocks signal alerts; admins always have them. A signal alert says ENTER UP (buy or call) or ENTER DOWN (sell or put), the market name, enter within so many minutes and the duration in minutes, and only comes for signals that are clear, still early and worked at least half the time lately on that market. Alerts come only for the market the agent trades today (SPY on weekdays while the stock market is open, BTC/USD on weekends), never for forex or other markets, and never an ENTER UP into a falling big trend. Every Live signal (the agent markets and all forex pairs) follows the same big trend rule as the agent: ENTER UP only when the slow average is higher than 1 hour ago and the price is above it, and ENTER DOWN only when the slow average is lower than 1 hour ago and the price is below it. Otherwise the card says UP BUT BIG TREND FALLING, SKIP or DOWN BUT BIG TREND RISING, SKIP. Alerts work like the other NGMY notifications: while the app is open or in the background, after allowing notifications. Every market has ONE decision, the same on the label, the big sign, the frame, the counts and the alerts: ENTER UP (buy) or ENTER DOWN (sell), UP or DOWN BUT TOO LATE (wait), UP or DOWN BUT WEAK (skip, because that move failed too often on this market lately), NO CLEAR DIRECTION (wait), or MARKET CLOSED. When it is ENTER, a big sign at the top of the card shows the direction, a live countdown in seconds to the start of the next candle (Enter in 0:36, then ENTER NOW at zero), and how long to trade for in minutes. The DECISION AND DURATION frame at the bottom repeats the decision in one plain sentence and the facts it is based on. The counts at the top are Going up, Going down and No direction. On the Signal Grid agent screen the paper balance moves with every win and loss (plus the open trade), on top of the Alpaca paper account, which itself stays the same because Version 1 sends no orders.","SIGNAL GRID TRADES AND CHECK NOW: the agent makes trades ONLY by itself, on the automatic check every 5 minutes on the server. The Check now button only looks: it reads SPY and Bitcoin fresh and shows what the agent sees (buy signal, sell signal, uptrend, downtrend, sideways, closed) in a sheet, and it never buys or sells. Under Start and Stop a line says when the last automatic check ran and when the next one runs. In the activity list a still holding line means the same trade is still open, not a new one, and automatic marks lines made by the agent itself.","SIGNAL GRID TRADING ACADEMY: the Learn button next to The rules it follows opens the Trading Academy with three tabs. Lessons: 10 short lessons (what trading is, reading candles, trends bullish bearish and sideways, moving averages, the crossover signal, RSI, stop loss and take profit, the daily stop and total brake, stocks versus crypto, practising like a pro), each with a See it live right now example from the real markets and a quick quiz; finished lessons are ticked. Live signals: the agent markets (SPY and Bitcoin; the one not traded today shows as not traded now) plus 18 live forex pairs (EUR/USD, GBP/USD, AUD/USD, USD/JPY, USD/CAD, EUR/GBP, EUR/CHF, EUR/NZD, EUR/TRY, GBP/CAD, GBP/JPY, CAD/CHF, CAD/JPY, CHF/JPY, CHF/NOK, AUD/CAD, AUD/NZD, USD/THB on real 1 minute prices; the agent does not trade forex), with filters All, Forex, Stocks and Crypto and a search icon at the top to find a market. Each card shows its reading (buy signal, sell signal, uptrend wait for entry, downtrend stay out, sideways no edge, market closed), a strength bar from sellers to buyers out of 100, RSI, the last hour move and plain reasons, refreshed every 20 seconds, with counts of bullish, bearish and sideways markets. Each card also shows timing: when the current up or down move started, how long such moves usually last on that market, about how many minutes may be left, enter within so many minutes or too late to enter, and how often past moves really went that way (worked X of Y; under 50 percent means worse than a coin flip). When a market flips, for example from bearish to bullish, its card shows JUST TURNED BULLISH for 3 minutes and a message appears. OTC prices at brokers are made by the broker and can differ from the real market. The market picked on the Signal Grid screen is remembered, so it opens where it was left even after closing the app. Ask tutor: ask any trading question; the app AI answers using the same live prices and readings as the agent and its rules, in plain words. The tutor conversation stays while you move between Lessons, Live signals, Ask tutor and the agent screen, and is cleared only when you leave Signal Grid. It is practice with money and signals can fail.","SIGNAL GRID PAPER AGENT: for NGMY admins, the Signal Grid frame on home opens the Alpaca paper trading agent (Version 1, read only, fake money). It runs on the server every 5 minutes, even with the phone off. Since November 22, 2026 it watches MANY markets at the same time: on weekdays 10 stocks (SPY, QQQ, AAPL, MSFT, NVDA, AMZN, GOOGL, META, TSLA, AMD) while the US stock market is open (9:30 AM to 4:00 PM Eastern Time, never on market holidays), and on Saturday and Sunday 4 coins (BTC/USD, ETH/USD, SOL/USD, DOGE/USD). Nothing is traded on weekday evenings. Every 5 minutes it checks every market on the day list in that same check and buys whichever gives a valid entry first (if several at once, the strongest), still one position at a time and up to 4 trades a weekday or 5 a weekend day in total. Each trade is 100 dollars of the stock or coin itself (no options). The top of the screen shows the Today watchlist: a small card for each market with its price, change and a trend badge (green up, red down, grey waiting); an info icon opens a popup listing the markets traded now. The Trades are automatic card shows which market the current or last trade came from. While it holds a trade it checks the exit rules every 5 minutes. A buy needs ALL of these: the fast average crosses above the slow average, the slow average is higher than 1 hour ago (the big trend is rising), and the price is above the slow average. It never buys into a falling big trend, even when the fast line crosses up. No new stock buys after 3:40 PM Eastern, and an open stock position is sold by 3:55 PM. A trade still open from before this change (like the ETH trade on November 20) keeps its exits checked but that market is never bought again. A row of market cards at the top shows each price, its change and a small line; tap a card to see that market on the big price and chart, with HOLDING or BUY SIGNAL tags on the cards. It compares a fast average (9 candles) with a slow average (21 candles) on 5 minute candles and logs what it WOULD do: would buy, would sell, hold or no action, with the reason. Version 1 places no orders at all. The rules (since November 22, 2026): about 100 dollars per trade, one position at a time. Each trade is 100 dollars of the stock (weekdays) or coin (weekends) itself; the SPY call option rule from November 22 was replaced the same night by shares for all 10 weekday stocks. Exits are in dollars: take profit when the trade is up 50 dollars, stop loss when it is down 50 dollars, plus the turn down signal and the 3:55 PM Eastern weekday close. Win and loss are the same size, so winning 5 out of 10 trades breaks even. Up to 4 trades a weekday and 5 a weekend day, a 50 dollar daily stop and a 100 dollar total brake that pauses the agent until an admin turns it back on. The screen shows each trade (for an option the strike, expiry and premium paid), the entry and exit price, the win or loss in dollars, the brakes, and the win rate of the 100 dollar trades as a percentage. The screen looks like a trading app: a big price with its change, a candle chart (1H, 2H or 4H, touch it to see the time and price) with the pink fast line, the purple slow line and the buy price, a small trend icon on the chart next to Trend lines (a green arrow up when trending up, a red arrow down when trending down; tap it to see the words), a purple Balance card (the balance, today and all time win or loss, wins and losses, trades today, the daily stop and the total brake), the balance card also shows each trade (100 dollars of a stock on weekdays or of a coin on weekends), take profit plus 50 dollars and stop loss minus 50 dollars (there is no separate Next trade card any more), and, while a trade is open, Your position (what you put in, what it is worth now, bought at, shares, a bar from the stop loss to the take profit), and Trades (each buy shows what was bought and put in, each sell shows the entry and exit price and the win or loss; the 4 newest are shown with a Show all button for the rest, and Agent activity works the same way). It also shows the paper balance, buying power, any open position, the current price, Start and Stop, Check now, the rules and the decision log, newest first. The Alpaca keys stay in Supabase secrets and never reach the app. Other members still see the Signal Grid pulse animation. UPDATE November 24, 2026 (all crypto and 20 trades a day): the main Signal Grid now watches EVERY active, tradable USD crypto pair on Alpaca (Bitcoin, Ethereum, Solana, Dogecoin, Avalanche, Chainlink, Litecoin and all the others), read from Alpaca each day, every day and 24 hours a day including nights and weekends, plus the same 10 stocks on weekdays while the stock market is open. A pair Alpaca delists is dropped automatically and named on screen. Every 5 minutes it checks ALL markets open at that moment in the same check and buys the strongest valid entry; the not-falling rule never relaxes (fast average crosses above slow, slow average higher than 1 hour ago, price above it). The old limits of 4 a weekday and 5 a weekend day are gone: the target and cap is 20 trades a day, every day, all markets together, counted as X of 20 and reset at midnight Eastern, with pace checkpoints 6:00 AM 4, 10:00 AM 8, 2:00 PM 12, 6:00 PM 16, 10:00 PM 19, 11:55 PM 20. A trade that hits no exit closes at its max hold, 2 hours; behind the pace new trades get 60, then 30 minutes, and from 3 behind it considers the top 5 valid entries instead of the top 3. If 20 can no longer be reached the screen says Pace stopped at N of 20, reaching 20 would require buying a falling market. Brakes widened: daily stop 100 dollars and total brake 200 dollars (were 50 and 100), because with 20 trades a day one bad trade could have ended the day; the screen explains this. A Trades today card under the Balance shows the counter, the pace line, the max hold now, any pace steps, today wins, losses and P/L, and how many crypto pairs it watches. Because Signal Grid now has all crypto, Scalper and Options trade weekdays only and their weekend coins are retired. PROFIT FIX November 25, 2026 (replaces parts of the update above): the night trades (HYPE, PAXG, GRT, YFI, SKY) almost all closed at 0 dollars or a small loss, because thin coins barely move, the entry fired in sideways markets, and winners drifted back to 0 dollars; the screen explains this. Crypto is now ONLY 15 liquid majors against USD: BTC, ETH, SOL, DOGE, XRP, ADA, AVAX, LINK, LTC, BCH, DOT, UNI, NEAR, ATOM and ARB (a major Alpaca does not offer as tradable is dropped and shown); the 10 weekday stocks are unchanged. A buy needs ALL FOUR: the fast average crossed above the slow in the last 15 minutes, the slow average is higher than 1 hour ago, the price is above it, and the momentum gate, the market moved at least plus 0.4 percent in the last 60 minutes (under that it is too flat and skipped). Of the markets that pass, it buys the one with the strongest 1 hour move. Exits: take profit plus 50 dollars, stop loss minus 50 dollars and the trend turn sell stay; NEW profit lock: once a trade is up 3 dollars a floor is set at plus 1 dollar (falling back to it sells and keeps the win), once up 8 dollars the floor rises to plus 4 dollars (checked every 5 minutes, so a fast drop between checks can close a little below the floor); NEW dead-trade exit: a trade still between minus 1 and plus 1 dollar after 45 minutes is sold; the max hold stays 2 hours; stocks still close by 3:55 PM. Cooldown: after a trade closes flat (between minus 1 and plus 1 dollar) that market is not traded again for 2 hours, and the screen lists the resting markets. 20 trades a day is now a MAXIMUM, not a target: being behind changes nothing (no shorter hold, no wider ranking) and no rule is ever loosened to reach 20. Under the trade history the screen shows Flat trades today X of Y closed, and every closed trade shows its exit reason (take profit, stop loss, trend turn, profit lock, dead-trade exit, max hold or 3:55 close). Brakes stay daily stop 100 dollars and total brake 200 dollars. Scalper and Options are unchanged.","SIGNAL GRID FAST SYSTEMS: since November 23, 2026 the Signal Grid agent screen (still the landing page, unchanged) has two small icons on the right of the header, next to the refresh button (a purple bolt for Options, an orange lightning for Scalper; a green dot means running, an orange dot means holding a trade) that open two more paper trading systems; back returns to the main agent. Running, Stopped or Paused for the main agent shows under the title. Admins get a phone notification for every trade any of the three systems makes (each buy and each sell, with the market and the win or loss), while the app is open or in the background with notifications allowed. All systems share ONE balance, shown on screen simply as Balance (the Alpaca practice account plus every closed and open trade of every system), on every system screen. The screens no longer say paper money or shared paper balance. Each system has its own Start and Stop, its own trade history, live win rate (wins out of closed trades), trades today, daily stop and total brake, and holds only one position at a time. The 30 minute law: every trade of these systems closes within 30 minutes; exit checks run every 1 minute on the server, and the hard close sells at the last check before 30 minutes. Picky entries: the fast average crosses above the slow average, the slow average is rising, the price is above it, AND the price is already up at least 0.3 percent in the last 15 minutes; no stock or option entries from 9:30 to 9:45 AM Eastern. Since November 24, 2026 (the 40 trades and learning update) both fast systems watch their OWN markets, none of the main agent markets. OPTIONS (bolt icon): weekdays ONE call when the trend is up or ONE put when the trend is down, on IWM, DIA, XLF, BAC, INTC, F, PFE, SOFI, HOOD, PLTR, COIN, XLE, T, VZ, PYPL, NIO, RIVN, SNAP, MARA, RIOT or UBER; slightly out of the money, at least 3 days to expiry, premium 5 to 150 dollars, and never a contract whose bid and ask spread is over 10 percent of the premium; exits plus 50 or minus 50 dollars; daily stop 500 dollars and total brake 1,000 dollars, wide on purpose because one options loss is 50 dollars, the real protection is the learning. Since the evening of November 24, 2026 both fast systems trade weekdays only: their weekend coins moved to Signal Grid, which now carries all crypto, and their screens say Weekend crypto moved to Signal Grid, this system trades weekdays only. STRICTER ENTRIES November 25, 2026 (both fast systems, after they lost almost every trade): the 5 minute and 15 minute trends must agree, no exceptions (a market that shows trends do not agree is untradeable); the market must have moved at least plus 0.5 percent in the trade direction in the last 30 minutes with the price above BOTH averages for a buy or call (below both for a put); no chasing, a market that already moved more than 1.5 percent in the last hour is skipped; 2 losses in a row in one market bench it for the day; 2 losses in a row in the system pause entries 20 minutes and the next entry then needs plus 0.8 percent in 30 minutes; losers are cut faster, down 15 dollars (Options) or 0.8 percent (Scalper) within the first 5 minutes with the trend already against it closes at once; Options prefer 5 to 9 days to expiry, never the same day, and skip spreads wider than 10 percent. Each morning the entry floor learns: entries just above the floor that won under 45 percent of their last 20 raise it 0.1 percent, over 60 percent lower it 0.1 percent, never below plus 0.5 percent; each screen shows Entry floor today. 40 trades a day is now only a MAXIMUM: being behind never shortens the hold or lowers the floor, and the screen says X of 40, waiting for a real setup, plus the Last decision (why the last trade was taken or skipped). CHART MARKERS November 25, 2026: on the Signal Grid, Options and Scalper charts the white box that covered the newest candles (it was the last price tag) is now a small tag in a margin on the right, and every trade shows as a thin dashed line at its candle with a small triangle flag on top: In and the price for an entry (in the system color), Out and the win or loss for an exit (green win, red loss). The candles always stay visible. OPTIONS FIX November 25, 2026 (Options won only 4 of 10 that day): the money is NOT changed, take profit plus 50 dollars, stop loss minus 50 dollars, early cut minus 15 dollars, premium 150 dollars or less, daily stop and brake the same. The only change is which contract it buys, so Options works like the Scalper: it buys only NEAR THE MONEY contracts (the strike closest to the stock price, within 5 percent), which move with the stock almost like owning it, instead of cheap far out contracts that barely moved and lost to the bid ask spread. The spread limit (10 percent of the premium, 7 percent after the wide spread lesson) and the 30 minute max hold (20 after the no follow through lesson) are unchanged. The Scalper is not changed at all. On the Options screen the contract list in the card of what it would choose now shows 4 contracts, 2 in a row, with See more for the rest. TAP A NOTIFICATION TO GO THERE November 25, 2026: every NGMY notification now opens the place it came from when it is tapped, on the phone notification and on the small card that drops down inside the app. Signal Grid alerts open Signal Grid, an Options trade opens Options and a Scalper trade opens Scalper (over Signal Grid, so back returns to Signal Grid; for admins), Civic Registry alerts (members, birthdays, registrar applications) open Civic Registry, News and announcements open News, game invites open Game Center, store sales and orders open NGMY Store, house work and House Care open Help and Insurance, new jobs open Media, money in or out opens the Profile wallet, and admin alerts (deposits, withdrawals, claims, loans, the domain renewal) open the admin dashboard. If the app was closed, tapping opens NGMY and then goes there after sign in. Anything else opens Home. SCALPER (lightning icon): weekdays 30 stocks (DIA, IWM, AVGO, NFLX, PLTR, COIN, MSTR, HOOD, SOFI, BAC, JPM, XOM, UNH, LLY, CRM, MU, INTC, F, SMCI, MARA, RIOT, CVX, PFE, T, WMT, COST, DIS, BA, UBER, SHOP), 100 dollars a trade, plus 2 percent or minus 1 percent; daily stop 50 dollars, total brake 100 dollars. Both aim for 40 trades a day each (a target, never forced or faked). The screen reads Trades today X of 40 with the pace checkpoints: 10:30 AM 7, 12:00 PM 15, 1:30 PM 23, 3:00 PM 32, 3:45 PM 38, 3:55 PM 40. Behind the pace, in order and each step shown on screen: new trades get a shorter max hold (20, then 12 minutes instead of 30), then the strength needed is lowered (from plus 0.3 percent toward a floor of plus 0.12 percent), then it tries the top 5 setups instead of the top 3. If 40 can no longer be reached without breaking a rule the screen says Pace stopped at N of 40. Entry rules, every minute, ranking ALL markets: NEVER relaxed, the 5 minute and 15 minute trends agree with the trade and, for a buy, the slow average is rising with the price above it (mirrored for a put). It skips a market that already moved more than 0.8 percent in 15 minutes (no-chase cap) and a choppy one (4 or more crosses of the fast average in 30 minutes). The ranking score adds the strength, trend agreement, the market own last 20 trades and the winning setup size; the screen shows the top 3 with the score breakdown, and each buy shows why. LEARNING: every closed trade is saved in full in a learning table (market, direction, times, prices, win or loss, exit reason, and the conditions at entry: the 5 minute, 15 minute and 1 hour trends, averages, strength, chop, setup size, and for options the contract, premium and spread). Every loss gets ONE plain reason shown in the trade history, for example Lost 50 dollars, Reason: entered after the move already ran (chased). The reasons: against trend, chased, chop, noise stop (stopped out then the price came back past the entry within 10 minutes), no follow-through (for options also when time decay did the damage) and wide spread. Lessons change what it does and appear in the Learning panel and the activity the moment they are applied: a market under 40 percent wins over its last 10 or more trades is benched for the day (benched 2 days in a row means a stronger setup the next day); 3 of the last 10 losses with the same reason apply a fix (chased: no-chase cap 0.5 percent; chop: skip at 3 crosses; noise stop: that market gets a 25 percent wider stop and 25 percent smaller take profit; against trend: the 1 hour trend must agree; options no follow-through: max hold 20 minutes and 7 or more days to expiry; wide spread: spread limit 7 percent); 2 losses in a row pause entries 15 minutes and the next entry needs 0.05 percent more strength, 3 in a row keeps it higher all day; weak setups losing raise the minimum strength, and a winning setup size is preferred when ranking. Each morning it reviews yesterday and shows What I learned yesterday in a few lines, and after every 10 trades it writes a review. The Learning panel shows the lessons active today (or No lessons yet, still learning this market), benched markets, the strength and max hold the next entry needs, and the last 5 loss reasons. Its markets shows every market with live price, today wins and losses, its last 20 record and BENCHED when benched. The win rate card shows today win rate and P/L. A market just sold is not bought again for 5 minutes. Weekdays 9:30 AM to 4:00 PM Eastern (no entries 9:30 to 9:45, everything closed by 3:55 PM), weekends the whole day. Paper only, orders disabled, no real money.","SIGNALS V2 (STRICT): since November 24, 2026 the Live signals in the Trading Academy (and the signal alerts) follow strict rules, after the first version went 2 wins and 8 losses on November 23. Signals only: nothing is ever traded, no broker is connected and no login is asked. The default answer is WAIT. A BUY or SELL signal needs ALL FIVE confirmations at the same time: 1. two timeframes agree (the 15 minute trend and the 1 hour trend point the same way); 2. price position (above both the fast and slow averages on the 15 minute chart for BUY, below both for SELL); 3. a fresh move (not already more than 1 percent that way in the last hour); 4. not choppy (fewer than 3 crosses of the slow average in the last 2 hours); 5. calm (no 5 minute jump or drop of 0.5 percent or more in the last 15 minutes). Each card shows BUY, SELL or WAIT, the time, the warning Built for a 15 to 30 minute expiry, do NOT use this for 1 to 5 minute trades, the five confirmations marked yes or no in plain words, and STRONG only when all five agree; anything less shows as WAIT with how many confirmations it has. Signals are given only at the checks every 30 minutes, at most 5 STRONG signals a day; a day with zero signals is a correct day. Every STRONG signal is graded 30 minutes later (WIN if the price finished its way) and shown in the Signal history with WIN or LOSS, never hidden or re-graded, with the record Last 20 signals: X wins / Y losses always on screen. Self brake: if the last 20 graded signals (at least 10) win under 55 percent, signals switch to WAIT only and the screen says Record too weak, signals paused until the pattern improves; it keeps grading would-be signals on paper and lifts after 10 straight paper wins. The screen always says: Signals are opinions from price patterns, not guarantees. Even strong signals lose. Signal alerts come only for STRONG signals actually given. Each card is labelled STRONG BUY or STRONG SELL (a signal given at a 30 minute check, all 5 confirmations), WEAK BUY or WEAK SELL (both trends point one way but not all 5 agree: shown so you know, marked do not enter) or WAIT (no direction). A STRONG signal has a live clock that ticks every second: Enter in 0:36 counting to the start of the next minute and BUY NOW or SELL NOW for its first 15 seconds, the entry window (5 minutes after the signal; after that TOO LATE TO ENTER so nobody jumps into an old signal), Trade for 30 min, and Signal closes in, counting down to when it is graded. The alert says to enter within 5 minutes at the start of a minute and to trade for 30 minutes.","TOOL HUB: the second tab. It holds the Business Card Creator, Menu Studio (restaurant menus and Bio link pages) and Business Essentials (invoices, receipts, flyers and other business papers).","SLIDES: the third tab. Presentations with many designs, an AI that makes decks, and Marriage documents.","NGMY HUB: the centre tab. Civic Registry, NGMY Store, Help Center and Insurance, Document Scanner, and the App Builder when it is switched on.","SEND MONEY LOCAL CURRENCY AND COUNTRY PICKER: since November 25, 2026 Help Center, Send Money shows a new row under Recipient gets: They receive, the amount in the local currency of the destination country (for example They receive: 983,969 TZS). It is the amount after all fees times the live rate from open.er-api.com minus a small NGMY margin of about 1 percent (like other transfer apps such as Sendwave), fetched when the screen opens and kept for at most 24 hours, with Rate used: 1 USD = X (the rate after the margin) and the update date in small text underneath. Shillings, francs, cedis, naira and similar currencies show whole numbers; others show 2 decimals. Without a rate it says rate unavailable right now, never a guessed number. The same They receive row is on the receipt, with the rate at the time of the transfer, and the receipt Transfer Summary labels are in bold so they are easier to read. The destination country is a searchable dropdown with every country: tap the arrow for the full list or type to filter (tan finds Tanzania, congo finds DR Congo and Congo Republic). Typing the recipient phone with its calling code picks the country by itself (+255 Tanzania, +243 DR Congo, +254 Kenya), but a country chosen by hand always wins, and a shared code like +1 is never guessed.","ADVISORS: the fifth tab. AI advisors you can chat with like real people. They help with jobs, applications, benefits and everyday questions, and they can answer in Swahili when you write Swahili.","CREATOR HUB: the sixth tab. Doc Share, Quote Calc, QR Generator, Play Zone, Kiswahili School, Recorder Studio, Video Studio and Phone Unlock.","PROFILE: the seventh tab. Theme, logout, legal pages and Worksheets (Projects, Cashier IOUs and receipts, and the Family Tree).","HELP AND SERVICES: the button top right of Home (where Growth Income used to be) is Help and Services (Msaada na Huduma) for members. It opens a payment page of paid help plans from the NGMY team, each a card with a title, a one-time price, a short description, a What this package includes list and a Pay button, in this order: Get Advice ($40: one advice session on WhatsApp or a phone call about buying, fixing, renting or selling a house, and the next steps), Buy a House We Help You ($125: the websites, finding a house with the rooms and bathrooms you want, talking to the agent, all the information before you buy, advice on price) and Become a Real Estate Flipper ($500, the course: where to buy cheap houses, finding houses online, the websites like Facebook Marketplace, Zillow and Craigslist, fixing things yourself to save labor money, a script for calling owners, and NGMY services including the home-maintenance plan). The top of the page is a rounded framed card (curved at the top and the bottom) with the title, a big English and Swahili flag button at the top right that remembers the choice, and three features in one row: secure card payment, Cash App and WhatsApp support. The plan cards are bright and colourful but light: a bright lavender card for Advice, a bright mint card for Buy a House and a bright peach card for the Flipper course, all with dark text so every word is easy to read. If card checkout cannot start, the admin (on the admin list or marked admin on the account) sees the exact reason from Stripe and what the saved Stripe key looks like (for example a publishable key, quote marks, or the wrong length, never the key itself), and members see a short message with a code (S401 means Stripe did not accept the key saved in Supabase) and are asked to use Cash App. Tapping Pay opens the same payment pop-up as Help Center House and Insurance (a dark card with a shining frame, the plan icon, the big price, what is included, a Pay with card button and a Pay with Cash App button). Visitors who tap the hidden Help and Services spot on the admin Bio link open the Help and Services page on ngmy.org with no login and no sign-up: the same plans, the English and Swahili flag, and both ways to pay. Visitors are not asked for anything in the app: they pay exactly like members. Pay with card opens Stripe straight away, and Stripe asks for their email, name and phone, which are then kept on the purchase; Cash App works the same way as for members, with the screenshot and admin approval, and the WhatsApp button on the receipt is how they reach the NGMY team. If something on the server is not ready, visitors only see a short message that it is not available right now, never setup details. No receipt link is made or shown: the receipt with the WhatsApp contact shows in the same visit after Stripe confirms or the admin approves, and the phone remembers the purchase so it shows again on that phone. One phone (or one member account) can have only one waiting payment at a time: tapping Pay again reuses that same waiting payment (the same Stripe page when it is the same plan, or the plan is changed on it), so the admin never gets the same person twice; once it is paid a new purchase can start, and while a Cash App payment waits for the admin the phone is told to wait until it is approved. Members who are logged in still open Help and Services inside the app as before. In the admin Help and Services list, visitor purchases show GUEST with their name, email and phone. Pay with card opens the Stripe payment page straight away, like Phone Unlock (the checkout is prepared while the pop-up shows, so the tap opens Stripe at once on iPhone, Android and computers, with no checking pop-up). After paying, Stripe brings the member back into the app and the receipt with the WhatsApp number and button opens by itself; cancelling on Stripe brings them back to the plans with no error message. Pay works two ways: Card with Stripe (confirmed by Stripe on the server) or Cash App (the same Cash App steps as House Care: a code in the Cash App note, send the money, add the screenshot; the purchase stays PENDING until an admin approves it, and a rejected payment shows a message that it could not be confirmed). Prices come from the server, never from the phone. After a purchase is PAID the member sees a payment complete page with a receipt (plan, amount, method, date, confirmation number), what happens next, the NGMY WhatsApp number written out (tap to call) and a Send on WhatsApp button with a ready message that has their name and the plan; the message can be changed before sending. The WhatsApp button never shows while a payment is still pending. My Purchases on the same page lists every purchase and its status. The flipper course purchase also turns on course access. The admin still opens Growth Income from the Home button; inside Growth Income, on the Growth tab, the dollar button at the top opens the same Help and Services page members see. In the admin dashboard, Help and Services lists all purchases (who, plan, amount, method, status), approves or rejects Cash App screenshots, and sets the WhatsApp number shown to everyone.","GROWTH INCOME: The Growth Income button (the wifi icon, top right of Home) opens Growth Income only for the admin; members see Help and Services there instead. members buy an investment plan and earn daily by clocking in, on work days only (Monday to Friday, there is no clock-in on Saturday and Sunday). The wallet shows the balance, deposits, withdrawals and a history of the last two months, with the balance before and after each move. Missing 3 work days in a month removes the investment plan (a new plan must be bought), and the count starts again each month; a warning shows after the 2nd missed day. Clocking in 30 minutes late or more takes 30 percent off the earnings for that day. The investment plans are $5, $20, $30, $50 and $100; $100 is the most expensive plan and nothing above it is offered.","KING AND QUEEN CROWN: a crown badge for special members. A King or Queen receives a daily crown reward of one dollar, and the receipt shows in the wallet history.","WALLET: one balance everywhere in the app. The server keeps the balance so every phone shows the same number.","LOANS: Loan Services is a community help service: it helps members when they need help, for example funerals, buying a car, car repairs or family emergencies. For now the Loan Service button (top left of Home) works only for the admin: everyone else sees the same icon but it cannot be opened. The loan calculator (amount, interest rate and repayment period to try, the whole cost and every payment, and a button to make the tried terms the real loan terms) is for the admin only. The How it works frame is a five-step timeline (Apply, Review, Funds, Repay, Released). A loan is applied for with collateral, repaid in weekly payments, and the collateral is released back to the member when the loan is fully repaid. The admin sets the interest rate, the biggest loan and the repayment period in Loan Center, Loan terms; nothing is written into the screens. Before applying, the member sees the full cost (amount, interest, total to repay, number of payments, each payment, repayment period) and must tap I agree; the agreement is saved with the application. The application asks what the member needs help with (Funeral or Burial, Buy a car, Car repair, Family emergency, Other need), the date needed, the collateral with its estimated value and photos, and an optional family or guarantor contact. A loan shows as Pending, Approved, Paid Out, In Repayment, Repaid, Overdue or Declined, and the member sees a gentle reminder about the next payment.","NGMY STORE: buy and sell items inside the app. Approved members can open a store.","CIVIC REGISTRY: the community system for the M'MBONDO community. It registers members with a Registry ID card, counts members by state, records contributions with receipts, and lets Authorized Registrars enroll families. Registrars can print the community roster as a PDF.","CIVIC BIRTHDAYS AND FAMILY: the registry records children and their ages, shows a birthday reminder two days before, and congratulates a child on turning 18. Members can have a nickname that others search for, while registrars see the real name.","CIVIC VOTING AND STATE WALLET: the community votes on decisions inside the app, and each state has a wallet showing its funds, spending and trust deposits so the money is visible to everyone.","LIGHTNING GROUPS: groups inside the Civic Registry where people give together. A person asks to join with a name, phone number, state and address, and the group owner approves. The group shows named contribution rounds, receipts, who gave, who missed and how many times.","JOBS AND HELP: help finding jobs, house repairs and house workers, a Help Center with insurance, and the Helper AI for support.","CORE PROTOCOL: a collection of studios for curious minds: Universe, Electronics Lab (the AI Inventor now lives inside it as the AI button at the top), Construction Lab (real 3D wiring, plumbing and a house), Discovery Lab (Body Explorer, a real 3D human you can turn and look inside), Toolbox, Reaction Lab, Spark Painter, Rocket Lander, Title Animator and Circuit Lab. (Molecule Maker, DNA Lab, Ecosystem Lab, Balance Lab, Gear Lab, Laser Maze, Light Mixer, Orbit Studio, Swarm Studio, Chain Burst, Marble Music and Orbit Sequencer and Cipher Lab were removed and no longer exist.)","CITY AVATARS: the people of My House are the real characters from the NGMY 3D viewer files (Xbot.glb the X Bot, Michelle.glb the Dancer, Soldier.glb the Soldier), kept in the app (assets/avatars) and drawn with their own skeletons and animations (the X Bot and Soldier stand and walk, the Dancer dances). Their skin pictures are painted onto the body faces, and the body is thinned to a few thousand faces so the game stays quick, so they look a little more faceted than in the viewer. The X Bot is the one who goes through the rooms on the house tour and that you steer outside; in the tour sheet (Play) a Who walks the house? choice switches the tour guide to the Dancer, the Soldier or a plain person. The residents are the three characters too: they stay in the house, some stroll out into the garden for a while and go back in, and a resident with an open call for help shows a phone icon in the name. In every view of My House you can turn the camera all the way round (360) by dragging, with no button needed; Look all round (360) only moves you to the middle of the room at a normal distance. Names no longer float over the people in the rooms: tap a person to see their card. Outside, in the garden and town, the sky behind is space with stars, a galaxy, the Earth and the Moon. The Dancer is played slowly and kept on her spot, and the Soldier now faces the way he walks.","MY HOUSE, THE HALL AND THE CITY: the hall is a wide lobby: three doors in the middle of the back wall (the living room, the kitchen, the first bedroom) with a big video-wall TV on each side showing NGMY ads, the other seven doors on the two short walls, a blue carpet with the NGMY logo, sofas, armchairs, plants, lamps and consoles. In the Tour sheet, Book a hallway tour plays a tour of just the hall. Tapping a door asks whether to open it, close it or go through it. Outlets, switches, doors with their handles, TV frames, wall trim and the wiring job room are drawn so they never disappear when the camera turns, and from outside the house its walls hide the room. The residents live in the city (the Garden is the whole city): they walk about the streets, those with a call for help stand with a phone and a Help sign, and tapping the hospital or the shop building (or the Calls, Hospital, Shop and People buttons, or Community) opens those services over the city. In the city a Walk the city button gives you the walking controls, and Build adds roads, buildings and other things. Nobody is placed in the rooms during the house tour.","WALKING THE CITY: in the Garden (the whole city) press Walk the city and a round stick appears: slide a finger on it to walk, further from the middle is faster, and the Run and Jump buttons make the person run and jump. Walk up to the front door of the house, the hospital or the shop and the person goes in; inside the hospital walk onto the blue mat to admit the sick and up to a bed to treat the patient, inside the shop walk onto the yellow mat for food and the purple mat for medicine, and walk onto the green mat to go out. Near an animal an Act button feeds it for a point, and near a car, ambulance or fire truck it lets you get in and drive it with the stick and park it. When somebody calls for help the phone rings with a call banner: Answer opens the calls. Phone, hospital, shop, animals and cars are all in the city, and the hall of the house shows only three doors: the other rooms are reached from the map or from their own door.","GIG WORK BACK BUTTON AND SMOOTH CITY WALKING: on the job screen of a house gig in the city (the room with the phases Rough-in, Drywall and Devices) the tray now starts with a Back button, before Devices. One tap, from any phase or step, takes you back to the real room (the house or the office in the city) where every spot shows a red frame if it is not fixed yet and a green frame once it is fixed. Nothing of the work is undone: tap a red frame there to carry on where you left off. Walking about the city is now smooth: the city is no longer built again every two seconds when the townspeople move (only the little labels over them move), and each step is measured from the time of each frame, so the person walks at one even speed without stopping and then jumping ahead. The billboards and ad screens of the city show their ads from every angle: the game now keeps a picture for every screen (before it kept only 48, so where more were in view they went black), and a screen that has never been seen gets its picture straight away.","ELECTRICAL SAFETY SCHOOL: every wiring lesson and job is judged by one safety engine. A job is CORRECT only if the connections are on the right terminals, complete and safe; a device that works (a TV that plays, a fan that spins) is never proof of safe wiring. Swapped hot and neutral, a missing neutral or ground, neutral used as ground, hot touching ground, loose or bare wires and a fan on a plain box are all UNSAFE and can never pass. Results are CORRECT, INCORRECT, UNSAFE, INCOMPLETE or REQUIRES VERIFICATION. The lessons have Learn (a wrong wire is refused and explained), Practice (anything is allowed and power-on shows the consequence with arcs, sparks, smoke or flames) and Test (silent, graded on submit with score, explanations and violations). The wiring job has a Test mode switch and Submit for inspection in its settings. A Wire guide lists U.S. wire colors, exceptions and the rule to verify. Diagram lessons (three-way switch, fan with a light kit) are in the Construction Lab menu.","CITY LIFE AND THE HALL, UPDATE: seen from outside the house, the walls on your side are left out (like a doll house) so the TVs and the logo carpet are never hidden at any angle, and the TV pictures also show when seen from behind. The house outside has a big wide NGMY poster on the back wall and different framed posters on the sides. In the city every resident is busy with a real job (the nurse on duty at the hospital, feeding the animals, teaching at the school, washing the car, cooking, resting on the bench, watering the flowers), with props such as steam, grain and water, and a small name for the activity. The city has many more houses. Inside the hospital there are a nurse, a doctor and patients lying in their beds, and you treat them by walking to them. A Full screen button in the city turns the game on its side like a video and keeps only the stick, Run, Jump and Act buttons. When somebody calls, a phone-call screen with a green Answer and a red hang-up button appears; answering opens a text message with what the person needs, a button that shows where they are and a button that takes you to fix it.","WIRING CONTROLS, UPDATE: in a wiring lesson or job, tap a house wire to pick it up (it glows), then tap the screw, wire nut or fixture wire it joins and they connect; tap a joined wire, nut or screw again to take it off. Ceiling lights and fans are shown from the side so the house wires, fixture wires and nuts are all in view. Swiping up looks up and swiping right turns right in every 3D view. The wiring job has Look up (from the floor to the ceiling) and Behind the TV buttons, the Voltage tester sits at the end of the tray where Unplug was, and tapping something plugged in pulls the plug (a TV no longer opens full screen). The house has a Look up at the ceiling button. The Construction Lab menu has a new Safety inspection job (a test job marked on submit). The plumbing sink, basin, mirror and shut-off valves are bigger and look more like a real bathroom sink.","LESSON ROOMS, UPDATE: every lesson room is now big and bare (no furniture, no bathroom fixtures in the electrical lessons), so the outlets and the switch are in the open and nothing hides them or the TV. The wall TV is big by default (Cinema 150) and the TV button lets you choose the wall it hangs on: back, left or right.","CITY AND PLUMBING, UPDATE: the city is now a big town (1800 by 1400) with streets both ways and houses spread over nearly all the land; far-away houses are not drawn while you walk close by, to keep it quick. The Full screen button sits in the row with the door buttons next to Living room. The top buttons are smaller. The Construction Lab menu no longer has the Learn mode and Practice mode buttons or the Community card (the community lives in the city). Seen from outside the house, a whole wall is left out or kept, never half a wall. In the lessons and the wiring job the wall, studs, box and cable cannot be tapped, only the wires and screws. The plumbing job now shows a blue Next box that says exactly what to do, with a Show me button that picks the tool and turns the view to the spot; it shows only the parts the job needs; and a leak shows big drops, a puddle and a red LEAK label that names the joint, with the instruction to turn the water off and tighten it with the wrench.","CITY ADS AND TRAFFIC: the city has about a dozen billboards along the streets, each playing a different NGMY ad (new ads for NGMY Jobs, Loans, Kiswahili School, Civic Registry, Core Protocol, Build and Fix and Create, plus the NGMY app ads), big houses with two big TVs on the front that play ads too, and a huge billboard behind the main house with the NGMY logo and New Global Movement for Youth. Big buses and big police cars with flashing lights drive themselves up and down the streets, each with a billboard on both sides playing an ad, and two helicopters circle in the sky pulling banners that play ads. The sign that says how many rooms still need work is at the top of the house, above the roof. Every person in the city is a different colour.","BACK BUTTON AND KNOCKOUTS: the round back button in the corner of every construction page (jobs, lessons, the city) fades away three seconds after the page opens, so it never covers the work; two quick taps where it was bring it back for another three seconds. In Wiring a house, putting a box on a stud closes the view in on it and shows its two tabs; tapping a box does the same, tapping an orange tab breaks it out (green tabs are out already). With the Cable roll, tap the box and then tap the knockout the cable goes in through (a closed tab is broken out for you) and the cable rolls in from the panel through that knockout. Tap a box that has power to start the next cable from it (it leaves through a free knockout); tap a box that has its cable to pull it out.","WIRING A HOUSE, THE FULL VERSION: after a box is on a stud, the Knockout tool closes the view in on the box and you break out its little round tab (a box needs one open knockout for each cable that comes in or goes on). The Cable roll pulls the cable from the breaker panel through the drilled studs; to go on from one box to the next (an outlet to another outlet, then to the switch) tap a blue box that has power first, then the next box, and tap the panel to start from it again. Then pick a device (Outlets, Switches or Lights groups) and tap a box that has its cable: the close-up opens where you connect each wire to its screw, push the device in and put the plate on. The Breaker button turns the power on and tests every finished device; flip a finished switch with Look to light the ceiling; plug in TVs, phones, a lamp, a toaster, a hair dryer, a washer, a dryer or a range from the TVs, Phones and Appliances groups. The tools are in groups: tap a group button (TVs, Switches, Outlets and the others) to open more and Back to return. The Hint button in the Wiring a house and Hanging drywall lessons shows the next step and lights the place; a hint costs 2 stars and a job finished without a hint earns 1 star (the same stars as the city).","WIRING A HOUSE AND HANGING DRYWALL: two big lessons in the Construction Lab Lessons list, just before Learn the trades. Wiring a house is a bare room of four framed walls with a door, a window, ceiling joists and a breaker panel, no drywall. Pick Outlet box, Switch box or Ceiling box and tap a stud or a joist; pick Drill and tap a stud to drill the hole the cable goes through (20 inches up), or the top plate over the switch; pick Cable roll and tap a box and the cable unrolls from the panel through the holes. The cable cannot go through a stud with no hole and never crosses a doorway; the light is fed from the switch through a hole in the top plate. Tasks: an outlet on each wall, a switch beside the door, a light box in the ceiling, all with cable. Hanging drywall is the same room already wired: hang the ceiling first (cut the narrow pieces with the Cutter first), then the walls, screw every sheet, cut the holes for the boxes, the door and the window with the Saw, put corner bead on the door and window, then for each surface mud, paper tape, two more coats with drying between, sand, and prime with the Roller. The tools, the mud bucket, the tape rolls and the stack of sheets lie on the floor. The Whole room button shows the room from above with the near walls left out, and Inside brings you back. Every tool lies on the floor of the room (the cable roll and the drill; the stack of sheets, saw, mud, tape, knife, screw gun, T-square, sanding pole, corner bead and the roller): tap it in the picture to pick it up, as well as choosing it from the list, and the message says what to do first when it has nothing to work on yet. A double tap on the floor or a wall walks you over there, also from the whole room view. When you tap a wire in a device close-up the view turns to the side of the device where that wire goes (silver side, brass side, or the green screw from the front). In Wiring a house a tap on the plug or the cord of a TV, phone or machine pulls the plug out of the outlet. The marks that show where a tool works are bright balls that can be seen from every side, all the tools are on the screen at once, and Drill the lit drills every stud the cable still needs in one tap.","WIRING BY HAND AND TAP ANYWHERE: in Wiring a house the power does not go on to the next box until you have connected the wires in the first one yourself: put a device in the box (Outlets or Switches), open its close-up and join each wire to its screw. Only then can the Cable roll start the next cable from that box (a box whose wires are not connected only says so when tapped, and a second tap pulls its cable out), and the light only gets its cable once the switch is wired. The Hint button says so too. A double tap anywhere in the room, also when looking up at the ceiling or down at the floor, closes the view in on that spot (on a box when one is there), in the Wiring a house and Hanging drywall lessons. The knockouts are drawn like real ones: a flat strip on the edge of the box with a round punched tab (two pressed rings and a dimple), and a black hole with a torn edge and the bent tab hanging when it is broken out; a thin ring in orange, green or grey shows the state of the tab in the close-up. The tool buttons of Wiring a house are small square buttons in two rows; an open group (Outlets and the others) shows two buttons in every row. The back button of a device close-up inside a job stays on the screen; only the one that leads back to the lab fades.","LESSONS ARE SAVED: what you do in Wiring a house, Hanging drywall, the device close-ups (outlets, switches, lights, fans) and the P-trap and faucet lessons is kept on the phone, also when the app is closed; opening the lesson again shows it just as you left it. The Diagram lessons keep your picks too. It is cleared when you finish the lesson (the house wired, the drywall finished, the device done) or press Start over. In Wiring a house, putting a box on a stud no longer moves the view (tap the box to look closer), the cable roll and the drill hang on two shelves on the wall beside the window (the view starts facing that wall), and the tool buttons are small squares in two rows of seven: Boxes, Outlets, Switches, Lights, Look, Drill, Cable roll on the first line and Breaker, TVs, Phones, Appliances, Knockout, Hint, Start over on the second, and the small counts (cables, devices, feet) sit in a little frame between the title and Steps.","OUTLET LESSON ROOMS: the room of an outlet lesson is named after the thing being fixed in a few words (Dryer outlet 4-wire, Range outlet 3-wire, Washer outlet, no longer Faucet), the outlet in it is drawn exactly like the one on the wiring bench before it is wired (a round dark receptacle on a cream plate with the slots of its type: the L neutral, the two hot blades and the ground hole of the 14-30 and 14-50, no ground hole on the 10-30 and 10-50, the T slot of the washer; a GFCI with TEST and RESET; an isolated ground with its orange triangle; the 240 volt only outlet with its two flat blades and ground hole; the smart switch with its blue light; the switch and outlet in one with its small outlet under the rocker; the plate is cream before and after the wiring). The wiring bench, the framed house of Wiring a house, the rooms of the jobs (the outlet and switch a job asks for look like that kind) and the small house of the service calls all draw the same faces), a search icon sits by the title where you type dryer or range and pick it to plug it in, and under the buttons are all the equipment whose plug fits that outlet (the dryer fits a dryer outlet, the range a range outlet, the washer its own, lamps and TVs the normal ones). Equipment is plugged in only after the outlet is wired.","NOTHING DISAPPEARS ON THE BENCH: every face of the wiring bench is drawn from both sides, so from behind or from inside the open box nothing goes missing or can be seen through. THE STRIP AT THE BOTTOM: on iPhone the engine measures the page by documentElement.clientHeight, which can stay smaller than the visible screen after the keyboard has gone; index.html now reports the visible height (visualViewport) when it is taller, so the app is drawn to the very bottom.","BENCH: NO SCREWS SEEN THROUGH, NO HOLES IN THE WALL, A ROOM AROUND IT: screws, slots and plates on the outlet or switch are drawn on top only from the side they are mounted on, so from the other side the body hides them (no screws of the far side seen through the outlet). The wall is one front and one back surface with a real opening for the box, so no seams show as holes or stripes when the view turns. A floor, a ceiling and two side walls stand around the bench, so turning never looks out into black nothing.","BENCH SEEN FROM ANY ANGLE, ESSENTIALS TILES, OATH PAPER PER STATE: on the wiring bench everything behind the front of the wall (the box, the cable, the ends of the wires inside the box) is drawn before the wall, so from the side the wall hides it and it shows only through the opening, as in a real wall; before, the box and the cable showed through the wall when the view turned. In Business Essentials the top frame is its own row and the tiles sit under it, so they never scroll up into it. In NGMY Slides the app admin first chooses the state, then opens, edits or creates the Hati ya Kiapo cha Uongozi of that state (one paper per state).","CIVIC REGISTRY ID AND THE LEADERSHIP OATH PAPER: the ID icon and the member name at the top of the Civic Registry follow the same rule as the ID card on the home page and come from the account in the database, so they no longer disappear after the app is closed, reset or reinstalled (a member removed from the registry still gets no ID). Hati ya Kiapo cha Uongozi in NGMY Slides can be deleted only by the app admin (Delete for everyone): it is then gone for every user on every phone, an old copy can never be saved back, and only the admin can create a new one, with the Create Hati ya Kiapo button in NGMY Slides.","BUSINESS ESSENTIALS KEEPS WHAT YOU TYPE: notes, notebooks, contacts, quick tasks, medicines, site map, hotlines, Bible words, My Vault list and Where I Put It now save into the large storage of the device (IndexedDB) with a copy in the small storage when there is room. Before, everything went into the small browser storage, which the rest of the app also fills; when it was full new entries silently failed to save, and one damaged note could make the list look empty so the next save wiped every note. Now a damaged entry is skipped instead, and if a note cannot be saved a message says so. Every Business Essentials page shows its name in a frame in the middle at the top, like the Construction Lab and Core Protocol, including Create a note.","LEARN ENGLISH (DICTIONARY AND PRONUNCIATION): since November 27, 2026 Business Essentials has a Learn English tile in the place where Paint Mix was (Paint Mix was taken out of Business Essentials). Type one English word and tap Search to see the word, how it is written in sound symbols, a big speaker button that plays a real voice saying it (or the phone or browser voice in American English when there is no recording), and its meanings grouped as noun, verb and so on, each with an example sentence in italics and similar words as small chips. Save word keeps it in My Words for logged in members (stored online, only you see yours). Recent searches shows the last 10 words. A Word of the Day from 90 everyday words (work, money, house, health, family, appointments, driving) changes each day and is the same for everyone. It uses the free Dictionary API with no key, sends only the word, is English only (no translation) and has no money, points or payments.","CORE PROTOCOL TITLE AND PROTECTED FIXES: Core Protocol now has its name in a frame in the middle at the top with the back button at the side, like the Construction Lab, and the page slides up under the clock. The fixes for the black bar and the approved page layouts are protected: the website is only published when a set of checks confirms they are all still in place, so they cannot be undone by accident.","NO BLACK BAR AT THE TOP OR BOTTOM ON iPHONE: in Safari and in the app saved to the Home Screen the app is no longer pinned to the screen (Safari cut a pinned layer off above its bottom bar and filled the rest with black); it now runs to the bottom edge of the screen, under the Safari bar, with the menu kept above the bar. Pages whose list used to stop below the clock (a dark band at the top when scrolling up) now let the list slide up under the clock, like the Advisors page: My Profile, NGMY Slides, Invest, Documents, Construction Lab and its lessons, Doc Share, Local Growth, Account, Market and Worksheets.","THE BLACK BAR AT THE BOTTOM AFTER TYPING: on iPhone, when the keyboard closes, iOS can leave the page pushed up a little without saying so; the app is the right size but sits too high, and the empty page shows as a dark bar along the bottom. The page now puts itself back in place as soon as typing ends, whenever the visible area moves, and with a light check twice a second while nobody is typing. PHONE UNLOCK: the Phone (paste a YouTube or any video link and it plays) is now a small round button right beside the X at the top, instead of a big card in the list.","CONTRIBUTION POP-UP AND THANK-YOU: the home pop-up that asks for a contribution never comes to someone who has contributed to the campaign going now. A contribution is recognised the same way the registrar report does it (the email of the record, the member email written inside it, or the registry number), the list is read from the cloud strictly (if it cannot be read nobody is asked), and the phone remembers that the person gave to this campaign. A member counts as contributed however their app login is linked to their registry record: the same email, the registry number, the linked app email set with the ID card, a granted ID card with the same phone, the app login the registrar writes into each contribution, or the mark the registrar puts on the member record (gave this much to this campaign). Instead of the ask, twice a day when the app opens (once before noon and once after noon), until the contribution is over, that person gets a Swahili orange pop-up, Hongera, with their name in a gold frame (MCHANGIAJI), the amount they contributed and what it was for.","TURNING ROUND THE DEVICE: on the wiring bench (outlets, switches, lights, fans and the others) the view can be turned to the left or the right as far as the back of the device, but not all the way round; once the view is behind the wall the wall is left out so the back of the outlet, the box and the cable can be seen.","LOGIN AND BOTTOM OF THE PAGE: the login logo and title paint correctly again (two ring gradients with three colours had no colour stops, which newer Flutter refuses to paint, so the login looked broken; the same was fixed in the Vault games), and in a browser tab the page now follows the real visible height (100dvh) so no dark strip is left at the bottom.","CONTRIBUTION POP-UP: when the app opens (and when it comes back after eight minutes or more), a member of a state that has a contribution (help mode) going, inside its circle (all members, a city or a room), who has NOT contributed to that campaign yet, gets a big rounded pop-up in the middle of the screen with space at both sides. The pop-up is all in Swahili and orange like Help + Insurance, with fine lines at the back, a band of light, floating sparks, a ring turning round the badge, a shine on the button and things sliding in one by one. The two buttons at the top are Fungua Usajili wa Raia (goes straight to the Civic Registry) and a round Close button. Below: the name of the state, what the contribution is for (the heading asks Mchango huu ni wa nini?), and where to send it (Cash App opens, Zelle and the phone number with dashes, tap to copy or call). A member who has contributed to the campaign that is going now never gets it, and one who gave to an earlier campaign does; it cannot be told offline, so then it does not show. The Civic Registry itself is unchanged and still shows the campaign.","ZOOM IN A ROOM: in every room view (houses, jobs, lessons) the plus and minus buttons, the mouse wheel and the pinch go toward and away from what the middle of the screen looks at (an outlet, a switch, a wall), not toward the middle of the room.","WALLS, PEOPLE AND BILLBOARDS: in the device close-ups the wall is wide and tall and drawn in tiers (studs, then wall, then the device), and the view cannot go behind or far to the side of the wall, so nothing shows through it. The three city characters are kept for offline from the first visit and a character that could not be read is tried again every twenty seconds. Every billboard in the Billboard Studio now stands in a place: footings, braces, a catwalk with a rail and ladder, lamps on arms, beacons, a service hut, a fence, a pickup truck, cones, bushes and flowers, and each kind has its own extras (highway barriers, a road and cars; a tower ladder, bands and a big beacon; neon tubes and a glowing street with a diner; a stage with speakers, a lighting truss and a crowd barrier; two stone towers with flags and torches and a paved way for the gate).","PHONE VIDEO WALL ON A PHONE: when the Videos app opens the wall of four phones on a real phone (iPhone, Android), the phones of a set take turns so the browser is never asked to hold four video players at once (it used to close the page): a video file plays on two phones at a time and YouTube or Vimeo on one, the others say Waiting its turn, and the next ones start when these finish, set after set. On a computer all four play together.","TV PLAYS ALL CHANNELS AND SCREW POP-UPS: the lab TV now goes through its channels by itself, one after another, ten seconds each (one whole advert), and round again; CH plus and CH minus still jump, and the apps screen stops the round while it is open. In every device close-up (outlets, switches, GFCI, lights, fans and the others) two quick taps on a screw or nut that has no wire open a framed pop-up in the middle of the screen: the wire that goes there, why it has none (a spare screw, a LOAD screw under tape, the ground that must never stay empty, or a wire not put on yet) and a reminder.","TV ADVERTS AND BIGGER SCREENS: in the Electronics Lab a screen part (TV, phone, laptop) tapped four times opens the Resize sheet, and it can now be made up to five times its normal size (twice as big as before). On the lab TV channel 1 stays the NGMY Tree Story, and channels 3 to 5, 7, 9 and 10 are NGMY adverts drawn live: Construction Lab (a house goes up), Electronics Lab (current round a circuit to a bulb), Advisors (chat bubbles), Game Center (coins and a game pad), Vault (the vault door opens on gold) and Studios (coloured tiles pop in). The Construction Lab page header is a small framed card in the middle with the back arrow at the side. The Resize sheet is a card with a live preview of the screen, buttons 1x to 5x, a slider and a Done button. The adverts on the lab TV are little ten second movies of four scenes each (what it is, what you do, what you get, then an end banner with ngmy.org): Construction Lab, Electronics Lab, Advisors, Game Center, Vault, Studios, Business Cards and the Store (channel 2), on channels 2 to 5 and 7 to 10. TV channel 6 is Spark Adventure (Sparky the spark runs round a circuit board with a battery, a switch, a resistor, a capacitor and a bulb, with captions) and channel 8 is an NGMY Business Cards advert.","CITY DOORS, ARROW, ELEVATOR: walking through a door takes you in again (no button). The arrow above the player shows only when the view is zoomed far out, and there is no ring. The houses stand far apart (more than two house widths between them). When the elevator doors open you now see a lit lobby with TVs and a sign, not a black space. In the lobby the elevator doors shut completely, carry NGMY on the left door and ELEVATOR on the right door, and open onto a lit inside with nothing in front of the doors. During the ride the camera stays inside the car, which now has a back wall, so the person never disappears when you turn the view.","CITY WALKING RULES: you go into a house, hospital, shop, store, school or any building by walking through its door. The view never zooms or turns by itself: your zoom and angle stay as you set them when you go into a building and when you come out, and inside a building the camera only stops at the walls. A bright arrow shows where you are when the view is zoomed far out. The houses stand much further apart. The NGMY stores and the NGMY licence offices have a big sign on the roof, facing front and back. The city remembers where you were: the street spot, or the building you were inside, and puts you there when you come back; the Neighbourhood jobs button now opens the city itself instead of the first unfinished room of the house.","MACHINES AND WIDER ROOM VIEW: after the laundry or kitchen job the room items now include a washing machine, a dryer and a kitchen range to plug in; each only fits its own outlet (washer 5-20, dryer 14-30 or 10-30, range 14-50 or 10-50), and when it runs the washer and dryer show clothes tumbling and the range burners glow. In the house the Plug in list has them too. In any room, when the camera cannot go back any further because of the wall, zooming out widens the view so you see more of the room and still stand inside it.","LESSON HELPERS AND WATER: in the electrical lessons, picking a wire turns the device to the screws that wire belongs on: the white neutral wire shows the silver screws, a hot wire shows the brass screws, and the ground wire shows the green screw in front. Tap the name of a wire, a hose or a drain piece twice and the place it goes glows for a few seconds. In the faucet lesson tap the red or blue valve handle to turn it by hand; an open valve with no hose sprays, and a good line pours a clear stream into the basin with ripples. In the drain lesson tap the sink once the drain is built to run or stop the water. The Diagram lessons page is a picture: pick a wire on the left, tap its place on the diagram and a coloured wire is drawn between them.","SINKS IN THE PLUMBING LESSONS: the drain lesson and the faucet lesson now show a real sink: a counter with a hole, a white or steel basin sunk into it with a drain, a faucet with two handles on a flat plate behind it, and an open cabinet under it. The counter pieces leave out the faces that touch so no dark gaps flash at any angle.","CONSTRUCTION LAB ZOOM AND LESSON SEARCH: in any room of a job or lesson you can pinch or scroll back as far as the room allows while the camera always stays inside the house (it never goes out through a wall or the ceiling), and you can still turn all the way round. In the Construction Lab the LESSONS line has a small search icon on its right; tap it, type a word such as dryer or sink, and only the matching lessons stay. Tap the icon again to close the box. Only the lessons are searched, not the jobs.","NEIGHBOURHOOD WORK AND TRADE: every building in the city can be walked into (hospital, shop, school, fire station, every house and big house), and each has its own job done by walking onto a mat: teach the class at the school, check the equipment at the fire station, sell what you carry at the market stall in the shop. The buildings are about half as big again, and the houses stand well back from the streets so there is room to walk beside the road. Electric poles carry wires along the streets with street lights on them, and street lamps stand between the poles. From time to time a street light goes out (it is dark with a red sign) and a neighbour rings because a house has no power. A street light is fixed with the real ceiling-light wiring lesson (black to black, white to white, ground to ground, then the cover); a house is fixed by walking in and onto the red mat at its breaker panel, which opens the wiring job. Fixing earns points. Crates of goods lie about the farm: pick one up with the action button, carry it to the shop and sell it at the market stall, then come back for more. In Build mode a house, big house, shop, billboard, car, tree, bench or crate can be sold for points. Full screen: double tap the two buttons to hide them, double tap where they were to bring them back. The controls are raised from the edges of the phone. The small buttons beside the zoom buttons flip the up-down and left-right swipe, and the choice is remembered. The Construction Lab menu has the jobs first (with a new Neighbourhood jobs tile) and the lessons and reading last. Double tap anywhere in the house, a room or the city and the camera takes you to that spot, like a map. The city has fewer cars: two buses and two police cars drive round two loops of road and never turn back, and every junction on the loops is a roundabout. In the wiring job a plugged-in TV is not a button: go behind it and tap the plug on the wall to pull it out. Pulling a switch or outlet out of the wall keeps it there (only a burnt one is thrown away so a new one can go in). Every billboard has a picture on each side, so nothing is upside down or backwards from behind. The buses and police cars are bigger, with big billboards. In the city the phone rings at least once a minute: a house with no power, a street light out, or somebody sick who must be taken to the hospital desk. A room whose wiring is right has no red boxes left, even if the final test was not run. Swiping left and right turns the view the way your finger goes. The house tour sheet has a new design. Full screen inside a room puts you inside it, like a normal house. Getting out of a car puts you beside it, never inside it, and a person who ends up stuck is moved out. A dark house shows its breaker panel, outlet and switch with red frames, and tapping a red tag (No power, Light out) takes you to that house or street light. The city no longer redraws itself every two seconds, and nothing happens in the city while a job page is open. Work comes one job at a time from houses chosen by chance: while you work no new call rings, a job you put off with the Later button waits on a list and starts when you leave the house you fixed. Turning calls down or not answering counts as a miss; two misses in a row bring a call from the City office, three close the game for 5 hours. The Hide tags button (next to Full screen and Rotate) hides the red tags and the rooms-still-need-work sign. Every outlet, switch and ceiling light or fan in a room is marked fixed on its own as soon as it is wired right, so only the ones still to do keep a red frame, and the sign over the room names what is still to wire. A call opens as a card in the middle of the screen (it turns with the full screen game) with Show me the way (a yellow dashed line on the ground and a tall yellow beam lead to the place), Take me there and Later. A Drone button gives a film of the city from the air: choose the whole city, billboards and the NGMY logos, houses (and inside a big one), the hospital, shop and school inside, or the traffic. The hall has a camera in each corner: tap one to look from there. The Kiswahili School ad has a long conversation, three exchanges a play and new phrases each time. In a house with no power in the city, tap the breaker panel, the outlet or the switch (or their red frames) to start the wiring job straight away. The drone is one smooth flight with no cuts: it starts high, comes down and passes in front of each billboard and round its side, never going into it, and the houses and the buildings are flown past the same way before it goes inside. Indoor furniture is smaller, a TV never stands on a cabinet or the floor (TVs hang on the wall), and a wardrobe, shelf, lamp or console is moved aside so it never hides the TV on the wall. The city land is much bigger (2600 by 2100) with houses behind my house, down both sides and over every green stretch, each with room in front of its door so you can always walk up to it, and a longer street system. Downtown, at the south end, has NGMY office towers, the NGMY company building, NGMY stores, NGMY gas stations and a second NGMY hospital; the stores and gas stations can be walked into like a shop. The biggest billboard, NGMY Town, stands over the middle road, and a NGMY Town billboard stands at each corner of the land; every sign has a picture on both sides. The drone passes each billboard slowly in an arc of about three seconds, goes round all the signs and follows the helicopters to show their banners. Swiping now turns the view the way the finger goes: swipe right looks right, swipe up looks up (the choice is saved under a new name so old choices do not interfere). The message at the top is placed under the buttons in full screen. Nothing in the city is switched off because it is far away: the houses, the billboards and the signs stay on, seen from the drone or from the ground. Every tower and the NGMY company building has billboards on the south face and on the north face (the side the town looks at), and the big NGMY Town sign shows a picture on both of its faces. In the hall the camera is only the camera (no label), and the wall TVs read the right way round from outside the wall too. In a house with no power each fixture turns green on its own when it is fixed, the work you did is kept when you leave and come back, and the panel turns green when the whole house has power; in your own rooms a fixed outlet, switch or light has a green frame, an amber frame while it is started, and a red one while it is not. The work you do on a house, an office level or a street light is kept in the town. Take me there puts you a few steps in front of the door (or beside the street light). People walk fast in the big town and the drawing skips what is off the screen. Missing calls never closes the game; after a few the office only rings to remind you. Every office tower and the NGMY company building can be walked into: the lobby has an elevator (walk onto the blue mat or tap it) with buttons for every level, the level number is always shown, there is a balcony with a glass railing (step on the green mat to look over the town), and you can get a job from an office with no power on any level, take the elevator to that level and fix its breaker panel. The elevator ride is shown: the person walks to the doors, they slide open, the person steps in, the doors close, the camera is inside the car with a display above the doors and a big number that counts up or down level by level with a little shake, a chime and the doors open at the new level where the person walks out. The Orders button opens the delivery board: orders for food, groceries, medicine, packages and letters are picked up at a shop, a store, the hospital, a tower or the company building and carried to a house (follow the yellow line); they pay points. Five other couriers, Maya, Kofi, Amara, Tunde and Zawadi, walk the town doing the same: an order they take is gone, and the first to deliver 8 orders wins the round and a bonus. The race table shows everybody. There are many more big NGMY ad billboards round the edge of the land (north, south, east and west) and on the roofs and sides of the towers and the company building; every one plays the NGMY ads one after the other, a new one every 7 seconds. NEW IN THE CITY: the drone has a special request for the edge billboards only (the big boards round the edge of the land), the billboards request now includes the edge boards, the tower boards and every other billboard, and every drone film always starts at the big sign that welcomes everybody to NGMY Town. The rival couriers now walk round the buildings (never through walls) and go in and out of the doors, out of sight for a moment inside. When all the fixtures of a dark house or office are connected, a green Complete work button appears (in the chips row, and next to the drone button in full screen): press it to check the wiring, bring the power back and get paid. Energy: about five minutes of walking use it all up, then you must rest for three minutes (then you are back at half energy) or eat; a long battery bar next to the page title shows it, and under the Run and Jump buttons in full screen, with no numbers. Food from the shops (apple, juice, sandwich, burger meal) gives energy back and costs points. The shops are now real: shelves with tins, boxes, bottles and loaves, drinks fridges, fresh fruit, a till and a cashier, and walking up to a shelf or the counter (or the Buy things chip) opens the shopping list: food, food for the town and medicine, all paid with the points you earned. Cars only have about two minutes of gas; a gas bar shows beside the energy bar while you drive, and there are many gas stations round the town where you press Buy gas (or buy a gas can in the gas shop). The licence office sells the Uber licence for 40 points. Uber stations (a yellow and black shelter with a car beside it) have people waiting: drive up with the licence and they get in, take them to their house (follow the yellow line) and the fare is paid when you arrive. MORE SWITCHES, OUTLETS AND LIFE: the Construction Lab has ten more wiring lessons (double-pole, three-way, four-way, smart or motion or timer, and combination switches; split half-switched, 4-wire 240 V, 3-wire 240 V, 240 V only and isolated-ground outlets), and every house or office job now asks for a different outlet and a different switch, so people learn them all by fixing them. The switches show their real screws: a four-way switch has a BRASS pair on top (the two travelers in, black and red from the first three-way) and a DARK pair at the bottom (the two travelers out to the second three-way), no silver screw and no neutral (the white neutrals are joined with a wire nut at the back of the box); a three-way has one DARK common screw and two brass traveler screws; a double-pole switch has four brass screws (line on top, load at the bottom); a combination (double) switch is drawn with two rockers and has four brass screws, the feed on the side where two screws are joined by a tab and one light wire on each screw of the other side. Every outlet shows only the screws it really has: one with no neutral (6-15, 6-20, 6-30, 6-50, L6, L2) has no silver screw, and the third hot of a three-phase outlet is on a brass screw. The lesson search box uses big enough letters that the iPhone does not zoom the page, and it narrows the list from the very first letter typed (lessons whose title starts with it first). Calls and jobs only come in the NGMY City map (the garden with the billboards), never in the rooms of the house. Houses stand much further apart. The incoming call screen shows who is calling on top and the Decline, Later and Answer buttons in a row below. Energy lasts about two minutes of walking, then the person crawls on the ground for 20 seconds: if they have not bought food in a shop by then they lose 5 stars, rest for three minutes and come back at half energy. Thirst (buy water or juice) and feeling unwell (buy pain pills) make walking tire faster, so everything the shops sell is needed at some time. The stars balance is shown next to the zoom in button all the time. Thirst also lasts two minutes. Nothing counts against the person while they are working on a job or away from the city map. When all the wiring of a house is connected the work is handed in by itself. Wires and screws are easy to tap: a tap near one picks it. The shop screen is laid out in columns to fit a phone on its side with nothing to scroll, and every pop-up shrinks to fit the screen. Every elevator car and every level of a tower has big TVs playing the NGMY ads, a ride takes at least 3 seconds and longer for every level it climbs, and inside a building the view is close in so you feel you are inside. ADVISOR BROWSER: the live browser of the advisors (the computer an advisor uses to look things up and fill forms) is free for the first 10 minutes of use. After that a payment pop-up appears (never a text message) asking $5.99 for 2 more hours, by card with Stripe or with Cash App (a code, a screenshot of the payment, and an admin approves it). The hours must be used within a week; they are counted quietly in the background only while the browser is open, and what is left is still there when the person comes back. Hours not used within the week are lost, and the next time the person gets only 5 minutes before the pop-up asks again. One browser task may spend at most 2 dollars. In the elevator car the camera is inside the car with the person, the doors in front and a big TV on each side. A finished job pays a random number of stars from 10 to 35. The Uber stations and their signs are called NGMY Uber. During the drone flights nothing far away is left out, and small far pictures are drawn flat so the flight stays smooth. PHONE VIEW: in the garden (NGMY City) a phone icon between the Full screen and the living room chips opens the city across the whole phone standing up, like a phone video, not turned on its side; it opens the drone chooser straight away, with buttons to close, start or stop the drone and hide the tags. The drone sweeps past billboards sideways instead of climbing and dropping on one spot, and the helicopter and vehicle shots are short sweeps round them, so it never hangs in one place. Inside a building the camera never leaves the walls, so turning round never shows a wall from behind or a TV switching off, and the rooms are deeper and taller. In a tower the way out is only on the ground floor; the other levels use the elevator down. Walking, the drone and the elevator ride move in step with every frame and the camera sticks to the person, so it is smooth. Finishing the wiring or plumbing of a room, a lesson or an added outlet pays stars at once. ROADS, TRAFFIC LIGHTS AND ACCIDENTS: the city streets are big two-lane roads with a double yellow line, and the buses and police cars drive in their own lane, keep their distance, never drive through each other, and stop at red lights. Traffic lights stand at the crossings with zebra crossings; the little walking person is green only while the cars have red, so cross then. Anybody on foot who walks in front of a moving car is run over: an ambulance takes them to the hospital, they are weak, and medicine and food are ordered from the stores to the hospital. Those emergency orders go to the top of the Orders board and other users (and you) can deliver them for stars. HIDE ALL BUTTON: the eye icon next to the hide-tags button (and Hide all in the chip list) hides every button, map, banner and card so only the city shows, also while the drone flies; tap the top left corner where the buttons were to bring them back. ROOMS ARE VIEWED FROM INSIDE: in my house every room now opens with you standing inside it, with the four walls and the ceiling round you (like the big buildings), not looking at the room from outside; the See the whole room button still shows the cut-away view from above. A room is only finished (green) when its wiring AND its plumbing (bathroom, kitchen) are done. In a dark city house or office the breaker panel stays red until all four things are fixed (two outlets, the ceiling light, the switch): the ceiling light now has its own red frame and label in the middle of the ceiling, and the panel label says what is still to fix. CARS AT THE CORNERS: the two loops of buses and police cars meet at the two ends of the middle street. Only one vehicle at a time may be in each of those corner zones; the others wait at its edge and go on when it is out, so cars never touch or drive through each other and none gets stuck (tested over 50 minutes of traffic). DARK HOUSE WIRING: a device that runs (the TV works) can still be wired NOT safely, and then its frame stays red: the job counts a fixture as fixed only when it is in, finished and wired right. After you leave the wiring bench the message and the red labels now say why (not put in, not finished, or works but not wired safely, with the reason). Tapping a blue spot with nothing in your hand puts in the device that belongs there. FAR BILLBOARDS: every billboard keeps showing its real ad from any distance and any angle (the biggest few play smoothly, the rest show a picture of the ad that is made again about five times a second), never a plain colour. JOB COMPLETE: when a job from a phone call is finished the screen says JOB COMPLETE with the stars, and the next job only starts about 10 seconds later; the other red tags in the city are other houses still without power. BILLBOARD STUDIO: in the Construction Lab, a small Billboards button sits at the top right corner of the My House frame. It opens a page with ONE billboard on its own: six kinds to choose from (highway board, tall tower sign, neon board, rooftop board, big screen, town gate), a 30 second drone shot round it (wide shot, coming in, close slide, left side, behind the board, right side, pull back and up; Stop the drone ends it), and an Edit button where the person can change the big words, the smaller words and the web address, put their own logo and their own picture from their gallery, pick the colours, or go back to the NGMY default. By default the board plays the NGMY logo, the NGMY words and the NGMY ads one after another. What the person changes is kept on their device. Update: all the boards are much bigger. Joined boards: two signs on one board, or three signs on one long board. Separate boards: Three in a row (three boards in one straight line), Two lines of three (six boards, a line facing front and a line facing back), and Billboard park (four boards: front, back and both sides). Each sign has its own words, logo, picture and colours (Edit, then Which sign). The default NGMY poster words shrink to fit beside the logo so they never run over it. The rooftop board stands on a big house with big TVs and NGMY logos on its front and sides and the NGMY hall carpet on its back. Poles always stop below the board. While the drone flies there is no title or bar; Hide everything removes the buttons and a tap on the screen brings them back. The shot is a crane move, a push in, a slide along the face, then round both sides and the back, then up and away. The Family Tree ad in the Electronics lab (TV channel NGMY Tree Story and the Family Book and Tree cartoon ad) was redesigned: a real tree grows with the grandparents at the roots, the parents on the big branches and the children at the top, a round face and name tag on every branch, hearts joining the couples, and a card that says NGMY Family Tree: add every person, link mums, dads and kids, keep it for ever. Billboard park has its own planned 30 second drone shot: a high wide shot, a crane down and push in to the front board, a sweeping arc to the right board, a long curve behind to the back board, round to the left board, then up and away. On the home screen the Civic Registry ID card shows the plus button when it is the only card, so other cards can be added; once another card is added the plus leaves the Civic card. All the drone shots are now dramatic: a high bird-eye shot that dives to a low hero angle, a low slide across the face, whips round the sides, swoops up high, dives behind, and pulls away into the sky; each move starts slowly, whips and settles. In the Construction lab wiring job, an installed outlet or switch has a button Take it out and put in a different one, which leaves the empty box so a different kind of outlet or switch can be put in. Latest billboard update: no boards are joined any more. Billboard layouts are Two far apart, Three in a row, Three scattered far, Skyline, Two lines of three and Billboard park, with boards of different heights and sizes, the taller ones standing behind and some far from the others. The chooser shows two billboards in every row. Every kind of billboard has its own camera move, and each layout has its own tour where the drone flies from board to board. The rooftop board stands on a tall house with one big TV on each side of the door, and its board, TVs, logo and frame no longer vanish when the angle changes. Cipher Lab was removed from Core Protocol. In the city wiring job the person chooses what goes into an empty box from the tray (nothing is picked for them), and any outlet counts for an outlet and any switch for a switch as long as it is wired right, so the red frames in the house turn green when the job is really done. The zoom buttons answer at once with a big step and keep zooming while held, and pinching measures from the last step so the zoom is never thrown back. FAMILY GAMES: in the Family Tree there is a games button (a game controller icon) next to the Family Book button, and the redesigned Tree display settings sheet has a Family Games card. The system makes games by itself from the people in the tree: Family Kahoot (10 timed questions with coloured answer tiles, points for speed, a streak bonus and a podium against family members), Fireside Stories (a painted African village at night, with huts, a baobab, the moon and a living village: someone pounds grain, a girl carries water on her head, children roll a hoop, a goat grazes, a drummer plays. The oldest person in the tree sits by the fire and talks, with the words coming out while the mouth moves; the other elder and the children look at whoever speaks, blink, nod, ask things, gasp, laugh and clap, and the fire grows with every right answer), Safari Journey (a painted bus drives to a stop for each question, a villager asks, a wrong answer is a flat tyre), Line Up (tap two people to swap them until the family stands in the right order, then everybody cheers) and Village School (the teacher writes each question on a chalkboard, then a report card with the mistakes explained). Small trees get culture questions with Swahili family words and African proverbs. The person who created the tree can write up to two games of their own, in the Kahoot style, with up to 12 questions each, and everyone who opens the tree can play them. Players win Family Stars on this phone, with badges: Little Seed, Young Listener, Storyteller, Village Pride, Keeper of Roots and Elder of the Fire. The Family Games hub now shows eight games, two in every row: Family Kahoot, Fireside Stories, Calabash Catch (slide a basket under the gourd with the right answer as gourds fall), Plant the Tree (drag the children of a family onto the branches and watch the tree grow), Who Am I (a shadow turns into a face as clues come), Safari Journey, Line Up and Village School. Memory Drums, the old Family Test and the old Elder Order were removed. CITY PEOPLE: everybody in the city is one of the 3D characters you made (the X Bot and the Soldier for the residents, and whichever of the X Bot, the Dancer or the Soldier you choose for yourself on the tour sheet), read from their .glb files. They are dressed in their own colours (skin on the head and arms, a shirt, trousers), the X Bot residents get a face with eyes, brows, nose and mouth, and the head and hands keep more detail than the rest. The three character files are kept on the phone after the first visit so the same people appear with no internet; while a file is still being read nobody else is drawn in their place. The 3D view skips whole blocks of the town that are behind you, too far or off the side of the screen, and keeps billboard pictures on top of their boards. ROOM JOB SCREEN (the working screen of a room wiring job): you start inside the room, close to the wall that has the boxes, and can zoom out to see all of it. In the devices phase every box of the job has a little light on top of it (no frames): it blinks RED while that box is not fixed, and blinks GREEN only when its device is in, wired right and covered. Tap a box and the tray at the top shows only what can go in that box: an outlet box shows the outlets (outlet, GFCI, split, 240 volt, dryer, range, washer...), a switch box only the switches, and a ceiling box only the light and the fan, so nothing has to be scrolled through. The box you tapped has a bigger light, a cross at the start of the tray lets it go and shows everything again, and tapping an item puts it straight into the picked box. When the phone is turned on its side (or the job is shown sideways in full screen) the three phase tabs and the hint box are gone to leave room: only the tray is left, and its first button shows the phase (for example 3 Devices) and goes to the next phase when tapped. Standing up straight it is all there as before. When you work on a device with the phone on its side, the buttons are small, with their words in them (back to the room, fasten every wire or push into the box, pull it out, cover on, take it out and put in another), and they sit in ONE row of the same height together with the wire chips (for example black from the breaker, black to the light, bare copper ground). Once you pick a wire, the screws it can go on come in their own small low row UNDER the buttons, not along the side. The messages are small too: the note that says what just happened is a small box in the top corner (three lines at most, gone after six seconds) and the card about the thing you tapped is a small box in the bottom corner, so the work stays in view. The lights on the boxes are small, and round every empty box there is an invisible pad bigger than the box, so a box answers the first tap. Taps on every 3D view (the room, the bench, the city) are read the moment the finger lifts, they no longer wait for a possible double tap, so nothing needs two or three taps. Standing up straight they are the big buttons with words and the wide messages as before. REAL WORK IN THE CONSTRUCTION LAB AND THE CITY: the eight JOBS of the Construction Lab (Wire a room, Plumb a room, Fix a house, Build a room, Wiring bench, Safety inspection, Service calls, Neighbourhood jobs), My House and the whole city are real work, not a learning stage: wrong moves have real consequences (shocks that cost a life, burnt outlets, floods), there are no hints (the screen says Real work: no hints), and the practice and test switches are gone from the job screens. Only the LESSONS teach, with explanations and hints. The old Garden is now called NGMY City. Safety is enforced like on a real site: a device can not be put into a box while the breaker is on (a STOP message says to turn the breaker OFF first and test that the wires are dead), and touching live wires, pushing in, pulling out or covering with the power on is refused or shocks. Every finished job of the lab pays stars into the same stars the city shows: 12 plus 4 for each thing to fix, minus 2 for each mistake and 5 for each shock, never under 6 (the jobs started from the house in the city pay by their own rules, so nothing is paid twice; stars earned outside the city are kept and added when the city is next opened). The sinks of the bathroom and the kitchen are real sinks: a counter with a basin sunk into it (walls, floor, drain) over a hollow cabinet, and a faucet with two handles once the sink is plumbed. CONSTRUCTION CITY APPLIANCE JOBS (American NEMA style): the Construction Lab and the city jobs now have the outlets of the big appliances. Dryer outlet 4-wire (NEMA 14-30, 30 amp: an L-shaped neutral W, two hots X and Y, a round ground G), dryer outlet 3-wire (NEMA 10-30, the old kind: two hots and a neutral that also grounds, no ground hole), range outlet 4-wire (NEMA 14-50, 50 amp) and 3-wire (NEMA 10-50), and the washing machine outlet (NEMA 5-20, its own 20 amp circuit with a T-shaped slot, GFCI protected in a laundry area). Each has the real face of its type in 3D and is wired by putting the black, red, white and bare copper wires on the right screws: the two hots on the brass X and Y screws, the neutral on the silver W screw, the ground on the green screw. There are also two cord hookups at the back of the appliance: the 3-wire cord, where the metal ground strap stays on the middle terminal, and the 4-wire cord, where you take the strap off first (tap it), then put the green ground wire on the frame screw, white in the middle, black on the left and red on the right; the neutral and the ground are refused while the strap is on. In the house the kitchen wiring job is the range outlet (plus a GFCI outlet), and the hall is a laundry corner with a washer outlet and a dryer outlet (3-wire or 4-wire). The lab random room jobs can be a Laundry room or a Kitchen with a range. A house call in the city is now most often about the dryer, the stove or the washer, with its own message, and it sends you to the right room. The Add to room menu offers all of these outlets and both cords. When the city is in full screen (on its side) and a call is accepted and a fix starts, the job page stays on its side too, and a small button on its right edge turns it upright and back; without full screen it stays upright. PHONE (Phone Unlock page, under Open on your phone, the Phone button): a whole virtual phone of its own inside NGMY, separate from the device in use, with a lock screen (swipe up or tap), a home screen with a dock and a clock card, a home bar to go home, a status bar, and only a few apps of its own: Videos (paste the link of any video, YouTube, Vimeo or a video file such as mp4 or webm, and it plays on the virtual phone; save videos and see recent ones), Web (type an address; some sites refuse to be shown inside another page), the App Store and Settings (phone name, six wallpapers, brightness, the phone number, device ID and place, reset). There is no notes, calculator, clock or files app. The App Store holds NGMY apps that open inside the phone: Title Animator, Universe Explorer, Beat Maker, Piano Studio, Drum Pads, Palette Lab, Mandala Studio, Fireworks, Gravity Lab and Spark Painter; tap Get to install one (its icon appears on the home screen), Open to run it, Remove to take it away, and what is installed is remembered. To make the phone bigger, double-tap the top of the phone (the black bar with the camera): each double-tap makes it bigger, step by step, up to the full screen, and one more goes back to the first size. The phone has its own phone number and device ID (made when it is first opened, new again after a reset), its own place in the world that you choose in Settings (it never reads the place of the device running it), and its own memory that no other part of NGMY reads. Limits: the phone uses the internet connection of the device it runs on, so its internet address is the same as that device (a web page cannot change it), and apps from Google Play or the Apple App Store cannot run inside a web page. Everything on the virtual phone is kept on its own and a reset clears only it. PHONE WALL (inside the Phone, there is no separate button): the Phone shows one phone. When a YouTube, Vimeo or video file link is played in the Videos app, the four front phones of a wall of 100 open, two in a row, filling the room, each playing the video with the picture filling its screen, with the waiting phones stacked behind. Each of the 100 phones has its own phone number, device ID and place and a memory of the videos it watched (kept between visits). The four start one after the other so the first is never kept waiting. They play without sound, because a browser only starts several videos on its own when they are muted. When the video is over, the next four phones slide in and play it from the start, set after set (25 sets), and after the 100th phone it starts again from the first four (round 2, 3...). Buttons: next four, start again from phone 1, and One phone, which goes back to the single phone with the same video playing there. The single phone plays a video straight away with no extra settings. A web page link (not a video) stays on the single phone. EARTH GLOBE OFFLINE: the Universe Explorer Earth Globe map data is kept on the phone after the first visit and preloaded, so the globe opens with no internet; if it cannot load it says so and has a Try again button. TITLE ANIMATOR: more than 24 title movements, 8 letter looks and 20 different painted background scenes (not just colours); Download the animation saves the whole animation as a looping GIF, not a single picture. BUSINESS CARDS: the cards on the Home screen are saved safely: a background refresh can no longer write an old list over a card that was just added, there is a second copy of the cards kept beside the first that restores them if the first is damaged, and a business card put on Home is also kept on the account when one of the 5 cloud places is free, so it is still there after the app is reset. The studio card list uses a key made from the email so saved cards are not lost when the app is built again. Every business card has a Share my card button (the NFC icon on the card on Home and next to Download in the studio): it makes a contact file (vCard) with the name, job, company, phone, email, website, address and logo, shows a QR code any phone camera can read, opens the phone share sheet so the card can be sent by AirDrop to a phone held close, copies the contact text, and writes the card to an NFC tag on phones that allow it (Chrome on Android; iPhone Safari does not allow web pages to use NFC, and Apple Wallet passes need an Apple developer certificate, so they are not available yet).","HOUSE CARE CARD DOWNLOAD AND REGISTRAR VIEW ONLY: in the Help Center, House and insurance, House Care, a member sees the very same House Care card as on the home screen (due date, status, name, price and agreement) with a white round download button that saves the card as a picture. The price and agreement line (for example 25 dollars a month and 1-year agreement) sits on the right of the name, as before, and is always shown whole (the name gives way first). An Authorized Registrar who opens another state with that state code sees Search, Rankings and a Members list marked view only, with a yellow View only banner: they can look but cannot enroll, edit, remove, manage cities, help mode or anything else there. Their registrar tools work only in their home state.","AUTHORIZED REGISTRAR STATE CODE POP-UP: when an Authorized Registrar changes to another state, a redesigned pop-up asks for that state Civic Registry code: a purple shield badge, the move shown as two chips (your state, arrow, the new state), a rounded code field with a key icon and a show or hide eye, a red line if the code is wrong, a reminder that registrar tools stay in the home state, and a big Verify and Change button with Cancel under it. Light and dark mode.","MENUS OPEN AT ONCE: a few seconds after the home screen opens, NGMY quietly loads every big menu in the background (Growth Income, the Vault Arcade, the Core Protocol and the Construction Lab, Studio tools like invoices and video, the Market Hub, Help Center, State Wallet, Menu Studio and more), one after another, from the copy already stored on the phone. So no menu shows a loading circle the first time it is opened after the app starts. It costs no data and needs no internet once the app was opened online before.","NGMY ADS ON THE LAB TVS: in Core Protocol, the Electronics Lab TVs, phones and screens (and the TVs in the Construction Lab houses and the city) play NGMY ads made like real TV commercials. There are 14 ads, one for each NGMY feature: Civic Registry, Jobs and Help, NGMY Store, Kiswahili School, Document Scanner, Invoices, Family Tree, Wallet, Game Center, Electronics Lab, Advisors, Construction Lab, Creator Hub and Business Cards. Each ad is ten seconds: a real looking phone turns in 3D in a lit studio and shows the feature working on its screen, then a 3D coin, card or medal spins, then the end card with the NGMY name and an Open NGMY button. On the big TV screen (tap a lab TV 3 times quickly) you can tap the picture to spin the phone or the coin, swipe left or right for the next or the previous ad (the ADS key on the remote opens all 14), and tap the small Learn more button on the right of the name bar at the bottom of the picture to see what the feature does and where to find it in NGMY, with a Watch again button. The X, the full screen button next to it and the remote always show above the TV picture (on phones and on computers too), with the name box under it. The full screen button makes the TV fill the whole screen, like NGMY Slides; in full screen the remote is hidden, and a double tap hides all the buttons and another double tap brings them back. Two channels changed name: channel 9 is now NGMY Civic Registry and channel 10 is NGMY Creator Hub.","LAB DEVICE BIG SCREENS: every device with a screen in the Electronics Lab opens a big screen with the same buttons: the TVs, the phones, the tablets, the Kindle, the MacBook, the iMac, the monitors, the projector, the car screen, the Vision Pro and the Apple Watch. At the top there is the X, the full screen button next to it and the name of the device, and under them a remote (on the TVs: channel minus, channel plus, TV, APPS and ADS; on the other devices: the previous ad, the next ad, HOME and ADS). These always show, on phones and on computers. The full screen button makes the screen fill the whole window like NGMY Slides; in full screen the remote is hidden, and a double tap hides all the buttons and another double tap brings them back. When an ad plays, a small Learn more button sits in the name bar under the picture (on a computer it is on the right of the app window bar), and tapping the ad spins the phone or the coin.","SPARK ADVENTURE AND LESSON BOX: channel 6 of the lab TVs, Spark Adventure, is a short 3D film: a real looking circuit board with a battery, a switch, a resistor, a capacitor, NGMY chips and a glass bulb. The switch closes, a glowing spark races along the gold track, the bulb lights up when it arrives, and the end card says Build it yourself in the NGMY Electronics Lab. In full screen on a phone, the X and the name at the top sit lower, below the phone clock. In a Construction Lab lesson room, tapping the red box that says Tap the red one to wire it twice quickly opens the wiring work straight away.","SMOOTH AND SHARP SCREENS: the little TV, phones and screens on the Electronics Lab board show the whole real ad (not just an icon), and every screen is crystal clear with no scan lines. The TVs, frames and screens in the Construction Lab rooms, the lessons and NGMY City show their ads from a picture that is made again about twenty times a second (a few times a second for small far ones), as sharp as the pixels of the phone where it shows, and reused in between, and up close all the patches of a big screen share that one picture. The words on the ads are laid out once and reused. So turning, zooming, going behind a TV or walking past screens stays smooth. Opening a lesson or a job in the Construction Lab is smooth from the first second too: the people (the X Bot, the Dancer and the Soldier) are made ready beforehand and kept as small files, so the phone no longer stops for a second at a time while their skin pictures and bodies are worked out, they are read as soon as the Construction Lab opens, and a screen growing as the camera glides in keeps the same picture size instead of a new one every frame. In a room the camera never goes out through a wall: after zooming in on something on a wall (like the red outlet) and turning, it stops at the wall and turns where it stands, so you see the other walls of the room, never the room from outside or the back of the TV.","ROOM MENU IN TWO LINES: in Construction Lab rooms, lessons and jobs the menu under the title is just two thin lines of small buttons that slide sideways. Line one has the room actions (see the whole room, look up at the ceiling, look all round, TV, tester, do the lesson). Line two has what fits the outlet being fixed (outlet lessons), then Look, Furniture, Walls, Floor, Ceiling, Doors, Learn and the doors to other rooms; in another mode it shows Look, that mode and its tools. Full screen is a small icon next to the search icon by the title.","NO MORE THUMPING: tapping a menu in a Construction Lab room (look up at the ceiling, see the whole room, walls, floor and the rest) no longer makes the screen jerk again and again. A TV ad in a room is drawn straight into the one picture the room keeps of it (it used to be made twice and copied), it is made again 12 times a second at most a million pixels, and after a slow moment the camera carries on gently instead of jumping.","SMOOTH SCROLLING IN SLIDES: the Your presentations list stops its card glow while you swipe up and down and each card is drawn on its own, the paper picker cards are drawn once, and an open document page no longer redraws when the timer ticks, so scrolling and opening documents is smooth.","NO MORE SHAKING: when a menu button in a room (look up at the ceiling, see the whole room and the others) moves the view to a spot past a wall, the camera now stops at the wall and comes to rest smoothly. Before, the camera and the wall pulled against each other every frame, so the zoom wobbled back and forth and the screen kept vibrating until you touched it.","HATI DOWNLOAD BUTTON: in NGMY Slides, the small download icon at the top of a document (Hati ya Kuhowa, Hati ya Kuhoweya, Malipo ya Awamu, Kiapo and the marriage papers) now downloads the proper PDF of the page, the same as the PDF button. For a normal presentation it still downloads a video, and while the video is made the page is drawn off the screen, so it never fills the phone zoomed in.","ROYAL HATI PAPERS: Hati ya Kuhowa, Hati ya Kuhoweya and Malipo ya Awamu have seven royal papers near the bottom of the paper picker: Kifalme Nyekundu (maroon band with gold diamonds), Dhahabu na Krimu (cream with shiny gold bars and a seal with a ribbon), Zumaridi na Dhahabu (dark emerald), Bluu ya Usiku (dark navy), Zambarau ya Kifalme (plum), Mkaa na Dhahabu (black and gold) and Bahari ya Kifalme (teal band). Each has coloured NIMETOWA and MASHAHIDI bars, round number coins, shaded rows, two witness cards, MWANDISHI with a gold seal and a footer bar with the state. Filling in, signing, AKUNA DENI, hiding the 4th item and moving names between Kuhowa and Kuhoweya work the same as on the other papers. On the dark papers a signature starts in light gold ink so it shows.","HATI PICTURE PAPERS: the owner took Pazia la Kifalme (curtains), Kijiji na Wanandoa (village) and Machweo ya Savana (sunset) off the paper picker; only Waridi na Pete (roses) is still offered there, and documents already made on the other three still open as before. About the four designs: four papers near the bottom of the Hati paper picker were the owner own designs from one picture of four, used exactly as drawn (nothing redrawn): Pazia la Kifalme (blue curtains, the flag, drums), Kijiji na Wanandoa (the couple, a palm tree and a hut, kente border), Machweo ya Savana (sunset, acacia trees, golden doves, the Congo map, drums) and Waridi na Pete (white roses, gold rings, navy and gold frame). Only the changing words are written in on their own spots: the date, the opening paragraph, the section word, the four items, AKUNA DENI, the witness names and signatures, MWANDISHI, and on the curtain paper the state. The village, sunset and roses footers keep their own mottos. On Kijiji na Wanandoa the couple can also be painted with the family own faces (Couple picture AI).","HATI PAPERS ALL THE SAME SIZE: every Hati paper is the same tall page (9 by 16), like the older papers, and prints on a full sheet. The six owner designs (Mkataba wa Ndoa Kijiji, Mkataba wa Ndoa Kifalme, and the four from the owner 2 by 2 picture: royal blue curtains, the village with the couple, the sunset and the white roses) were made tall: each is cut exactly on its own border (no strip of a neighbouring design), and only plain parts grow (mostly the opening paragraph frame, whose words may be a little bigger), so the words, number badges, flags and faces keep their own shape. On the village design the couple, the palm tree and the hut stay exactly as drawn and the patterned side border repeats instead of being pulled long. Documents made on these papers before (on the older, shorter pages) move onto the tall page when opened, with every word and signature on the same spot of the design, and a couple picture made with the AI is kept.","NGMY SLIDES AND THE BUSINESS MENU OPEN AT ONCE (AND THE CORE PROTOCOL): the Core Protocol (home frame with the Electronics Lab, the Construction Lab and the other labs) is also part of the app itself, so it opens at once after the app is closed and opened again, with no loading page. the NGMY Slides tab and the business menu tab (Business Card Creator, Menu Studio, Business Essentials) are part of the app itself, like Creator Toolkit and the Profile, so they open straight away after the app is closed and opened again, with no loading circle. NGMY Slides shows the documents kept on the phone at once and checks the state oath paper online after. The phone keeps each Hati paper picture by its short name instead of a copy inside every document, so reading the documents is quick. The paper picker loads its pictures at card size, so scrolling through the papers is smooth. Everything is kept on the phone: the saved Slides documents are read from the phone as soon as the app opens, and Slides never shows a loading page (its list fills in the moment the documents are read). Menu Studio shows its menus and bio pages and Business Essentials shows its sections at once, with no loading circle; the counts and any newer copies from the cloud fill in a moment later. When NGMY is opened again, the saved Slides documents are on the screen in the very first moment (a light copy without big photos is kept for that; the full documents with their photos live in the phone database and take over a moment later, and the list takes taps once they have). Bio pages, menus (also the local ones) and business cards are kept twice on the phone, in the browser quick storage and in the phone database, so once they have been on the phone (made there or brought down from the cloud) they never disappear when the app is closed, refreshed or offline, even when the quick storage is full.","OFFLINE ADVISOR PHOTOS, MEDICINE CARD AND INVOICE DATES: every advisor photo is kept on the phone from the first visit, and an advisor with their own photo (Mariam Dusabe, Suzana Vanessa, Anna Amuri and the others) always shows that photo, never an older picture, even with no internet. The medicine card pinned on Home starts its words higher (less empty room under Welcome back) and keeps the Due now line and the date just above the pink MEDICATION CARD bar, shrinking the middle a little when a medicine has many details, so nothing hides. In NGMY Invoices, typing in a field (the issued date or the due date) no longer turns most of the screen black: the invoice stays full size above the keyboard.","TRANSFER KEEPS THE SAME PAPER, INVOICE CALENDAR, TV BIG SCREEN NAME, LAB BATTERIES: transferring a Hati to its partner (Kuhowa to Kuhowesha or back) always makes the partner on the same paper as the one being transferred, also when it goes into a partner document that already exists (that one keeps its own name and code), and the faces painted with the AI go along. In NGMY Invoices a tap on the issued date or the due date opens a calendar straight away (no typing), and the due date starts a week after today. On the big screen of an Electronics Lab TV the bottom edge of the frame carries the maker name (LG, SONY, B&O, SAMSUNG) or the apple logo, like the little TV on the board. The lab batteries look real: a 1.5 V cell (a round cell with a flat minus end and a raised plus button), 3 V and 4.5 V as two or three cells in a black holder, the 9 V block with its round and six-sided snaps, and a 12 V car battery with a lid, vent caps and red and black posts.","MEDICINE CARD AT ONCE AND ONE CURSOR WHEN TYPING: the medicine card pinned on Home never shows a loading circle; it shows the medicine at once from what is kept in the card and on the phone. When typing in a document (marriage papers and every slide), only the blue cursor shows: the round magnifier that followed the finger with a second grey cursor is gone, and the cursor is a little thicker so it is easy to drag to any place, the end of a sentence too.","SPACE BAR CURSOR AND NO BLINK ON OPEN: holding the space bar on an iPhone to move the cursor now reaches every letter, because the phone hidden copy of the text uses the same Roboto font and line height as the app, so the grey phone cursor stays on the blue one. A marriage document opens with its paper picture and painted faces already showing, with no blink of a plain page first.","FAST APP START: NGMY keeps the app on the phone. After an update only the changed files are downloaded (the engine, fonts and pictures stay on the phone instead of the whole app being downloaded again), and on a weak connection or Wi-Fi with no internet the app opens from the phone copy after at most 2.5 seconds instead of waiting on the Loading NGMY screen. The start screen now just says NGMY.","SHARP GIF DOWNLOADS IN CORE PROTOCOL: the Title Animator download saves a moving GIF, sharp: 1080 pixels on the long side (it was 480), 20 pictures a second, its colours picked carefully once for the whole animation, and round corners like the card in the app. The six scene boxes (Message Funnel, Vault Unlock, Growth Skyline, Orbit Assembly, Spin Carousel, Pop Burst) each have a Download the scene (GIF) button that saves the whole scene, with your own words, pictures, theme and speed, as a sharp moving GIF with round corners (3.5 pixels for every screen point, sharper than the phone screen). Each picture keeps only what changed, so the files stay small enough to save and send.","HATI PAPERS OPEN AS PICKED:a Hati document made on one of the owner own designs opens with that design picture, exactly as it looks in the paper picker (opening it used to swap the picture for a plain stand-in paper; documents that lost their picture get it back when opened). Short words on a Hati paper (names, dates, list items, labels) always stay on their own line and shrink to fit instead of running over the words below.","PIN A HATI PAPER: in a Hati ya Kuhowa, Kuhoweya or Malipo ya Awamu document, tap the three dots next to Play. The menu (redesigned, with an icon and the current setting for each choice) ends with Pin this paper. A pinned paper comes first in the paper picker; up to 4 papers can be pinned, in the order they were pinned. To unpin, open a document on that paper, tap the three dots and choose Unpin this paper. Pins are kept on the phone and nothing is drawn on the paper itself.","EXACT HATI PAPERS: two papers at the bottom of the Hati paper picker are the owner own full-page designs used exactly as drawn, in their own A4 page shape: Mkataba wa Ndoa Kijiji (the couple with the spear, the elders and the hut, maroon and gold, spears and drums) and Mkataba wa Ndoa Kifalme (the couple with the staff, the crown and the flag, doves, carved figures, navy curtains and white roses). Only the changing words are written in by the app: the date, the opening paragraph, NIMETOWA (or NIMEPOKEYA CASH, MALIPO YALIYOSALIA), the four items, AKUNA DENI, the witness names and signatures on their lines, MWANDISHI and the state under EMO YA MBONDO. Hati ya Kuhowa keeps the design own gold title; Kuhoweya and Malipo write their own title in gold.","HATI COUPLE AND PARENTS PICTURE (AI): on the Hati papers with people on them (Mkataba wa Ndoa Kijiji, Mkataba wa Ndoa Kifalme and the village design) the couple is the default picture, and on Kijiji the groom parents stand beside the hut. When a new document is made on one of these papers, a sheet asks for the photos straight away (Not now closes it). Later, tap the three dots next to Play and choose Couple picture (AI), or Couple and parents (AI) on Kijiji. Add a clear photo of the man and of the woman, and on Kijiji of the groom father and mother; each group (the couple, the parents) has its own switch, so either can be left out. Tap Make our picture: the AI paints the same traditional picture (same clothes, pose and background) with their own faces and lays it into the paper exactly where the people were. Put the original picture back returns the default picture. The Congo map at the top right of Kijiji now has the true shape of the country (the same map as on Kifalme). So the faces really look like the people, the AI paints one person at a time (the man, then the woman, then the father and the mother), on an enlarged copy of the picture so each face has room for detail, and it is told to copy each face exactly (shape, eyes, nose, lips, hairline, beard, skin tone and age) rather than make it generic; the best photos are clear, well lit and face the camera. The painting can take up to two minutes; if it fails, the sheet says why (too slow, photos refused, AI busy) and Make our picture can be tapped again. The list of papers is made ready in the background when Slides opens, so it scrolls smoothly from the first second.","CREATE INVOICE AND THE IRON TRIANGLE: in Create Invoice the fields are grouped in frames with an icon and a title (Invoice details, Your business, Bill to and more) in BOTH light mode and dark mode; in dark mode the frames are deep night purple with a purple edge and the fields are rounded with purple icons. The Iron Triangle (FAST, CHEAP, GOOD - pick any two) is a brushed steel plate the size and shape of a bank card: the triangle and its name on the left, the three switches on the right, and the result on a dark steel plate UNDER the card (not inside it); the green Quote Calc frame fits the card and the plate with no empty space. The Quote Calc window is only as tall as what is inside it (the Iron Triangle and the Price Calculator), so there is no empty space at the bottom; on a short screen it scrolls.","ALL THE NEMA OUTLETS IN THE CONSTRUCTION LAB: there is also the dual-function AFCI/GFCI outlet that the newer electrical code asks for in kitchens and laundry rooms (TEST and RESET buttons and a green light, wired on the LINE screws), and the lesson tiles now pair up two in every row. The slots and holes of every outlet stay visible from any side when you turn the view. 23 more outlets from the NEMA charts, each a lesson tile and a possible city job, each with its real face in the room, on the bench and in the framed house: the old 2-prong 1-15 (no ground), the 6-15 and 6-30 (240 volts, no neutral), the big 60 amp 14-60, the RV shore power 50 amp twist-lock, the twist-locks L5-20, L5-30, L6-20, L6-30, L14-20 and the old L2-20 with no ground, the 277 volt 7-15, 7-20 and 7-30 (brown hot and grey neutral), the three-phase Y 18-20 (three hots and a neutral), the three-phase 15-20, 15-30, 15-50 and 15-60 (black, red and blue hots and a ground, the third hot on screw Z), the three-phase twist-locks L15-30, L21-30 (five wires), L16-30 and L22-30 (480 volt brown, orange and yellow hots). The 1-15 and the 6-15 and 277 volt faces are white, the 18-20 grey, the rest dark.","MORE AMERICAN OUTLETS IN THE CONSTRUCTION LAB: besides the outlet, GFCI, split, 240 volt, isolated ground, dryer, range and washer outlets, there are lessons for the AFCI outlet (arc-fault, LINE screws), the tamper-resistant TR outlet (child shutters), the USB outlet, the 20 amp 5-20 outlet with the T slot, the outdoor weather-resistant GFCI under a bubble cover, the smart Wi-Fi outlet (needs the neutral), the electric car charger 14-50, the RV 30 amp TT-30 (120 volts only), the welder 6-50 (two hots and a ground) and the generator twist-lock L14-30. On the wiring bench the green ground screw on the strap is always visible from the front, and the room around the bench goes on behind the wall and is closed at both ends, so turning all the way round never shows black. Each is a tile on the Lessons page. Jobs in the city (and practice jobs) pick their second outlet from all of these, so every job can be a different kind of outlet, with the same boxes as before.","AI FAIR USE: all NGMY AI runs on the server and needs a signed-in account. To keep the shared AI key safe, each person can use AI only so fast: if you go too fast you see You are using AI too fast, please wait a little and try again, and you can use it again after a short wait. Big jobs (job applications, documents, books, slides, news, translations, pictures, voice) have tighter limits than normal chat. If the AI company is busy you see that the AI is busy and to try again in a minute, and the app does not keep asking. There is also a daily cap for the whole app. Admins can see the limits, the heaviest users and the newest abuse, and change the limits without a new version of the app.",'CONSTRUCTION LAB: a trade school in real looking 3D, MY HOUSE (top card of the Construction Lab): a finished furnished house with 5 bedrooms, 3 bathrooms, a kitchen, a living room and a hall, each drawn as a cut-away 3D room. A little map in the corner shows where you are, tap a room to go there, or use the door buttons; red marks a room whose wiring needs work and blue one whose plumbing does. Signals in the room (a red No power sign, a blue Needs plumbing sign, bare pipe stubs) show what is wrong; the Wiring and Plumbing buttons, or a tap on the outlet, light, toilet or sink, open the same hands-on jobs and the room is finished when the job is. Furniture, walls, floor, ceiling and doors only react while their own edit button is on: Furniture (add, move with arrows, turn, change colour, remove), Walls (paint one wall or all), Floor (wood, carpet or tile), Ceiling, Doors (open and close). A Learn button opens short beginner cards on safety, wiring, plumbing, framing and tools. In My House you are inside the room by default (a low view, like standing in the doorway) and a button switches to a view of the whole room from above. A \ud83c\udfac Tour button plays a life-like person (an adult with a face, hair, arms, legs and a real stride) who comes in through the front door and walks through the whole house like a film, in the time you choose (30 seconds, 1, 2, 3 or 5 minutes), after every TV is switched on. The walk is planned round the furniture and fixtures, so the person never goes through a wall, a chair or a table; in the living room and the bedrooms the person picks up the remote and switches the ad on the TV, in the kitchen they take a drink from the fridge, in the bathrooms they wash their hands, and between rooms they open the door and walk through into the hall. The doors really swing open and show the next room behind them; when the person opens a door the camera moves in towards it, then the picture dissolves into the next room (the hall, a bedroom, a bathroom) where the camera starts on the door they come out of, and the door closes behind them as they walk on. TVs on the wall go from 100 inches to 150, 200 and a whole-wall TV: each is as big as the free stretch of wall allows, never over a door, with nothing in front of it, and the person on the tour stands beside the TV and not in front of it. The hall is wider and deeper, has all ten doors on its back wall and a big TV on each end wall. A \ud83d\udd04 Look all round (360) button puts you in the middle of a closed room (solid ceiling and four walls) to turn all the way round by dragging; a double tap on the floor walks you to that spot, and from above or in the garden a double tap takes the view closer to where you tapped. The view can never go under the floor. The garden is a big lawn you can walk all the way round, and the house outside has windows and doors on all four sides, a porch, a chimney and a roof; with the Furniture button you can add and move trees, pines, bushes, flowers, fences, street lamps, benches, cars, roads, ponds, swings, sheds and dog houses. The cards on the Construction Lab home screen are centred, with a glowing round icon and a soft colour. COMMUNITY (a card on the Construction Lab home screen and a Community button in My House): the seven people who live in the house (Ama, Joseph, Grace, Daniel, Fatima, Papa Moses and Mama Rose, each with their own look) get hungry over time, can fall sick, and become unhappy when their room has no power or their sink leaks; they stand in their rooms in the house as people you can tap, with a word over their head showing how they are. The player feeds them (food), gives medicine, sends the sick to the hospital (three beds: each patient needs treating before their care runs out and goes home better), and buys food and medicine in the shop with points. People who are starving, sick or unhappy for too long lose health and can die. Calls for help arrive in plain words ("My outlet is dead and it is dark in here", "The sink leaks"): Go and fix it opens the house on that room, the real wiring or plumbing job is done, and when it works the call finishes and earns 15 points; wiring and plumbing also break by themselves from time to time so there is always something to do. Hospital discharges, feeding and medicine earn points too. Everything is saved (the people, supplies, calls and which rooms are fixed or broken) and time passes only gently while the app is closed. Inside a room the view stays inside the house: you can look about a little but you cannot swing round behind the walls, and a Go outside button (and Go inside in the garden) is the only way out. Everything in a room is drawn in layers (the floor and walls first, then what is fixed to them like the TV, the plates, the frames and the doors, then the furniture and the person), so the edges of a TV or a door never disappear when you turn to the side and the person never shows through a door, a wall or their own body. The person is built from rounded parts with real joints (a head with a face and hair, shoulders, elbows, knees, hands and shoes), the foot that is down always stands on the floor, and the walk keeps a body-width away from furniture and walls. A TV button puts a wall TV (five models, the big ones up to 77 inches) in a room, or in every room, and turns TVs on and off. An Add button adds outlets, GFCI outlets and light switches to a room that you wire yourself with the wiring bench, a Map button shows or hides the little map (which shrinks to fit the screen), and the Start from a bare house button makes every room need its wiring and plumbing so you can wire the whole house first. The ceiling of a room can hold a light or a fan. All the lessons on the lab home screen (Wall outlet, Light switch, GFCI outlet, Ceiling fan, Sink drain, Faucet supply lines, Build and fix a house, Learn the trades: eight tiles, four on each side) play inside a furnished room with a big TV on the wall showing the NGMY Jobs ad; the ceiling light is already in and only the thing being taught is waiting (red), and once it is done you can use it: flip the switch, plug in a lamp, TV or hair dryer, watch the fan spin. The house also has a Garden (a view of the house from outside with a tree, a path and a mailbox): the front door of the living room leads out to it and the front door there leads back in. Tap a door in a room to open it and walk through it into the next room or the hall, like in a game. Every room can be fixed, even the ones shown as finished: a finished room opens finished and you can pull devices out and wire them again. In a wired room tap an outlet to plug something in (five big TVs from Beovision to Apple TV that play NGMY ads, a lamp, a toaster or a hair dryer) or unplug it, tap the wall switch (or the light) to turn the light or the ceiling fan on and off, and tap a TV to watch it full screen with its own brand home screen. Bedrooms have ceiling fans. Wire a room, Plumb a room and Fix a house on the lab home screen all open My House at a room that needs that job. In the wiring jobs a wrong wire can be fastened just like for real and it burns or trips the breaker when the power goes on, touching a live wire shocks (in Learn mode it hurts nothing but the shock still happens, in Practice mode it costs a life), the wire buttons that are already fastened disappear, the screw labels are kept away from the wires, finished devices have a bright frame so they are easy to find from far, finished rooms have a painted ceiling with crown moulding and no bare beams, and a TV in the room job opens full screen when tapped. The Construction Lab downloads on its own when its button is pressed, so the Core Protocol opens quickly. A TV that is plugged in and on plays the real NGMY ads right on its screen, flat on the glass like a normal TV, without opening it (tap it to watch full screen). There is a Voltage tester: in My House pick the Tester button and tap an outlet, the switch or the light (it glows and beeps when there is power and stays dark when there is none), and in the wiring jobs it is the Voltage tester right after Look in the devices tray. The Construction Lab menus are now at the top like in the Electronics Lab, the home screen of the lab is a short list of tiles with a Learn mode and Practice mode switch, a device already put in can be tapped again to open it or pull it out, and a tap that misses never moves the view. opened from the construction helmet button next to the AI button at the top of the Electronics Lab, and also as a tile in the Core Protocol. Every model can be turned with a finger, zoomed by pinching or with the zoom buttons, and any part can be tapped to zoom in and read what it is. Lessons: Wall outlet (black hot wire to the brass screw, white neutral to the silver screw, bare copper ground to the green screw), Light switch (two black wires on the two brass screws, white wires joined with a wire nut), GFCI outlet (power in on the LINE screws, the LOAD screws are covered with yellow tape, press RESET then TEST), Sink drain (build the tailpiece, P-trap and trap arm, tighten the slip nuts, run the water and see the water seal that blocks sewer gas), Faucet supply lines (hot red hose on the left, cold blue hose on the right, then open the shut-off valves) and a whole house cut open at the front that can be built stage by stage (slab, framing, plumbing rough-in, electrical rough-in, drywall, fixtures, roof), where a tripped breaker and a leaking slip nut can be fixed and each fixture opens its own lesson. The electrical lessons start with the breaker ON and refuse any wire until it is turned OFF, and every wrong connection is explained in plain words. BUILD A WHOLE ROOM (also WIRE A ROOM quick start, and a Skip to the wiring button in the tray, which do the framing, cable and drywall for you so you start straight at wiring the outlets, switches, light and fan with coloured labelled screws, the tester, the TV and the switch test; the room has a window wall, a door wall and the working wall): a project with three phases (rough-in, drywall, devices). Rough-in: mount wall boxes, ceiling boxes and a fan box on the studs with the drill, and unroll the cable through the studs and ceiling (a wrong route gives an error). Drywall: hang the sheets, cut holes with the drywall saw, screw them to the studs, then tape, mud, sand and paint. Devices: wire outlets, several switches, a ceiling light and a ceiling fan, each with a switch to test, then plug in a TV and other appliances. The screw terminals have different colours (brass gold hot, silver neutral, green ground) and show a label when tapped. A Behind the wall / In front button lets you choose which side of the wall you look from instead of the camera turning by itself. Learn mode tells you what to do next and explains every wrong move; Practice mode only speaks up when something is done wrong, and real wiring mistakes shock (three lives) or burn. SERVICE CALLS (Fix a house, learn and practice): a customer rings with four problems chosen from twelve kinds (tripped breaker, no hot water, leaking slip nut, leaking crimped joint, dead outlet, flickering light, burnt outlet, tripped GFCI, running toilet, dripping faucet, hole in the wall, clogged sink), a different mix every time; use Look and test, then the right tool from the toolbox (hand, screwdriver, pliers, wrench, crimp tool, plunger, new flapper, new outlet, drywall patch); wires must have their breaker switched off first. PLUMBING JOBS (learn and practice): fit out a bathroom (flange, wax ring, toilet, bolts, shut-off valve, supply hose, then the sink) or a kitchen sink piece by piece, with the order checked (the app says why a piece cannot go there yet), the main water valve turned off before cutting into pipes, joints tightened with the wrench, and finally the water turned on to find leaks.',"MY HOUSE, THE WORLD OUTSIDE: go outside from the living room (Go outside, or the front door) into a big garden town you can walk and decorate. It starts with a main street, a lane up to the house, a crossroads, a shop, a hospital with a red cross, a fire station with a fire truck, a school, a second house, an ambulance and a car, trees, a pond, lampposts, a bench and fenced animals. In Furniture mode the Add tray offers road pieces (straight, corner, T-junction, crossroads) that snap to a grid and jump a whole piece with the arrow buttons so they always join up, buildings (house, shop, hospital, fire station, school), cars, a fire truck, an ambulance, animals (dog, cat, cow, sheep, chicken, horse) that wander about, trees, bushes, flowers, fences, a bench, a swing, a shed and a doghouse. Everything can be moved, turned, recoloured and removed with the buttons, and nothing reacts to a tap unless the Furniture button is on. Walk about puts a person in the world: hold the arrows to walk (up is away from you), or double tap a spot to send them there; they walk round buildings, vehicles, trees and fences, and walking up to the front door takes them back into the living room. The camera never goes under the ground.","ELECTRONICS LAB: build real circuits with 56 parts in two tool rows, both at the top above the board (swipe sideways), under a redesigned top bar with the lab name, a live count of working and burnt parts, buttons for ready-made circuits, repair, clear and help, and a challenge card with a progress bar: batteries, solar panel, hand crank, wind turbine, switch, fuse, bulb, LED, motor, radio, TV, fan, speaker, clock, calculator, phone charger, WiFi router, siren, toy car, kettle, desk lamp, party lights, voltmeter and ammeter, step-down converter (brings big battery volts down to 3 to 9 V so a phone, tablet, headphones or smart watch is safe), 5 V regulator (gets hot), diode (one way, 0.7 V drop), light sensor, LED strip, water pump, hair dryer, headphones, smart watch, tablet, fridge, washing machine, blender, drone, power drill, torch, neon sign, microwave, doorbell, security camera, game console, heart monitor, aquarium, lighthouse, disco ball, robot and toaster. Each gadget needs the right volts and the right way round: the lab explains why something is not working (not connected, only one end wired, plugged in backwards, flat battery, switch open, too few volts, burnt out and why). A 1.5 volt battery starts flat and must be charged by a solar panel first. The TV shows NGMY animation channels: it opens on the big screen by itself for a minute when it first switches on, and tapping it 3 times quickly opens the big screen. Each TV brand shows its apps in its own design: Samsung with a Smart Hub bar along the bottom, LG with webOS wide launcher cards, Sony with Google TV rows and a picture card, Apple TV with big rounded icons that rise when selected, and Bang and Olufsen with a quiet warm text menu. The TV has 10 NGMY animation channels, a remote control at the top middle of the big screen (CH minus, CH plus, TV, Apps, Ads) and 8 apps inside the TV screen (there is no Growth Income ad or app on the TVs): NGMY Ads (every promotion as cartoons), Civic Registry, Jobs, NGMY Store (African and traditional food, supporting the Congolese and African community), Kiswahili, Doc Scanner, Invoices and Calendar. Each ad is a little cartoon with a kid character. Premium devices with screens play the NGMY cartoon ads on their own screens: TVs (Samsung Neo QLED 8K, LG OLED evo G5, Sony Bravia 9, Apple TV 4K, Bang and Olufsen Beovision; each TV is drawn as its frame and screen only, with no stand, legs or sound bar under it; the maker name (LG, SONY, B&O) or the Apple logo sits small in the middle of the bottom edge of the frame), phones (iPhone 18 Pro Max with a Dynamic Island, iPhone Fold, Galaxy S26 Ultra, Galaxy Z Fold7, Pixel 10 Pro XL, Xiaomi 16 Ultra, Huawei Mate 80 Pro Max, OPPO Find X9 Ultra, Honor Magic V5, vivo X300 Pro), tablets and readers (iPad Pro, Kindle Scribe), computers (MacBook Pro, iMac, Pro Display XDR monitor, Sony laser projector, luxury car touchscreen, Apple Vision Pro). Tapping a screen 3 times opens its big screen (a phone opens like an iPhone, a computer shows a desktop with a dock and app windows). Tapping it 4 times opens a size sheet so the screen can be made bigger (never smaller than normal). Sample circuit: Phone and TV on one battery, using a step-down converter. The AI button at the top of the lab opens the AI Inventor, which builds what you describe on the lab board.  Every battery and solar panel can only give so many amps: when the gadgets connected ask for more, a red warning triangle appears on the power source, its volts sag, gadgets switch off and the lab explains why. The lab saves your board and your challenges by itself, so nothing disappears when you leave. The challenges sit behind a flag button in the top bar (with a number on it for how many are left), next to the dark glowing AI button and the help button.","BODY EXPLORER: a real 3D human body built from medical anatomy data. You can turn it, zoom in, switch layers (skin, muscles, organs, skeleton, blood vessels), tap any part to learn about it, hear the heart beat, and take a quiz.","KISWAHILI SCHOOL: learn English and Swahili with pictures and the teacher Mwalimu Amina.","FAMILY TREE AND FAMILY BOOK: build a family tree, then keep a Family Book library of up to six books. The AI can write a whole new book from the tree, in English or Swahili, and the cover can be designed. The look of the top of each book can be chosen from eight header designs (classic leather, ornate gold, parchment, clean paper, midnight, emerald, rose vintage, modern) with the Header button, and the book title also shows as a small running title on every page.","NOTES: business notes with search, photos and cards.","NGMY QUOTES: make a picture quote with many designs, word sizes, text styles, your own photo and the NGMY logo. It also makes NEWS: a newspaper page with a headline, article and your picture, written by an AI that knows NGMY.","NGMY SLIDES FOLD AND CUT: in NGMY Slides open a presentation, tap Design, then the Fold & Cut button next to Quotes. It opens 30 printable paper designs, shown two to a row to print, cut, fold and glue: a Window Envelope Letter (folds in three so the name and address show exactly in a standard #10 window envelope), a Card Envelope (A2), a Square Envelope (4.5 in), a Diamond Envelope, two Seed Envelopes, two Gift Card Envelopes, a Gift Box with Lid, a Pillow Box, a Pyramid Box, a Triangle Prism Box, a Favor Box, a Paper Gift Bag, a Half-Fold Card, a Quarter-Fold Card, a Tri-Fold Card, a Pop-Up Card, Postcards, Gift Tags, Folded Gift Tags, Bookmarks, a Mini Zine (one sheet folds into an 8 page book), Place Cards, a Pocket Folder, a CD Sleeve, a Photo Sleeve, Door Hangers and a Full Page Letter Envelope (6.1 x 4.5 in, holds a whole Letter or A4 page folded in half and then in half again, with the folding steps printed in the top corners of the sheet; a page folded in thirds would need an envelope wider than the paper, so that one is not made), Letter Writing Paper (lined paper with fold marks, made for the Full Page Letter Envelope), Flat Note Cards (four 4.25 x 5.5 in cards that fill the sheet and fit the A2 envelope) and a Gift Card Holder (folds in half with the print outside to 4.25 x 5.5 in (the top half of the sheet) so it fits the A2 envelope, with a printed pocket for a standard gift card that is glued inside by three tabs, and the steps printed under the pieces). Every group has an even number of designs so every row of two is full. They are grouped as Letters and Envelopes, Boxes and Bags, Cards, and Tags and More, and each comes in six colour sets (Blush, Sage, Ocean, Kraft, Midnight, Sunny). Tapping one opens it as a new presentation on a true Letter page (8.5 x 11 in). Cut lines are solid dark lines that print clearly, fold lines are very light thin dashed lines, glue tabs are lightly shaded grey with the small word glue on each, and a tiny key in a corner says cut, fold and glue. Every glue tab and envelope glue area is at least about 15 mm wide (never under 12 mm) so it is easy to glue: on envelopes the shaded area is exactly where the bottom flap lands on each side flap after folding, worked out from the fold geometry. Every envelope folds shut like a real envelope: the side flaps fold in first, the bottom flap rises past the side flaps and is glued over them by 15 mm or more, and the top flap closes over the opening with at least 15 mm to spare, so nothing inside shows (the Gift Card Envelopes have side flaps that meet and overlap in the middle). The flaps have straight shoulders so they cover the corners. A test folds every envelope on the computer and checks for gaps and overlaps. STRAIGHT SIDES ON THE PAPER EDGE: wherever a piece has a straight outer side near the edge of the paper, that side is the paper edge itself, so people only cut curves, slants and the lines between pieces, never a thin strip off the side. Envelope side flaps reach the left and right edges of the paper, the gift box sits at the top and its lid at the bottom, the prism box, favor box and gift bag fill the sheet from side to side, the CD and photo sleeves start at the top edge, and gift tags, folded tags, place cards, flat note cards and door hangers are exact parts of the page (door hangers are 4.25 x 11 in, place cards 4.25 x 5.5 in, bookmarks 2.1 x 8 in). Designs that fill the whole sheet have no printing note or cut and fold key. The pieces and their colours go right to the paper edge, and those sides still have a dark cut line drawn 0.15 in inside the edge, because most home printers cannot print the very edge; no words sit in that strip. The PDF and the print view are true Letter pages with no margin, and the PDF tells the printer to print at actual size. If the print window is set to Fit to page or Fit to printable area, the printer shrinks the whole page and leaves a white border, so choose Actual size or Scale 100% and Margins: None (or Borderless); the Export window and the print view say so. A test checks every design for this. STAMPS: envelopes and postcards have a stamp box, and the round stamp button next to the green AI and watermark buttons in the slide strip (only on designs with a stamp box) opens the Stamp chooser with 12 choices: Plain box (dark frame and bold PLACE STAMP HERE), and NGMY stamp designs Classic, Round postmark, Crown, Flag stripes, Monogram, Vintage engraved, Heart, Holiday star, Air mail, Leaf and Sunrise. Each is NGMY branded, drawn in the design colour set with dark grounds and bold words so it prints clearly on a home printer, is saved with the deck, stays when the colours change, and prints at true size. The AI chat can change it too, for example change the stamp to the crown one. ADDRESS FRAMES: on envelopes and postcards the recipient name and address and the sender block sit in a neat frame, with the words lined up evenly inside it (recipient words 11 pt, sender words 8 pt, centred top to bottom however many lines are typed). The round frame button next to the stamp button opens the Address frame chooser with 12 choices, three to a row: No frame, Rounded card (the default), Double rule, Label with tab, Ribbon banner, Corner brackets, Dotted postal label, Elegant ornament, Bold block, Shadow box, Scalloped edge and NGMY branded. The Stamp chooser also shows its 12 choices three to a row. The four round buttons in the slide strip (AI helper, watermark, stamp and address frame) open a pop up card in the middle of the screen, not from the bottom: a rounded dark card with a soft shadow, its icon and title, a close X, a smooth fade and zoom in, contents that scroll inside when tall, and it always fits the screen on small phones and computers. Tapping outside closes it. The watermark place is a 3 by 3 square of spots. Frames are drawn in the dark ink of the colour set so they print clearly, never touch the stamp box or the NGMY seal watermark, are saved with the deck, stay when the colours change, and print at true size. The AI chat can change it too, for example put the address in the ribbon frame. The lines cannot be moved by mistake. Every word is a normal text box, so people type their own name, address, message and labels and change colours like any slide; the address boxes sit where they end up on the front after folding (for example in the envelope window), and words for the back or the inside are printed upside down where folding turns them. Cards with an inside page print that page on the back (two-sided, flip on short edge). Print and Download PDF give pages exactly Letter size with no margin and no zoom, so print at Actual size (100%) and the folds land in the right place. Every design has a small number on its picture in the picker, the same in every colour set: 1 Window Envelope Letter, 2 Card Envelope (A2), 3 Square Envelope, 4 Diamond Envelope, 5 Seed Envelopes, 6 Gift Card Envelopes, 7 Gift Box with Lid, 8 Pillow Box, 9 Pyramid Box, 10 Triangle Prism Box, 11 Favor Box, 12 Paper Gift Bag, 13 Half-Fold Card, 14 Quarter-Fold Card, 15 Tri-Fold Card, 16 Pop-Up Card, 17 Postcards, 18 Gift Tags, 19 Folded Gift Tags, 20 Bookmarks, 21 Mini Zine, 22 Place Cards, 23 Pocket Folder, 24 CD Sleeve, 25 Photo Sleeve, 26 Door Hangers, 27 Full Page Letter Envelope, 28 Letter Writing Paper, 29 Flat Note Cards, 30 Gift Card Holder. A presentation made from a design that was later taken away (Round Labels) still opens and prints as it was; only the AI colour and word changes are not offered for it. The main way to make one: tap Fold and Cut, choose a template from the numbered list, and a sheet opens at once with small boxes for that template details (for example name and address, which land in the right spots on the paper) and, most important, a box to describe the paper you want. Tap Create and the AI uses all of it to write and design that template. Everything is optional: closing the sheet or tapping Skip opens the blank template to write by hand. After Create or Skip the design opens straight on the Home tab of the editor (the page with the slide strip and the AI, watermark, stamp and frame buttons), not back on Design. As a second way in, the small green AI button at the top right of Fold and Cut opens Create with AI, the same as Create with AI in Slides: type a number (number 5, namba 5, #5), a design name (window envelope letter, gift tags, mfuko wa zawadi) or just what you need (a birthday card for my mum Asha), with names, addresses and the message. The AI picks the design and a colour set and writes professional words in English or Swahili (choose Same as I typed, English or Kiswahili). It only fills the design text boxes: the paper, folds and cuts never change, and words that print upside down for folding stay that way. Long words are made smaller or shortened so nothing spills out of its box, and anything missing such as an address stays a clear placeholder instead of a made up address. Once a design is chosen, the sheet shows small optional boxes for exactly what that design carries (for the window letter: recipient name, recipient address, your name, your address and what the letter is about; for cards: to, from, occasion and message; for tags and place cards: the names). People can type there or just tell the AI in the big box. If something the design needs is in neither place, the AI asks one short question in the sheet instead of making it up; tapping Create again leaves it as a placeholder. Every Fold and Cut design open in the editor has a small round green AI button in the slide strip, next to the small numbered slide frames (normal presentations do not have it, and it never covers the page). Tapping it opens a small chat: type a change such as change the name to Neema, make it Swahili, shorter message or use the Ocean colours, and the AI changes the words and colour set right there. It only changes the text boxes and colours, never the folds or cuts, keeps upside down words upside down, keeps every text inside its box, and Undo brings the old version back.","NGMY SLIDES FOLD AND CUT WATERMARKS: every Fold and Cut design carries a faint but clear NGMY watermark, the Seal unless another is chosen. There are 9 styles: Seal (a round NGMY ngmy.org stamp in the corner), Big diagonal (a large NGMY across the panel), Pattern (small NGMY repeated), NGMY logo (the real NGMY logo, faded), Border (a thin frame with NGMY along it), Crest (a diamond with a big N), Ribbon (a corner band with ngmy.org), Footer (a Made with NGMY band at the bottom) and Script (a soft handwritten ngmy). Each watermark sits on the front panel of the design (the envelope front, the card front, each tag, each bookmark, the box lid and so on), turned the way that panel reads after folding, under the words and kept faint so it never fights the text or the fold and cut lines. It takes the colours of the colour set and turns white on dark panels. Pick it after choosing a template (small pictures of each style in the sheet), in Create with AI, or in the green AI chat in the slide strip, where one tap changes it; people can also just ask the AI, for example use the seal watermark. The watermark is locked like the fold lines, stays when the colours change, and prints at true size in Print and Download PDF. It is always there; there is no option to remove it. In the editor, a round watermark button sits next to the green AI button in the slide strip (Fold and Cut only). It opens the watermark panel for the whole design: Style (the 9 styles); Design, a second choice inside each style (Seal: Round, Double ring, Scalloped, Star edge, Square stamp; Big diagonal: Bold, Thin, Stacked, Spaced; Pattern: Staggered, Straight grid, Dense, Sparse, Dotted; NGMY logo: Plain, Framed, With ngmy.org, Badge; Border: Thin, Double, Dashed, Corners; Crest: Diamond, Circle, Square; Ribbon: Corner band, Double band, Sash; Footer: Band, Line, Tag; Script: Tilted, Straight, Underlined); How many, for Pattern (Many or One only) and Border (All round or One only); Where, a 3 by 3 grid (top left to bottom right) for single watermarks such as the Seal, logo, crest, script, one only pattern, ribbon corner and footer top or bottom; Size, a slider that never lets it grow past the panel or the paper; and Visibility, a slider from fainter to stronger whose default is exactly the normal look, with a Reset to default button. The settings save with the design, stay when the colours change, and print at true size. The AI chat can change them too, for example make the watermark bigger, more faint, put it bottom right or use the double ring seal.","BIO STUDIO: link-in-bio pages with designs such as Neural Core, Quantum Grid and Mech Terminal, and visitors can react to a page.","BIO LINK HELP AND SERVICES TAP (ADMIN ONLY): on a Bio link page made by the admin, hidden tap spots can open Help and Services. On the Holo Member design they are the card chip and the small white tap (contactless) icon at the top of the card. On every other design they are the frame or ring around the profile picture and the big shapes beside it (for example the two glass panels on Blush Glass). Tapping the picture itself does nothing new. Nothing on the page looks different: no new icons, borders or effects. A visitor who taps a spot goes to ngmy.org; if they are not logged in they log in first and then land on Help and Services. The admin turns it on or off with the small helper (headset) button next to the copy link icon at the top of the Bio editor; it is bright when on and faded when off, and the change also reaches the live link. When it is off the page is exactly the normal template: nothing on it opens Help and Services or any other link, and nothing extra can be tapped. Every flip of the switch is really saved to the live link and checked (switching back and forth quickly, or after the app sat unused, never leaves the live page in the old state), and opening the Bio editor makes the live page match the switch again if an older save had left it different. Bio pages of members never have these spots.","MENU STUDIO: restaurant menus published as a link.","BUSINESS CARD CREATOR: design and download business cards.","INVOICES AND QUOTE CALC: invoices, receipts and estimates with NGMY watermarks.","HELPER GIFTS AND ROSTER: a member who is the first to contribute 3 times in a row earns a helper gift that the admin grants. The admin chooses how it is given: an NGMY store money card (a QR code the chosen store scans), or Cash App or Zelle with no store needed. For Cash App or Zelle the admin types the phone number the member should call or text and an optional note; the member then sees a green (Cash App) or purple (Zelle) gift pop-up with the amount, that number and Call and Text buttons every time they open the app, until they tap Received. The printed Civic Registry roster carries a light NGMY watermark behind it (between the earlier strong one and the too faint one).","DOC SHARE, QR GENERATOR, RECORDER STUDIO, VIDEO STUDIO, PLAY ZONE AND PHONE UNLOCK: tools in the Creator Hub.","APP BUILDER: describe an app and the AI builds it, including real web apps you can publish.","DOCUMENT SCANNER: scan papers with the phone camera.","LIGHT AND DARK LOOK: in My Profile the appearance can be Light, Dark or Auto. Light mode is plain and calm: thick white cards with a wide soft shadow all round on a very light grey page, frames in the colourful reference style (a thick bright colour rim, rich colour inside with soft waves and glowing dots, still) on the four home frames and the Tool Hub (Business Card Creator green, Menu Studio gold, Essentials blue, each with its name and a round colour icon above, the light sample card in the middle and a round shiny play button, no dark fade), home frames in two colours only (Neural Link and Core Protocol blue, Signal Grid and Vault Channel purple), Hub, Creator Toolkit, Core Protocol, NGMY Slides and the NGMY Advisors filter frames with colour: a soft sky blue or soft lavender wash (white at the top) with a thin edge and a soft shadow of the same colour, a whole row at a time (one row blue, the next row purple, never mixed tile by tile), the four NGMY Hub tiles all in one colour, NGMY Services in a solid purple frame, the NGMY badge at the top of home in light gold, pure white pages, NGMY Slides opening at once when you come back to it (no loading every time), Civic Registry words in a dark readable grey in light mode, a Create Invoice form grouped into framed sections with rounded fields and icons, and the Quote Calc Iron Triangle made of brushed steel (when a third of FAST, CHEAP, GOOD is turned on, one of the other two turns off at random, not in a fixed order), pages that are loading stay light in light mode, each icon in a full colour app-style tile with a white icon, clear dark text, a white bottom menu with grey icons where the chosen tab is white in a dark circle, and nothing glowing or moving. This includes NGMY Slides, Creator Toolkit, Business Card and Menu Studio, My Profile, the Loan Service and Growth Income buttons on home, and the Core Protocol page, which is white in light mode. Dark mode keeps the futuristic look with glowing rings and moving scan lines. NGMY Advisors keep their own look in both modes.","GAME CENTER AND VAULT ARCADE: arcade games you can play. Game bets and wins have their own receipts and do not appear in the wallet history. Games played offline are saved on the phone and counted on the balance, then applied to the account in order as soon as the phone is online again, and every device updates."],x.s)
 D.e2C=new C.lX("classic_blue","Classic Blue","Normal",A.bq,A.c,A.m2,A.dl,A.aM)
 D.e2S=new C.lX("campus_green","Campus Green","Normal",A.b8,A.nW,A.v4,A.hB,A.cU)
 D.e2J=new C.lX("warm_sand","Warm Sand","Normal",A.ef,A.i1,A.bO,A.iP,A.oN)
@@ -29554,7 +29555,7 @@ D.e2K=new C.lX("neon_pitch","Neon Pitch","Bold",A.be,A.e_,A.a_,A.b5,A.bo)
 D.e2H=new C.lX("crimson_impact","Crimson Impact","Bold",A.bD,A.kK,A.eF,A.tB,A.f1)
 D.e2G=new C.lX("sunset_gallery","Sunset Gallery","Bold",A.fP,A.uY,A.ki,A.qU,A.ng)
 D.Jx=w([D.e2C,D.e2S,D.e2J,D.e2Q,D.e2B,D.e2R,D.e2D,D.e2O,D.e2E,D.e2N,D.e2L,D.e2F,D.e2I,D.e2M,D.e2P,D.e2T,D.e2A,D.e2K,D.e2H,D.e2G],B.as("N<lX>"))
-D.d7l=w([A.c5,D.jW],x.O)
+D.d7m=w([A.c5,D.jW],x.O)
 D.dsS=w(["\ud83d\ude00","\ud83d\ude03","\ud83d\ude04","\ud83d\ude01","\ud83d\ude0a","\ud83d\ude0e","\ud83e\udd29","\ud83e\udd73","\ud83d\ude07","\ud83e\udd17","\ud83d\ude4c","\ud83d\udc4f","\ud83e\udd1d","\ud83d\udc4d","\ud83d\udc4b","\ud83d\udcaa","\ud83d\ude4f","\u2728"],x.s)
 D.f8L=new B.y("Faces & people",D.dsS)
 D.cWs=w(["\ud83d\udca1","\ud83c\udfaf","\ud83d\ude80","\ud83d\udcc8","\ud83d\udcca","\ud83d\udccc","\ud83d\udccd","\ud83d\udce3","\ud83d\udd14","\ud83e\udded","\ud83d\udee0\ufe0f","\ud83d\udd27","\u2699\ufe0f","\ud83e\udde0","\ud83d\udcda","\ud83d\udcdd","\u270f\ufe0f","\ud83d\udcd6","\ud83d\uddc2\ufe0f","\ud83d\udcc5","\u23f0","\u2705","\u274c","\u26a0\ufe0f","\u2753","\u2757"],x.s)
@@ -29565,10 +29566,10 @@ D.dt0=w(["\ud83c\udfe0","\ud83c\udfeb","\ud83c\udfe5","\ud83c\udfe6","\ud83c\udf
 D.f4N=new B.y("Places & things",D.dt0)
 D.dlH=w(["\u2764\ufe0f","\ud83d\udc9a","\ud83d\udc99","\ud83d\udc9c","\ud83e\udde1","\ud83d\udc9b","\ud83d\udda4","\ud83e\udd0d","\u2b06\ufe0f","\u27a1\ufe0f","\ud83d\udd36","\ud83d\udd37","\ud83d\udd34","\ud83d\udfe2","\ud83d\udd35","\ud83d\udfe1"],x.s)
 D.f96=new B.y("Symbols",D.dlH)
-D.d7s=w([D.f8L,D.eVg,D.fc8,D.f4N,D.f96],B.as("N<+(o,ah<o>)>"))
+D.d7t=w([D.f8L,D.eVg,D.fc8,D.f4N,D.f96],B.as("N<+(o,ah<o>)>"))
 D.ak7=new B.u(1,0.4196078431372549,0.2901960784313726,0.07058823529411765,A.q)
 D.bks=new B.u(1,0.22745098039215686,0.15294117647058825,0.03137254901960784,A.q)
-D.d7T=w([A.c5,D.ak7,D.bks],x.O)
+D.d7U=w([A.c5,D.ak7,D.bks],x.O)
 D.aau=new C.hR(2,"elegantNavy")
 D.i7q=w([A.a0u,D.jW,A.c5],x.O)
 D.aai=new C.hl("kuhowa_elegant_navy","Kuhowa \u2014 Bluu ya Kifalme",y.s,D.aau,4294967035,4279378237,4290283019,D.ku)
@@ -29620,40 +29621,39 @@ D.aNL=new C.hl("malipo_modern_ledger","Malipo \u2014 Kisasa","Ukanda thabiti wa 
 D.TA=w([D.aai,D.aaf,D.aa0,D.aa5,D.aa6,D.aad,D.aaa,D.aab,D.aah,D.aae,D.aa8,D.aa3,D.aa7,D.aa1,D.aa9,D.aac,D.aaj,D.aag,D.aa2,D.aa4,D.aNN,D.aNO,D.aNM,D.aNL],x.Q)
 D.bea=new B.ac(0,A.G,A.GL,A.aP9,40)
 D.bdN=new B.ac(0,A.G,A.pN,A.eJ,8)
-D.d8b=w([D.bea,D.bdN],x.V)
-D.d8N=w([4280171146,4280640491,4279080072,4278556265],x.t)
+D.d8c=w([D.bea,D.bdN],x.V)
+D.d8O=w([4280171146,4280640491,4279080072,4278556265],x.t)
 D.aDh=w([4294677052,4294626325,4293870660,4294210230,4287323382,4282090230,4280472558,4283096704,4294967295,4279310375],x.t)
 D.a7j=w([A.ir,A.eu,A.bD,A.ay,A.cj],x.O)
-D.d9q=w(["Thank You","Hello","Congrats","With Love"],x.s)
-D.d9R=w(["For You","Thank You","Enjoy","Happy Day","With Love","Hello","Cheers","Sweet","Smile"],x.s)
-D.d9Z=w(["All","Robotic","Nature","Warm","Bold","Clean"],x.s)
+D.d9r=w(["Thank You","Hello","Congrats","With Love"],x.s)
+D.d9S=w(["For You","Thank You","Enjoy","Happy Day","With Love","Hello","Cheers","Sweet","Smile"],x.s)
+D.da_=w(["All","Robotic","Nature","Warm","Bold","Clean"],x.s)
 D.akm=new B.u(1,0.043137254901960784,0.0392156862745098,0.03137254901960784,A.q)
-D.dab=w([A.a0G,D.akm,A.a0G],x.O)
-D.dag=w([A.iM,D.jW,D.NQ],x.O)
+D.dac=w([A.a0G,D.akm,A.a0G],x.O)
+D.dah=w([A.iM,D.jW,D.NQ],x.O)
 D.f4z=new B.y(A.aU,D.a50)
 D.f65=new B.y(A.K,D.a5_)
 D.f_p=new B.y(A.dL,D.a51)
-D.dbn=w([D.f4z,D.f65,D.f_p],B.as("N<+(qP,a_)>"))
-D.dbs=w([A.b4,A.aB],x.O)
+D.dbo=w([D.f4z,D.f65,D.f_p],B.as("N<+(qP,a_)>"))
+D.dbt=w([A.b4,A.aB],x.O)
 D.f_Y=new B.y("auto","Same as I typed")
 D.fhM=new B.y("sw","Kiswahili")
-D.dbG=w([D.f_Y,F.aV9,D.fhM],x.L)
-D.dcf=w([D.aa2,D.aa4],x.Q)
+D.dbH=w([D.f_Y,F.aV9,D.fhM],x.L)
+D.dcg=w([D.aa2,D.aa4],x.Q)
 D.cV=new C.Kd(0,"text")
 D.k6=new C.Kd(1,"image")
 D.dZ=new C.Kd(2,"shape")
 D.VH=new C.Kd(3,"pdf")
 D.lN=new C.Kd(4,"signature")
 D.aaE=new C.Kd(5,"bio")
-D.dcv=w([D.cV,D.k6,D.dZ,D.VH,D.lN,D.aaE],B.as("N<Kd>"))
-D.dcw=w([A.bm,A.cN],B.as("N<J2>"))
-D.dde=w(["School","Documents","Sign & present"],x.s)
+D.dcw=w([D.cV,D.k6,D.dZ,D.VH,D.lN,D.aaE],B.as("N<Kd>"))
+D.dcx=w([A.bm,A.cN],B.as("N<J2>"))
+D.ddf=w(["School","Documents","Sign & present"],x.s)
 D.beg=new B.ac(0,A.G,A.amB,A.wc,28)
-D.ddH=w([D.beg],x.V)
-D.de1=w([4292128567,4279983648,4290190364,4279898632,4293436183,4279060385],x.t)
+D.ddI=w([D.beg],x.V)
+D.de2=w([4292128567,4279983648,4290190364,4279898632,4293436183,4279060385],x.t)
 D.TH=w(["Rocket","Trophy","Party popper","Confetti ball","Balloon","Wrapped gift","Birthday cake","Sparkles","Star","Glowing star","Fire","Light bulb","Gem stone","Crown","Money bag","Dollar banknote","Chart increasing","Bar chart","Bullseye","Globe showing americas","Globe showing europe-africa","Sun","Rainbow","Cloud","High voltage","Red heart","Handshake","Graduation cap","Books","Open book","Pencil","Laptop","Mobile phone","Microphone","Musical notes","Camera","Video camera","Megaphone","Bell","Calendar","Alarm clock","Hourglass done","Key","Locked","Shield","Gear","Hammer and wrench","Magnifying glass tilted left","Package","Shopping cart","House","Office building","Hospital","Ballot box with ballot","Automobile","Airplane","Seedling","Deciduous tree","Evergreen tree","Palm tree","Sunflower","Cherry blossom","Herb","Four leaf clover","Water wave","Mountain","Lion","Tiger face","Dog face","Cat face","Elephant","Unicorn","Butterfly","Honeybee","Owl","Eagle","Dolphin","Turtle","Panda","Fox","Rabbit face","Monkey face","Penguin","Horse","Bird","Peacock","Parrot","Red apple","Pizza","Hot beverage","Soccer ball","Basketball","Artist palette","Clapper board","Robot","Brain","Check mark button","Red question mark","Speech balloon","Compass","Crystal ball","Puzzle piece","1st place medal","Smiling face with sunglasses","Grinning face with big eyes","Star-struck","Partying face","Thinking face","Hundred points"],x.s)
 D.aDI=w([A.ir,A.HE,A.bo,A.c,A.pT,A.aG],x.O)
-D.dfc=w(["HOME: the first tab. It has the NGMY brand, the Helper AI, loans, and the tech frames: Neural Link, Signal Grid, Core Protocol and the Vault Channel arcade.","SIGNAL GRID FOR MEMBERS AND SIGNAL ALERTS: admins tapping Signal Grid get the paper trading agent; every other member gets the Trading Academy (lessons, live signals and the tutor). Each lesson has a 10 question quiz drawn from 14 questions, with the answers in a new order each time. For members a wrong answer gets one more try; wrong twice and that question locks for 5 minutes, then a different question with different answers takes its place (admins can always retry). All 10 questions right finishes the lesson, and progress is saved on the server. Finishing all 10 lessons unlocks signal alerts; admins always have them. A signal alert says ENTER UP (buy or call) or ENTER DOWN (sell or put), the market name, enter within so many minutes and the duration in minutes, and only comes for signals that are clear, still early and worked at least half the time lately on that market. Alerts come only for the market the agent trades today (SPY on weekdays while the stock market is open, BTC/USD on weekends), never for forex or other markets, and never an ENTER UP into a falling big trend. Every Live signal (the agent markets and all forex pairs) follows the same big trend rule as the agent: ENTER UP only when the slow average is higher than 1 hour ago and the price is above it, and ENTER DOWN only when the slow average is lower than 1 hour ago and the price is below it. Otherwise the card says UP BUT BIG TREND FALLING, SKIP or DOWN BUT BIG TREND RISING, SKIP. Alerts work like the other NGMY notifications: while the app is open or in the background, after allowing notifications. Every market has ONE decision, the same on the label, the big sign, the frame, the counts and the alerts: ENTER UP (buy) or ENTER DOWN (sell), UP or DOWN BUT TOO LATE (wait), UP or DOWN BUT WEAK (skip, because that move failed too often on this market lately), NO CLEAR DIRECTION (wait), or MARKET CLOSED. When it is ENTER, a big sign at the top of the card shows the direction, a live countdown in seconds to the start of the next candle (Enter in 0:36, then ENTER NOW at zero), and how long to trade for in minutes. The DECISION AND DURATION frame at the bottom repeats the decision in one plain sentence and the facts it is based on. The counts at the top are Going up, Going down and No direction. On the Signal Grid agent screen the paper balance moves with every win and loss (plus the open trade), on top of the Alpaca paper account, which itself stays the same because Version 1 sends no orders.","SIGNAL GRID TRADES AND CHECK NOW: the agent makes trades ONLY by itself, on the automatic check every 5 minutes on the server. The Check now button only looks: it reads SPY and Bitcoin fresh and shows what the agent sees (buy signal, sell signal, uptrend, downtrend, sideways, closed) in a sheet, and it never buys or sells. Under Start and Stop a line says when the last automatic check ran and when the next one runs. In the activity list a still holding line means the same trade is still open, not a new one, and automatic marks lines made by the agent itself.","SIGNAL GRID TRADING ACADEMY: the Learn button next to The rules it follows opens the Trading Academy with three tabs. Lessons: 10 short lessons (what trading is, reading candles, trends bullish bearish and sideways, moving averages, the crossover signal, RSI, stop loss and take profit, the daily stop and total brake, stocks versus crypto, practising like a pro), each with a See it live right now example from the real markets and a quick quiz; finished lessons are ticked. Live signals: the agent markets (SPY and Bitcoin; the one not traded today shows as not traded now) plus 18 live forex pairs (EUR/USD, GBP/USD, AUD/USD, USD/JPY, USD/CAD, EUR/GBP, EUR/CHF, EUR/NZD, EUR/TRY, GBP/CAD, GBP/JPY, CAD/CHF, CAD/JPY, CHF/JPY, CHF/NOK, AUD/CAD, AUD/NZD, USD/THB on real 1 minute prices; the agent does not trade forex), with filters All, Forex, Stocks and Crypto and a search icon at the top to find a market. Each card shows its reading (buy signal, sell signal, uptrend wait for entry, downtrend stay out, sideways no edge, market closed), a strength bar from sellers to buyers out of 100, RSI, the last hour move and plain reasons, refreshed every 20 seconds, with counts of bullish, bearish and sideways markets. Each card also shows timing: when the current up or down move started, how long such moves usually last on that market, about how many minutes may be left, enter within so many minutes or too late to enter, and how often past moves really went that way (worked X of Y; under 50 percent means worse than a coin flip). When a market flips, for example from bearish to bullish, its card shows JUST TURNED BULLISH for 3 minutes and a message appears. OTC prices at brokers are made by the broker and can differ from the real market. The market picked on the Signal Grid screen is remembered, so it opens where it was left even after closing the app. Ask tutor: ask any trading question; the app AI answers using the same live prices and readings as the agent and its rules, in plain words. The tutor conversation stays while you move between Lessons, Live signals, Ask tutor and the agent screen, and is cleared only when you leave Signal Grid. It is practice with money and signals can fail.","SIGNAL GRID PAPER AGENT: for NGMY admins, the Signal Grid frame on home opens the Alpaca paper trading agent (Version 1, read only, fake money). It runs on the server every 5 minutes, even with the phone off. Since November 22, 2026 it watches MANY markets at the same time: on weekdays 10 stocks (SPY, QQQ, AAPL, MSFT, NVDA, AMZN, GOOGL, META, TSLA, AMD) while the US stock market is open (9:30 AM to 4:00 PM Eastern Time, never on market holidays), and on Saturday and Sunday 4 coins (BTC/USD, ETH/USD, SOL/USD, DOGE/USD). Nothing is traded on weekday evenings. Every 5 minutes it checks every market on the day list in that same check and buys whichever gives a valid entry first (if several at once, the strongest), still one position at a time and up to 4 trades a weekday or 5 a weekend day in total. Each trade is 100 dollars of the stock or coin itself (no options). The top of the screen shows the Today watchlist: a small card for each market with its price, change and a trend badge (green up, red down, grey waiting); an info icon opens a popup listing the markets traded now. The Trades are automatic card shows which market the current or last trade came from. While it holds a trade it checks the exit rules every 5 minutes. A buy needs ALL of these: the fast average crosses above the slow average, the slow average is higher than 1 hour ago (the big trend is rising), and the price is above the slow average. It never buys into a falling big trend, even when the fast line crosses up. No new stock buys after 3:40 PM Eastern, and an open stock position is sold by 3:55 PM. A trade still open from before this change (like the ETH trade on November 20) keeps its exits checked but that market is never bought again. A row of market cards at the top shows each price, its change and a small line; tap a card to see that market on the big price and chart, with HOLDING or BUY SIGNAL tags on the cards. It compares a fast average (9 candles) with a slow average (21 candles) on 5 minute candles and logs what it WOULD do: would buy, would sell, hold or no action, with the reason. Version 1 places no orders at all. The rules (since November 22, 2026): about 100 dollars per trade, one position at a time. Each trade is 100 dollars of the stock (weekdays) or coin (weekends) itself; the SPY call option rule from November 22 was replaced the same night by shares for all 10 weekday stocks. Exits are in dollars: take profit when the trade is up 50 dollars, stop loss when it is down 50 dollars, plus the turn down signal and the 3:55 PM Eastern weekday close. Win and loss are the same size, so winning 5 out of 10 trades breaks even. Up to 4 trades a weekday and 5 a weekend day, a 50 dollar daily stop and a 100 dollar total brake that pauses the agent until an admin turns it back on. The screen shows each trade (for an option the strike, expiry and premium paid), the entry and exit price, the win or loss in dollars, the brakes, and the win rate of the 100 dollar trades as a percentage. The screen looks like a trading app: a big price with its change, a candle chart (1H, 2H or 4H, touch it to see the time and price) with the pink fast line, the purple slow line and the buy price, a small trend icon on the chart next to Trend lines (a green arrow up when trending up, a red arrow down when trending down; tap it to see the words), a purple Balance card (the balance, today and all time win or loss, wins and losses, trades today, the daily stop and the total brake), the balance card also shows each trade (100 dollars of a stock on weekdays or of a coin on weekends), take profit plus 50 dollars and stop loss minus 50 dollars (there is no separate Next trade card any more), and, while a trade is open, Your position (what you put in, what it is worth now, bought at, shares, a bar from the stop loss to the take profit), and Trades (each buy shows what was bought and put in, each sell shows the entry and exit price and the win or loss; the 4 newest are shown with a Show all button for the rest, and Agent activity works the same way). It also shows the paper balance, buying power, any open position, the current price, Start and Stop, Check now, the rules and the decision log, newest first. The Alpaca keys stay in Supabase secrets and never reach the app. Other members still see the Signal Grid pulse animation. UPDATE November 24, 2026 (all crypto and 20 trades a day): the main Signal Grid now watches EVERY active, tradable USD crypto pair on Alpaca (Bitcoin, Ethereum, Solana, Dogecoin, Avalanche, Chainlink, Litecoin and all the others), read from Alpaca each day, every day and 24 hours a day including nights and weekends, plus the same 10 stocks on weekdays while the stock market is open. A pair Alpaca delists is dropped automatically and named on screen. Every 5 minutes it checks ALL markets open at that moment in the same check and buys the strongest valid entry; the not-falling rule never relaxes (fast average crosses above slow, slow average higher than 1 hour ago, price above it). The old limits of 4 a weekday and 5 a weekend day are gone: the target and cap is 20 trades a day, every day, all markets together, counted as X of 20 and reset at midnight Eastern, with pace checkpoints 6:00 AM 4, 10:00 AM 8, 2:00 PM 12, 6:00 PM 16, 10:00 PM 19, 11:55 PM 20. A trade that hits no exit closes at its max hold, 2 hours; behind the pace new trades get 60, then 30 minutes, and from 3 behind it considers the top 5 valid entries instead of the top 3. If 20 can no longer be reached the screen says Pace stopped at N of 20, reaching 20 would require buying a falling market. Brakes widened: daily stop 100 dollars and total brake 200 dollars (were 50 and 100), because with 20 trades a day one bad trade could have ended the day; the screen explains this. A Trades today card under the Balance shows the counter, the pace line, the max hold now, any pace steps, today wins, losses and P/L, and how many crypto pairs it watches. Because Signal Grid now has all crypto, Scalper and Options trade weekdays only and their weekend coins are retired. PROFIT FIX November 25, 2026 (replaces parts of the update above): the night trades (HYPE, PAXG, GRT, YFI, SKY) almost all closed at 0 dollars or a small loss, because thin coins barely move, the entry fired in sideways markets, and winners drifted back to 0 dollars; the screen explains this. Crypto is now ONLY 15 liquid majors against USD: BTC, ETH, SOL, DOGE, XRP, ADA, AVAX, LINK, LTC, BCH, DOT, UNI, NEAR, ATOM and ARB (a major Alpaca does not offer as tradable is dropped and shown); the 10 weekday stocks are unchanged. A buy needs ALL FOUR: the fast average crossed above the slow in the last 15 minutes, the slow average is higher than 1 hour ago, the price is above it, and the momentum gate, the market moved at least plus 0.4 percent in the last 60 minutes (under that it is too flat and skipped). Of the markets that pass, it buys the one with the strongest 1 hour move. Exits: take profit plus 50 dollars, stop loss minus 50 dollars and the trend turn sell stay; NEW profit lock: once a trade is up 3 dollars a floor is set at plus 1 dollar (falling back to it sells and keeps the win), once up 8 dollars the floor rises to plus 4 dollars (checked every 5 minutes, so a fast drop between checks can close a little below the floor); NEW dead-trade exit: a trade still between minus 1 and plus 1 dollar after 45 minutes is sold; the max hold stays 2 hours; stocks still close by 3:55 PM. Cooldown: after a trade closes flat (between minus 1 and plus 1 dollar) that market is not traded again for 2 hours, and the screen lists the resting markets. 20 trades a day is now a MAXIMUM, not a target: being behind changes nothing (no shorter hold, no wider ranking) and no rule is ever loosened to reach 20. Under the trade history the screen shows Flat trades today X of Y closed, and every closed trade shows its exit reason (take profit, stop loss, trend turn, profit lock, dead-trade exit, max hold or 3:55 close). Brakes stay daily stop 100 dollars and total brake 200 dollars. Scalper and Options are unchanged.","SIGNAL GRID FAST SYSTEMS: since November 23, 2026 the Signal Grid agent screen (still the landing page, unchanged) has two small icons on the right of the header, next to the refresh button (a purple bolt for Options, an orange lightning for Scalper; a green dot means running, an orange dot means holding a trade) that open two more paper trading systems; back returns to the main agent. Running, Stopped or Paused for the main agent shows under the title. Admins get a phone notification for every trade any of the three systems makes (each buy and each sell, with the market and the win or loss), while the app is open or in the background with notifications allowed. All systems share ONE balance, shown on screen simply as Balance (the Alpaca practice account plus every closed and open trade of every system), on every system screen. The screens no longer say paper money or shared paper balance. Each system has its own Start and Stop, its own trade history, live win rate (wins out of closed trades), trades today, daily stop and total brake, and holds only one position at a time. The 30 minute law: every trade of these systems closes within 30 minutes; exit checks run every 1 minute on the server, and the hard close sells at the last check before 30 minutes. Picky entries: the fast average crosses above the slow average, the slow average is rising, the price is above it, AND the price is already up at least 0.3 percent in the last 15 minutes; no stock or option entries from 9:30 to 9:45 AM Eastern. Since November 24, 2026 (the 40 trades and learning update) both fast systems watch their OWN markets, none of the main agent markets. OPTIONS (bolt icon): weekdays ONE call when the trend is up or ONE put when the trend is down, on IWM, DIA, XLF, BAC, INTC, F, PFE, SOFI, HOOD, PLTR, COIN, XLE, T, VZ, PYPL, NIO, RIVN, SNAP, MARA, RIOT or UBER; slightly out of the money, at least 3 days to expiry, premium 5 to 150 dollars, and never a contract whose bid and ask spread is over 10 percent of the premium; exits plus 50 or minus 50 dollars; daily stop 500 dollars and total brake 1,000 dollars, wide on purpose because one options loss is 50 dollars, the real protection is the learning. Since the evening of November 24, 2026 both fast systems trade weekdays only: their weekend coins moved to Signal Grid, which now carries all crypto, and their screens say Weekend crypto moved to Signal Grid, this system trades weekdays only. STRICTER ENTRIES November 25, 2026 (both fast systems, after they lost almost every trade): the 5 minute and 15 minute trends must agree, no exceptions (a market that shows trends do not agree is untradeable); the market must have moved at least plus 0.5 percent in the trade direction in the last 30 minutes with the price above BOTH averages for a buy or call (below both for a put); no chasing, a market that already moved more than 1.5 percent in the last hour is skipped; 2 losses in a row in one market bench it for the day; 2 losses in a row in the system pause entries 20 minutes and the next entry then needs plus 0.8 percent in 30 minutes; losers are cut faster, down 15 dollars (Options) or 0.8 percent (Scalper) within the first 5 minutes with the trend already against it closes at once; Options prefer 5 to 9 days to expiry, never the same day, and skip spreads wider than 10 percent. Each morning the entry floor learns: entries just above the floor that won under 45 percent of their last 20 raise it 0.1 percent, over 60 percent lower it 0.1 percent, never below plus 0.5 percent; each screen shows Entry floor today. 40 trades a day is now only a MAXIMUM: being behind never shortens the hold or lowers the floor, and the screen says X of 40, waiting for a real setup, plus the Last decision (why the last trade was taken or skipped). CHART MARKERS November 25, 2026: on the Signal Grid, Options and Scalper charts the white box that covered the newest candles (it was the last price tag) is now a small tag in a margin on the right, and every trade shows as a thin dashed line at its candle with a small triangle flag on top: In and the price for an entry (in the system color), Out and the win or loss for an exit (green win, red loss). The candles always stay visible. OPTIONS FIX November 25, 2026 (Options won only 4 of 10 that day): the money is NOT changed, take profit plus 50 dollars, stop loss minus 50 dollars, early cut minus 15 dollars, premium 150 dollars or less, daily stop and brake the same. The only change is which contract it buys, so Options works like the Scalper: it buys only NEAR THE MONEY contracts (the strike closest to the stock price, within 5 percent), which move with the stock almost like owning it, instead of cheap far out contracts that barely moved and lost to the bid ask spread. The spread limit (10 percent of the premium, 7 percent after the wide spread lesson) and the 30 minute max hold (20 after the no follow through lesson) are unchanged. The Scalper is not changed at all. On the Options screen the contract list in the card of what it would choose now shows 4 contracts, 2 in a row, with See more for the rest. TAP A NOTIFICATION TO GO THERE November 25, 2026: every NGMY notification now opens the place it came from when it is tapped, on the phone notification and on the small card that drops down inside the app. Signal Grid alerts open Signal Grid, an Options trade opens Options and a Scalper trade opens Scalper (over Signal Grid, so back returns to Signal Grid; for admins), Civic Registry alerts (members, birthdays, registrar applications) open Civic Registry, News and announcements open News, game invites open Game Center, store sales and orders open NGMY Store, house work and House Care open Help and Insurance, new jobs open Media, money in or out opens the Profile wallet, and admin alerts (deposits, withdrawals, claims, loans, the domain renewal) open the admin dashboard. If the app was closed, tapping opens NGMY and then goes there after sign in. Anything else opens Home. SCALPER (lightning icon): weekdays 30 stocks (DIA, IWM, AVGO, NFLX, PLTR, COIN, MSTR, HOOD, SOFI, BAC, JPM, XOM, UNH, LLY, CRM, MU, INTC, F, SMCI, MARA, RIOT, CVX, PFE, T, WMT, COST, DIS, BA, UBER, SHOP), 100 dollars a trade, plus 2 percent or minus 1 percent; daily stop 50 dollars, total brake 100 dollars. Both aim for 40 trades a day each (a target, never forced or faked). The screen reads Trades today X of 40 with the pace checkpoints: 10:30 AM 7, 12:00 PM 15, 1:30 PM 23, 3:00 PM 32, 3:45 PM 38, 3:55 PM 40. Behind the pace, in order and each step shown on screen: new trades get a shorter max hold (20, then 12 minutes instead of 30), then the strength needed is lowered (from plus 0.3 percent toward a floor of plus 0.12 percent), then it tries the top 5 setups instead of the top 3. If 40 can no longer be reached without breaking a rule the screen says Pace stopped at N of 40. Entry rules, every minute, ranking ALL markets: NEVER relaxed, the 5 minute and 15 minute trends agree with the trade and, for a buy, the slow average is rising with the price above it (mirrored for a put). It skips a market that already moved more than 0.8 percent in 15 minutes (no-chase cap) and a choppy one (4 or more crosses of the fast average in 30 minutes). The ranking score adds the strength, trend agreement, the market own last 20 trades and the winning setup size; the screen shows the top 3 with the score breakdown, and each buy shows why. LEARNING: every closed trade is saved in full in a learning table (market, direction, times, prices, win or loss, exit reason, and the conditions at entry: the 5 minute, 15 minute and 1 hour trends, averages, strength, chop, setup size, and for options the contract, premium and spread). Every loss gets ONE plain reason shown in the trade history, for example Lost 50 dollars, Reason: entered after the move already ran (chased). The reasons: against trend, chased, chop, noise stop (stopped out then the price came back past the entry within 10 minutes), no follow-through (for options also when time decay did the damage) and wide spread. Lessons change what it does and appear in the Learning panel and the activity the moment they are applied: a market under 40 percent wins over its last 10 or more trades is benched for the day (benched 2 days in a row means a stronger setup the next day); 3 of the last 10 losses with the same reason apply a fix (chased: no-chase cap 0.5 percent; chop: skip at 3 crosses; noise stop: that market gets a 25 percent wider stop and 25 percent smaller take profit; against trend: the 1 hour trend must agree; options no follow-through: max hold 20 minutes and 7 or more days to expiry; wide spread: spread limit 7 percent); 2 losses in a row pause entries 15 minutes and the next entry needs 0.05 percent more strength, 3 in a row keeps it higher all day; weak setups losing raise the minimum strength, and a winning setup size is preferred when ranking. Each morning it reviews yesterday and shows What I learned yesterday in a few lines, and after every 10 trades it writes a review. The Learning panel shows the lessons active today (or No lessons yet, still learning this market), benched markets, the strength and max hold the next entry needs, and the last 5 loss reasons. Its markets shows every market with live price, today wins and losses, its last 20 record and BENCHED when benched. The win rate card shows today win rate and P/L. A market just sold is not bought again for 5 minutes. Weekdays 9:30 AM to 4:00 PM Eastern (no entries 9:30 to 9:45, everything closed by 3:55 PM), weekends the whole day. Paper only, orders disabled, no real money.","SIGNALS V2 (STRICT): since November 24, 2026 the Live signals in the Trading Academy (and the signal alerts) follow strict rules, after the first version went 2 wins and 8 losses on November 23. Signals only: nothing is ever traded, no broker is connected and no login is asked. The default answer is WAIT. A BUY or SELL signal needs ALL FIVE confirmations at the same time: 1. two timeframes agree (the 15 minute trend and the 1 hour trend point the same way); 2. price position (above both the fast and slow averages on the 15 minute chart for BUY, below both for SELL); 3. a fresh move (not already more than 1 percent that way in the last hour); 4. not choppy (fewer than 3 crosses of the slow average in the last 2 hours); 5. calm (no 5 minute jump or drop of 0.5 percent or more in the last 15 minutes). Each card shows BUY, SELL or WAIT, the time, the warning Built for a 15 to 30 minute expiry, do NOT use this for 1 to 5 minute trades, the five confirmations marked yes or no in plain words, and STRONG only when all five agree; anything less shows as WAIT with how many confirmations it has. Signals are given only at the checks every 30 minutes, at most 5 STRONG signals a day; a day with zero signals is a correct day. Every STRONG signal is graded 30 minutes later (WIN if the price finished its way) and shown in the Signal history with WIN or LOSS, never hidden or re-graded, with the record Last 20 signals: X wins / Y losses always on screen. Self brake: if the last 20 graded signals (at least 10) win under 55 percent, signals switch to WAIT only and the screen says Record too weak, signals paused until the pattern improves; it keeps grading would-be signals on paper and lifts after 10 straight paper wins. The screen always says: Signals are opinions from price patterns, not guarantees. Even strong signals lose. Signal alerts come only for STRONG signals actually given. Each card is labelled STRONG BUY or STRONG SELL (a signal given at a 30 minute check, all 5 confirmations), WEAK BUY or WEAK SELL (both trends point one way but not all 5 agree: shown so you know, marked do not enter) or WAIT (no direction). A STRONG signal has a live clock that ticks every second: Enter in 0:36 counting to the start of the next minute and BUY NOW or SELL NOW for its first 15 seconds, the entry window (5 minutes after the signal; after that TOO LATE TO ENTER so nobody jumps into an old signal), Trade for 30 min, and Signal closes in, counting down to when it is graded. The alert says to enter within 5 minutes at the start of a minute and to trade for 30 minutes.","TOOL HUB: the second tab. It holds the Business Card Creator, Menu Studio (restaurant menus and Bio link pages) and Business Essentials (invoices, receipts, flyers and other business papers).","SLIDES: the third tab. Presentations with many designs, an AI that makes decks, and Marriage documents.","NGMY HUB: the centre tab. Civic Registry, NGMY Store, Help Center and Insurance, Document Scanner, and the App Builder when it is switched on.","SEND MONEY LOCAL CURRENCY AND COUNTRY PICKER: since November 25, 2026 Help Center, Send Money shows a new row under Recipient gets: They receive, the amount in the local currency of the destination country (for example They receive: 983,969 TZS). It is the amount after all fees times the live rate from open.er-api.com minus a small NGMY margin of about 1 percent (like other transfer apps such as Sendwave), fetched when the screen opens and kept for at most 24 hours, with Rate used: 1 USD = X (the rate after the margin) and the update date in small text underneath. Shillings, francs, cedis, naira and similar currencies show whole numbers; others show 2 decimals. Without a rate it says rate unavailable right now, never a guessed number. The same They receive row is on the receipt, with the rate at the time of the transfer, and the receipt Transfer Summary labels are in bold so they are easier to read. The destination country is a searchable dropdown with every country: tap the arrow for the full list or type to filter (tan finds Tanzania, congo finds DR Congo and Congo Republic). Typing the recipient phone with its calling code picks the country by itself (+255 Tanzania, +243 DR Congo, +254 Kenya), but a country chosen by hand always wins, and a shared code like +1 is never guessed.","ADVISORS: the fifth tab. AI advisors you can chat with like real people. They help with jobs, applications, benefits and everyday questions, and they can answer in Swahili when you write Swahili.","CREATOR HUB: the sixth tab. Doc Share, Quote Calc, QR Generator, Play Zone, Kiswahili School, Recorder Studio, Video Studio and Phone Unlock.","PROFILE: the seventh tab. Theme, logout, legal pages and Worksheets (Projects, Cashier IOUs and receipts, and the Family Tree).","HELP AND SERVICES: the button top right of Home (where Growth Income used to be) is Help and Services (Msaada na Huduma) for members. It opens a payment page of paid help plans from the NGMY team, each a card with a title, a one-time price, a short description, a What this package includes list and a Pay button, in this order: Get Advice ($40: one advice session on WhatsApp or a phone call about buying, fixing, renting or selling a house, and the next steps), Buy a House We Help You ($125: the websites, finding a house with the rooms and bathrooms you want, talking to the agent, all the information before you buy, advice on price) and Become a Real Estate Flipper ($500, the course: where to buy cheap houses, finding houses online, the websites like Facebook Marketplace, Zillow and Craigslist, fixing things yourself to save labor money, a script for calling owners, and NGMY services including the home-maintenance plan). The top of the page is a rounded framed card (curved at the top and the bottom) with the title, a big English and Swahili flag button at the top right that remembers the choice, and three features in one row: secure card payment, Cash App and WhatsApp support. The plan cards are bright and colourful but light: a bright lavender card for Advice, a bright mint card for Buy a House and a bright peach card for the Flipper course, all with dark text so every word is easy to read. If card checkout cannot start, the admin (on the admin list or marked admin on the account) sees the exact reason from Stripe and what the saved Stripe key looks like (for example a publishable key, quote marks, or the wrong length, never the key itself), and members see a short message with a code (S401 means Stripe did not accept the key saved in Supabase) and are asked to use Cash App. Tapping Pay opens the same payment pop-up as Help Center House and Insurance (a dark card with a shining frame, the plan icon, the big price, what is included, a Pay with card button and a Pay with Cash App button). Visitors who tap the hidden Help and Services spot on the admin Bio link open the Help and Services page on ngmy.org with no login and no sign-up: the same plans, the English and Swahili flag, and both ways to pay. Visitors are not asked for anything in the app: they pay exactly like members. Pay with card opens Stripe straight away, and Stripe asks for their email, name and phone, which are then kept on the purchase; Cash App works the same way as for members, with the screenshot and admin approval, and the WhatsApp button on the receipt is how they reach the NGMY team. If something on the server is not ready, visitors only see a short message that it is not available right now, never setup details. No receipt link is made or shown: the receipt with the WhatsApp contact shows in the same visit after Stripe confirms or the admin approves, and the phone remembers the purchase so it shows again on that phone. One phone (or one member account) can have only one waiting payment at a time: tapping Pay again reuses that same waiting payment (the same Stripe page when it is the same plan, or the plan is changed on it), so the admin never gets the same person twice; once it is paid a new purchase can start, and while a Cash App payment waits for the admin the phone is told to wait until it is approved. Members who are logged in still open Help and Services inside the app as before. In the admin Help and Services list, visitor purchases show GUEST with their name, email and phone. Pay with card opens the Stripe payment page straight away, like Phone Unlock (the checkout is prepared while the pop-up shows, so the tap opens Stripe at once on iPhone, Android and computers, with no checking pop-up). After paying, Stripe brings the member back into the app and the receipt with the WhatsApp number and button opens by itself; cancelling on Stripe brings them back to the plans with no error message. Pay works two ways: Card with Stripe (confirmed by Stripe on the server) or Cash App (the same Cash App steps as House Care: a code in the Cash App note, send the money, add the screenshot; the purchase stays PENDING until an admin approves it, and a rejected payment shows a message that it could not be confirmed). Prices come from the server, never from the phone. After a purchase is PAID the member sees a payment complete page with a receipt (plan, amount, method, date, confirmation number), what happens next, the NGMY WhatsApp number written out (tap to call) and a Send on WhatsApp button with a ready message that has their name and the plan; the message can be changed before sending. The WhatsApp button never shows while a payment is still pending. My Purchases on the same page lists every purchase and its status. The flipper course purchase also turns on course access. The admin still opens Growth Income from the Home button; inside Growth Income, on the Growth tab, the dollar button at the top opens the same Help and Services page members see. In the admin dashboard, Help and Services lists all purchases (who, plan, amount, method, status), approves or rejects Cash App screenshots, and sets the WhatsApp number shown to everyone.","GROWTH INCOME: The Growth Income button (the wifi icon, top right of Home) opens Growth Income only for the admin; members see Help and Services there instead. members buy an investment plan and earn daily by clocking in, on work days only (Monday to Friday, there is no clock-in on Saturday and Sunday). The wallet shows the balance, deposits, withdrawals and a history of the last two months, with the balance before and after each move. Missing 3 work days in a month removes the investment plan (a new plan must be bought), and the count starts again each month; a warning shows after the 2nd missed day. Clocking in 30 minutes late or more takes 30 percent off the earnings for that day. The investment plans are $5, $20, $30, $50 and $100; $100 is the most expensive plan and nothing above it is offered.","KING AND QUEEN CROWN: a crown badge for special members. A King or Queen receives a daily crown reward of one dollar, and the receipt shows in the wallet history.","WALLET: one balance everywhere in the app. The server keeps the balance so every phone shows the same number.","LOANS: Loan Services is a community help service: it helps members when they need help, for example funerals, buying a car, car repairs or family emergencies. For now the Loan Service button (top left of Home) works only for the admin: everyone else sees the same icon but it cannot be opened. The loan calculator (amount, interest rate and repayment period to try, the whole cost and every payment, and a button to make the tried terms the real loan terms) is for the admin only. The How it works frame is a five-step timeline (Apply, Review, Funds, Repay, Released). A loan is applied for with collateral, repaid in weekly payments, and the collateral is released back to the member when the loan is fully repaid. The admin sets the interest rate, the biggest loan and the repayment period in Loan Center, Loan terms; nothing is written into the screens. Before applying, the member sees the full cost (amount, interest, total to repay, number of payments, each payment, repayment period) and must tap I agree; the agreement is saved with the application. The application asks what the member needs help with (Funeral or Burial, Buy a car, Car repair, Family emergency, Other need), the date needed, the collateral with its estimated value and photos, and an optional family or guarantor contact. A loan shows as Pending, Approved, Paid Out, In Repayment, Repaid, Overdue or Declined, and the member sees a gentle reminder about the next payment.","NGMY STORE: buy and sell items inside the app. Approved members can open a store.","CIVIC REGISTRY: the community system for the M'MBONDO community. It registers members with a Registry ID card, counts members by state, records contributions with receipts, and lets Authorized Registrars enroll families. Registrars can print the community roster as a PDF.","CIVIC BIRTHDAYS AND FAMILY: the registry records children and their ages, shows a birthday reminder two days before, and congratulates a child on turning 18. Members can have a nickname that others search for, while registrars see the real name.","CIVIC VOTING AND STATE WALLET: the community votes on decisions inside the app, and each state has a wallet showing its funds, spending and trust deposits so the money is visible to everyone.","LIGHTNING GROUPS: groups inside the Civic Registry where people give together. A person asks to join with a name, phone number, state and address, and the group owner approves. The group shows named contribution rounds, receipts, who gave, who missed and how many times.","JOBS AND HELP: help finding jobs, house repairs and house workers, a Help Center with insurance, and the Helper AI for support.","CORE PROTOCOL: a collection of studios for curious minds: Universe, Electronics Lab (the AI Inventor now lives inside it as the AI button at the top), Construction Lab (real 3D wiring, plumbing and a house), Discovery Lab (Body Explorer, a real 3D human you can turn and look inside), Toolbox, Reaction Lab, Spark Painter, Rocket Lander, Title Animator and Circuit Lab. (Molecule Maker, DNA Lab, Ecosystem Lab, Balance Lab, Gear Lab, Laser Maze, Light Mixer, Orbit Studio, Swarm Studio, Chain Burst, Marble Music and Orbit Sequencer and Cipher Lab were removed and no longer exist.)","CITY AVATARS: the people of My House are the real characters from the NGMY 3D viewer files (Xbot.glb the X Bot, Michelle.glb the Dancer, Soldier.glb the Soldier), kept in the app (assets/avatars) and drawn with their own skeletons and animations (the X Bot and Soldier stand and walk, the Dancer dances). Their skin pictures are painted onto the body faces, and the body is thinned to a few thousand faces so the game stays quick, so they look a little more faceted than in the viewer. The X Bot is the one who goes through the rooms on the house tour and that you steer outside; in the tour sheet (Play) a Who walks the house? choice switches the tour guide to the Dancer, the Soldier or a plain person. The residents are the three characters too: they stay in the house, some stroll out into the garden for a while and go back in, and a resident with an open call for help shows a phone icon in the name. In every view of My House you can turn the camera all the way round (360) by dragging, with no button needed; Look all round (360) only moves you to the middle of the room at a normal distance. Names no longer float over the people in the rooms: tap a person to see their card. Outside, in the garden and town, the sky behind is space with stars, a galaxy, the Earth and the Moon. The Dancer is played slowly and kept on her spot, and the Soldier now faces the way he walks.","MY HOUSE, THE HALL AND THE CITY: the hall is a wide lobby: three doors in the middle of the back wall (the living room, the kitchen, the first bedroom) with a big video-wall TV on each side showing NGMY ads, the other seven doors on the two short walls, a blue carpet with the NGMY logo, sofas, armchairs, plants, lamps and consoles. In the Tour sheet, Book a hallway tour plays a tour of just the hall. Tapping a door asks whether to open it, close it or go through it. Outlets, switches, doors with their handles, TV frames, wall trim and the wiring job room are drawn so they never disappear when the camera turns, and from outside the house its walls hide the room. The residents live in the city (the Garden is the whole city): they walk about the streets, those with a call for help stand with a phone and a Help sign, and tapping the hospital or the shop building (or the Calls, Hospital, Shop and People buttons, or Community) opens those services over the city. In the city a Walk the city button gives you the walking controls, and Build adds roads, buildings and other things. Nobody is placed in the rooms during the house tour.","WALKING THE CITY: in the Garden (the whole city) press Walk the city and a round stick appears: slide a finger on it to walk, further from the middle is faster, and the Run and Jump buttons make the person run and jump. Walk up to the front door of the house, the hospital or the shop and the person goes in; inside the hospital walk onto the blue mat to admit the sick and up to a bed to treat the patient, inside the shop walk onto the yellow mat for food and the purple mat for medicine, and walk onto the green mat to go out. Near an animal an Act button feeds it for a point, and near a car, ambulance or fire truck it lets you get in and drive it with the stick and park it. When somebody calls for help the phone rings with a call banner: Answer opens the calls. Phone, hospital, shop, animals and cars are all in the city, and the hall of the house shows only three doors: the other rooms are reached from the map or from their own door.","GIG WORK BACK BUTTON AND SMOOTH CITY WALKING: on the job screen of a house gig in the city (the room with the phases Rough-in, Drywall and Devices) the tray now starts with a Back button, before Devices. Each tap steps back one level: it lets go of the box you picked or the tool or device in your hand, and from the top it brings back the view of the whole room in front of the wall, so you can look round and check what is already fixed. Nothing of the work is undone. Walking about the city is now smooth: the city is no longer built again every two seconds when the townspeople move (only the little labels over them move), and each step is measured from the time of each frame, so the person walks at one even speed without stopping and then jumping ahead.","ELECTRICAL SAFETY SCHOOL: every wiring lesson and job is judged by one safety engine. A job is CORRECT only if the connections are on the right terminals, complete and safe; a device that works (a TV that plays, a fan that spins) is never proof of safe wiring. Swapped hot and neutral, a missing neutral or ground, neutral used as ground, hot touching ground, loose or bare wires and a fan on a plain box are all UNSAFE and can never pass. Results are CORRECT, INCORRECT, UNSAFE, INCOMPLETE or REQUIRES VERIFICATION. The lessons have Learn (a wrong wire is refused and explained), Practice (anything is allowed and power-on shows the consequence with arcs, sparks, smoke or flames) and Test (silent, graded on submit with score, explanations and violations). The wiring job has a Test mode switch and Submit for inspection in its settings. A Wire guide lists U.S. wire colors, exceptions and the rule to verify. Diagram lessons (three-way switch, fan with a light kit) are in the Construction Lab menu.","CITY LIFE AND THE HALL, UPDATE: seen from outside the house, the walls on your side are left out (like a doll house) so the TVs and the logo carpet are never hidden at any angle, and the TV pictures also show when seen from behind. The house outside has a big wide NGMY poster on the back wall and different framed posters on the sides. In the city every resident is busy with a real job (the nurse on duty at the hospital, feeding the animals, teaching at the school, washing the car, cooking, resting on the bench, watering the flowers), with props such as steam, grain and water, and a small name for the activity. The city has many more houses. Inside the hospital there are a nurse, a doctor and patients lying in their beds, and you treat them by walking to them. A Full screen button in the city turns the game on its side like a video and keeps only the stick, Run, Jump and Act buttons. When somebody calls, a phone-call screen with a green Answer and a red hang-up button appears; answering opens a text message with what the person needs, a button that shows where they are and a button that takes you to fix it.","WIRING CONTROLS, UPDATE: in a wiring lesson or job, tap a house wire to pick it up (it glows), then tap the screw, wire nut or fixture wire it joins and they connect; tap a joined wire, nut or screw again to take it off. Ceiling lights and fans are shown from the side so the house wires, fixture wires and nuts are all in view. Swiping up looks up and swiping right turns right in every 3D view. The wiring job has Look up (from the floor to the ceiling) and Behind the TV buttons, the Voltage tester sits at the end of the tray where Unplug was, and tapping something plugged in pulls the plug (a TV no longer opens full screen). The house has a Look up at the ceiling button. The Construction Lab menu has a new Safety inspection job (a test job marked on submit). The plumbing sink, basin, mirror and shut-off valves are bigger and look more like a real bathroom sink.","LESSON ROOMS, UPDATE: every lesson room is now big and bare (no furniture, no bathroom fixtures in the electrical lessons), so the outlets and the switch are in the open and nothing hides them or the TV. The wall TV is big by default (Cinema 150) and the TV button lets you choose the wall it hangs on: back, left or right.","CITY AND PLUMBING, UPDATE: the city is now a big town (1800 by 1400) with streets both ways and houses spread over nearly all the land; far-away houses are not drawn while you walk close by, to keep it quick. The Full screen button sits in the row with the door buttons next to Living room. The top buttons are smaller. The Construction Lab menu no longer has the Learn mode and Practice mode buttons or the Community card (the community lives in the city). Seen from outside the house, a whole wall is left out or kept, never half a wall. In the lessons and the wiring job the wall, studs, box and cable cannot be tapped, only the wires and screws. The plumbing job now shows a blue Next box that says exactly what to do, with a Show me button that picks the tool and turns the view to the spot; it shows only the parts the job needs; and a leak shows big drops, a puddle and a red LEAK label that names the joint, with the instruction to turn the water off and tighten it with the wrench.","CITY ADS AND TRAFFIC: the city has about a dozen billboards along the streets, each playing a different NGMY ad (new ads for NGMY Jobs, Loans, Kiswahili School, Civic Registry, Core Protocol, Build and Fix and Create, plus the NGMY app ads), big houses with two big TVs on the front that play ads too, and a huge billboard behind the main house with the NGMY logo and New Global Movement for Youth. Big buses and big police cars with flashing lights drive themselves up and down the streets, each with a billboard on both sides playing an ad, and two helicopters circle in the sky pulling banners that play ads. The sign that says how many rooms still need work is at the top of the house, above the roof. Every person in the city is a different colour.","BACK BUTTON AND KNOCKOUTS: the round back button in the corner of every construction page (jobs, lessons, the city) fades away three seconds after the page opens, so it never covers the work; two quick taps where it was bring it back for another three seconds. In Wiring a house, putting a box on a stud closes the view in on it and shows its two tabs; tapping a box does the same, tapping an orange tab breaks it out (green tabs are out already). With the Cable roll, tap the box and then tap the knockout the cable goes in through (a closed tab is broken out for you) and the cable rolls in from the panel through that knockout. Tap a box that has power to start the next cable from it (it leaves through a free knockout); tap a box that has its cable to pull it out.","WIRING A HOUSE, THE FULL VERSION: after a box is on a stud, the Knockout tool closes the view in on the box and you break out its little round tab (a box needs one open knockout for each cable that comes in or goes on). The Cable roll pulls the cable from the breaker panel through the drilled studs; to go on from one box to the next (an outlet to another outlet, then to the switch) tap a blue box that has power first, then the next box, and tap the panel to start from it again. Then pick a device (Outlets, Switches or Lights groups) and tap a box that has its cable: the close-up opens where you connect each wire to its screw, push the device in and put the plate on. The Breaker button turns the power on and tests every finished device; flip a finished switch with Look to light the ceiling; plug in TVs, phones, a lamp, a toaster, a hair dryer, a washer, a dryer or a range from the TVs, Phones and Appliances groups. The tools are in groups: tap a group button (TVs, Switches, Outlets and the others) to open more and Back to return. The Hint button in the Wiring a house and Hanging drywall lessons shows the next step and lights the place; a hint costs 2 stars and a job finished without a hint earns 1 star (the same stars as the city).","WIRING A HOUSE AND HANGING DRYWALL: two big lessons in the Construction Lab Lessons list, just before Learn the trades. Wiring a house is a bare room of four framed walls with a door, a window, ceiling joists and a breaker panel, no drywall. Pick Outlet box, Switch box or Ceiling box and tap a stud or a joist; pick Drill and tap a stud to drill the hole the cable goes through (20 inches up), or the top plate over the switch; pick Cable roll and tap a box and the cable unrolls from the panel through the holes. The cable cannot go through a stud with no hole and never crosses a doorway; the light is fed from the switch through a hole in the top plate. Tasks: an outlet on each wall, a switch beside the door, a light box in the ceiling, all with cable. Hanging drywall is the same room already wired: hang the ceiling first (cut the narrow pieces with the Cutter first), then the walls, screw every sheet, cut the holes for the boxes, the door and the window with the Saw, put corner bead on the door and window, then for each surface mud, paper tape, two more coats with drying between, sand, and prime with the Roller. The tools, the mud bucket, the tape rolls and the stack of sheets lie on the floor. The Whole room button shows the room from above with the near walls left out, and Inside brings you back. Every tool lies on the floor of the room (the cable roll and the drill; the stack of sheets, saw, mud, tape, knife, screw gun, T-square, sanding pole, corner bead and the roller): tap it in the picture to pick it up, as well as choosing it from the list, and the message says what to do first when it has nothing to work on yet. A double tap on the floor or a wall walks you over there, also from the whole room view. When you tap a wire in a device close-up the view turns to the side of the device where that wire goes (silver side, brass side, or the green screw from the front). In Wiring a house a tap on the plug or the cord of a TV, phone or machine pulls the plug out of the outlet. The marks that show where a tool works are bright balls that can be seen from every side, all the tools are on the screen at once, and Drill the lit drills every stud the cable still needs in one tap.","WIRING BY HAND AND TAP ANYWHERE: in Wiring a house the power does not go on to the next box until you have connected the wires in the first one yourself: put a device in the box (Outlets or Switches), open its close-up and join each wire to its screw. Only then can the Cable roll start the next cable from that box (a box whose wires are not connected only says so when tapped, and a second tap pulls its cable out), and the light only gets its cable once the switch is wired. The Hint button says so too. A double tap anywhere in the room, also when looking up at the ceiling or down at the floor, closes the view in on that spot (on a box when one is there), in the Wiring a house and Hanging drywall lessons. The knockouts are drawn like real ones: a flat strip on the edge of the box with a round punched tab (two pressed rings and a dimple), and a black hole with a torn edge and the bent tab hanging when it is broken out; a thin ring in orange, green or grey shows the state of the tab in the close-up. The tool buttons of Wiring a house are small square buttons in two rows; an open group (Outlets and the others) shows two buttons in every row. The back button of a device close-up inside a job stays on the screen; only the one that leads back to the lab fades.","LESSONS ARE SAVED: what you do in Wiring a house, Hanging drywall, the device close-ups (outlets, switches, lights, fans) and the P-trap and faucet lessons is kept on the phone, also when the app is closed; opening the lesson again shows it just as you left it. The Diagram lessons keep your picks too. It is cleared when you finish the lesson (the house wired, the drywall finished, the device done) or press Start over. In Wiring a house, putting a box on a stud no longer moves the view (tap the box to look closer), the cable roll and the drill hang on two shelves on the wall beside the window (the view starts facing that wall), and the tool buttons are small squares in two rows of seven: Boxes, Outlets, Switches, Lights, Look, Drill, Cable roll on the first line and Breaker, TVs, Phones, Appliances, Knockout, Hint, Start over on the second, and the small counts (cables, devices, feet) sit in a little frame between the title and Steps.","OUTLET LESSON ROOMS: the room of an outlet lesson is named after the thing being fixed in a few words (Dryer outlet 4-wire, Range outlet 3-wire, Washer outlet, no longer Faucet), the outlet in it is drawn exactly like the one on the wiring bench before it is wired (a round dark receptacle on a cream plate with the slots of its type: the L neutral, the two hot blades and the ground hole of the 14-30 and 14-50, no ground hole on the 10-30 and 10-50, the T slot of the washer; a GFCI with TEST and RESET; an isolated ground with its orange triangle; the 240 volt only outlet with its two flat blades and ground hole; the smart switch with its blue light; the switch and outlet in one with its small outlet under the rocker; the plate is cream before and after the wiring). The wiring bench, the framed house of Wiring a house, the rooms of the jobs (the outlet and switch a job asks for look like that kind) and the small house of the service calls all draw the same faces), a search icon sits by the title where you type dryer or range and pick it to plug it in, and under the buttons are all the equipment whose plug fits that outlet (the dryer fits a dryer outlet, the range a range outlet, the washer its own, lamps and TVs the normal ones). Equipment is plugged in only after the outlet is wired.","NOTHING DISAPPEARS ON THE BENCH: every face of the wiring bench is drawn from both sides, so from behind or from inside the open box nothing goes missing or can be seen through. THE STRIP AT THE BOTTOM: on iPhone the engine measures the page by documentElement.clientHeight, which can stay smaller than the visible screen after the keyboard has gone; index.html now reports the visible height (visualViewport) when it is taller, so the app is drawn to the very bottom.","BENCH: NO SCREWS SEEN THROUGH, NO HOLES IN THE WALL, A ROOM AROUND IT: screws, slots and plates on the outlet or switch are drawn on top only from the side they are mounted on, so from the other side the body hides them (no screws of the far side seen through the outlet). The wall is one front and one back surface with a real opening for the box, so no seams show as holes or stripes when the view turns. A floor, a ceiling and two side walls stand around the bench, so turning never looks out into black nothing.","BENCH SEEN FROM ANY ANGLE, ESSENTIALS TILES, OATH PAPER PER STATE: on the wiring bench everything behind the front of the wall (the box, the cable, the ends of the wires inside the box) is drawn before the wall, so from the side the wall hides it and it shows only through the opening, as in a real wall; before, the box and the cable showed through the wall when the view turned. In Business Essentials the top frame is its own row and the tiles sit under it, so they never scroll up into it. In NGMY Slides the app admin first chooses the state, then opens, edits or creates the Hati ya Kiapo cha Uongozi of that state (one paper per state).","CIVIC REGISTRY ID AND THE LEADERSHIP OATH PAPER: the ID icon and the member name at the top of the Civic Registry follow the same rule as the ID card on the home page and come from the account in the database, so they no longer disappear after the app is closed, reset or reinstalled (a member removed from the registry still gets no ID). Hati ya Kiapo cha Uongozi in NGMY Slides can be deleted only by the app admin (Delete for everyone): it is then gone for every user on every phone, an old copy can never be saved back, and only the admin can create a new one, with the Create Hati ya Kiapo button in NGMY Slides.","BUSINESS ESSENTIALS KEEPS WHAT YOU TYPE: notes, notebooks, contacts, quick tasks, medicines, site map, hotlines, Bible words, My Vault list and Where I Put It now save into the large storage of the device (IndexedDB) with a copy in the small storage when there is room. Before, everything went into the small browser storage, which the rest of the app also fills; when it was full new entries silently failed to save, and one damaged note could make the list look empty so the next save wiped every note. Now a damaged entry is skipped instead, and if a note cannot be saved a message says so. Every Business Essentials page shows its name in a frame in the middle at the top, like the Construction Lab and Core Protocol, including Create a note.","LEARN ENGLISH (DICTIONARY AND PRONUNCIATION): since November 27, 2026 Business Essentials has a Learn English tile in the place where Paint Mix was (Paint Mix was taken out of Business Essentials). Type one English word and tap Search to see the word, how it is written in sound symbols, a big speaker button that plays a real voice saying it (or the phone or browser voice in American English when there is no recording), and its meanings grouped as noun, verb and so on, each with an example sentence in italics and similar words as small chips. Save word keeps it in My Words for logged in members (stored online, only you see yours). Recent searches shows the last 10 words. A Word of the Day from 90 everyday words (work, money, house, health, family, appointments, driving) changes each day and is the same for everyone. It uses the free Dictionary API with no key, sends only the word, is English only (no translation) and has no money, points or payments.","CORE PROTOCOL TITLE AND PROTECTED FIXES: Core Protocol now has its name in a frame in the middle at the top with the back button at the side, like the Construction Lab, and the page slides up under the clock. The fixes for the black bar and the approved page layouts are protected: the website is only published when a set of checks confirms they are all still in place, so they cannot be undone by accident.","NO BLACK BAR AT THE TOP OR BOTTOM ON iPHONE: in Safari and in the app saved to the Home Screen the app is no longer pinned to the screen (Safari cut a pinned layer off above its bottom bar and filled the rest with black); it now runs to the bottom edge of the screen, under the Safari bar, with the menu kept above the bar. Pages whose list used to stop below the clock (a dark band at the top when scrolling up) now let the list slide up under the clock, like the Advisors page: My Profile, NGMY Slides, Invest, Documents, Construction Lab and its lessons, Doc Share, Local Growth, Account, Market and Worksheets.","THE BLACK BAR AT THE BOTTOM AFTER TYPING: on iPhone, when the keyboard closes, iOS can leave the page pushed up a little without saying so; the app is the right size but sits too high, and the empty page shows as a dark bar along the bottom. The page now puts itself back in place as soon as typing ends, whenever the visible area moves, and with a light check twice a second while nobody is typing. PHONE UNLOCK: the Phone (paste a YouTube or any video link and it plays) is now a small round button right beside the X at the top, instead of a big card in the list.","CONTRIBUTION POP-UP AND THANK-YOU: the home pop-up that asks for a contribution never comes to someone who has contributed to the campaign going now. A contribution is recognised the same way the registrar report does it (the email of the record, the member email written inside it, or the registry number), the list is read from the cloud strictly (if it cannot be read nobody is asked), and the phone remembers that the person gave to this campaign. A member counts as contributed however their app login is linked to their registry record: the same email, the registry number, the linked app email set with the ID card, a granted ID card with the same phone, the app login the registrar writes into each contribution, or the mark the registrar puts on the member record (gave this much to this campaign). Instead of the ask, twice a day when the app opens (once before noon and once after noon), until the contribution is over, that person gets a Swahili orange pop-up, Hongera, with their name in a gold frame (MCHANGIAJI), the amount they contributed and what it was for.","TURNING ROUND THE DEVICE: on the wiring bench (outlets, switches, lights, fans and the others) the view can be turned to the left or the right as far as the back of the device, but not all the way round; once the view is behind the wall the wall is left out so the back of the outlet, the box and the cable can be seen.","LOGIN AND BOTTOM OF THE PAGE: the login logo and title paint correctly again (two ring gradients with three colours had no colour stops, which newer Flutter refuses to paint, so the login looked broken; the same was fixed in the Vault games), and in a browser tab the page now follows the real visible height (100dvh) so no dark strip is left at the bottom.","CONTRIBUTION POP-UP: when the app opens (and when it comes back after eight minutes or more), a member of a state that has a contribution (help mode) going, inside its circle (all members, a city or a room), who has NOT contributed to that campaign yet, gets a big rounded pop-up in the middle of the screen with space at both sides. The pop-up is all in Swahili and orange like Help + Insurance, with fine lines at the back, a band of light, floating sparks, a ring turning round the badge, a shine on the button and things sliding in one by one. The two buttons at the top are Fungua Usajili wa Raia (goes straight to the Civic Registry) and a round Close button. Below: the name of the state, what the contribution is for (the heading asks Mchango huu ni wa nini?), and where to send it (Cash App opens, Zelle and the phone number with dashes, tap to copy or call). A member who has contributed to the campaign that is going now never gets it, and one who gave to an earlier campaign does; it cannot be told offline, so then it does not show. The Civic Registry itself is unchanged and still shows the campaign.","ZOOM IN A ROOM: in every room view (houses, jobs, lessons) the plus and minus buttons, the mouse wheel and the pinch go toward and away from what the middle of the screen looks at (an outlet, a switch, a wall), not toward the middle of the room.","WALLS, PEOPLE AND BILLBOARDS: in the device close-ups the wall is wide and tall and drawn in tiers (studs, then wall, then the device), and the view cannot go behind or far to the side of the wall, so nothing shows through it. The three city characters are kept for offline from the first visit and a character that could not be read is tried again every twenty seconds. Every billboard in the Billboard Studio now stands in a place: footings, braces, a catwalk with a rail and ladder, lamps on arms, beacons, a service hut, a fence, a pickup truck, cones, bushes and flowers, and each kind has its own extras (highway barriers, a road and cars; a tower ladder, bands and a big beacon; neon tubes and a glowing street with a diner; a stage with speakers, a lighting truss and a crowd barrier; two stone towers with flags and torches and a paved way for the gate).","PHONE VIDEO WALL ON A PHONE: when the Videos app opens the wall of four phones on a real phone (iPhone, Android), the phones of a set take turns so the browser is never asked to hold four video players at once (it used to close the page): a video file plays on two phones at a time and YouTube or Vimeo on one, the others say Waiting its turn, and the next ones start when these finish, set after set. On a computer all four play together.","TV PLAYS ALL CHANNELS AND SCREW POP-UPS: the lab TV now goes through its channels by itself, one after another, ten seconds each (one whole advert), and round again; CH plus and CH minus still jump, and the apps screen stops the round while it is open. In every device close-up (outlets, switches, GFCI, lights, fans and the others) two quick taps on a screw or nut that has no wire open a framed pop-up in the middle of the screen: the wire that goes there, why it has none (a spare screw, a LOAD screw under tape, the ground that must never stay empty, or a wire not put on yet) and a reminder.","TV ADVERTS AND BIGGER SCREENS: in the Electronics Lab a screen part (TV, phone, laptop) tapped four times opens the Resize sheet, and it can now be made up to five times its normal size (twice as big as before). On the lab TV channel 1 stays the NGMY Tree Story, and channels 3 to 5, 7, 9 and 10 are NGMY adverts drawn live: Construction Lab (a house goes up), Electronics Lab (current round a circuit to a bulb), Advisors (chat bubbles), Game Center (coins and a game pad), Vault (the vault door opens on gold) and Studios (coloured tiles pop in). The Construction Lab page header is a small framed card in the middle with the back arrow at the side. The Resize sheet is a card with a live preview of the screen, buttons 1x to 5x, a slider and a Done button. The adverts on the lab TV are little ten second movies of four scenes each (what it is, what you do, what you get, then an end banner with ngmy.org): Construction Lab, Electronics Lab, Advisors, Game Center, Vault, Studios, Business Cards and the Store (channel 2), on channels 2 to 5 and 7 to 10. TV channel 6 is Spark Adventure (Sparky the spark runs round a circuit board with a battery, a switch, a resistor, a capacitor and a bulb, with captions) and channel 8 is an NGMY Business Cards advert.","CITY DOORS, ARROW, ELEVATOR: walking through a door takes you in again (no button). The arrow above the player shows only when the view is zoomed far out, and there is no ring. The houses stand far apart (more than two house widths between them). When the elevator doors open you now see a lit lobby with TVs and a sign, not a black space. In the lobby the elevator doors shut completely, carry NGMY on the left door and ELEVATOR on the right door, and open onto a lit inside with nothing in front of the doors. During the ride the camera stays inside the car, which now has a back wall, so the person never disappears when you turn the view.","CITY WALKING RULES: you go into a house, hospital, shop, store, school or any building by walking through its door. The view never zooms or turns by itself: your zoom and angle stay as you set them when you go into a building and when you come out, and inside a building the camera only stops at the walls. A bright arrow shows where you are when the view is zoomed far out. The houses stand much further apart. The NGMY stores and the NGMY licence offices have a big sign on the roof, facing front and back. The city remembers where you were: the street spot, or the building you were inside, and puts you there when you come back; the Neighbourhood jobs button now opens the city itself instead of the first unfinished room of the house.","MACHINES AND WIDER ROOM VIEW: after the laundry or kitchen job the room items now include a washing machine, a dryer and a kitchen range to plug in; each only fits its own outlet (washer 5-20, dryer 14-30 or 10-30, range 14-50 or 10-50), and when it runs the washer and dryer show clothes tumbling and the range burners glow. In the house the Plug in list has them too. In any room, when the camera cannot go back any further because of the wall, zooming out widens the view so you see more of the room and still stand inside it.","LESSON HELPERS AND WATER: in the electrical lessons, picking a wire turns the device to the screws that wire belongs on: the white neutral wire shows the silver screws, a hot wire shows the brass screws, and the ground wire shows the green screw in front. Tap the name of a wire, a hose or a drain piece twice and the place it goes glows for a few seconds. In the faucet lesson tap the red or blue valve handle to turn it by hand; an open valve with no hose sprays, and a good line pours a clear stream into the basin with ripples. In the drain lesson tap the sink once the drain is built to run or stop the water. The Diagram lessons page is a picture: pick a wire on the left, tap its place on the diagram and a coloured wire is drawn between them.","SINKS IN THE PLUMBING LESSONS: the drain lesson and the faucet lesson now show a real sink: a counter with a hole, a white or steel basin sunk into it with a drain, a faucet with two handles on a flat plate behind it, and an open cabinet under it. The counter pieces leave out the faces that touch so no dark gaps flash at any angle.","CONSTRUCTION LAB ZOOM AND LESSON SEARCH: in any room of a job or lesson you can pinch or scroll back as far as the room allows while the camera always stays inside the house (it never goes out through a wall or the ceiling), and you can still turn all the way round. In the Construction Lab the LESSONS line has a small search icon on its right; tap it, type a word such as dryer or sink, and only the matching lessons stay. Tap the icon again to close the box. Only the lessons are searched, not the jobs.","NEIGHBOURHOOD WORK AND TRADE: every building in the city can be walked into (hospital, shop, school, fire station, every house and big house), and each has its own job done by walking onto a mat: teach the class at the school, check the equipment at the fire station, sell what you carry at the market stall in the shop. The buildings are about half as big again, and the houses stand well back from the streets so there is room to walk beside the road. Electric poles carry wires along the streets with street lights on them, and street lamps stand between the poles. From time to time a street light goes out (it is dark with a red sign) and a neighbour rings because a house has no power. A street light is fixed with the real ceiling-light wiring lesson (black to black, white to white, ground to ground, then the cover); a house is fixed by walking in and onto the red mat at its breaker panel, which opens the wiring job. Fixing earns points. Crates of goods lie about the farm: pick one up with the action button, carry it to the shop and sell it at the market stall, then come back for more. In Build mode a house, big house, shop, billboard, car, tree, bench or crate can be sold for points. Full screen: double tap the two buttons to hide them, double tap where they were to bring them back. The controls are raised from the edges of the phone. The small buttons beside the zoom buttons flip the up-down and left-right swipe, and the choice is remembered. The Construction Lab menu has the jobs first (with a new Neighbourhood jobs tile) and the lessons and reading last. Double tap anywhere in the house, a room or the city and the camera takes you to that spot, like a map. The city has fewer cars: two buses and two police cars drive round two loops of road and never turn back, and every junction on the loops is a roundabout. In the wiring job a plugged-in TV is not a button: go behind it and tap the plug on the wall to pull it out. Pulling a switch or outlet out of the wall keeps it there (only a burnt one is thrown away so a new one can go in). Every billboard has a picture on each side, so nothing is upside down or backwards from behind. The buses and police cars are bigger, with big billboards. In the city the phone rings at least once a minute: a house with no power, a street light out, or somebody sick who must be taken to the hospital desk. A room whose wiring is right has no red boxes left, even if the final test was not run. Swiping left and right turns the view the way your finger goes. The house tour sheet has a new design. Full screen inside a room puts you inside it, like a normal house. Getting out of a car puts you beside it, never inside it, and a person who ends up stuck is moved out. A dark house shows its breaker panel, outlet and switch with red frames, and tapping a red tag (No power, Light out) takes you to that house or street light. The city no longer redraws itself every two seconds, and nothing happens in the city while a job page is open. Work comes one job at a time from houses chosen by chance: while you work no new call rings, a job you put off with the Later button waits on a list and starts when you leave the house you fixed. Turning calls down or not answering counts as a miss; two misses in a row bring a call from the City office, three close the game for 5 hours. The Hide tags button (next to Full screen and Rotate) hides the red tags and the rooms-still-need-work sign. Every outlet, switch and ceiling light or fan in a room is marked fixed on its own as soon as it is wired right, so only the ones still to do keep a red frame, and the sign over the room names what is still to wire. A call opens as a card in the middle of the screen (it turns with the full screen game) with Show me the way (a yellow dashed line on the ground and a tall yellow beam lead to the place), Take me there and Later. A Drone button gives a film of the city from the air: choose the whole city, billboards and the NGMY logos, houses (and inside a big one), the hospital, shop and school inside, or the traffic. The hall has a camera in each corner: tap one to look from there. The Kiswahili School ad has a long conversation, three exchanges a play and new phrases each time. In a house with no power in the city, tap the breaker panel, the outlet or the switch (or their red frames) to start the wiring job straight away. The drone is one smooth flight with no cuts: it starts high, comes down and passes in front of each billboard and round its side, never going into it, and the houses and the buildings are flown past the same way before it goes inside. Indoor furniture is smaller, a TV never stands on a cabinet or the floor (TVs hang on the wall), and a wardrobe, shelf, lamp or console is moved aside so it never hides the TV on the wall. The city land is much bigger (2600 by 2100) with houses behind my house, down both sides and over every green stretch, each with room in front of its door so you can always walk up to it, and a longer street system. Downtown, at the south end, has NGMY office towers, the NGMY company building, NGMY stores, NGMY gas stations and a second NGMY hospital; the stores and gas stations can be walked into like a shop. The biggest billboard, NGMY Town, stands over the middle road, and a NGMY Town billboard stands at each corner of the land; every sign has a picture on both sides. The drone passes each billboard slowly in an arc of about three seconds, goes round all the signs and follows the helicopters to show their banners. Swiping now turns the view the way the finger goes: swipe right looks right, swipe up looks up (the choice is saved under a new name so old choices do not interfere). The message at the top is placed under the buttons in full screen. Nothing in the city is switched off because it is far away: the houses, the billboards and the signs stay on, seen from the drone or from the ground. Every tower and the NGMY company building has billboards on the south face and on the north face (the side the town looks at), and the big NGMY Town sign shows a picture on both of its faces. In the hall the camera is only the camera (no label), and the wall TVs read the right way round from outside the wall too. In a house with no power each fixture turns green on its own when it is fixed, the work you did is kept when you leave and come back, and the panel turns green when the whole house has power; in your own rooms a fixed outlet, switch or light has a green frame, an amber frame while it is started, and a red one while it is not. The work you do on a house, an office level or a street light is kept in the town. Take me there puts you a few steps in front of the door (or beside the street light). People walk fast in the big town and the drawing skips what is off the screen. Missing calls never closes the game; after a few the office only rings to remind you. Every office tower and the NGMY company building can be walked into: the lobby has an elevator (walk onto the blue mat or tap it) with buttons for every level, the level number is always shown, there is a balcony with a glass railing (step on the green mat to look over the town), and you can get a job from an office with no power on any level, take the elevator to that level and fix its breaker panel. The elevator ride is shown: the person walks to the doors, they slide open, the person steps in, the doors close, the camera is inside the car with a display above the doors and a big number that counts up or down level by level with a little shake, a chime and the doors open at the new level where the person walks out. The Orders button opens the delivery board: orders for food, groceries, medicine, packages and letters are picked up at a shop, a store, the hospital, a tower or the company building and carried to a house (follow the yellow line); they pay points. Five other couriers, Maya, Kofi, Amara, Tunde and Zawadi, walk the town doing the same: an order they take is gone, and the first to deliver 8 orders wins the round and a bonus. The race table shows everybody. There are many more big NGMY ad billboards round the edge of the land (north, south, east and west) and on the roofs and sides of the towers and the company building; every one plays the NGMY ads one after the other, a new one every 7 seconds. NEW IN THE CITY: the drone has a special request for the edge billboards only (the big boards round the edge of the land), the billboards request now includes the edge boards, the tower boards and every other billboard, and every drone film always starts at the big sign that welcomes everybody to NGMY Town. The rival couriers now walk round the buildings (never through walls) and go in and out of the doors, out of sight for a moment inside. When all the fixtures of a dark house or office are connected, a green Complete work button appears (in the chips row, and next to the drone button in full screen): press it to check the wiring, bring the power back and get paid. Energy: about five minutes of walking use it all up, then you must rest for three minutes (then you are back at half energy) or eat; a long battery bar next to the page title shows it, and under the Run and Jump buttons in full screen, with no numbers. Food from the shops (apple, juice, sandwich, burger meal) gives energy back and costs points. The shops are now real: shelves with tins, boxes, bottles and loaves, drinks fridges, fresh fruit, a till and a cashier, and walking up to a shelf or the counter (or the Buy things chip) opens the shopping list: food, food for the town and medicine, all paid with the points you earned. Cars only have about two minutes of gas; a gas bar shows beside the energy bar while you drive, and there are many gas stations round the town where you press Buy gas (or buy a gas can in the gas shop). The licence office sells the Uber licence for 40 points. Uber stations (a yellow and black shelter with a car beside it) have people waiting: drive up with the licence and they get in, take them to their house (follow the yellow line) and the fare is paid when you arrive. MORE SWITCHES, OUTLETS AND LIFE: the Construction Lab has ten more wiring lessons (double-pole, three-way, four-way, smart or motion or timer, and combination switches; split half-switched, 4-wire 240 V, 3-wire 240 V, 240 V only and isolated-ground outlets), and every house or office job now asks for a different outlet and a different switch, so people learn them all by fixing them. The switches show their real screws: a four-way switch has a BRASS pair on top (the two travelers in, black and red from the first three-way) and a DARK pair at the bottom (the two travelers out to the second three-way), no silver screw and no neutral (the white neutrals are joined with a wire nut at the back of the box); a three-way has one DARK common screw and two brass traveler screws; a double-pole switch has four brass screws (line on top, load at the bottom); a combination (double) switch is drawn with two rockers and has four brass screws, the feed on the side where two screws are joined by a tab and one light wire on each screw of the other side. Every outlet shows only the screws it really has: one with no neutral (6-15, 6-20, 6-30, 6-50, L6, L2) has no silver screw, and the third hot of a three-phase outlet is on a brass screw. The lesson search box uses big enough letters that the iPhone does not zoom the page, and it narrows the list from the very first letter typed (lessons whose title starts with it first). Calls and jobs only come in the NGMY City map (the garden with the billboards), never in the rooms of the house. Houses stand much further apart. The incoming call screen shows who is calling on top and the Decline, Later and Answer buttons in a row below. Energy lasts about two minutes of walking, then the person crawls on the ground for 20 seconds: if they have not bought food in a shop by then they lose 5 stars, rest for three minutes and come back at half energy. Thirst (buy water or juice) and feeling unwell (buy pain pills) make walking tire faster, so everything the shops sell is needed at some time. The stars balance is shown next to the zoom in button all the time. Thirst also lasts two minutes. Nothing counts against the person while they are working on a job or away from the city map. When all the wiring of a house is connected the work is handed in by itself. Wires and screws are easy to tap: a tap near one picks it. The shop screen is laid out in columns to fit a phone on its side with nothing to scroll, and every pop-up shrinks to fit the screen. Every elevator car and every level of a tower has big TVs playing the NGMY ads, a ride takes at least 3 seconds and longer for every level it climbs, and inside a building the view is close in so you feel you are inside. ADVISOR BROWSER: the live browser of the advisors (the computer an advisor uses to look things up and fill forms) is free for the first 10 minutes of use. After that a payment pop-up appears (never a text message) asking $5.99 for 2 more hours, by card with Stripe or with Cash App (a code, a screenshot of the payment, and an admin approves it). The hours must be used within a week; they are counted quietly in the background only while the browser is open, and what is left is still there when the person comes back. Hours not used within the week are lost, and the next time the person gets only 5 minutes before the pop-up asks again. One browser task may spend at most 2 dollars. In the elevator car the camera is inside the car with the person, the doors in front and a big TV on each side. A finished job pays a random number of stars from 10 to 35. The Uber stations and their signs are called NGMY Uber. During the drone flights nothing far away is left out, and small far pictures are drawn flat so the flight stays smooth. PHONE VIEW: in the garden (NGMY City) a phone icon between the Full screen and the living room chips opens the city across the whole phone standing up, like a phone video, not turned on its side; it opens the drone chooser straight away, with buttons to close, start or stop the drone and hide the tags. The drone sweeps past billboards sideways instead of climbing and dropping on one spot, and the helicopter and vehicle shots are short sweeps round them, so it never hangs in one place. Inside a building the camera never leaves the walls, so turning round never shows a wall from behind or a TV switching off, and the rooms are deeper and taller. In a tower the way out is only on the ground floor; the other levels use the elevator down. Walking, the drone and the elevator ride move in step with every frame and the camera sticks to the person, so it is smooth. Finishing the wiring or plumbing of a room, a lesson or an added outlet pays stars at once. ROADS, TRAFFIC LIGHTS AND ACCIDENTS: the city streets are big two-lane roads with a double yellow line, and the buses and police cars drive in their own lane, keep their distance, never drive through each other, and stop at red lights. Traffic lights stand at the crossings with zebra crossings; the little walking person is green only while the cars have red, so cross then. Anybody on foot who walks in front of a moving car is run over: an ambulance takes them to the hospital, they are weak, and medicine and food are ordered from the stores to the hospital. Those emergency orders go to the top of the Orders board and other users (and you) can deliver them for stars. HIDE ALL BUTTON: the eye icon next to the hide-tags button (and Hide all in the chip list) hides every button, map, banner and card so only the city shows, also while the drone flies; tap the top left corner where the buttons were to bring them back. ROOMS ARE VIEWED FROM INSIDE: in my house every room now opens with you standing inside it, with the four walls and the ceiling round you (like the big buildings), not looking at the room from outside; the See the whole room button still shows the cut-away view from above. A room is only finished (green) when its wiring AND its plumbing (bathroom, kitchen) are done. In a dark city house or office the breaker panel stays red until all four things are fixed (two outlets, the ceiling light, the switch): the ceiling light now has its own red frame and label in the middle of the ceiling, and the panel label says what is still to fix. CARS AT THE CORNERS: the two loops of buses and police cars meet at the two ends of the middle street. Only one vehicle at a time may be in each of those corner zones; the others wait at its edge and go on when it is out, so cars never touch or drive through each other and none gets stuck (tested over 50 minutes of traffic). DARK HOUSE WIRING: a device that runs (the TV works) can still be wired NOT safely, and then its frame stays red: the job counts a fixture as fixed only when it is in, finished and wired right. After you leave the wiring bench the message and the red labels now say why (not put in, not finished, or works but not wired safely, with the reason). Tapping a blue spot with nothing in your hand puts in the device that belongs there. FAR BILLBOARDS: every billboard keeps showing its real ad from any distance and any angle (the biggest few play smoothly, the rest show a picture of the ad that is made again about five times a second), never a plain colour. JOB COMPLETE: when a job from a phone call is finished the screen says JOB COMPLETE with the stars, and the next job only starts about 10 seconds later; the other red tags in the city are other houses still without power. BILLBOARD STUDIO: in the Construction Lab, a small Billboards button sits at the top right corner of the My House frame. It opens a page with ONE billboard on its own: six kinds to choose from (highway board, tall tower sign, neon board, rooftop board, big screen, town gate), a 30 second drone shot round it (wide shot, coming in, close slide, left side, behind the board, right side, pull back and up; Stop the drone ends it), and an Edit button where the person can change the big words, the smaller words and the web address, put their own logo and their own picture from their gallery, pick the colours, or go back to the NGMY default. By default the board plays the NGMY logo, the NGMY words and the NGMY ads one after another. What the person changes is kept on their device. Update: all the boards are much bigger. Joined boards: two signs on one board, or three signs on one long board. Separate boards: Three in a row (three boards in one straight line), Two lines of three (six boards, a line facing front and a line facing back), and Billboard park (four boards: front, back and both sides). Each sign has its own words, logo, picture and colours (Edit, then Which sign). The default NGMY poster words shrink to fit beside the logo so they never run over it. The rooftop board stands on a big house with big TVs and NGMY logos on its front and sides and the NGMY hall carpet on its back. Poles always stop below the board. While the drone flies there is no title or bar; Hide everything removes the buttons and a tap on the screen brings them back. The shot is a crane move, a push in, a slide along the face, then round both sides and the back, then up and away. The Family Tree ad in the Electronics lab (TV channel NGMY Tree Story and the Family Book and Tree cartoon ad) was redesigned: a real tree grows with the grandparents at the roots, the parents on the big branches and the children at the top, a round face and name tag on every branch, hearts joining the couples, and a card that says NGMY Family Tree: add every person, link mums, dads and kids, keep it for ever. Billboard park has its own planned 30 second drone shot: a high wide shot, a crane down and push in to the front board, a sweeping arc to the right board, a long curve behind to the back board, round to the left board, then up and away. On the home screen the Civic Registry ID card shows the plus button when it is the only card, so other cards can be added; once another card is added the plus leaves the Civic card. All the drone shots are now dramatic: a high bird-eye shot that dives to a low hero angle, a low slide across the face, whips round the sides, swoops up high, dives behind, and pulls away into the sky; each move starts slowly, whips and settles. In the Construction lab wiring job, an installed outlet or switch has a button Take it out and put in a different one, which leaves the empty box so a different kind of outlet or switch can be put in. Latest billboard update: no boards are joined any more. Billboard layouts are Two far apart, Three in a row, Three scattered far, Skyline, Two lines of three and Billboard park, with boards of different heights and sizes, the taller ones standing behind and some far from the others. The chooser shows two billboards in every row. Every kind of billboard has its own camera move, and each layout has its own tour where the drone flies from board to board. The rooftop board stands on a tall house with one big TV on each side of the door, and its board, TVs, logo and frame no longer vanish when the angle changes. Cipher Lab was removed from Core Protocol. In the city wiring job the person chooses what goes into an empty box from the tray (nothing is picked for them), and any outlet counts for an outlet and any switch for a switch as long as it is wired right, so the red frames in the house turn green when the job is really done. The zoom buttons answer at once with a big step and keep zooming while held, and pinching measures from the last step so the zoom is never thrown back. FAMILY GAMES: in the Family Tree there is a games button (a game controller icon) next to the Family Book button, and the redesigned Tree display settings sheet has a Family Games card. The system makes games by itself from the people in the tree: Family Kahoot (10 timed questions with coloured answer tiles, points for speed, a streak bonus and a podium against family members), Fireside Stories (a painted African village at night, with huts, a baobab, the moon and a living village: someone pounds grain, a girl carries water on her head, children roll a hoop, a goat grazes, a drummer plays. The oldest person in the tree sits by the fire and talks, with the words coming out while the mouth moves; the other elder and the children look at whoever speaks, blink, nod, ask things, gasp, laugh and clap, and the fire grows with every right answer), Safari Journey (a painted bus drives to a stop for each question, a villager asks, a wrong answer is a flat tyre), Line Up (tap two people to swap them until the family stands in the right order, then everybody cheers) and Village School (the teacher writes each question on a chalkboard, then a report card with the mistakes explained). Small trees get culture questions with Swahili family words and African proverbs. The person who created the tree can write up to two games of their own, in the Kahoot style, with up to 12 questions each, and everyone who opens the tree can play them. Players win Family Stars on this phone, with badges: Little Seed, Young Listener, Storyteller, Village Pride, Keeper of Roots and Elder of the Fire. The Family Games hub now shows eight games, two in every row: Family Kahoot, Fireside Stories, Calabash Catch (slide a basket under the gourd with the right answer as gourds fall), Plant the Tree (drag the children of a family onto the branches and watch the tree grow), Who Am I (a shadow turns into a face as clues come), Safari Journey, Line Up and Village School. Memory Drums, the old Family Test and the old Elder Order were removed. CITY PEOPLE: everybody in the city is one of the 3D characters you made (the X Bot and the Soldier for the residents, and whichever of the X Bot, the Dancer or the Soldier you choose for yourself on the tour sheet), read from their .glb files. They are dressed in their own colours (skin on the head and arms, a shirt, trousers), the X Bot residents get a face with eyes, brows, nose and mouth, and the head and hands keep more detail than the rest. The three character files are kept on the phone after the first visit so the same people appear with no internet; while a file is still being read nobody else is drawn in their place. The 3D view skips whole blocks of the town that are behind you, too far or off the side of the screen, and keeps billboard pictures on top of their boards. ROOM JOB SCREEN (the working screen of a room wiring job): you start inside the room, close to the wall that has the boxes, and can zoom out to see all of it. In the devices phase every box of the job has a little light on top of it (no frames): it blinks RED while that box is not fixed, and blinks GREEN only when its device is in, wired right and covered. Tap a box and the tray at the top shows only what can go in that box: an outlet box shows the outlets (outlet, GFCI, split, 240 volt, dryer, range, washer...), a switch box only the switches, and a ceiling box only the light and the fan, so nothing has to be scrolled through. The box you tapped has a bigger light, a cross at the start of the tray lets it go and shows everything again, and tapping an item puts it straight into the picked box. When the phone is turned on its side (or the job is shown sideways in full screen) the three phase tabs and the hint box are gone to leave room: only the tray is left, and its first button shows the phase (for example 3 Devices) and goes to the next phase when tapped. Standing up straight it is all there as before. When you work on a device with the phone on its side, the buttons are small, with their words in them (back to the room, fasten every wire or push into the box, pull it out, cover on, take it out and put in another), and they sit in ONE row of the same height together with the wire chips (for example black from the breaker, black to the light, bare copper ground). Once you pick a wire, the screws it can go on come in their own small low row UNDER the buttons, not along the side. The messages are small too: the note that says what just happened is a small box in the top corner (three lines at most, gone after six seconds) and the card about the thing you tapped is a small box in the bottom corner, so the work stays in view. The lights on the boxes are small, and round every empty box there is an invisible pad bigger than the box, so a box answers the first tap. Taps on every 3D view (the room, the bench, the city) are read the moment the finger lifts, they no longer wait for a possible double tap, so nothing needs two or three taps. Standing up straight they are the big buttons with words and the wide messages as before. REAL WORK IN THE CONSTRUCTION LAB AND THE CITY: the eight JOBS of the Construction Lab (Wire a room, Plumb a room, Fix a house, Build a room, Wiring bench, Safety inspection, Service calls, Neighbourhood jobs), My House and the whole city are real work, not a learning stage: wrong moves have real consequences (shocks that cost a life, burnt outlets, floods), there are no hints (the screen says Real work: no hints), and the practice and test switches are gone from the job screens. Only the LESSONS teach, with explanations and hints. The old Garden is now called NGMY City. Safety is enforced like on a real site: a device can not be put into a box while the breaker is on (a STOP message says to turn the breaker OFF first and test that the wires are dead), and touching live wires, pushing in, pulling out or covering with the power on is refused or shocks. Every finished job of the lab pays stars into the same stars the city shows: 12 plus 4 for each thing to fix, minus 2 for each mistake and 5 for each shock, never under 6 (the jobs started from the house in the city pay by their own rules, so nothing is paid twice; stars earned outside the city are kept and added when the city is next opened). The sinks of the bathroom and the kitchen are real sinks: a counter with a basin sunk into it (walls, floor, drain) over a hollow cabinet, and a faucet with two handles once the sink is plumbed. CONSTRUCTION CITY APPLIANCE JOBS (American NEMA style): the Construction Lab and the city jobs now have the outlets of the big appliances. Dryer outlet 4-wire (NEMA 14-30, 30 amp: an L-shaped neutral W, two hots X and Y, a round ground G), dryer outlet 3-wire (NEMA 10-30, the old kind: two hots and a neutral that also grounds, no ground hole), range outlet 4-wire (NEMA 14-50, 50 amp) and 3-wire (NEMA 10-50), and the washing machine outlet (NEMA 5-20, its own 20 amp circuit with a T-shaped slot, GFCI protected in a laundry area). Each has the real face of its type in 3D and is wired by putting the black, red, white and bare copper wires on the right screws: the two hots on the brass X and Y screws, the neutral on the silver W screw, the ground on the green screw. There are also two cord hookups at the back of the appliance: the 3-wire cord, where the metal ground strap stays on the middle terminal, and the 4-wire cord, where you take the strap off first (tap it), then put the green ground wire on the frame screw, white in the middle, black on the left and red on the right; the neutral and the ground are refused while the strap is on. In the house the kitchen wiring job is the range outlet (plus a GFCI outlet), and the hall is a laundry corner with a washer outlet and a dryer outlet (3-wire or 4-wire). The lab random room jobs can be a Laundry room or a Kitchen with a range. A house call in the city is now most often about the dryer, the stove or the washer, with its own message, and it sends you to the right room. The Add to room menu offers all of these outlets and both cords. When the city is in full screen (on its side) and a call is accepted and a fix starts, the job page stays on its side too, and a small button on its right edge turns it upright and back; without full screen it stays upright. PHONE (Phone Unlock page, under Open on your phone, the Phone button): a whole virtual phone of its own inside NGMY, separate from the device in use, with a lock screen (swipe up or tap), a home screen with a dock and a clock card, a home bar to go home, a status bar, and only a few apps of its own: Videos (paste the link of any video, YouTube, Vimeo or a video file such as mp4 or webm, and it plays on the virtual phone; save videos and see recent ones), Web (type an address; some sites refuse to be shown inside another page), the App Store and Settings (phone name, six wallpapers, brightness, the phone number, device ID and place, reset). There is no notes, calculator, clock or files app. The App Store holds NGMY apps that open inside the phone: Title Animator, Universe Explorer, Beat Maker, Piano Studio, Drum Pads, Palette Lab, Mandala Studio, Fireworks, Gravity Lab and Spark Painter; tap Get to install one (its icon appears on the home screen), Open to run it, Remove to take it away, and what is installed is remembered. To make the phone bigger, double-tap the top of the phone (the black bar with the camera): each double-tap makes it bigger, step by step, up to the full screen, and one more goes back to the first size. The phone has its own phone number and device ID (made when it is first opened, new again after a reset), its own place in the world that you choose in Settings (it never reads the place of the device running it), and its own memory that no other part of NGMY reads. Limits: the phone uses the internet connection of the device it runs on, so its internet address is the same as that device (a web page cannot change it), and apps from Google Play or the Apple App Store cannot run inside a web page. Everything on the virtual phone is kept on its own and a reset clears only it. PHONE WALL (inside the Phone, there is no separate button): the Phone shows one phone. When a YouTube, Vimeo or video file link is played in the Videos app, the four front phones of a wall of 100 open, two in a row, filling the room, each playing the video with the picture filling its screen, with the waiting phones stacked behind. Each of the 100 phones has its own phone number, device ID and place and a memory of the videos it watched (kept between visits). The four start one after the other so the first is never kept waiting. They play without sound, because a browser only starts several videos on its own when they are muted. When the video is over, the next four phones slide in and play it from the start, set after set (25 sets), and after the 100th phone it starts again from the first four (round 2, 3...). Buttons: next four, start again from phone 1, and One phone, which goes back to the single phone with the same video playing there. The single phone plays a video straight away with no extra settings. A web page link (not a video) stays on the single phone. EARTH GLOBE OFFLINE: the Universe Explorer Earth Globe map data is kept on the phone after the first visit and preloaded, so the globe opens with no internet; if it cannot load it says so and has a Try again button. TITLE ANIMATOR: more than 24 title movements, 8 letter looks and 20 different painted background scenes (not just colours); Download the animation saves the whole animation as a looping GIF, not a single picture. BUSINESS CARDS: the cards on the Home screen are saved safely: a background refresh can no longer write an old list over a card that was just added, there is a second copy of the cards kept beside the first that restores them if the first is damaged, and a business card put on Home is also kept on the account when one of the 5 cloud places is free, so it is still there after the app is reset. The studio card list uses a key made from the email so saved cards are not lost when the app is built again. Every business card has a Share my card button (the NFC icon on the card on Home and next to Download in the studio): it makes a contact file (vCard) with the name, job, company, phone, email, website, address and logo, shows a QR code any phone camera can read, opens the phone share sheet so the card can be sent by AirDrop to a phone held close, copies the contact text, and writes the card to an NFC tag on phones that allow it (Chrome on Android; iPhone Safari does not allow web pages to use NFC, and Apple Wallet passes need an Apple developer certificate, so they are not available yet).","HOUSE CARE CARD DOWNLOAD AND REGISTRAR VIEW ONLY: in the Help Center, House and insurance, House Care, a member sees the very same House Care card as on the home screen (due date, status, name, price and agreement) with a white round download button that saves the card as a picture. The price and agreement line (for example 25 dollars a month and 1-year agreement) sits on the right of the name, as before, and is always shown whole (the name gives way first). An Authorized Registrar who opens another state with that state code sees Search, Rankings and a Members list marked view only, with a yellow View only banner: they can look but cannot enroll, edit, remove, manage cities, help mode or anything else there. Their registrar tools work only in their home state.","AUTHORIZED REGISTRAR STATE CODE POP-UP: when an Authorized Registrar changes to another state, a redesigned pop-up asks for that state Civic Registry code: a purple shield badge, the move shown as two chips (your state, arrow, the new state), a rounded code field with a key icon and a show or hide eye, a red line if the code is wrong, a reminder that registrar tools stay in the home state, and a big Verify and Change button with Cancel under it. Light and dark mode.","MENUS OPEN AT ONCE: a few seconds after the home screen opens, NGMY quietly loads every big menu in the background (Growth Income, the Vault Arcade, the Core Protocol and the Construction Lab, Studio tools like invoices and video, the Market Hub, Help Center, State Wallet, Menu Studio and more), one after another, from the copy already stored on the phone. So no menu shows a loading circle the first time it is opened after the app starts. It costs no data and needs no internet once the app was opened online before.","NGMY ADS ON THE LAB TVS: in Core Protocol, the Electronics Lab TVs, phones and screens (and the TVs in the Construction Lab houses and the city) play NGMY ads made like real TV commercials. There are 14 ads, one for each NGMY feature: Civic Registry, Jobs and Help, NGMY Store, Kiswahili School, Document Scanner, Invoices, Family Tree, Wallet, Game Center, Electronics Lab, Advisors, Construction Lab, Creator Hub and Business Cards. Each ad is ten seconds: a real looking phone turns in 3D in a lit studio and shows the feature working on its screen, then a 3D coin, card or medal spins, then the end card with the NGMY name and an Open NGMY button. On the big TV screen (tap a lab TV 3 times quickly) you can tap the picture to spin the phone or the coin, swipe left or right for the next or the previous ad (the ADS key on the remote opens all 14), and tap the small Learn more button on the right of the name bar at the bottom of the picture to see what the feature does and where to find it in NGMY, with a Watch again button. The X, the full screen button next to it and the remote always show above the TV picture (on phones and on computers too), with the name box under it. The full screen button makes the TV fill the whole screen, like NGMY Slides; in full screen the remote is hidden, and a double tap hides all the buttons and another double tap brings them back. Two channels changed name: channel 9 is now NGMY Civic Registry and channel 10 is NGMY Creator Hub.","LAB DEVICE BIG SCREENS: every device with a screen in the Electronics Lab opens a big screen with the same buttons: the TVs, the phones, the tablets, the Kindle, the MacBook, the iMac, the monitors, the projector, the car screen, the Vision Pro and the Apple Watch. At the top there is the X, the full screen button next to it and the name of the device, and under them a remote (on the TVs: channel minus, channel plus, TV, APPS and ADS; on the other devices: the previous ad, the next ad, HOME and ADS). These always show, on phones and on computers. The full screen button makes the screen fill the whole window like NGMY Slides; in full screen the remote is hidden, and a double tap hides all the buttons and another double tap brings them back. When an ad plays, a small Learn more button sits in the name bar under the picture (on a computer it is on the right of the app window bar), and tapping the ad spins the phone or the coin.","SPARK ADVENTURE AND LESSON BOX: channel 6 of the lab TVs, Spark Adventure, is a short 3D film: a real looking circuit board with a battery, a switch, a resistor, a capacitor, NGMY chips and a glass bulb. The switch closes, a glowing spark races along the gold track, the bulb lights up when it arrives, and the end card says Build it yourself in the NGMY Electronics Lab. In full screen on a phone, the X and the name at the top sit lower, below the phone clock. In a Construction Lab lesson room, tapping the red box that says Tap the red one to wire it twice quickly opens the wiring work straight away.","SMOOTH AND SHARP SCREENS: the little TV, phones and screens on the Electronics Lab board show the whole real ad (not just an icon), and every screen is crystal clear with no scan lines. The TVs, frames and screens in the Construction Lab rooms, the lessons and NGMY City show their ads from a picture that is made again about twenty times a second (a few times a second for small far ones), as sharp as the pixels of the phone where it shows, and reused in between, and up close all the patches of a big screen share that one picture. The words on the ads are laid out once and reused. So turning, zooming, going behind a TV or walking past screens stays smooth. Opening a lesson or a job in the Construction Lab is smooth from the first second too: the people (the X Bot, the Dancer and the Soldier) are made ready beforehand and kept as small files, so the phone no longer stops for a second at a time while their skin pictures and bodies are worked out, they are read as soon as the Construction Lab opens, and a screen growing as the camera glides in keeps the same picture size instead of a new one every frame. In a room the camera never goes out through a wall: after zooming in on something on a wall (like the red outlet) and turning, it stops at the wall and turns where it stands, so you see the other walls of the room, never the room from outside or the back of the TV.","ROOM MENU IN TWO LINES: in Construction Lab rooms, lessons and jobs the menu under the title is just two thin lines of small buttons that slide sideways. Line one has the room actions (see the whole room, look up at the ceiling, look all round, TV, tester, do the lesson). Line two has what fits the outlet being fixed (outlet lessons), then Look, Furniture, Walls, Floor, Ceiling, Doors, Learn and the doors to other rooms; in another mode it shows Look, that mode and its tools. Full screen is a small icon next to the search icon by the title.","NO MORE THUMPING: tapping a menu in a Construction Lab room (look up at the ceiling, see the whole room, walls, floor and the rest) no longer makes the screen jerk again and again. A TV ad in a room is drawn straight into the one picture the room keeps of it (it used to be made twice and copied), it is made again 12 times a second at most a million pixels, and after a slow moment the camera carries on gently instead of jumping.","SMOOTH SCROLLING IN SLIDES: the Your presentations list stops its card glow while you swipe up and down and each card is drawn on its own, the paper picker cards are drawn once, and an open document page no longer redraws when the timer ticks, so scrolling and opening documents is smooth.","NO MORE SHAKING: when a menu button in a room (look up at the ceiling, see the whole room and the others) moves the view to a spot past a wall, the camera now stops at the wall and comes to rest smoothly. Before, the camera and the wall pulled against each other every frame, so the zoom wobbled back and forth and the screen kept vibrating until you touched it.","HATI DOWNLOAD BUTTON: in NGMY Slides, the small download icon at the top of a document (Hati ya Kuhowa, Hati ya Kuhoweya, Malipo ya Awamu, Kiapo and the marriage papers) now downloads the proper PDF of the page, the same as the PDF button. For a normal presentation it still downloads a video, and while the video is made the page is drawn off the screen, so it never fills the phone zoomed in.","ROYAL HATI PAPERS: Hati ya Kuhowa, Hati ya Kuhoweya and Malipo ya Awamu have seven royal papers near the bottom of the paper picker: Kifalme Nyekundu (maroon band with gold diamonds), Dhahabu na Krimu (cream with shiny gold bars and a seal with a ribbon), Zumaridi na Dhahabu (dark emerald), Bluu ya Usiku (dark navy), Zambarau ya Kifalme (plum), Mkaa na Dhahabu (black and gold) and Bahari ya Kifalme (teal band). Each has coloured NIMETOWA and MASHAHIDI bars, round number coins, shaded rows, two witness cards, MWANDISHI with a gold seal and a footer bar with the state. Filling in, signing, AKUNA DENI, hiding the 4th item and moving names between Kuhowa and Kuhoweya work the same as on the other papers. On the dark papers a signature starts in light gold ink so it shows.","HATI PICTURE PAPERS: the owner took Pazia la Kifalme (curtains), Kijiji na Wanandoa (village) and Machweo ya Savana (sunset) off the paper picker; only Waridi na Pete (roses) is still offered there, and documents already made on the other three still open as before. About the four designs: four papers near the bottom of the Hati paper picker were the owner own designs from one picture of four, used exactly as drawn (nothing redrawn): Pazia la Kifalme (blue curtains, the flag, drums), Kijiji na Wanandoa (the couple, a palm tree and a hut, kente border), Machweo ya Savana (sunset, acacia trees, golden doves, the Congo map, drums) and Waridi na Pete (white roses, gold rings, navy and gold frame). Only the changing words are written in on their own spots: the date, the opening paragraph, the section word, the four items, AKUNA DENI, the witness names and signatures, MWANDISHI, and on the curtain paper the state. The village, sunset and roses footers keep their own mottos. On Kijiji na Wanandoa the couple can also be painted with the family own faces (Couple picture AI).","HATI PAPERS ALL THE SAME SIZE: every Hati paper is the same tall page (9 by 16), like the older papers, and prints on a full sheet. The six owner designs (Mkataba wa Ndoa Kijiji, Mkataba wa Ndoa Kifalme, and the four from the owner 2 by 2 picture: royal blue curtains, the village with the couple, the sunset and the white roses) were made tall: each is cut exactly on its own border (no strip of a neighbouring design), and only plain parts grow (mostly the opening paragraph frame, whose words may be a little bigger), so the words, number badges, flags and faces keep their own shape. On the village design the couple, the palm tree and the hut stay exactly as drawn and the patterned side border repeats instead of being pulled long. Documents made on these papers before (on the older, shorter pages) move onto the tall page when opened, with every word and signature on the same spot of the design, and a couple picture made with the AI is kept.","NGMY SLIDES AND THE BUSINESS MENU OPEN AT ONCE (AND THE CORE PROTOCOL): the Core Protocol (home frame with the Electronics Lab, the Construction Lab and the other labs) is also part of the app itself, so it opens at once after the app is closed and opened again, with no loading page. the NGMY Slides tab and the business menu tab (Business Card Creator, Menu Studio, Business Essentials) are part of the app itself, like Creator Toolkit and the Profile, so they open straight away after the app is closed and opened again, with no loading circle. NGMY Slides shows the documents kept on the phone at once and checks the state oath paper online after. The phone keeps each Hati paper picture by its short name instead of a copy inside every document, so reading the documents is quick. The paper picker loads its pictures at card size, so scrolling through the papers is smooth. Everything is kept on the phone: the saved Slides documents are read from the phone as soon as the app opens, and Slides never shows a loading page (its list fills in the moment the documents are read). Menu Studio shows its menus and bio pages and Business Essentials shows its sections at once, with no loading circle; the counts and any newer copies from the cloud fill in a moment later. When NGMY is opened again, the saved Slides documents are on the screen in the very first moment (a light copy without big photos is kept for that; the full documents with their photos live in the phone database and take over a moment later, and the list takes taps once they have). Bio pages, menus (also the local ones) and business cards are kept twice on the phone, in the browser quick storage and in the phone database, so once they have been on the phone (made there or brought down from the cloud) they never disappear when the app is closed, refreshed or offline, even when the quick storage is full.","OFFLINE ADVISOR PHOTOS, MEDICINE CARD AND INVOICE DATES: every advisor photo is kept on the phone from the first visit, and an advisor with their own photo (Mariam Dusabe, Suzana Vanessa, Anna Amuri and the others) always shows that photo, never an older picture, even with no internet. The medicine card pinned on Home starts its words higher (less empty room under Welcome back) and keeps the Due now line and the date just above the pink MEDICATION CARD bar, shrinking the middle a little when a medicine has many details, so nothing hides. In NGMY Invoices, typing in a field (the issued date or the due date) no longer turns most of the screen black: the invoice stays full size above the keyboard.","TRANSFER KEEPS THE SAME PAPER, INVOICE CALENDAR, TV BIG SCREEN NAME, LAB BATTERIES: transferring a Hati to its partner (Kuhowa to Kuhowesha or back) always makes the partner on the same paper as the one being transferred, also when it goes into a partner document that already exists (that one keeps its own name and code), and the faces painted with the AI go along. In NGMY Invoices a tap on the issued date or the due date opens a calendar straight away (no typing), and the due date starts a week after today. On the big screen of an Electronics Lab TV the bottom edge of the frame carries the maker name (LG, SONY, B&O, SAMSUNG) or the apple logo, like the little TV on the board. The lab batteries look real: a 1.5 V cell (a round cell with a flat minus end and a raised plus button), 3 V and 4.5 V as two or three cells in a black holder, the 9 V block with its round and six-sided snaps, and a 12 V car battery with a lid, vent caps and red and black posts.","MEDICINE CARD AT ONCE AND ONE CURSOR WHEN TYPING: the medicine card pinned on Home never shows a loading circle; it shows the medicine at once from what is kept in the card and on the phone. When typing in a document (marriage papers and every slide), only the blue cursor shows: the round magnifier that followed the finger with a second grey cursor is gone, and the cursor is a little thicker so it is easy to drag to any place, the end of a sentence too.","SPACE BAR CURSOR AND NO BLINK ON OPEN: holding the space bar on an iPhone to move the cursor now reaches every letter, because the phone hidden copy of the text uses the same Roboto font and line height as the app, so the grey phone cursor stays on the blue one. A marriage document opens with its paper picture and painted faces already showing, with no blink of a plain page first.","FAST APP START: NGMY keeps the app on the phone. After an update only the changed files are downloaded (the engine, fonts and pictures stay on the phone instead of the whole app being downloaded again), and on a weak connection or Wi-Fi with no internet the app opens from the phone copy after at most 2.5 seconds instead of waiting on the Loading NGMY screen. The start screen now just says NGMY.","SHARP GIF DOWNLOADS IN CORE PROTOCOL: the Title Animator download saves a moving GIF, sharp: 1080 pixels on the long side (it was 480), 20 pictures a second, its colours picked carefully once for the whole animation, and round corners like the card in the app. The six scene boxes (Message Funnel, Vault Unlock, Growth Skyline, Orbit Assembly, Spin Carousel, Pop Burst) each have a Download the scene (GIF) button that saves the whole scene, with your own words, pictures, theme and speed, as a sharp moving GIF with round corners (3.5 pixels for every screen point, sharper than the phone screen). Each picture keeps only what changed, so the files stay small enough to save and send.","HATI PAPERS OPEN AS PICKED:a Hati document made on one of the owner own designs opens with that design picture, exactly as it looks in the paper picker (opening it used to swap the picture for a plain stand-in paper; documents that lost their picture get it back when opened). Short words on a Hati paper (names, dates, list items, labels) always stay on their own line and shrink to fit instead of running over the words below.","PIN A HATI PAPER: in a Hati ya Kuhowa, Kuhoweya or Malipo ya Awamu document, tap the three dots next to Play. The menu (redesigned, with an icon and the current setting for each choice) ends with Pin this paper. A pinned paper comes first in the paper picker; up to 4 papers can be pinned, in the order they were pinned. To unpin, open a document on that paper, tap the three dots and choose Unpin this paper. Pins are kept on the phone and nothing is drawn on the paper itself.","EXACT HATI PAPERS: two papers at the bottom of the Hati paper picker are the owner own full-page designs used exactly as drawn, in their own A4 page shape: Mkataba wa Ndoa Kijiji (the couple with the spear, the elders and the hut, maroon and gold, spears and drums) and Mkataba wa Ndoa Kifalme (the couple with the staff, the crown and the flag, doves, carved figures, navy curtains and white roses). Only the changing words are written in by the app: the date, the opening paragraph, NIMETOWA (or NIMEPOKEYA CASH, MALIPO YALIYOSALIA), the four items, AKUNA DENI, the witness names and signatures on their lines, MWANDISHI and the state under EMO YA MBONDO. Hati ya Kuhowa keeps the design own gold title; Kuhoweya and Malipo write their own title in gold.","HATI COUPLE AND PARENTS PICTURE (AI): on the Hati papers with people on them (Mkataba wa Ndoa Kijiji, Mkataba wa Ndoa Kifalme and the village design) the couple is the default picture, and on Kijiji the groom parents stand beside the hut. When a new document is made on one of these papers, a sheet asks for the photos straight away (Not now closes it). Later, tap the three dots next to Play and choose Couple picture (AI), or Couple and parents (AI) on Kijiji. Add a clear photo of the man and of the woman, and on Kijiji of the groom father and mother; each group (the couple, the parents) has its own switch, so either can be left out. Tap Make our picture: the AI paints the same traditional picture (same clothes, pose and background) with their own faces and lays it into the paper exactly where the people were. Put the original picture back returns the default picture. The Congo map at the top right of Kijiji now has the true shape of the country (the same map as on Kifalme). So the faces really look like the people, the AI paints one person at a time (the man, then the woman, then the father and the mother), on an enlarged copy of the picture so each face has room for detail, and it is told to copy each face exactly (shape, eyes, nose, lips, hairline, beard, skin tone and age) rather than make it generic; the best photos are clear, well lit and face the camera. The painting can take up to two minutes; if it fails, the sheet says why (too slow, photos refused, AI busy) and Make our picture can be tapped again. The list of papers is made ready in the background when Slides opens, so it scrolls smoothly from the first second.","CREATE INVOICE AND THE IRON TRIANGLE: in Create Invoice the fields are grouped in frames with an icon and a title (Invoice details, Your business, Bill to and more) in BOTH light mode and dark mode; in dark mode the frames are deep night purple with a purple edge and the fields are rounded with purple icons. The Iron Triangle (FAST, CHEAP, GOOD - pick any two) is a brushed steel plate the size and shape of a bank card: the triangle and its name on the left, the three switches on the right, and the result on a dark steel plate UNDER the card (not inside it); the green Quote Calc frame fits the card and the plate with no empty space. The Quote Calc window is only as tall as what is inside it (the Iron Triangle and the Price Calculator), so there is no empty space at the bottom; on a short screen it scrolls.","ALL THE NEMA OUTLETS IN THE CONSTRUCTION LAB: there is also the dual-function AFCI/GFCI outlet that the newer electrical code asks for in kitchens and laundry rooms (TEST and RESET buttons and a green light, wired on the LINE screws), and the lesson tiles now pair up two in every row. The slots and holes of every outlet stay visible from any side when you turn the view. 23 more outlets from the NEMA charts, each a lesson tile and a possible city job, each with its real face in the room, on the bench and in the framed house: the old 2-prong 1-15 (no ground), the 6-15 and 6-30 (240 volts, no neutral), the big 60 amp 14-60, the RV shore power 50 amp twist-lock, the twist-locks L5-20, L5-30, L6-20, L6-30, L14-20 and the old L2-20 with no ground, the 277 volt 7-15, 7-20 and 7-30 (brown hot and grey neutral), the three-phase Y 18-20 (three hots and a neutral), the three-phase 15-20, 15-30, 15-50 and 15-60 (black, red and blue hots and a ground, the third hot on screw Z), the three-phase twist-locks L15-30, L21-30 (five wires), L16-30 and L22-30 (480 volt brown, orange and yellow hots). The 1-15 and the 6-15 and 277 volt faces are white, the 18-20 grey, the rest dark.","MORE AMERICAN OUTLETS IN THE CONSTRUCTION LAB: besides the outlet, GFCI, split, 240 volt, isolated ground, dryer, range and washer outlets, there are lessons for the AFCI outlet (arc-fault, LINE screws), the tamper-resistant TR outlet (child shutters), the USB outlet, the 20 amp 5-20 outlet with the T slot, the outdoor weather-resistant GFCI under a bubble cover, the smart Wi-Fi outlet (needs the neutral), the electric car charger 14-50, the RV 30 amp TT-30 (120 volts only), the welder 6-50 (two hots and a ground) and the generator twist-lock L14-30. On the wiring bench the green ground screw on the strap is always visible from the front, and the room around the bench goes on behind the wall and is closed at both ends, so turning all the way round never shows black. Each is a tile on the Lessons page. Jobs in the city (and practice jobs) pick their second outlet from all of these, so every job can be a different kind of outlet, with the same boxes as before.","AI FAIR USE: all NGMY AI runs on the server and needs a signed-in account. To keep the shared AI key safe, each person can use AI only so fast: if you go too fast you see You are using AI too fast, please wait a little and try again, and you can use it again after a short wait. Big jobs (job applications, documents, books, slides, news, translations, pictures, voice) have tighter limits than normal chat. If the AI company is busy you see that the AI is busy and to try again in a minute, and the app does not keep asking. There is also a daily cap for the whole app. Admins can see the limits, the heaviest users and the newest abuse, and change the limits without a new version of the app.",'CONSTRUCTION LAB: a trade school in real looking 3D, MY HOUSE (top card of the Construction Lab): a finished furnished house with 5 bedrooms, 3 bathrooms, a kitchen, a living room and a hall, each drawn as a cut-away 3D room. A little map in the corner shows where you are, tap a room to go there, or use the door buttons; red marks a room whose wiring needs work and blue one whose plumbing does. Signals in the room (a red No power sign, a blue Needs plumbing sign, bare pipe stubs) show what is wrong; the Wiring and Plumbing buttons, or a tap on the outlet, light, toilet or sink, open the same hands-on jobs and the room is finished when the job is. Furniture, walls, floor, ceiling and doors only react while their own edit button is on: Furniture (add, move with arrows, turn, change colour, remove), Walls (paint one wall or all), Floor (wood, carpet or tile), Ceiling, Doors (open and close). A Learn button opens short beginner cards on safety, wiring, plumbing, framing and tools. In My House you are inside the room by default (a low view, like standing in the doorway) and a button switches to a view of the whole room from above. A \ud83c\udfac Tour button plays a life-like person (an adult with a face, hair, arms, legs and a real stride) who comes in through the front door and walks through the whole house like a film, in the time you choose (30 seconds, 1, 2, 3 or 5 minutes), after every TV is switched on. The walk is planned round the furniture and fixtures, so the person never goes through a wall, a chair or a table; in the living room and the bedrooms the person picks up the remote and switches the ad on the TV, in the kitchen they take a drink from the fridge, in the bathrooms they wash their hands, and between rooms they open the door and walk through into the hall. The doors really swing open and show the next room behind them; when the person opens a door the camera moves in towards it, then the picture dissolves into the next room (the hall, a bedroom, a bathroom) where the camera starts on the door they come out of, and the door closes behind them as they walk on. TVs on the wall go from 100 inches to 150, 200 and a whole-wall TV: each is as big as the free stretch of wall allows, never over a door, with nothing in front of it, and the person on the tour stands beside the TV and not in front of it. The hall is wider and deeper, has all ten doors on its back wall and a big TV on each end wall. A \ud83d\udd04 Look all round (360) button puts you in the middle of a closed room (solid ceiling and four walls) to turn all the way round by dragging; a double tap on the floor walks you to that spot, and from above or in the garden a double tap takes the view closer to where you tapped. The view can never go under the floor. The garden is a big lawn you can walk all the way round, and the house outside has windows and doors on all four sides, a porch, a chimney and a roof; with the Furniture button you can add and move trees, pines, bushes, flowers, fences, street lamps, benches, cars, roads, ponds, swings, sheds and dog houses. The cards on the Construction Lab home screen are centred, with a glowing round icon and a soft colour. COMMUNITY (a card on the Construction Lab home screen and a Community button in My House): the seven people who live in the house (Ama, Joseph, Grace, Daniel, Fatima, Papa Moses and Mama Rose, each with their own look) get hungry over time, can fall sick, and become unhappy when their room has no power or their sink leaks; they stand in their rooms in the house as people you can tap, with a word over their head showing how they are. The player feeds them (food), gives medicine, sends the sick to the hospital (three beds: each patient needs treating before their care runs out and goes home better), and buys food and medicine in the shop with points. People who are starving, sick or unhappy for too long lose health and can die. Calls for help arrive in plain words ("My outlet is dead and it is dark in here", "The sink leaks"): Go and fix it opens the house on that room, the real wiring or plumbing job is done, and when it works the call finishes and earns 15 points; wiring and plumbing also break by themselves from time to time so there is always something to do. Hospital discharges, feeding and medicine earn points too. Everything is saved (the people, supplies, calls and which rooms are fixed or broken) and time passes only gently while the app is closed. Inside a room the view stays inside the house: you can look about a little but you cannot swing round behind the walls, and a Go outside button (and Go inside in the garden) is the only way out. Everything in a room is drawn in layers (the floor and walls first, then what is fixed to them like the TV, the plates, the frames and the doors, then the furniture and the person), so the edges of a TV or a door never disappear when you turn to the side and the person never shows through a door, a wall or their own body. The person is built from rounded parts with real joints (a head with a face and hair, shoulders, elbows, knees, hands and shoes), the foot that is down always stands on the floor, and the walk keeps a body-width away from furniture and walls. A TV button puts a wall TV (five models, the big ones up to 77 inches) in a room, or in every room, and turns TVs on and off. An Add button adds outlets, GFCI outlets and light switches to a room that you wire yourself with the wiring bench, a Map button shows or hides the little map (which shrinks to fit the screen), and the Start from a bare house button makes every room need its wiring and plumbing so you can wire the whole house first. The ceiling of a room can hold a light or a fan. All the lessons on the lab home screen (Wall outlet, Light switch, GFCI outlet, Ceiling fan, Sink drain, Faucet supply lines, Build and fix a house, Learn the trades: eight tiles, four on each side) play inside a furnished room with a big TV on the wall showing the NGMY Jobs ad; the ceiling light is already in and only the thing being taught is waiting (red), and once it is done you can use it: flip the switch, plug in a lamp, TV or hair dryer, watch the fan spin. The house also has a Garden (a view of the house from outside with a tree, a path and a mailbox): the front door of the living room leads out to it and the front door there leads back in. Tap a door in a room to open it and walk through it into the next room or the hall, like in a game. Every room can be fixed, even the ones shown as finished: a finished room opens finished and you can pull devices out and wire them again. In a wired room tap an outlet to plug something in (five big TVs from Beovision to Apple TV that play NGMY ads, a lamp, a toaster or a hair dryer) or unplug it, tap the wall switch (or the light) to turn the light or the ceiling fan on and off, and tap a TV to watch it full screen with its own brand home screen. Bedrooms have ceiling fans. Wire a room, Plumb a room and Fix a house on the lab home screen all open My House at a room that needs that job. In the wiring jobs a wrong wire can be fastened just like for real and it burns or trips the breaker when the power goes on, touching a live wire shocks (in Learn mode it hurts nothing but the shock still happens, in Practice mode it costs a life), the wire buttons that are already fastened disappear, the screw labels are kept away from the wires, finished devices have a bright frame so they are easy to find from far, finished rooms have a painted ceiling with crown moulding and no bare beams, and a TV in the room job opens full screen when tapped. The Construction Lab downloads on its own when its button is pressed, so the Core Protocol opens quickly. A TV that is plugged in and on plays the real NGMY ads right on its screen, flat on the glass like a normal TV, without opening it (tap it to watch full screen). There is a Voltage tester: in My House pick the Tester button and tap an outlet, the switch or the light (it glows and beeps when there is power and stays dark when there is none), and in the wiring jobs it is the Voltage tester right after Look in the devices tray. The Construction Lab menus are now at the top like in the Electronics Lab, the home screen of the lab is a short list of tiles with a Learn mode and Practice mode switch, a device already put in can be tapped again to open it or pull it out, and a tap that misses never moves the view. opened from the construction helmet button next to the AI button at the top of the Electronics Lab, and also as a tile in the Core Protocol. Every model can be turned with a finger, zoomed by pinching or with the zoom buttons, and any part can be tapped to zoom in and read what it is. Lessons: Wall outlet (black hot wire to the brass screw, white neutral to the silver screw, bare copper ground to the green screw), Light switch (two black wires on the two brass screws, white wires joined with a wire nut), GFCI outlet (power in on the LINE screws, the LOAD screws are covered with yellow tape, press RESET then TEST), Sink drain (build the tailpiece, P-trap and trap arm, tighten the slip nuts, run the water and see the water seal that blocks sewer gas), Faucet supply lines (hot red hose on the left, cold blue hose on the right, then open the shut-off valves) and a whole house cut open at the front that can be built stage by stage (slab, framing, plumbing rough-in, electrical rough-in, drywall, fixtures, roof), where a tripped breaker and a leaking slip nut can be fixed and each fixture opens its own lesson. The electrical lessons start with the breaker ON and refuse any wire until it is turned OFF, and every wrong connection is explained in plain words. BUILD A WHOLE ROOM (also WIRE A ROOM quick start, and a Skip to the wiring button in the tray, which do the framing, cable and drywall for you so you start straight at wiring the outlets, switches, light and fan with coloured labelled screws, the tester, the TV and the switch test; the room has a window wall, a door wall and the working wall): a project with three phases (rough-in, drywall, devices). Rough-in: mount wall boxes, ceiling boxes and a fan box on the studs with the drill, and unroll the cable through the studs and ceiling (a wrong route gives an error). Drywall: hang the sheets, cut holes with the drywall saw, screw them to the studs, then tape, mud, sand and paint. Devices: wire outlets, several switches, a ceiling light and a ceiling fan, each with a switch to test, then plug in a TV and other appliances. The screw terminals have different colours (brass gold hot, silver neutral, green ground) and show a label when tapped. A Behind the wall / In front button lets you choose which side of the wall you look from instead of the camera turning by itself. Learn mode tells you what to do next and explains every wrong move; Practice mode only speaks up when something is done wrong, and real wiring mistakes shock (three lives) or burn. SERVICE CALLS (Fix a house, learn and practice): a customer rings with four problems chosen from twelve kinds (tripped breaker, no hot water, leaking slip nut, leaking crimped joint, dead outlet, flickering light, burnt outlet, tripped GFCI, running toilet, dripping faucet, hole in the wall, clogged sink), a different mix every time; use Look and test, then the right tool from the toolbox (hand, screwdriver, pliers, wrench, crimp tool, plunger, new flapper, new outlet, drywall patch); wires must have their breaker switched off first. PLUMBING JOBS (learn and practice): fit out a bathroom (flange, wax ring, toilet, bolts, shut-off valve, supply hose, then the sink) or a kitchen sink piece by piece, with the order checked (the app says why a piece cannot go there yet), the main water valve turned off before cutting into pipes, joints tightened with the wrench, and finally the water turned on to find leaks.',"MY HOUSE, THE WORLD OUTSIDE: go outside from the living room (Go outside, or the front door) into a big garden town you can walk and decorate. It starts with a main street, a lane up to the house, a crossroads, a shop, a hospital with a red cross, a fire station with a fire truck, a school, a second house, an ambulance and a car, trees, a pond, lampposts, a bench and fenced animals. In Furniture mode the Add tray offers road pieces (straight, corner, T-junction, crossroads) that snap to a grid and jump a whole piece with the arrow buttons so they always join up, buildings (house, shop, hospital, fire station, school), cars, a fire truck, an ambulance, animals (dog, cat, cow, sheep, chicken, horse) that wander about, trees, bushes, flowers, fences, a bench, a swing, a shed and a doghouse. Everything can be moved, turned, recoloured and removed with the buttons, and nothing reacts to a tap unless the Furniture button is on. Walk about puts a person in the world: hold the arrows to walk (up is away from you), or double tap a spot to send them there; they walk round buildings, vehicles, trees and fences, and walking up to the front door takes them back into the living room. The camera never goes under the ground.","ELECTRONICS LAB: build real circuits with 56 parts in two tool rows, both at the top above the board (swipe sideways), under a redesigned top bar with the lab name, a live count of working and burnt parts, buttons for ready-made circuits, repair, clear and help, and a challenge card with a progress bar: batteries, solar panel, hand crank, wind turbine, switch, fuse, bulb, LED, motor, radio, TV, fan, speaker, clock, calculator, phone charger, WiFi router, siren, toy car, kettle, desk lamp, party lights, voltmeter and ammeter, step-down converter (brings big battery volts down to 3 to 9 V so a phone, tablet, headphones or smart watch is safe), 5 V regulator (gets hot), diode (one way, 0.7 V drop), light sensor, LED strip, water pump, hair dryer, headphones, smart watch, tablet, fridge, washing machine, blender, drone, power drill, torch, neon sign, microwave, doorbell, security camera, game console, heart monitor, aquarium, lighthouse, disco ball, robot and toaster. Each gadget needs the right volts and the right way round: the lab explains why something is not working (not connected, only one end wired, plugged in backwards, flat battery, switch open, too few volts, burnt out and why). A 1.5 volt battery starts flat and must be charged by a solar panel first. The TV shows NGMY animation channels: it opens on the big screen by itself for a minute when it first switches on, and tapping it 3 times quickly opens the big screen. Each TV brand shows its apps in its own design: Samsung with a Smart Hub bar along the bottom, LG with webOS wide launcher cards, Sony with Google TV rows and a picture card, Apple TV with big rounded icons that rise when selected, and Bang and Olufsen with a quiet warm text menu. The TV has 10 NGMY animation channels, a remote control at the top middle of the big screen (CH minus, CH plus, TV, Apps, Ads) and 8 apps inside the TV screen (there is no Growth Income ad or app on the TVs): NGMY Ads (every promotion as cartoons), Civic Registry, Jobs, NGMY Store (African and traditional food, supporting the Congolese and African community), Kiswahili, Doc Scanner, Invoices and Calendar. Each ad is a little cartoon with a kid character. Premium devices with screens play the NGMY cartoon ads on their own screens: TVs (Samsung Neo QLED 8K, LG OLED evo G5, Sony Bravia 9, Apple TV 4K, Bang and Olufsen Beovision; each TV is drawn as its frame and screen only, with no stand, legs or sound bar under it; the maker name (LG, SONY, B&O) or the Apple logo sits small in the middle of the bottom edge of the frame), phones (iPhone 18 Pro Max with a Dynamic Island, iPhone Fold, Galaxy S26 Ultra, Galaxy Z Fold7, Pixel 10 Pro XL, Xiaomi 16 Ultra, Huawei Mate 80 Pro Max, OPPO Find X9 Ultra, Honor Magic V5, vivo X300 Pro), tablets and readers (iPad Pro, Kindle Scribe), computers (MacBook Pro, iMac, Pro Display XDR monitor, Sony laser projector, luxury car touchscreen, Apple Vision Pro). Tapping a screen 3 times opens its big screen (a phone opens like an iPhone, a computer shows a desktop with a dock and app windows). Tapping it 4 times opens a size sheet so the screen can be made bigger (never smaller than normal). Sample circuit: Phone and TV on one battery, using a step-down converter. The AI button at the top of the lab opens the AI Inventor, which builds what you describe on the lab board.  Every battery and solar panel can only give so many amps: when the gadgets connected ask for more, a red warning triangle appears on the power source, its volts sag, gadgets switch off and the lab explains why. The lab saves your board and your challenges by itself, so nothing disappears when you leave. The challenges sit behind a flag button in the top bar (with a number on it for how many are left), next to the dark glowing AI button and the help button.","BODY EXPLORER: a real 3D human body built from medical anatomy data. You can turn it, zoom in, switch layers (skin, muscles, organs, skeleton, blood vessels), tap any part to learn about it, hear the heart beat, and take a quiz.","KISWAHILI SCHOOL: learn English and Swahili with pictures and the teacher Mwalimu Amina.","FAMILY TREE AND FAMILY BOOK: build a family tree, then keep a Family Book library of up to six books. The AI can write a whole new book from the tree, in English or Swahili, and the cover can be designed. The look of the top of each book can be chosen from eight header designs (classic leather, ornate gold, parchment, clean paper, midnight, emerald, rose vintage, modern) with the Header button, and the book title also shows as a small running title on every page.","NOTES: business notes with search, photos and cards.","NGMY QUOTES: make a picture quote with many designs, word sizes, text styles, your own photo and the NGMY logo. It also makes NEWS: a newspaper page with a headline, article and your picture, written by an AI that knows NGMY.","NGMY SLIDES FOLD AND CUT: in NGMY Slides open a presentation, tap Design, then the Fold & Cut button next to Quotes. It opens 30 printable paper designs, shown two to a row to print, cut, fold and glue: a Window Envelope Letter (folds in three so the name and address show exactly in a standard #10 window envelope), a Card Envelope (A2), a Square Envelope (4.5 in), a Diamond Envelope, two Seed Envelopes, two Gift Card Envelopes, a Gift Box with Lid, a Pillow Box, a Pyramid Box, a Triangle Prism Box, a Favor Box, a Paper Gift Bag, a Half-Fold Card, a Quarter-Fold Card, a Tri-Fold Card, a Pop-Up Card, Postcards, Gift Tags, Folded Gift Tags, Bookmarks, a Mini Zine (one sheet folds into an 8 page book), Place Cards, a Pocket Folder, a CD Sleeve, a Photo Sleeve, Door Hangers and a Full Page Letter Envelope (6.1 x 4.5 in, holds a whole Letter or A4 page folded in half and then in half again, with the folding steps printed in the top corners of the sheet; a page folded in thirds would need an envelope wider than the paper, so that one is not made), Letter Writing Paper (lined paper with fold marks, made for the Full Page Letter Envelope), Flat Note Cards (four 4.25 x 5.5 in cards that fill the sheet and fit the A2 envelope) and a Gift Card Holder (folds in half with the print outside to 4.25 x 5.5 in (the top half of the sheet) so it fits the A2 envelope, with a printed pocket for a standard gift card that is glued inside by three tabs, and the steps printed under the pieces). Every group has an even number of designs so every row of two is full. They are grouped as Letters and Envelopes, Boxes and Bags, Cards, and Tags and More, and each comes in six colour sets (Blush, Sage, Ocean, Kraft, Midnight, Sunny). Tapping one opens it as a new presentation on a true Letter page (8.5 x 11 in). Cut lines are solid dark lines that print clearly, fold lines are very light thin dashed lines, glue tabs are lightly shaded grey with the small word glue on each, and a tiny key in a corner says cut, fold and glue. Every glue tab and envelope glue area is at least about 15 mm wide (never under 12 mm) so it is easy to glue: on envelopes the shaded area is exactly where the bottom flap lands on each side flap after folding, worked out from the fold geometry. Every envelope folds shut like a real envelope: the side flaps fold in first, the bottom flap rises past the side flaps and is glued over them by 15 mm or more, and the top flap closes over the opening with at least 15 mm to spare, so nothing inside shows (the Gift Card Envelopes have side flaps that meet and overlap in the middle). The flaps have straight shoulders so they cover the corners. A test folds every envelope on the computer and checks for gaps and overlaps. STRAIGHT SIDES ON THE PAPER EDGE: wherever a piece has a straight outer side near the edge of the paper, that side is the paper edge itself, so people only cut curves, slants and the lines between pieces, never a thin strip off the side. Envelope side flaps reach the left and right edges of the paper, the gift box sits at the top and its lid at the bottom, the prism box, favor box and gift bag fill the sheet from side to side, the CD and photo sleeves start at the top edge, and gift tags, folded tags, place cards, flat note cards and door hangers are exact parts of the page (door hangers are 4.25 x 11 in, place cards 4.25 x 5.5 in, bookmarks 2.1 x 8 in). Designs that fill the whole sheet have no printing note or cut and fold key. The pieces and their colours go right to the paper edge, and those sides still have a dark cut line drawn 0.15 in inside the edge, because most home printers cannot print the very edge; no words sit in that strip. The PDF and the print view are true Letter pages with no margin, and the PDF tells the printer to print at actual size. If the print window is set to Fit to page or Fit to printable area, the printer shrinks the whole page and leaves a white border, so choose Actual size or Scale 100% and Margins: None (or Borderless); the Export window and the print view say so. A test checks every design for this. STAMPS: envelopes and postcards have a stamp box, and the round stamp button next to the green AI and watermark buttons in the slide strip (only on designs with a stamp box) opens the Stamp chooser with 12 choices: Plain box (dark frame and bold PLACE STAMP HERE), and NGMY stamp designs Classic, Round postmark, Crown, Flag stripes, Monogram, Vintage engraved, Heart, Holiday star, Air mail, Leaf and Sunrise. Each is NGMY branded, drawn in the design colour set with dark grounds and bold words so it prints clearly on a home printer, is saved with the deck, stays when the colours change, and prints at true size. The AI chat can change it too, for example change the stamp to the crown one. ADDRESS FRAMES: on envelopes and postcards the recipient name and address and the sender block sit in a neat frame, with the words lined up evenly inside it (recipient words 11 pt, sender words 8 pt, centred top to bottom however many lines are typed). The round frame button next to the stamp button opens the Address frame chooser with 12 choices, three to a row: No frame, Rounded card (the default), Double rule, Label with tab, Ribbon banner, Corner brackets, Dotted postal label, Elegant ornament, Bold block, Shadow box, Scalloped edge and NGMY branded. The Stamp chooser also shows its 12 choices three to a row. The four round buttons in the slide strip (AI helper, watermark, stamp and address frame) open a pop up card in the middle of the screen, not from the bottom: a rounded dark card with a soft shadow, its icon and title, a close X, a smooth fade and zoom in, contents that scroll inside when tall, and it always fits the screen on small phones and computers. Tapping outside closes it. The watermark place is a 3 by 3 square of spots. Frames are drawn in the dark ink of the colour set so they print clearly, never touch the stamp box or the NGMY seal watermark, are saved with the deck, stay when the colours change, and print at true size. The AI chat can change it too, for example put the address in the ribbon frame. The lines cannot be moved by mistake. Every word is a normal text box, so people type their own name, address, message and labels and change colours like any slide; the address boxes sit where they end up on the front after folding (for example in the envelope window), and words for the back or the inside are printed upside down where folding turns them. Cards with an inside page print that page on the back (two-sided, flip on short edge). Print and Download PDF give pages exactly Letter size with no margin and no zoom, so print at Actual size (100%) and the folds land in the right place. Every design has a small number on its picture in the picker, the same in every colour set: 1 Window Envelope Letter, 2 Card Envelope (A2), 3 Square Envelope, 4 Diamond Envelope, 5 Seed Envelopes, 6 Gift Card Envelopes, 7 Gift Box with Lid, 8 Pillow Box, 9 Pyramid Box, 10 Triangle Prism Box, 11 Favor Box, 12 Paper Gift Bag, 13 Half-Fold Card, 14 Quarter-Fold Card, 15 Tri-Fold Card, 16 Pop-Up Card, 17 Postcards, 18 Gift Tags, 19 Folded Gift Tags, 20 Bookmarks, 21 Mini Zine, 22 Place Cards, 23 Pocket Folder, 24 CD Sleeve, 25 Photo Sleeve, 26 Door Hangers, 27 Full Page Letter Envelope, 28 Letter Writing Paper, 29 Flat Note Cards, 30 Gift Card Holder. A presentation made from a design that was later taken away (Round Labels) still opens and prints as it was; only the AI colour and word changes are not offered for it. The main way to make one: tap Fold and Cut, choose a template from the numbered list, and a sheet opens at once with small boxes for that template details (for example name and address, which land in the right spots on the paper) and, most important, a box to describe the paper you want. Tap Create and the AI uses all of it to write and design that template. Everything is optional: closing the sheet or tapping Skip opens the blank template to write by hand. After Create or Skip the design opens straight on the Home tab of the editor (the page with the slide strip and the AI, watermark, stamp and frame buttons), not back on Design. As a second way in, the small green AI button at the top right of Fold and Cut opens Create with AI, the same as Create with AI in Slides: type a number (number 5, namba 5, #5), a design name (window envelope letter, gift tags, mfuko wa zawadi) or just what you need (a birthday card for my mum Asha), with names, addresses and the message. The AI picks the design and a colour set and writes professional words in English or Swahili (choose Same as I typed, English or Kiswahili). It only fills the design text boxes: the paper, folds and cuts never change, and words that print upside down for folding stay that way. Long words are made smaller or shortened so nothing spills out of its box, and anything missing such as an address stays a clear placeholder instead of a made up address. Once a design is chosen, the sheet shows small optional boxes for exactly what that design carries (for the window letter: recipient name, recipient address, your name, your address and what the letter is about; for cards: to, from, occasion and message; for tags and place cards: the names). People can type there or just tell the AI in the big box. If something the design needs is in neither place, the AI asks one short question in the sheet instead of making it up; tapping Create again leaves it as a placeholder. Every Fold and Cut design open in the editor has a small round green AI button in the slide strip, next to the small numbered slide frames (normal presentations do not have it, and it never covers the page). Tapping it opens a small chat: type a change such as change the name to Neema, make it Swahili, shorter message or use the Ocean colours, and the AI changes the words and colour set right there. It only changes the text boxes and colours, never the folds or cuts, keeps upside down words upside down, keeps every text inside its box, and Undo brings the old version back.","NGMY SLIDES FOLD AND CUT WATERMARKS: every Fold and Cut design carries a faint but clear NGMY watermark, the Seal unless another is chosen. There are 9 styles: Seal (a round NGMY ngmy.org stamp in the corner), Big diagonal (a large NGMY across the panel), Pattern (small NGMY repeated), NGMY logo (the real NGMY logo, faded), Border (a thin frame with NGMY along it), Crest (a diamond with a big N), Ribbon (a corner band with ngmy.org), Footer (a Made with NGMY band at the bottom) and Script (a soft handwritten ngmy). Each watermark sits on the front panel of the design (the envelope front, the card front, each tag, each bookmark, the box lid and so on), turned the way that panel reads after folding, under the words and kept faint so it never fights the text or the fold and cut lines. It takes the colours of the colour set and turns white on dark panels. Pick it after choosing a template (small pictures of each style in the sheet), in Create with AI, or in the green AI chat in the slide strip, where one tap changes it; people can also just ask the AI, for example use the seal watermark. The watermark is locked like the fold lines, stays when the colours change, and prints at true size in Print and Download PDF. It is always there; there is no option to remove it. In the editor, a round watermark button sits next to the green AI button in the slide strip (Fold and Cut only). It opens the watermark panel for the whole design: Style (the 9 styles); Design, a second choice inside each style (Seal: Round, Double ring, Scalloped, Star edge, Square stamp; Big diagonal: Bold, Thin, Stacked, Spaced; Pattern: Staggered, Straight grid, Dense, Sparse, Dotted; NGMY logo: Plain, Framed, With ngmy.org, Badge; Border: Thin, Double, Dashed, Corners; Crest: Diamond, Circle, Square; Ribbon: Corner band, Double band, Sash; Footer: Band, Line, Tag; Script: Tilted, Straight, Underlined); How many, for Pattern (Many or One only) and Border (All round or One only); Where, a 3 by 3 grid (top left to bottom right) for single watermarks such as the Seal, logo, crest, script, one only pattern, ribbon corner and footer top or bottom; Size, a slider that never lets it grow past the panel or the paper; and Visibility, a slider from fainter to stronger whose default is exactly the normal look, with a Reset to default button. The settings save with the design, stay when the colours change, and print at true size. The AI chat can change them too, for example make the watermark bigger, more faint, put it bottom right or use the double ring seal.","BIO STUDIO: link-in-bio pages with designs such as Neural Core, Quantum Grid and Mech Terminal, and visitors can react to a page.","BIO LINK HELP AND SERVICES TAP (ADMIN ONLY): on a Bio link page made by the admin, hidden tap spots can open Help and Services. On the Holo Member design they are the card chip and the small white tap (contactless) icon at the top of the card. On every other design they are the frame or ring around the profile picture and the big shapes beside it (for example the two glass panels on Blush Glass). Tapping the picture itself does nothing new. Nothing on the page looks different: no new icons, borders or effects. A visitor who taps a spot goes to ngmy.org; if they are not logged in they log in first and then land on Help and Services. The admin turns it on or off with the small helper (headset) button next to the copy link icon at the top of the Bio editor; it is bright when on and faded when off, and the change also reaches the live link. When it is off the page is exactly the normal template: nothing on it opens Help and Services or any other link, and nothing extra can be tapped. Every flip of the switch is really saved to the live link and checked (switching back and forth quickly, or after the app sat unused, never leaves the live page in the old state), and opening the Bio editor makes the live page match the switch again if an older save had left it different. Bio pages of members never have these spots.","MENU STUDIO: restaurant menus published as a link.","BUSINESS CARD CREATOR: design and download business cards.","INVOICES AND QUOTE CALC: invoices, receipts and estimates with NGMY watermarks.","HELPER GIFTS AND ROSTER: a member who is the first to contribute 3 times in a row earns a helper gift that the admin grants. The admin chooses how it is given: an NGMY store money card (a QR code the chosen store scans), or Cash App or Zelle with no store needed. For Cash App or Zelle the admin types the phone number the member should call or text and an optional note; the member then sees a green (Cash App) or purple (Zelle) gift pop-up with the amount, that number and Call and Text buttons every time they open the app, until they tap Received. The printed Civic Registry roster carries a light NGMY watermark behind it (between the earlier strong one and the too faint one).","DOC SHARE, QR GENERATOR, RECORDER STUDIO, VIDEO STUDIO, PLAY ZONE AND PHONE UNLOCK: tools in the Creator Hub.","APP BUILDER: describe an app and the AI builds it, including real web apps you can publish.","DOCUMENT SCANNER: scan papers with the phone camera.","LIGHT AND DARK LOOK: in My Profile the appearance can be Light, Dark or Auto. Light mode is plain and calm: thick white cards with a wide soft shadow all round on a very light grey page, frames in the colourful reference style (a thick bright colour rim, rich colour inside with soft waves and glowing dots, still) on the four home frames and the Tool Hub (Business Card Creator green, Menu Studio gold, Essentials blue, each with its name and a round colour icon above, the light sample card in the middle and a round shiny play button, no dark fade), home frames in two colours only (Neural Link and Core Protocol blue, Signal Grid and Vault Channel purple), Hub, Creator Toolkit, Core Protocol, NGMY Slides and the NGMY Advisors filter frames with colour: a soft sky blue or soft lavender wash (white at the top) with a thin edge and a soft shadow of the same colour, a whole row at a time (one row blue, the next row purple, never mixed tile by tile), the four NGMY Hub tiles all in one colour, NGMY Services in a solid purple frame, the NGMY badge at the top of home in light gold, pure white pages, NGMY Slides opening at once when you come back to it (no loading every time), Civic Registry words in a dark readable grey in light mode, a Create Invoice form grouped into framed sections with rounded fields and icons, and the Quote Calc Iron Triangle made of brushed steel (when a third of FAST, CHEAP, GOOD is turned on, one of the other two turns off at random, not in a fixed order), pages that are loading stay light in light mode, each icon in a full colour app-style tile with a white icon, clear dark text, a white bottom menu with grey icons where the chosen tab is white in a dark circle, and nothing glowing or moving. This includes NGMY Slides, Creator Toolkit, Business Card and Menu Studio, My Profile, the Loan Service and Growth Income buttons on home, and the Core Protocol page, which is white in light mode. Dark mode keeps the futuristic look with glowing rings and moving scan lines. NGMY Advisors keep their own look in both modes.","GAME CENTER AND VAULT ARCADE: arcade games you can play. Game bets and wins have their own receipts and do not appear in the wallet history. Games played offline are saved on the phone and counted on the balance, then applied to the account in order as soon as the phone is online again, and every device updates."],x.s)
 D.eU0=new B.y(0,4289230878)
 D.f7f=new B.y(0.22,4294237318)
 D.f7q=new B.y(0.42,4293048394)
@@ -29868,13 +29868,13 @@ D.f17=new B.y(0.08,0.85)
 D.dsf=w([D.eV9,D.fcv,D.faH,D.fhV,D.fdw,D.ffL,D.f17],x.Z)
 D.dsQ=w(["Keep Reading","Dream Big","One More Chapter","Your Name"],x.s)
 D.aET=w([A.be,A.c8,A.bj,A.bf],x.O)
-D.e6T=new C.wW("Blush",4292107641,4294297297,4294832371,4291404327,4283049777)
-D.e6R=new C.wW("Sage",4284451432,4291419339,4294047473,4292125555,4281286195)
-D.e6U=new C.wW("Ocean",4282085032,4291090414,4293850363,4294095156,4280168261)
-D.e6Q=new C.wW("Kraft",4288441148,4293119408,4294504935,4281294160,4282198812)
-D.e6S=new C.wW("Midnight",4281020234,4291415005,4294177784,4291404327,4279967022)
-D.e6P=new C.wW("Sunny",4292901407,4294695334,4294964968,4280982927,4283050508)
-D.me=w([D.e6T,D.e6R,D.e6U,D.e6Q,D.e6S,D.e6P],B.as("N<wW>"))
+D.e6T=new C.wV("Blush",4292107641,4294297297,4294832371,4291404327,4283049777)
+D.e6R=new C.wV("Sage",4284451432,4291419339,4294047473,4292125555,4281286195)
+D.e6U=new C.wV("Ocean",4282085032,4291090414,4293850363,4294095156,4280168261)
+D.e6Q=new C.wV("Kraft",4288441148,4293119408,4294504935,4281294160,4282198812)
+D.e6S=new C.wV("Midnight",4281020234,4291415005,4294177784,4291404327,4279967022)
+D.e6P=new C.wV("Sunny",4292901407,4294695334,4294964968,4280982927,4283050508)
+D.me=w([D.e6T,D.e6R,D.e6U,D.e6Q,D.e6S,D.e6P],B.as("N<wV>"))
 D.dte=w([y.I,"Mbuzi Wawili","Ngyoka","Mmoko"],x.s)
 D.dtv=w([A.c,A.fE,A.dH,A.wY],x.O)
 D.Ko=new C.ii("message","Message",!1,!0)
@@ -29884,8 +29884,8 @@ D.e6m=new C.qC("none","No frame",!1,D.dnd)
 D.dCz=w(["rounded","round corners","card","soft","kadi"],x.s)
 D.e6g=new C.qC("rounded","Rounded card",!1,D.dCz)
 D.i6B=new B.a_(62938,"MaterialIcons",!1)
-D.d9_=w(["double","two lines","double line","mistari miwili"],x.s)
-D.e6o=new C.qC("double","Double rule",!0,D.d9_)
+D.d90=w(["double","two lines","double line","mistari miwili"],x.s)
+D.e6o=new C.qC("double","Double rule",!0,D.d90)
 D.dIz=w(["tab","label","tag","lebo"],x.s)
 D.e6q=new C.qC("tab","Label with tab",!1,D.dIz)
 D.dHi=w(["ribbon","banner","utepe"],x.s)
@@ -29981,13 +29981,13 @@ D.aak=new C.vF(10,"upendoOrnate")
 D.ea8=new C.hl("kuhowa_upendo","Upendo wa Dhahabu","Mapambo ya dhahabu \xb7 picha za wanandoa.",D.aOk,4294965493,4286200650,4291404327,D.aak)
 D.dvt=w([D.ea5,D.eaf,D.eah,D.eag,D.eaa,D.ea7,D.ea1,D.ea_,D.ea3,D.ea9,D.ea0,D.ea6,D.e9Z,D.ead,D.ea8],x.Q)
 D.eC=w([2774754246,2222750968,2574743534,2373680118,234025727,3177933782,2976870366,1422247313,1345335392,50397442,2842126286,2099981142,436141799,1658312629,3870010189,2591454956,1170918031,2642575903,1086966153,2273148410,368769775,3948501426,3376891790,200339707,3970805057,1742001331,4255294047,3937382213,3214711843,4154762323,2524082916,1539358875,3266819957,486407649,2928907069,1780885068,1513502316,1094664062,49805301,1338821763,1546925160,4104496465,887481809,150073849,2473685474,1943591083,1395732834,1058346282,201589768,1388824469,1696801606,1589887901,672667696,2711000631,251987210,3046808111,151455502,907153956,2608889883,1038279391,652995533,1764173646,3451040383,2675275242,453576978,2659418909,1949051992,773462580,756751158,2993581788,3998898868,4221608027,4132590244,1295727478,1641469623,3467883389,2066295122,1055122397,1898917726,2542044179,4115878822,1758581177,0,753790401,1612718144,536673507,3367088505,3982187446,3194645204,1187761037,3653156455,1262041458,3729410708,3561770136,3898103984,1255133061,1808847035,720367557,3853167183,385612781,3309519750,3612167578,1429418854,2491778321,3477423498,284817897,100794884,2172616702,4031795360,1144798328,3131023141,3819481163,4082192802,4272137053,3225436288,2324664069,2912064063,3164445985,1211644016,83228145,3753688163,3249976951,1977277103,1663115586,806359072,452984805,250868733,1842533055,1288555905,336333848,890442534,804056259,3781124030,2727843637,3427026056,957814574,1472513171,4071073621,2189328124,1195195770,2892260552,3881655738,723065138,2507371494,2690670784,2558624025,3511635870,2145180835,1713513028,2116692564,2878378043,2206763019,3393603212,703524551,3552098411,1007948840,2044649127,3797835452,487262998,1994120109,1004593371,1446130276,1312438900,503974420,3679013266,168166924,1814307912,3831258296,1573044895,1859376061,4021070915,2791465668,2828112185,2761266481,937747667,2339994098,854058965,1137232011,1496790894,3077402074,2358086913,1691735473,3528347292,3769215305,3027004632,4199962284,133494003,636152527,2942657994,2390391540,3920539207,403179536,3585784431,2289596656,1864705354,1915629148,605822008,4054230615,3350508659,1371981463,602466507,2094914977,2624877800,555687742,3712699286,3703422305,2257292045,2240449039,2423288032,1111375484,3300242801,2858837708,3628615824,84083462,32962295,302911004,2741068226,1597322602,4183250862,3501832553,2441512471,1489093017,656219450,3114180135,954327513,335083755,3013122091,856756514,3144247762,1893325225,2307821063,2811532339,3063651117,572399164,2458355477,552200649,1238290055,4283782570,2015897680,2061492133,2408352771,4171342169,2156497161,386731290,3669999461,837215959,3326231172,3093850320,3275833730,2962856233,1999449434,286199582,3417354363,4233385128,3602627437,974525996],x.t)
-D.KC=new C.x0(0,"emojis")
-D.Fe=new C.x0(1,"pictures")
-D.KD=new C.x0(2,"icons3d")
-D.aaG=new C.x0(3,"animations")
-D.VL=new C.x0(4,"videoMotion")
-D.Ff=new C.x0(5,"luxe")
-D.a81=w([D.KC,D.Fe,D.KD,D.aaG,D.VL,D.Ff],B.as("N<x0>"))
+D.KC=new C.x_(0,"emojis")
+D.Fe=new C.x_(1,"pictures")
+D.KD=new C.x_(2,"icons3d")
+D.aaG=new C.x_(3,"animations")
+D.VL=new C.x_(4,"videoMotion")
+D.Ff=new C.x_(5,"luxe")
+D.a81=w([D.KC,D.Fe,D.KD,D.aaG,D.VL,D.Ff],B.as("N<x_>"))
 D.fgv=new B.y(A.eb,"Looks")
 D.f3n=new B.y(A.Ef,"Light")
 D.f3j=new B.y(A.ma,"Colour")
@@ -30153,9 +30153,9 @@ D.eWR=new B.y(4279179050,4280171146)
 D.eWV=new B.y(4279310375,4280232247)
 D.eWJ=new B.y(4278916151,4280172719)
 D.eWS=new B.y(4279179050,4281549141)
-D.d7M=w([D.eWR,D.eWV,D.eWJ,D.eWS],x.x)
+D.d7N=w([D.eWR,D.eWV,D.eWJ,D.eWS],x.x)
 D.cLR=w([4281908728,4294626325,4287931320],x.t)
-D.ex5=new C.oA("professional","Professional",A.A9,D.d7M,4294967295,3872118241,D.cLR,D.VK)
+D.ex5=new C.oA("professional","Professional",A.A9,D.d7N,4294967295,3872118241,D.cLR,D.VK)
 D.eWN=new B.y(4278995566,4278413729)
 D.eWF=new B.y(4278727492,4279137424)
 D.eXa=new B.y(4280171146,4278751666)
@@ -30219,8 +30219,8 @@ D.dMb=w(["plain","box","empty","place stamp here","none","kawaida"],x.s)
 D.e6W=new C.rd("plain","Plain box",D.dMb)
 D.dvC=w(["classic","perforated","normal stamp","asili"],x.s)
 D.e6Y=new C.rd("classic","Classic",D.dvC)
-D.deK=w(["postmark","round","circle","cancel","mviringo"],x.s)
-D.e75=new C.rd("postmark","Round postmark",D.deK)
+D.deL=w(["postmark","round","circle","cancel","mviringo"],x.s)
+D.e75=new C.rd("postmark","Round postmark",D.deL)
 D.i6C=new B.a_(984737,"MaterialIcons",!1)
 D.dMS=w(["crown","royal","king","queen","taji"],x.s)
 D.e71=new C.rd("crown","Crown",D.dMS)
@@ -30258,39 +30258,39 @@ D.byb=new B.u(1,0.8784313725490196,0.6431372549019608,0.34509803921568627,A.q)
 D.i6X=w([D.bjI,D.bqc,D.byb],x.O)
 D.ea4=new C.hl("kuhowa_heritage_crimson","Kuhowa \u2014 Hazina Nyekundu","Mpaka mzito wa kikabila \xb7 nyekundu na dhahabu.",D.aOd,4294635750,4285213214,4292912216,D.ku)
 D.dEE=w([D.aai,D.aaf,D.eac,D.ea4,D.aa6,D.aad],x.Q)
-D.egq=new C.tm(1,"circuit")
+D.egq=new C.tl(1,"circuit")
 D.egT=new C.mR("neural","Neural Link","Robotic",D.egq,4278322711,4279179050,4280472558,4284704497,4292932350,"One link at a time, NGMY connects young people everywhere.")
-D.egp=new C.tm(0,"grid")
+D.egp=new C.tl(0,"grid")
 D.egQ=new C.mR("signal","Signal Grid","Robotic",D.egp,4280163147,4278322711,4289222135,4293675161,4294308863,"A strong signal starts with one voice. Make yours heard.")
-D.egv=new C.tm(2,"hexes")
+D.egv=new C.tl(2,"hexes")
 D.egB=new C.mR("core","Core Protocol","Robotic",D.egv,4278464302,4278322711,4281193663,4281908728,4291623921,"Our core is simple: help each other grow.")
-D.aOA=new C.tm(11,"diagonal")
+D.aOA=new C.tl(11,"diagonal")
 D.egM=new C.mR("steel","Steel Tech","Robotic",D.aOA,4281549141,4279179050,4287931320,4281908728,4294047225,"Build with your hands, lead with your heart.")
-D.aOB=new C.tm(3,"rings")
+D.aOB=new C.tl(3,"rings")
 D.egA=new C.mR("vault","Vault Gold","Robotic",D.aOB,4280031511,4278190080,4294626325,4294286859,4294898631,"What you build together is worth more than gold.")
-D.egt=new C.tm(13,"leaves")
+D.egt=new C.tl(13,"leaves")
 D.egD=new C.mR("forest","Forest Morning","Nature",D.egt,4279522093,4278529558,4283096704,4288931381,4293983732,"Like a forest, a community grows strongest together.")
-D.aOC=new C.tm(5,"waves")
+D.aOC=new C.tl(5,"waves")
 D.egK=new C.mR("ocean","Ocean Calm","Nature",D.aOC,4278413729,4278995566,4281908728,4284999929,4293982719,"Small waves become a movement. Keep going.")
-D.egw=new C.tm(6,"sunset")
+D.egw=new C.tl(6,"sunset")
 D.egP=new C.mR("sunset","Sunset Glow","Nature",D.egw,4294538006,4290648157,4294829706,4294668677,4294967295,"Every sunset is a promise that tomorrow can be better.")
-D.egx=new C.tm(7,"mountains")
+D.egx=new C.tl(7,"mountains")
 D.egC=new C.mR("mountain","Mountain Air","Nature",D.egx,4282595530,4280171146,4291285758,4286680312,4293849855,"Climb together. The view is better with friends.")
-D.egy=new C.tm(8,"stars")
+D.egy=new C.tl(8,"stars")
 D.egJ=new C.mR("night","Night Sky","Nature",D.egy,4280163147,4278190080,4294829706,4291081725,4294308863,"Dream big. NGMY is built by people who looked up.")
-D.aaD=new C.tm(4,"orbs")
+D.aaD=new C.tl(4,"orbs")
 D.egH=new C.mR("aurora","Aurora","Nature",D.aaD,4278603323,4283178389,4281652121,4289170426,4294967295,"Light shows up when people choose to shine together.")
 D.egR=new C.mR("sand","Sand Dune","Nature",D.aOC,4294829706,4292441862,4290007817,4294966251,4282718723,"Patience builds a legacy, one grain at a time.")
-D.egz=new C.tm(9,"rays")
+D.egz=new C.tl(9,"rays")
 D.egG=new C.mR("golden","Golden Hour","Warm",D.egz,4294286859,4290321436,4294897802,4294967295,4294967295,"Your hour is now. Start where you are.")
 D.egE=new C.mR("royal","Royal Purple","Warm",D.aOA,4286456526,4290648157,4293962748,4294829706,4294967295,"Lead with respect, and people will follow with joy.")
 D.egF=new C.mR("rose","Rose Petal","Warm",D.aaD,4294668677,4292943176,4294960358,4294812847,4294967295,"Kindness is the strongest thing a community can grow.")
-D.egs=new C.tm(12,"blocks")
+D.egs=new C.tl(12,"blocks")
 D.egI=new C.mR("electric","Electric Blue","Bold",D.egs,4280640491,4278751666,4290438909,4294967295,4294967295,"Energy is contagious. Bring yours to NGMY.")
 D.egS=new C.mR("mint","Fresh Mint","Bold",D.aaD,4281652121,4278630100,4294967295,4289197008,4278603323,"Fresh ideas grow when young people lead.")
-D.egu=new C.tm(14,"minimal")
+D.egu=new C.tl(14,"minimal")
 D.egO=new C.mR("white","Clean White","Clean",D.egu,4294967295,4294047225,4280640491,4287931320,4279179050,"Simple words, strong purpose. That is NGMY.")
-D.egr=new C.tm(10,"frame")
+D.egr=new C.tl(10,"frame")
 D.egL=new C.mR("midnight","Midnight Gold","Clean",D.egr,4279179050,4278322711,4294626325,4294829706,4294966251,"Quiet work in the dark makes the morning shine.")
 D.egN=new C.mR("community","Community Green","Clean",D.aOB,4278556265,4280640491,4289197008,4290763774,4294967295,"The New Global Movement for Youth starts with you.")
 D.a8y=w([D.egT,D.egQ,D.egB,D.egM,D.egA,D.egD,D.egK,D.egP,D.egC,D.egJ,D.egH,D.egR,D.egG,D.egE,D.egF,D.egI,D.egS,D.egO,D.egL,D.egN],B.as("N<mR>"))
@@ -30385,7 +30385,7 @@ D.ecf=new C.hR(35,"photoRoses")
 D.dPm=new B.d2([D.ecc,"photo_curtain",D.ecd,"photo_village",D.ece,"photo_sunset",D.ecf,"photo_roses"],B.as("d2<hR,o>"))
 D.aM2=new B.d2([0,D.P3,8,D.anr,12,D.ans],B.as("d2<F,a6t>"))
 D.eDd={gold:0,platinum:1,glow:2,rainbow:3,double:4,neon:5,framed:6,rosegold:7,jewels:8,aurora:9}
-D.d8_=w([A.bO,Q.Hx],x.O)
+D.d80=w([A.bO,Q.Hx],x.O)
 D.dxo=w([A.b5,A.bq],x.O)
 D.dqX=w([A.c8,A.aH,A.bw],x.O)
 D.dK7=w([A.cG,A.bx],x.O)
@@ -30395,7 +30395,7 @@ D.bpL=new B.u(1,0.9529411764705882,0.7764705882352941,0.7098039215686275,A.q)
 D.dto=w([D.bpL,A.pT],x.O)
 D.dmD=w([A.hL,A.wZ],x.O)
 D.dhD=w([A.bv,A.ci],x.O)
-D.dPu=new B.bl(D.eDd,[D.d8_,Z.awJ,D.dxo,D.dqX,D.dK7,D.dhT,D.dua,D.dto,D.dmD,D.dhD],B.as("bl<o,ah<u>>"))
+D.dPu=new B.bl(D.eDd,[D.d80,Z.awJ,D.dxo,D.dqX,D.dK7,D.dhT,D.dua,D.dto,D.dmD,D.dhD],B.as("bl<o,ah<u>>"))
 D.eCi={"[Jina la Baba wa Mume]":0,"[Jina la Jamii ya Mume]":1,"[Jina la Nyumba ya Mume]":2,"[Jina la Kijana]":3,"[Jina la Binti]":4,"[Jina la Baba wa Binti]":5,"[Jina la Jamii ya Binti]":6,"[Jina la Nyumba ya Binti]":7}
 D.a9b=new B.bl(D.eCi,["[Jina la Baba wa Mume]","[Jina la Jamii ya Mume]","[Jina la Nyumba ya Mume]","[Jina la Kijana]","[Jina la Binti]","[Jina la Baba wa Binti]","[Jina la Jamii ya Binti]","[Jina la Nyumba ya Binti]"],B.as("bl<o,o>"))
 D.eDX={window_letter:0,card_envelope:1,square_envelope:2,diamond_envelope:3,letter_envelope:4,letter_paper:5,flat_cards:6,gift_card_holder:7,seed_envelopes:8,gift_card_envelopes:9,gift_box:10,pillow_box:11,pyramid_box:12,prism_box:13,favor_box:14,paper_bag:15,half_fold_card:16,quarter_fold_card:17,tri_fold_card:18,pop_up_card:19,postcards:20,gift_tags:21,folded_tags:22,bookmarks:23,mini_zine:24,place_cards:25,pocket_folder:26,cd_sleeve:27,photo_sleeve:28,door_hangers:29}
@@ -30410,7 +30410,7 @@ D.TP=w([D.a9W,D.a9Z,D.e6N,D.aa_],x.E)
 D.e6O=new C.ii("to_name","Who the letter is to",!0,!1)
 D.cum=w([D.e6O,D.aND,D.aa_,D.aNE],x.E)
 D.aNF=new C.ii("from_name","From (name)",!0,!1)
-D.ddO=w([D.aNF,D.Ko],x.E)
+D.ddP=w([D.aNF,D.Ko],x.E)
 D.a9X=new C.ii("to_name","To (name)",!1,!1)
 D.a9Y=new C.ii("from_name","From (name)",!1,!1)
 D.aNG=new C.ii("occasion","Occasion",!1,!1)
@@ -30424,7 +30424,7 @@ D.cWh=w([D.a9X,D.F6],x.E)
 D.dv7=w([D.F6],x.E)
 D.dB2=w([D.F6,D.aNG],x.E)
 D.e6M=new C.ii("shop","Shop or your name",!1,!1)
-D.ddE=w([D.F6,D.e6M],x.E)
+D.ddF=w([D.F6,D.e6M],x.E)
 D.e6K=new C.ii("to_name","To (name)",!0,!1)
 D.e6H=new C.ii("occasion","Occasion",!0,!1)
 D.a8n=w([D.e6K,D.aNF,D.e6H,D.Ko],x.E)
@@ -30433,7 +30433,7 @@ D.e6D=new C.ii("host","Who it is for or from",!0,!1)
 D.e6t=new C.ii("date_time","Date and time",!0,!1)
 D.e6I=new C.ii("place","Place",!0,!0)
 D.e6B=new C.ii("rsvp","Reply to (name and phone)",!1,!1)
-D.d9O=w([D.e6G,D.e6D,D.e6t,D.e6I,D.e6B],x.E)
+D.d9P=w([D.e6G,D.e6D,D.e6t,D.e6I,D.e6B],x.E)
 D.e6v=new C.ii("place","Town or place on the picture",!1,!1)
 D.dr3=w([D.e6v,D.a9W,D.a9Z,D.Ko],x.E)
 D.e6z=new C.ii("names","Names (one per tag)",!0,!0)
@@ -30454,15 +30454,15 @@ D.e6F=new C.ii("name","Artist or your name",!1,!1)
 D.e6J=new C.ii("tracks","Tracks",!1,!0)
 D.do5=w([D.aNI,D.e6F,D.e6J],x.E)
 D.e6L=new C.ii("date_place","Date and place",!1,!1)
-D.ddc=w([D.aNH,D.e6L,D.Ko],x.E)
-D.a9e=new B.bl(D.eDX,[D.dDB,D.TP,D.TP,D.TP,D.TP,D.cum,D.ddO,D.d_I,D.drw,D.a7H,D.a7H,D.a7H,D.cWh,D.dv7,D.dB2,D.ddE,D.a8n,D.a8n,D.d9O,D.a8n,D.dr3,D.aG3,D.aG3,D.aCz,D.dFA,D.dgr,D.dFv,D.do5,D.ddc,D.aCz],B.as("bl<o,ah<ii>>"))
+D.ddd=w([D.aNH,D.e6L,D.Ko],x.E)
+D.a9e=new B.bl(D.eDX,[D.dDB,D.TP,D.TP,D.TP,D.TP,D.cum,D.ddP,D.d_I,D.drw,D.a7H,D.a7H,D.a7H,D.cWh,D.dv7,D.dB2,D.ddF,D.a8n,D.a8n,D.d9P,D.a8n,D.dr3,D.aG3,D.aG3,D.aCz,D.dFA,D.dgr,D.dFv,D.do5,D.ddd,D.aCz],B.as("bl<o,ah<ii>>"))
 D.eDV={exact_curtain:0,exact_village:1,exact_sunset:2,exact_roses:3}
 D.ch7=w([0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160,164,168,172,176,180,184,188,192,196,200,204,208,212,216,220,224,228,232,236,240,244,248,252,256,262.1,268.4,275.1,282.6,290.4,298.4,307.3,317.3,327.8,338.3,348.8,359,369.2,379.4,389.7,400,410.3,420.6,430.9,440.9,451,461.4,471.8,481.9,491.8,502,512.5,522.9,533.2,543,552.6,562.2,571.8,580.5,589,597.6,606.4,615.5,624.8,634.5,644.2,653.8,663.3,672.7,682.5,692.3,702.1,711.6,721.2,730.7,740.2,749.7,759.4,769.3,779.3,789.1,798.6,808.1,817.6,827.1,836.9,846.8,856.5,865.1,872.4,878.9,885.7,892.1,897.3,902.1,906.5,910.5,914.5,918.5,922.6,926.6,930.6,934.6,938.6,942.6,946.6,950.6,954.6,958.6,962.6,966.6,970.6,974.6,978.6,982.6,986.6,991,995,999,1003,1007,1011,1015,1019,1023,1027,1031,1035,1039,1043,1047,1051,1055,1059,1063,1067,1071,1075,1079,1083,1087,1091,1095,1099,1103,1107,1111,1115,1119,1123,1127,1131,1135,1139,1143,1147,1151,1155,1159,1163,1167,1171,1175,1179,1183,1187,1191,1195,1199,1203,1207,1211,1215,1219,1223,1227,1231,1235,1239,1243,1247,1251,1255,1259,1263,1267,1271,1275,1279,1283,1287,1291,1295,1299,1303,1307,1311,1315,1319,1323,1327,1331,1335,1339,1343,1347,1351,1355,1359,1363,1367,1371,1375,1379,1383,1387,1391,1395,1399,1403,1407,1411,1415,1419,1423,1427,1431,1435,1439,1443,1447,1451,1455,1459,1463,1467,1471,1475,1479,1483,1487,1491,1495,1499,1503,1507,1511,1515,1519,1523,1527,1531,1535,1539,1543,1547,1551,1555.2,1559.6,1563.6,1567.6,1571.6,1575.8,1579.9,1583.9,1587.9,1592,1596,1600,1604,1608,1612,1616,1620,1624,1628,1632,1636,1640,1644,1648,1652,1656,1660,1664,1668,1672,1676,1680,1684],x.n)
 D.fuy=new B.zh([6,6,1686,D.ch7,1192])
 D.cxh=w([0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160,164,168,172,176,180,184,188,192,196,200,204,208,212,216,220,224,228,232,236,240,244,248,252,256,260,264,268,272,276,280,284,288,292,296,300,304,308,312,316,320,324,328,332,336,344.9,355.4,366,376.5,387,397.6,408.1,418.6,429.2,439.7,450.2,460.8,471.3,481.9,492.4,502.9,513.5,524,534.5,545.1,555.6,566.1,576.7,587.2,597.7,608.3,618.8,629.3,639.9,650.4,660.9,671.5,682,692.5,703.1,713.6,724.2,734.7,745.2,755.8,766.3,776.8,787.4,797.9,808.4,819,829.5,840,850.3,855.8,860,864.7,869.7,876.7,882.3,886.3,890.3,894.3,898.3,902.3,906.3,910.3,914.8,922.2,928.3,934,939.9,947.9,958.2,962.2,966.2,970.2,974.2,978.2,982.2,986.2,990.2,994.2,998.2,1002.2,1006.2,1010.2,1014.2,1018.2,1022.2,1026.2,1030.2,1034.2,1038.2,1042.2,1046.2,1050.2,1054.2,1058.2,1062.2,1066.2,1070.2,1074.2,1078.2,1082.2,1086.2,1090.2,1094.2,1098.2,1102.2,1106.2,1110.2,1114.2,1118.2,1122.2,1126.2,1130.5,1137.7,1141.7,1145.7,1149.7,1153.7,1157.7,1161.7,1165.7,1169.7,1173.7,1177.7,1181.7,1185.7,1189.7,1193.7,1197.7,1201.7,1205.7,1209.7,1213.7,1217.7,1221.7,1225.7,1229.7,1233.7,1237.7,1241.7,1245.7,1249.7,1253.7,1257.7,1261.7,1265.7,1269.7,1273.7,1277.7,1281.7,1285.7,1289.7,1293.7,1297.7,1301.7,1305.7,1309.7,1313.7,1317.7,1321.7,1325.7,1329.7,1333.7,1337.7,1341.7,1345.7,1350,1354,1358,1362,1366,1370,1374,1378,1382,1386,1390,1394,1398,1402,1406,1410,1414,1418,1422,1426,1430,1434,1438,1442,1446,1450,1454,1458,1462,1466,1470,1474,1478,1482,1486,1490,1494,1498,1502,1506,1510,1514,1518,1522,1526,1530,1534,1538,1542,1546,1550,1554,1558,1562,1566,1570,1574,1578,1582,1586,1590,1594,1598,1602,1606,1610,1614,1618,1622,1626,1630,1634,1638,1642,1646,1650,1654,1658,1662,1666,1670,1674,1678],x.n)
 D.fuc=new B.zh([10,0,1680,D.cxh,1188])
-D.daJ=w([0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160,164,168,172,176,180,184,188,192,196,200,204,208,212,216,220,224,228,232,236,240,244,248,252,256,260,264,268,272,276,280,284,288,292,297.8,304.6,311.7,319.3,327.2,335.8,345.3,355.6,365.2,374.8,384.6,395,404.4,413.9,423.8,433.9,444.5,454.7,465,475.2,485.4,496.1,507,518,529,540.1,551.1,562.2,573.4,584.6,595.4,605,614.4,623.8,633.6,644.4,655.6,666.9,678.4,689.8,701.2,712.6,724,735.4,746.7,758,769.4,780.8,792.2,803.6,814.9,826.1,837.4,848.8,860.1,871.2,882.6,894,904.5,913.5,921.8,929.8,937.4,944.1,950,954,958,962,966,970,974,978,982,986,990,994,998,1002,1006,1010,1014,1018,1022,1026,1030,1034,1038,1042,1046,1050,1054,1058,1062,1066,1070,1074,1078,1082,1086,1090,1094,1098,1102,1106,1110,1114,1118,1122,1126,1130,1134,1138,1142,1146,1150,1154,1158,1162,1166,1170,1174,1178,1182,1186,1190,1194,1198,1202,1206,1210,1214,1218,1222,1226,1230,1234,1238,1242,1246,1250,1254,1258,1262,1266.1,1270.1,1274.1,1278.1,1282.1,1286.1,1290.1,1294.1,1298.1,1302.1,1306.1,1310.1,1314.1,1318.1,1322.1,1326.1,1330.1,1334.1,1338.1,1342.1,1346.1,1350.1,1354.1,1358.1,1362.1,1366.1,1370.1,1374.1,1378.1,1382.1,1386.1,1390.1,1394.1,1398.1,1402.1,1406.1,1410.1,1414.1,1418.1,1422.1,1426.1,1430.1,1434.1,1438.1,1442.1,1446.1,1450.1,1454.1,1458.1,1462.1,1466.1,1470.1,1474.1,1478.1,1482.1,1486.1,1490.1,1494.1,1498.1,1502.1,1506.1,1510.1,1514.1,1518.2,1522.2,1526.6,1532.5,1538.4,1543.4,1547.5,1552.1,1558.4,1562.8,1567.1,1572.2,1576.3,1580.3,1584.3,1589.2,1593.4,1597.4,1601.4,1605.4,1609.8,1614,1618,1622,1626,1630,1634,1638,1642,1646,1650,1654,1658,1662,1666,1670,1674,1678,1682,1686,1690,1694],x.n)
-D.fu1=new B.zh([0,22,1694,D.daJ,1198])
+D.daK=w([0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160,164,168,172,176,180,184,188,192,196,200,204,208,212,216,220,224,228,232,236,240,244,248,252,256,260,264,268,272,276,280,284,288,292,297.8,304.6,311.7,319.3,327.2,335.8,345.3,355.6,365.2,374.8,384.6,395,404.4,413.9,423.8,433.9,444.5,454.7,465,475.2,485.4,496.1,507,518,529,540.1,551.1,562.2,573.4,584.6,595.4,605,614.4,623.8,633.6,644.4,655.6,666.9,678.4,689.8,701.2,712.6,724,735.4,746.7,758,769.4,780.8,792.2,803.6,814.9,826.1,837.4,848.8,860.1,871.2,882.6,894,904.5,913.5,921.8,929.8,937.4,944.1,950,954,958,962,966,970,974,978,982,986,990,994,998,1002,1006,1010,1014,1018,1022,1026,1030,1034,1038,1042,1046,1050,1054,1058,1062,1066,1070,1074,1078,1082,1086,1090,1094,1098,1102,1106,1110,1114,1118,1122,1126,1130,1134,1138,1142,1146,1150,1154,1158,1162,1166,1170,1174,1178,1182,1186,1190,1194,1198,1202,1206,1210,1214,1218,1222,1226,1230,1234,1238,1242,1246,1250,1254,1258,1262,1266.1,1270.1,1274.1,1278.1,1282.1,1286.1,1290.1,1294.1,1298.1,1302.1,1306.1,1310.1,1314.1,1318.1,1322.1,1326.1,1330.1,1334.1,1338.1,1342.1,1346.1,1350.1,1354.1,1358.1,1362.1,1366.1,1370.1,1374.1,1378.1,1382.1,1386.1,1390.1,1394.1,1398.1,1402.1,1406.1,1410.1,1414.1,1418.1,1422.1,1426.1,1430.1,1434.1,1438.1,1442.1,1446.1,1450.1,1454.1,1458.1,1462.1,1466.1,1470.1,1474.1,1478.1,1482.1,1486.1,1490.1,1494.1,1498.1,1502.1,1506.1,1510.1,1514.1,1518.2,1522.2,1526.6,1532.5,1538.4,1543.4,1547.5,1552.1,1558.4,1562.8,1567.1,1572.2,1576.3,1580.3,1584.3,1589.2,1593.4,1597.4,1601.4,1605.4,1609.8,1614,1618,1622,1626,1630,1634,1638,1642,1646,1650,1654,1658,1662,1666,1670,1674,1678,1682,1686,1690,1694],x.n)
+D.fu1=new B.zh([0,22,1694,D.daK,1198])
 D.dga=w([0,4,8,12,16,20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,80,84,88,92,96,100,104,108,112,116,120,124,128,132,136,140,144,148,152,156,160,164,168,172,176,180,184,188,192,196,200,204,208,212,216,220,224,228,232,236,240,244,248,252,256,260,264,268,272,276,280,284,288,292,296,300,304,309.7,318.6,327.7,336.5,345.9,355.9,367,377.8,388.5,399.1,410.1,421.2,432.1,442.9,453.9,465.1,476.2,487.5,498.9,510.3,521.7,533.1,544.5,555.9,567.3,578.7,590.1,601.5,612.8,624,635.4,646.8,658.2,669.5,680.6,692,703.4,714.8,726.1,737.5,748.9,760.3,771.7,783.1,794.5,805.9,816.6,825.3,833.4,841.7,850.8,860.1,868.8,877.3,885.1,891.6,898,905.8,914,921.3,928.1,934.9,940,944,948,952,956,960,964,968,972,976,980,984,988,992,996,1000,1004,1008,1012,1016,1020,1024,1028,1032,1036,1040,1044,1048,1052,1056,1060,1064,1068,1072,1076,1080,1084,1088,1092,1096,1100,1104,1108,1112,1116,1120,1124,1128,1132,1136,1140,1144,1148,1152,1156,1160,1164,1168,1172,1176,1180,1184,1188,1192,1196,1200,1204,1208,1212,1216,1220,1224,1228,1232.2,1236.2,1240.2,1244.2,1248.2,1252.2,1256.2,1260.2,1264.2,1268.2,1272.2,1276.2,1280.2,1284.2,1288.2,1292.2,1296.2,1300.2,1304.2,1308.2,1312.2,1316.2,1320.2,1324.2,1328.2,1332.2,1336.2,1340.2,1344.2,1348.2,1352.2,1356.2,1360.2,1364.2,1368.2,1372.2,1376.2,1380.2,1384.2,1388.2,1392.2,1396.2,1400.2,1404.2,1408.2,1412.2,1416.2,1420.2,1424.2,1428.2,1432.2,1436.2,1440.2,1444.2,1449.4,1453.9,1457.9,1461.9,1465.9,1469.9,1473.9,1477.9,1481.9,1485.9,1490.6,1495.5,1499.9,1503.9,1507.9,1512.9,1519.2,1523.9,1527.9,1531.9,1536.7,1540.7,1544.7,1548.7,1553,1557,1561,1565,1569,1573,1577,1581,1585,1589,1593,1597,1601,1605,1609,1613,1617,1621,1625,1629,1633,1637,1641,1645,1649,1653,1657,1661,1665,1669,1673,1677,1681],x.n)
 D.ftT=new B.zh([10,22,1683,D.dga,1190])
 D.dQ5=new B.bl(D.eDV,[D.fuy,D.fuc,D.fu1,D.ftT],x.aq)
@@ -30492,7 +30492,7 @@ D.dfj=w(["gift box","box with lid","sanduku la zawadi","boksi la zawadi"],x.s)
 D.cWl=w(["pillow box","sanduku la mto"],x.s)
 D.dvZ=w(["pyramid box","pyramid","piramidi"],x.s)
 D.djz=w(["prism box","triangle box","triangle prism","sanduku la pembetatu"],x.s)
-D.d6T=w(["favor box","favour box","cube box","sanduku dogo"],x.s)
+D.d6U=w(["favor box","favour box","cube box","sanduku dogo"],x.s)
 D.d_c=w(["paper bag","gift bag","mfuko wa karatasi","mfuko wa zawadi"],x.s)
 D.cBJ=w(["half fold card","half fold","kadi ya kukunja nusu"],x.s)
 D.dGc=w(["quarter fold card","quarter fold","kadi ya kukunja mara mbili"],x.s)
@@ -30506,23 +30506,23 @@ D.dy4=w(["mini zine","zine","little book","kitabu kidogo"],x.s)
 D.dGj=w(["place card","name card","table card","kadi za majina","kadi ya jina"],x.s)
 D.djR=w(["pocket folder","folder","faili la karatasi"],x.s)
 D.dMX=w(["cd sleeve","cd cover","dvd sleeve","mfuko wa cd"],x.s)
-D.daT=w(["photo sleeve","picture sleeve","mfuko wa picha"],x.s)
+D.daU=w(["photo sleeve","picture sleeve","mfuko wa picha"],x.s)
 D.dsb=w(["door hanger","do not disturb","kibao cha mlango"],x.s)
 D.dMc=w(["letter envelope","full page envelope","envelope for a letter","envelope for a full page","a4 envelope","bahasha ya barua","bahasha ya ukurasa mzima"],x.s)
 D.dBF=w(["letter paper","writing paper","lined paper","stationery","karatasi ya barua","karatasi ya kuandikia"],x.s)
 D.cIX=w(["flat card","note card","thank you card","kadi bapa","kadi za shukrani"],x.s)
 D.dxX=w(["gift card holder","gift card wallet","card holder","kishikio cha kadi ya zawadi","mfuko wa kadi ya zawadi"],x.s)
-D.dRZ=new B.bl(D.eCN,[D.dp3,D.dDw,D.dDE,D.dJP,D.dkX,D.drq,D.dfj,D.cWl,D.dvZ,D.djz,D.d6T,D.d_c,D.cBJ,D.dGc,D.dgx,D.dET,D.div,D.cTf,D.dN3,D.dB6,D.dy4,D.dGj,D.djR,D.dMX,D.daT,D.dsb,D.dMc,D.dBF,D.cIX,D.dxX],B.as("bl<o,ah<o>>"))
+D.dRZ=new B.bl(D.eCN,[D.dp3,D.dDw,D.dDE,D.dJP,D.dkX,D.drq,D.dfj,D.cWl,D.dvZ,D.djz,D.d6U,D.d_c,D.cBJ,D.dGc,D.dgx,D.dET,D.div,D.cTf,D.dN3,D.dB6,D.dy4,D.dGj,D.djR,D.dMX,D.daU,D.dsb,D.dMc,D.dBF,D.cIX,D.dxX],B.as("bl<o,ah<o>>"))
 D.dVO=new G.OC(30,null)
 D.e02=new G.ne("Chapter 1","","","")
 D.dIN=w([D.e02],x.jD)
-D.e06=new G.tc("My Book","","",D.dIN,F.aNw)
+D.e06=new G.tb("My Book","","",D.dIN,F.aNw)
 D.e04=new G.vy("starry",null,null,null,null,"","","")
-D.e07=new G.tc("Dream Big","","",F.a83,D.e04)
+D.e07=new G.tb("Dream Big","","",F.a83,D.e04)
 D.e05=new G.vy("story",null,null,null,null,"","","")
-D.e08=new G.tc("Little Lion","","",F.a83,D.e05)
+D.e08=new G.tb("Little Lion","","",F.a83,D.e05)
 D.e03=new G.vy("vintage",null,null,null,null,"","","")
-D.e09=new G.tc("Our Story","","",F.a83,D.e03)
+D.e09=new G.tb("Our Story","","",F.a83,D.e03)
 D.aNJ=new C.CI("seal","",!1,null,1,1)
 D.e7l=new C.FS("","NGMY","","")
 D.eak=new C.aa2(0,"pinned")
@@ -30583,8 +30583,8 @@ D.ePm=new B.hv("/None")
 D.eRw=new AO.abK(10,null)
 D.c9o=new B.ae(A.eb,14,A.eQ,null,null,null)
 D.eRV=new B.cS(null,-2,-2,null,null,null,D.c9o,null)
-D.daF=w([A.a0q,A.L],x.O)
-D.cgb=new B.a7(A.a5,A.a9,A.w,D.daF,null,null)
+D.daG=w([A.a0q,A.L],x.O)
+D.cgb=new B.a7(A.a5,A.a9,A.w,D.daG,null,null)
 D.bbs=new B.p(null,null,null,null,null,D.cgb,A.m)
 D.bDC=new B.bP(D.bbs,A.bn,null,null)
 D.eS7=new B.cS(0,0,null,0,8,null,D.bDC,null)
@@ -30669,8 +30669,8 @@ D.dyj=w([O.auT,A.aa,D.bR4],x.p)
 D.fxU=new B.bZ(A.aJ,A.ba,A.i,A.l,null,A.p,null,0,D.dyj,null)
 D.c1A=new B.ae(A.J3,22,A.bw,null,null,null)
 D.hjD=new B.D("NGMY NEWS",null,N.adt,null,null,null,null,null,null,null,null,null)
-D.da1=w([D.c1A,A.aa,D.hjD],x.p)
-D.fy3=new B.bZ(A.aJ,A.e,A.P,A.l,null,A.p,null,0,D.da1,null)
+D.da2=w([D.c1A,A.aa,D.hjD],x.p)
+D.fy3=new B.bZ(A.aJ,A.e,A.P,A.l,null,A.p,null,0,D.da2,null)
 D.acz=new B.j3([D.c2,D.dx,D.w5,D.KA,D.w6,D.aOG],B.as("j3<i0>"))
 D.eF8={title:0,quote:1,closing:2,bio:3}
 D.fzK=new B.df(D.eF8,4,x.M)
@@ -30680,13 +30680,13 @@ D.eEj={midnight:0,rose_gold:1,slate_pro:2,neon_night:3,charcoal:4,crimson:5,gold
 D.acB=new B.df(D.eEj,8,x.M)
 D.eDq={Design:0,Transitions:1,Insert:2}
 D.fzV=new B.df(D.eDq,3,x.M)
-D.i7U=new B.j3([D.aaG],B.as("j3<x0>"))
+D.i7U=new B.j3([D.aaG],B.as("j3<x_>"))
 D.eDz={float3d:0,drift:1,pulse:2}
 D.fzZ=new B.df(D.eDz,3,x.M)
 D.aWH=new B.j3([D.Kx,D.Ky,D.Kz],B.as("j3<nh>"))
 D.eCE={shimmer:0,golddust:1,spotlight:2,goldframe:3,twinkle:4,orbit:5,rays:6,bokeh:7,aurora:8,sparkle:9,sheen:10,velvet:11,crest:12,filigree:13}
 D.aWK=new B.df(D.eCE,14,x.M)
-D.i7V=new B.df(A.il,0,B.as("df<x0>"))
+D.i7V=new B.df(A.il,0,B.as("df<x_>"))
 D.eDw={"kbpabloqr@gmail.com":0,"ngumoyaking@gmail.com":1,"appbusiness321@gmail.com":2,"appbusiness84@gmail.com":3}
 D.WK=new B.df(D.eDw,4,x.M)
 D.eCt={print:0,rotate:1,text_box:2,picture:3,title:4,subtitle:5,bullets:6,numbered:7,quote:8,citation:9,date_stamp:10,page_number:11,header_bar:12,footer_bar:13,divider:14,table:15,sticky:16,duplicate_el:17,delete_el:18,bring_fwd:19,send_back:20,align_left:21,align_center:22,align_right:23,word_count:24,link_text:25,phone:26,email:27,new_slide:28,present:29}
@@ -30770,14 +30770,14 @@ D.fJF=new B.b4(D.hoA,null,null,null,null,null,null,null,null,null,null,null,null
 D.h6i=new B.D("Only the authorized registrar for this state can sign this document.",null,null,null,null,null,null,null,null,null,null,null)
 D.fJV=new B.b4(D.h6i,null,null,null,null,null,null,null,null,null,null,null,null,A.Z,!1,null,null,null,A.t,null)
 D.btu=new B.u(1,0.9764705882352941,0.8352941176470589,0.8274509803921568,A.q)
-D.d8j=w([A.iL,A.pT,D.btu,D.aiL,A.iL],x.O)
-D.fKi=new B.hg(A.z,0,6.283185307179586,A.w,D.d8j,null,null)
+D.d8k=w([A.iL,A.pT,D.btu,D.aiL,A.iL],x.O)
+D.fKi=new B.hg(A.z,0,6.283185307179586,A.w,D.d8k,null,null)
 D.djp=w([A.bO,A.c5,A.ir,D.CW,A.bO],x.O)
 D.aYn=new B.hg(A.z,0,6.283185307179586,A.w,D.djp,null,null)
 D.dAo=w([A.c8,A.bj,A.be,A.bf,A.bw,A.c8],x.O)
 D.fKn=new B.hg(A.z,0,6.283185307179586,A.w,D.dAo,null,null)
-D.daY=w([A.rb,A.pU,A.oR,A.iL,A.rb],x.O)
-D.fKo=new B.hg(A.z,0,6.283185307179586,A.w,D.daY,null,null)
+D.daZ=w([A.rb,A.pU,A.oR,A.iL,A.rb],x.O)
+D.fKo=new B.hg(A.z,0,6.283185307179586,A.w,D.daZ,null,null)
 D.dJI=w([A.bv,A.be,A.bj,A.c8,A.bv],x.O)
 D.fKq=new B.hg(A.z,0,6.283185307179586,A.w,D.dJI,null,null)
 D.boC=new B.u(1,0,1,0,A.q)
@@ -30984,7 +30984,7 @@ D.b3M=new C.aB0(1,"zipCrypto")
 D.b3N=new C.aB0(2,"aes")
 D.hTL=new G.Rk("","",null)
 D.hUI=new C.a0o(null)
-D.hUU=new C.bhP(null)
+D.hUU=new C.bhQ(null)
 D.C_=new C.aDB(0,"curved")
 D.b4c=new C.aDB(1,"pointed")
 D.b4d=new C.aDB(2,"flat")
@@ -31033,12 +31033,12 @@ D.cWv=w([703,748,794,839],x.n)
 D.fpK=new B.b3([213,965,362,997])
 D.fpI=new B.b3([213,1005,362,1037])
 D.fpJ=new B.b3([213,1045,362,1077])
-D.d7V=w([D.fpK,D.fpI,D.fpJ],x.D)
+D.d7W=w([D.fpK,D.fpI,D.fpJ],x.D)
 D.fqY=new B.b3([675,965,824,997])
 D.fqW=new B.b3([675,1005,824,1037])
 D.fqX=new B.b3([675,1045,824,1077])
 D.d01=w([D.fqY,D.fqW,D.fqX],x.D)
-D.dQo=new B.bl(D.qr,[D.d7V,D.d01],x.A)
+D.dQo=new B.bl(D.qr,[D.d7W,D.d01],x.A)
 D.fqE=new B.b3([511,965,570,997])
 D.fqC=new B.b3([511,1005,570,1037])
 D.fqD=new B.b3([511,1045,570,1077])
@@ -31046,8 +31046,8 @@ D.dmw=w([D.fqE,D.fqC,D.fqD],x.D)
 D.frE=new B.b3([966,965,1024,997])
 D.frC=new B.b3([966,1005,1024,1037])
 D.frD=new B.b3([966,1045,1024,1077])
-D.d97=w([D.frE,D.frC,D.frD],x.D)
-D.dQn=new B.bl(D.qr,[D.dmw,D.d97],x.A)
+D.d98=w([D.frE,D.frC,D.frD],x.D)
+D.dQn=new B.bl(D.qr,[D.dmw,D.d98],x.A)
 D.hVi=new C.RD("exact_roses",1198,1312,D.fq2,D.fql,D.fqO,D.fpO,D.fqp,D.fpA,D.frm,D.frI,D.fq1,D.fr0,null,null,null,4279510095,4294373857,4279510095,4294373857,4279510095,4279510095,4294103115,4279510095,4279510095,4280949264,"serif","","","serif","","","","serif",A.aU,30,26,34,27,26,23,22,24,28,248,792,795,185,D.cWv,!1,D.dQo,D.dQn,!0,"")
 D.fq6=new B.b3([285,115,955,200])
 D.fqu=new B.b3([462,206,606,246])
@@ -31077,8 +31077,8 @@ D.dnA=w([D.fqJ,D.fqK,D.fqL],x.D)
 D.frJ=new B.b3([998,1015,1058,1052])
 D.frK=new B.b3([998,1063,1058,1100])
 D.frL=new B.b3([998,1110,1058,1147])
-D.deE=w([D.frJ,D.frK,D.frL],x.D)
-D.dQq=new B.bl(D.qr,[D.dnA,D.deE],x.A)
+D.deF=w([D.frJ,D.frK,D.frL],x.D)
+D.dQq=new B.bl(D.qr,[D.dnA,D.deF],x.A)
 D.hVj=new C.RD("exact_curtain",1198,1312,D.fq6,D.fqu,D.fqQ,D.fpH,D.fpF,D.fpy,D.frp,D.fpr,D.fpX,D.frg,D.fqf,null,null,4294099278,4279509066,4280949264,4279509066,4294102634,4294176480,4294102634,4294176480,4294176480,4279509066,"goldserif","","","","","","","",A.aU,31,27,38,28,27,24,25,26,33,238,830,828,175,D.cWw,!1,D.dQr,D.dQq,!0,"EMO 'YA M'MBONDO \u2013 {st}")
 D.fqA=new B.b3([474,301,948,385])
 D.fqM=new B.b3([560,386,684,419])
@@ -31169,12 +31169,12 @@ D.dQj=new B.bl(D.qr,[D.dGB,D.dlb],x.A)
 D.fqq=new B.b3([436,1046,499,1078])
 D.fqr=new B.b3([436,1086,499,1118])
 D.fqs=new B.b3([436,1125,499,1157])
-D.d8S=w([D.fqq,D.fqr,D.fqs],x.D)
+D.d8T=w([D.fqq,D.fqr,D.fqs],x.D)
 D.fru=new B.b3([863,1046,926,1078])
 D.frv=new B.b3([863,1086,926,1118])
 D.frw=new B.b3([863,1125,926,1157])
 D.dya=w([D.fru,D.frv,D.frw],x.D)
-D.dQh=new B.bl(D.qr,[D.d8S,D.dya],x.A)
+D.dQh=new B.bl(D.qr,[D.d8T,D.dya],x.A)
 D.hVm=new C.RD("exact_kijiji",1054,1492,D.fqz,D.fqI,D.fqR,D.fpu,D.fqb,D.fpw,D.frh,D.frx,D.fpW,D.fqS,D.fqe,D.fpk,D.frk,4294099278,4294701532,4280949264,4294099278,4294701011,4280949264,4294430790,4280949264,4280949264,4280949264,"goldserif","serif","serif","goldserif","serif","serif","serif","serif",A.K,26,22,41,23,21.5,22,15.5,18.5,31,190,695,690,136,D.d0x,!0,D.dQj,D.dQh,!1,"\u2014\u2014\u2014   {st}   \u2014\u2014\u2014")
 D.hW7=new C.a1c(null)
 D.hZk=new C.aga(null)
@@ -31192,17 +31192,17 @@ D.i35=new C.zi(!1,4292456522,4279117152,4279776645,4294176480,4294102634,4294102
 D.i36=new C.zi(!1,4292128567,4280492318,4281149989,4294307811,4293511014,4293313114,4279637268,4279637268,4283320124,4279637268,0,null,4287503140,!0,!0,null,!1,!1,!1,!0,null,null,null,null,null,null,null,null,null,null,null,!1,0.074,0.06,0.88,1.15,0.5,0.129,0.168,!1,null,!0)
 D.i37=new C.zi(!1,4292128567,4282194507,4283048284,4294438132,4293511014,4293313114,4281012021,4281012021,4285219712,4281012021,0,null,4287503140,!0,!0,null,!1,!1,!1,!0,null,null,null,null,null,null,null,null,null,null,null,!1,0.074,0.06,0.88,1.15,0.5,0.129,0.168,!1,null,!0)
 D.i3g=new C.a32(null)
-D.i3T=new C.bA7(null)})();(function staticFields(){$.hKV=null
+D.i3T=new C.bA8(null)})();(function staticFields(){$.hKV=null
 $.hKW=null
 $.hKX=null
 $.hKY=null
-$.hrr=B.xl("_lastQuoRemDigits")
-$.hrs=B.xl("_lastQuoRemUsed")
-$.aBp=B.xl("_lastRemUsed")
-$.hrt=B.xl("_lastRem_nsh")
+$.hrr=B.xk("_lastQuoRemDigits")
+$.hrs=B.xk("_lastQuoRemUsed")
+$.aBp=B.xk("_lastRemUsed")
+$.hrt=B.xk("_lastRem_nsh")
 $.qY=B.a([4294967295,2147483647,1073741823,536870911,268435455,134217727,67108863,33554431,16777215,8388607,4194303,2097151,1048575,524287,262143,131071,65535,32767,16383,8191,4095,2047,1023,511,255,127,63,31,15,7,3,1,0],x.t)
 $.CL=B.S(x.N,x.I)
-$.cjV=!1
+$.cjW=!1
 $.hGw=null
 $.hGx=!1
 $.CM=B.S(x.N,B.as("a9<o,o>"))
@@ -31219,11 +31219,11 @@ $.hQA=B.S(B.as("hR"),x.N)
 $.hQR=B.S(B.as("hR"),x.R)
 $.hOm=!1
 $.ip4=B.S(x.N,B.as("ah<+(P,o)>"))
-$.bFZ=null
+$.bG_=null
 $.hPw=null
 $.hPv=B.S(x.S,x.N)
 $.fP7=B.S(x.N,B.as("aCr"))
-$.bFT="q"
+$.bFU="q"
 $.Sr=0
 $.DU=B.S(x.N,B.as("ah<AD>"))
 $.hOO=!1
@@ -31239,12 +31239,12 @@ $.ifk=B.aR(x.N)
 $.htH=!1
 $.aT3=0
 $.aSA=B.S(x.N,x.k)
-$.bqe=!1})();(function lazyInitializers(){var w=a.lazyFinal
-w($,"iTa","Ei",()=>C.bfg(0))
-w($,"iT8","a5s",()=>C.bfg(1))
-w($,"iT9","i_r",()=>C.bfg(2))
+$.bqf=!1})();(function lazyInitializers(){var w=a.lazyFinal
+w($,"iTa","Ei",()=>C.bfh(0))
+w($,"iT8","a5s",()=>C.bfh(1))
+w($,"iT9","i_r",()=>C.bfh(2))
 w($,"iT7","hz8",()=>$.a5s().wg(0))
-w($,"iT5","i_p",()=>C.bfg(1e4))
+w($,"iT5","i_p",()=>C.bfh(1e4))
 w($,"iT6","i_q",()=>B.Fz(8))
 w($,"iOQ","hYj",()=>B.Fz(0))
 w($,"iOY","hYn",()=>B.Fz(0))
@@ -31253,12 +31253,12 @@ w($,"iXk","i1K",()=>{var v,u,t=x.N
 t=B.S(t,t)
 for(v=D.a9b.gdW(D.a9b),v=v.gae(v);v.A();){u=v.gO(v)
 t.n(0,u.b,u.a)}return t})
-w($,"iXJ","bKJ",()=>B.aAG(A.M))
+w($,"iXJ","bKK",()=>B.aAG(A.M))
 w($,"iTl","i_u",()=>C.ilq(D.Ue,D.dwU,D.Ue,D.Ue,11,D.Ue,D.dwV,8.5))
 w($,"iXm","a5v",()=>{var v="Letters & Envelopes",u="Boxes & Bags",t="Cards",s="Tags & More"
 return B.a([C.lz("Folds in three; the address shows in a #10 window",new C.fWE(),v,D.bUU,"window_letter","Window Envelope Letter",1),C.lz("5.75 x 4.375 in, fits a quarter-fold card",new C.fWF(),v,A.E5,"card_envelope","Card Envelope (A2)",2),C.lz("4.5 in square for greeting cards",new C.fWG(),v,V.qa,"square_envelope","Square Envelope",3),C.lz("Classic pointed flaps",new C.fWR(),v,A.lI,"diamond_envelope","Diamond Envelope",4),C.lz("Two small seed or coin packets",new C.fWX(),v,D.bUH,"seed_envelopes","Seed Envelopes",5),C.lz("Two little envelopes for gift cards",new C.fWY(),v,A.ru,"gift_card_envelopes","Gift Card Envelopes",6),C.lz("Square box and a matching lid",new C.fWZ(),u,A.Rm,"gift_box","Gift Box with Lid",7),C.lz("Curved ends that fold closed",new C.fX_(),u,D.bUt,"pillow_box","Pillow Box",8),C.lz("Four triangles close to a point",new C.fX0(),u,A.QT,"pyramid_box","Pyramid Box",9),C.lz("Long triangle box for treats",new C.fX1(),u,D.bXQ,"prism_box","Triangle Prism Box",10),C.lz("Small cube with tuck lids",new C.fX2(),u,A.od,"favor_box","Favor Box",11),C.lz("Bag with side folds and ribbon holes",new C.fWH(),u,A.QF,"paper_bag","Paper Gift Bag",12),C.lz("8.5 x 5.5 in card with an inside page",C.iKz(),t,F.as6,"half_fold_card","Half-Fold Card",13),C.lz("4.25 x 5.5 in card from one side",new C.fWI(),t,D.bUr,"quarter_fold_card","Quarter-Fold Card",14),C.lz("Folds in three, like an invitation",C.iKC(),t,D.bVj,"tri_fold_card","Tri-Fold Card",15),C.lz("Three pop-ups jump out when opened",C.iKA(),t,U.a4p,"pop_up_card","Pop-Up Card",16),C.lz("Two 6 x 4 in postcards, both sides",C.iKB(),t,D.a4s,"postcards","Postcards",17),C.lz("Eight tags with string holes",new C.fWJ(),s,D.bV9,"gift_tags","Gift Tags",18),C.lz("Nine little folded tags",new C.fWK(),s,D.bVc,"folded_tags","Folded Gift Tags",19),C.lz("Four bookmarks with tassel holes",new C.fWL(),s,A.A7,"bookmarks","Bookmarks",20),C.lz("One sheet folds into an 8 page book",new C.fWM(),s,D.bUR,"mini_zine","Mini Zine",21),C.lz("Four tent cards, names on both sides",new C.fWN(),s,D.bYL,"place_cards","Place Cards",22),C.lz("Folded folder with two pockets",new C.fWO(),s,D.bUN,"pocket_folder","Pocket Folder",23),C.lz("Pocket for a CD or DVD",new C.fWP(),s,D.bUp,"cd_sleeve","CD Sleeve",24),C.lz("Pocket for a 6 x 4 in photo",new C.fWQ(),s,D.bV5,"photo_sleeve","Photo Sleeve",25),C.lz("Two hangers for a door knob",new C.fWS(),s,H.as2,"door_hangers","Door Hangers",26),C.lz("Holds a Letter or A4 page: fold the page in half, then in half again",new C.fWT(),v,D.bUG,"letter_envelope","Full Page Letter Envelope",27),C.lz("Lined paper for the Full Page Letter Envelope",new C.fWU(),v,A.pc,"letter_paper","Letter Writing Paper",28),C.lz("Four 4.25 x 5.5 in cards, fit the A2 envelope",new C.fWV(),t,D.bV_,"flat_cards","Flat Note Cards",29),C.lz("Folding holder with a pocket for a gift card, fits the A2 envelope",new C.fWW(),s,D.bUy,"gift_card_holder","Gift Card Holder",30)],B.as("N<Y6>"))})
-w($,"iXO","bKK",()=>{var v="Corporate",u=4280171146,t=4294967295,s=4280640491,r=4279080072,q="Modern",p="Bold",o=4278190080,n=4280472558,m=4279179050,l=4284773515,k=4287874557,j=4293548044,i=4279548070,h=x.O
+w($,"iXO","bKL",()=>{var v="Corporate",u=4280171146,t=4294967295,s=4280640491,r=4279080072,q="Modern",p="Bold",o=4278190080,n=4280472558,m=4279179050,l=4284773515,k=4287874557,j=4293548044,i=4279548070,h=x.O
 return B.a([C.ny(new C.h8h(),v,"biz_plan_blue","Business Plan",B.a([B.b0(u),B.b0(t)],h)),C.ny(new C.h8i(),v,"exec_summary","Executive",B.a([B.b0(s),B.b0(t)],h)),C.ny(new C.h8j(),v,"teal_corporate","Teal Corp",B.a([B.b0(r),B.b0(4279310375)],h)),C.ny(new C.h8u(),q,"geometric_overlap","Geometric",B.a([B.b0(4279203438),B.b0(u)],h)),C.ny(new C.h8z(),p,"midnight_cyan","Midnight Cyan",B.a([B.b0(o),B.b0(n)],h)),C.ny(new C.h8A(),q,"diagonal_hero","Diagonal Hero",B.a([B.b0(m),B.b0(l)],h)),C.ny(new C.h8B(),v,"swot_grid","SWOT Grid",B.a([B.b0(u),B.b0(4278556265)],h)),C.ny(new C.h8C(),v,"layered_chevrons","Chevrons",B.a([B.b0(4280172719),B.b0(k)],h)),C.ny(new C.h8D(),q,"split_triangle","Split Panel",B.a([B.b0(s),B.b0(t)],h)),C.ny(new C.h8E(),v,"corporate_navy","Navy Pro",B.a([B.b0(4278982953),B.b0(4282090230)],h)),C.ny(new C.h8F(),p,"cyan_slash","Cyan Slash",B.a([B.b0(o),B.b0(4278630100)],h)),C.ny(new C.h8k(),p,"crimson_impact","Crimson",B.a([B.b0(4282714634),B.b0(4292617766)],h)),C.ny(new C.h8l(),q,"ocean_waves","Ocean Waves",B.a([B.b0(4278413729),B.b0(4286436348)],h)),C.ny(new C.h8m(),p,"mono_geometric","Mono Geo",B.a([B.b0(o),B.b0(n)],h)),C.ny(new C.h8n(),"Luxury","luxury_gold","Gold Luxe",B.a([B.b0(4280031511),B.b0(4293571336)],h)),C.ny(new C.h8o(),q,"hex_infographic","Hex Stack",B.a([B.b0(r),B.b0(4284410580)],h)),C.ny(new C.h8p(),q,"photo_banner","Photo Banner",B.a([B.b0(m),B.b0(4281908728)],h)),C.ny(new C.h8q(),v,"process_steps","Process",B.a([B.b0(s),B.b0(k)],h)),C.ny(new C.h8r(),"Minimal","grid_modern","Grid Modern",B.a([B.b0(l),B.b0(t)],h)),C.ny(new C.h8s(),"Luxury","platinum_frame","Platinum",B.a([B.b0(4282865001),B.b0(4293060848)],h)),C.ny(new C.h8t(),v,"agenda_cards","Agenda Cards",B.a([B.b0(u),B.b0(4292602622)],h)),C.ny(new C.h8v(),q,"headline_orange","Headline Orange",B.a([B.b0(j),B.b0(i)],h)),C.ny(new C.h8w(),q,"infographic_teal","Infographic",B.a([B.b0(r),B.b0(j)],h)),C.ny(new C.h8x(),q,"content_year","Year Feature",B.a([B.b0(j),B.b0(t)],h)),C.ny(new C.h8y(),q,"photo_cta","Photo CTA",B.a([B.b0(m),B.b0(i)],h))],B.as("N<G1>"))})
 w($,"iWA","hzF",()=>B.nW(new C.fOX(),C.iKM(),x.N,x.R))
 w($,"iXo","i1M",()=>B.ag("^[A-Z]{2}\\d{3}$",!0,!1,!1,!1))})()};
-(a=>{a["43y289ln5zm5W0xPKIwSiJc3DLQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["yuFqzvTm0/NbewcF22ZCty98pds="]=a.current})($__dart_deferred_initializers__);

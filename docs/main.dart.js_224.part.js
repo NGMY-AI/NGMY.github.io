@@ -29,7 +29,7 @@ try{x=window.screen.orientation
 if(x==null)return
 w=x.lock("landscape")
 if(w!=null)B.el(w,y.a).eH(new A.fH1())}catch(v){}},
-bIE(){var x,w,v
+bIF(){var x,w,v
 try{x=window.screen.orientation
 if(x!=null)x.unlock()}catch(w){}try{v=document
 if(v.fullscreenElement!=null)v.webkitExitFullscreen()}catch(w){}},
@@ -63,4 +63,4 @@ D.aYo=new B.hg(C.z,0,6.283185307179586,C.w,D.dAi,null,null)
 D.add=new A.azG(2,"immersiveSticky")
 D.LL=new A.azG(3,"edgeToEdge")
 D.fKG=new A.azG(4,"manual")})()};
-(a=>{a["NnTnl3sVsKwZoi5RbrC5HbsnXFY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["zlWoVigAqFZNbl6848L/IwqTNHU="]=a.current})($__dart_deferred_initializers__);
