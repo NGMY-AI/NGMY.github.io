@@ -298,26 +298,18 @@ class _NgmyRoomProjectPageState extends State<NgmyRoomProjectPage> {
     cam.glideTo(target: at, dist: s.ceiling ? 20 : 15, yaw: s.ceiling ? 1.2 : 0.3, pitch: s.ceiling ? -0.12 : 0.26);
   }
 
-  /// The Back button of the tray: lets go of the box you picked or the tool in your hand, one step at a time, and from the top
-  /// goes back to the view of the whole room (in front of the wall), so you can look round and check what is already done. Nothing
-  /// of the work is undone.
+  /// The Back button of the tray: from any phase or step it leaves the wall and goes back to the real room (the house or the office in
+  /// the city), where every spot shows its red frame (not fixed yet) or green frame (fixed). Nothing of the work is undone: the job is
+  /// kept, and tapping a red frame there opens this wall again just as it was left.
   void _stepBack() {
-    if (active >= 0) {
-      _leave();
-      return;
-    }
-    if (picked >= 0 || armed.isNotEmpty) {
-      setState(() {
-        picked = -1;
-        armed = '';
-        hl = 0;
-        _rebuild();
-      });
-      _roomView();
-      return;
-    }
-    setState(() => hl = 0);
-    _front();
+    setState(() {
+      active = -1;
+      picked = -1;
+      armed = '';
+      chip = '';
+      hl = 0;
+    });
+    Navigator.of(context).maybePop();
   }
 
   void _leave() {

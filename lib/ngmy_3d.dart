@@ -708,6 +708,10 @@ class Scene3DPainter extends CustomPainter {
   /// How many faces the last picture drew (for tests and tuning).
   static int lastDrawn = 0;
 
+  /// How many screens (ads, billboards, TVs) had no picture to show in the last frame and were drawn as a dark panel.
+  static int lastBlankScreens = 0;
+  static int _blank = 0;
+
   void _paintSky(Canvas canvas, Size size) {
     final w = size.width, h = size.height;
     final rect = Offset.zero & size;
@@ -762,6 +766,7 @@ class Scene3DPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     hits._beginFrame();
+    _blank = 0;
     _releaseRetiredPics();
     if (sky) {
       _paintSky(canvas, size);
@@ -985,7 +990,7 @@ class Scene3DPainter extends CustomPainter {
     final fullAt = <double>[0.0];
     // How many ad pictures may be made fresh in this frame (the rest show the one made a moment ago).
     // At most two screens are recorded again in one frame (more made some frames stutter); the rest show the last one.
-    final budget = <int>[2, _kFramePixels];
+    final budget = <int>[2, _kFramePixels, _kFirstPicsPerFrame];
     final nStatic = scene.screens.length;
     for (var si = 0; si < allScreens.length; si++) {
       final sq = allScreens[si];
@@ -1026,6 +1031,7 @@ class Scene3DPainter extends CustomPainter {
           if (pic != null) {
             _drawPictureQuad(c, pic, sq, pts);
           } else {
+            _blank++;
             c.drawPath(path, Paint()..color = const Color(0xFF1F2937));
           }
         }, sq.order, sq.group));
@@ -1050,7 +1056,11 @@ class Scene3DPainter extends CustomPainter {
       drawn.add(_Face(path, 0, mid.z - sq.bias, sq.id, false, false, (c) {
         // Up close the screen is cut into patches; they all show parts of one picture of the ad (not the ad drawn again for each patch).
         final img = _screenImage(cellKey, sq, time, fps: 12, scale: _screenScale(sq, double.infinity, w), budget: budget);
-        if (img != null) _drawImageCells(c, img, sq, cells, nx, ny);
+        if (img != null) {
+          _drawImageCells(c, img, sq, cells, nx, ny);
+        } else {
+          _blank++;
+        }
       }, sq.order, sq.group));
     }
     areas.sort((a, b) => b.compareTo(a));
@@ -1135,6 +1145,7 @@ class Scene3DPainter extends CustomPainter {
       if (d.id != 0) hits._addFace(d.start, d.count, d.id);
     }
     flush();
+    lastBlankScreens = _blank;
     // A bright outline around the object that is selected.
     if (highlight != 0) {
       final o = Paint()..style = PaintingStyle.stroke..strokeWidth = 1.4..color = Colors.white.withValues(alpha: 0.35 + 0.25 * math.sin(time * 6));
@@ -1271,9 +1282,15 @@ ui.Image? _screenImage(Object key, ScreenQuad sq, double time, {required double 
   final px = (sq.width * scale).round() * (sq.height * scale).round();
   final roomy = budget[1] == _kFramePixels || budget[1] >= px;
   // A screen with no picture yet gets a quick plain one when the frame is already full; the sharp one comes a moment later.
-  if (stale && budget[0] > 0 && (roomy || have == null)) {
+  // A screen with no picture at all may use the frame's allowance for first pictures, so it is never left black.
+  final first = have == null && budget[0] <= 0 && budget.length > 2 && budget[2] > 0;
+  if (stale && (budget[0] > 0 || first) && (roomy || have == null)) {
     if (!roomy) scale = 1.0;
-    budget[0]--;
+    if (first) {
+      budget[2]--;
+    } else {
+      budget[0]--;
+    }
     budget[1] -= roomy ? px : (sq.width * sq.height).round();
     final rec = ui.PictureRecorder();
     final c = Canvas(rec);
@@ -1313,7 +1330,13 @@ class _AdPic {
 
 /// The latest recorded drawings of the screens, the most recently used last.
 final Map<Object, _AdPic> _adPics = <Object, _AdPic>{};
-const int _kMaxAdPics = 48;
+// Enough for every screen of the city (about 200) and the moving ones. With room for only 48, a view that showed more of
+// them kept throwing out the pictures it was about to use, and with two made a frame most of those screens stayed black.
+// A recorded drawing is a short list of drawing steps, not pixels, so keeping them all costs little memory.
+const int _kMaxAdPics = 400;
+
+/// How many screens that have never had a picture may get their first one in a frame, besides the two made fresh.
+const int _kFirstPicsPerFrame = 8;
 
 /// The recorded drawing of [sq] for this moment: recorded again when it is time ([fps] times a second) and the frame
 /// still has recordings left in [budget], otherwise the one recorded a moment ago.
@@ -1322,8 +1345,14 @@ ui.Picture? _screenPicture(Object key, ScreenQuad sq, double time, {required dou
   final bucket = sq.still ? (time / 2).floor() : (time * fps).floor();
   final have = _adPics.remove(key);
   if (have != null) _adPics[key] = have;
-  if ((have == null || have.bucket != bucket) && budget[0] > 0) {
-    budget[0]--;
+  // A screen with no picture at all may use the frame's allowance for first pictures, so it is never left black for long.
+  final first = have == null && budget[0] <= 0 && budget.length > 2 && budget[2] > 0;
+  if ((have == null || have.bucket != bucket) && (budget[0] > 0 || first)) {
+    if (first) {
+      budget[2]--;
+    } else {
+      budget[0]--;
+    }
     final rec = ui.PictureRecorder();
     final c = Canvas(rec);
     c.clipRect(Rect.fromLTWH(0, 0, sq.width, sq.height));

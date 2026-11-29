@@ -7,34 +7,42 @@ import 'package:ngmy/ngmy_construction_project.dart';
 import 'package:ngmy/ngmy_construction_projectpage.dart';
 
 void main() {
-  testWidgets('the work tray starts with a Back button, before Devices: it lets go one step at a time and keeps the work', (t) async {
+  testWidgets('the work tray starts with a Back button, before Devices: from any step it goes back to the real room, and the work is kept', (t) async {
     t.view.physicalSize = const Size(1800, 800);
     t.view.devicePixelRatio = 2.0;
     addTearDown(t.view.reset);
     final p = RoomProject(seed: 3, kind: 0)..fastForward();
-    await t.pumpWidget(MaterialApp(home: NgmyRoomProjectPage(project: p)));
-    await t.pump(const Duration(milliseconds: 600));
-    final back = find.byKey(const Key('tray-back'));
-    expect(back, findsOneWidget);
-    expect(t.getTopLeft(back).dx, lessThan(t.getTopLeft(find.byKey(const Key('phase-chip'))).dx), reason: 'Back comes before Devices');
-    // Pick a box, then a device kind for it: the tray then shows only what fits.
-    final st = t.state(find.byType(NgmyRoomProjectPage)) as dynamic;
-    final slot = p.orders.firstWhere((o) => o.device == 'gfci', orElse: () => p.orders.first).slot;
-    st.pickBoxForTest(slot);
-    await t.pump(const Duration(milliseconds: 300));
-    expect(find.byKey(const Key('tray-show-all')), findsOneWidget);
-    // Back: the box is let go and the whole tray is back.
-    await t.tap(back);
-    await t.pump(const Duration(milliseconds: 300));
-    expect(find.byKey(const Key('tray-show-all')), findsNothing);
-    expect(find.text('Outlet'), findsOneWidget);
-    // Back again at the top: the whole room, nothing undone.
-    final before = p.drywallDone;
-    await t.tap(back);
-    await t.pump(const Duration(seconds: 1));
-    expect(p.drywallDone, before);
-    expect(find.byKey(const Key('tray-back')), findsOneWidget);
-    await t.pump(const Duration(seconds: 1));
+    // The city room with its red and green frames is the page under the job.
+    await t.pumpWidget(MaterialApp(
+      home: Builder(
+        builder: (ctx) => Scaffold(body: Center(child: TextButton(onPressed: () => Navigator.of(ctx).push(MaterialPageRoute<void>(builder: (_) => NgmyRoomProjectPage(project: p, paysStars: false))), child: const Text('The room with the frames')))),
+      ),
+    ));
+    for (var round = 0; round < 2; round++) {
+      await t.tap(find.text('The room with the frames'));
+      await t.pump(const Duration(milliseconds: 400));
+      await t.pump(const Duration(milliseconds: 400));
+      final back = find.byKey(const Key('tray-back'));
+      expect(back, findsOneWidget);
+      expect(t.getTopLeft(back).dx, lessThan(t.getTopLeft(find.byKey(const Key('phase-chip'))).dx), reason: 'Back comes before Devices');
+      if (round == 0) {
+        // Deep in the work: a box picked, its tray filtered.
+        final st = t.state(find.byType(NgmyRoomProjectPage)) as dynamic;
+        st.pickBoxForTest(p.orders.first.slot);
+        await t.pump(const Duration(milliseconds: 300));
+        expect(find.byKey(const Key('tray-show-all')), findsOneWidget);
+      }
+      final mounted = Map.of(p.devs);
+      await t.tap(back);
+      for (var i = 0; i < 6; i++) {
+        await t.pump(const Duration(milliseconds: 200));
+      }
+      // One tap, straight back to the room: the job page is gone, nothing undone.
+      expect(find.byType(NgmyRoomProjectPage), findsNothing);
+      expect(find.text('The room with the frames'), findsOneWidget);
+      expect(p.drywallDone, isTrue);
+      expect(p.devs.keys, mounted.keys);
+    }
   });
 
   test('when the people of the city move only their labels change: the city is not built again', () {
