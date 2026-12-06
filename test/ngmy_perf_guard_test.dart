@@ -36,6 +36,24 @@ void main() {
   // Saved settings start empty, as on a new phone (no plugin is there in a test).
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
+  test('iPhone Safari colours the top edge instead of blurring it, and nothing on the page moves', () {
+    // Safari 26 and later colour the strip under the clock from an opaque, full-width fixed element at the top
+    // edge; without one they blur what is under the clock. The strip is fixed (outside the page flow), lets taps
+    // through, and shows only 5px.
+    final html = _read('web/index.html');
+    final i = html.indexOf('#ngmy-top-edge {\n        display: block;');
+    expect(i, greaterThan(0), reason: 'the top edge strip is in web/index.html, for iPhone only');
+    final rule = html.substring(i, html.indexOf('}', i));
+    for (final p in ['position: fixed;', 'top: -7px;', 'width: 100%;', 'height: 12px;', 'pointer-events: none;']) {
+      expect(rule, contains(p));
+    }
+    expect(rule, isNot(contains('opacity')), reason: 'Safari ignores a see-through strip');
+    expect(rule, isNot(contains('backdrop-filter')), reason: 'Safari ignores a strip with a blur');
+    expect(html, contains('html.ngmy-app-light #ngmy-top-edge { background-color: #ffffff; }'));
+    expect(html, contains("strip.replaceWith(strip.cloneNode(true))"), reason: 'a fresh strip when light/dark changes, or Safari keeps the old colour');
+    expect(html.indexOf('<div id="ngmy-top-edge"'), greaterThan(html.indexOf('function drawnHeight()')), reason: 'kept apart from the page sizing');
+  });
+
   group('pictures are never turned into pixels while a frame is drawn', () {
     test('no toImageSync anywhere in the app', () {
       // toImageSync makes the phone wait for the graphics chip in the middle of a frame. It was the cause of the
