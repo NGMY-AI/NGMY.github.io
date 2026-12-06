@@ -769,7 +769,8 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
     final v = look - eye;
     final d = math.max(8.0, v.len);
     cam.setView(target: look, dist: d, yaw: math.atan2(v.x, -v.z), pitch: math.asin((-v.y / d).clamp(-1.0, 1.0)));
-    setState(() => shotSecs = s);
+    // Only the camera moves (it redraws the 3D view by itself); rebuilding the whole page every frame made the shot stutter.
+    shotSecs = s;
   }
 
   void startShot() {

@@ -83,9 +83,10 @@ class _NgmySculptedBottomNavFrameState extends State<NgmySculptedBottomNavFrame>
     }
     if (!_breathe.isAnimating) _breathe.repeat(reverse: true);
 
+    // Its own repaint layer: the breathing glow no longer repaints the screen above it every frame.
     return SizedBox(
       height: height,
-      child: AnimatedBuilder(
+      child: RepaintBoundary(child: AnimatedBuilder(
         animation: _breathe,
         builder: (context, child) {
           final t = Curves.easeInOut.transform(_breathe.value);
@@ -165,7 +166,7 @@ class _NgmySculptedBottomNavFrameState extends State<NgmySculptedBottomNavFrame>
           );
         },
         child: widget.child,
-      ),
+      )),
     );
   }
 }

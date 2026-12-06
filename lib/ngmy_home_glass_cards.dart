@@ -1868,8 +1868,23 @@ class _NgmyHomeBrandBadgeState extends State<NgmyHomeBrandBadge> with TickerProv
   @override
   void initState() {
     super.initState();
-    _pulse = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400))..repeat(reverse: true);
-    _shimmer = AnimationController(vsync: this, duration: const Duration(milliseconds: 3200))..repeat();
+    _pulse = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400));
+    _shimmer = AnimationController(vsync: this, duration: const Duration(milliseconds: 3200));
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // In light mode the badge is still (its look does not use the glow or the shimmer), so nothing runs: before, it was
+    // rebuilt 60 times a second on the home screen for nothing, which made every menu on home feel slower.
+    final isLight = Theme.of(context).brightness == Brightness.light;
+    if (isLight) {
+      _pulse.stop();
+      _shimmer.stop();
+    } else if (!_pulse.isAnimating) {
+      _pulse.repeat(reverse: true);
+      _shimmer.repeat();
+    }
   }
 
   @override
@@ -1882,9 +1897,7 @@ class _NgmyHomeBrandBadgeState extends State<NgmyHomeBrandBadge> with TickerProv
   @override
   Widget build(BuildContext context) {
     final isLight = Theme.of(context).brightness == Brightness.light;
-    return AnimatedBuilder(
-      animation: Listenable.merge([_pulse, _shimmer]),
-      builder: (context, _) {
+    Widget content(BuildContext context, Widget? _) {
         final pulse = Curves.easeInOut.transform(_pulse.value);
         final shimmer = _shimmer.value;
         final glow = 0.18 + pulse * 0.22;
@@ -1973,8 +1986,10 @@ class _NgmyHomeBrandBadgeState extends State<NgmyHomeBrandBadge> with TickerProv
             ),
           ),
         );
-      },
-    );
+    }
+
+    // Its own repaint layer: the glow changing every frame no longer repaints the whole home screen around it.
+    return isLight ? content(context, null) : RepaintBoundary(child: AnimatedBuilder(animation: Listenable.merge([_pulse, _shimmer]), builder: content));
   }
 }
 

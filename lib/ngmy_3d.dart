@@ -990,7 +990,7 @@ class Scene3DPainter extends CustomPainter {
     final fullAt = <double>[0.0];
     // How many ad pictures may be made fresh in this frame (the rest show the one made a moment ago).
     // At most two screens are recorded again in one frame (more made some frames stutter); the rest show the last one.
-    final budget = <int>[2, _kFramePixels, _kFirstPicsPerFrame];
+    final budget = <int>[2, 0, _kFirstPicsPerFrame];
     final nStatic = scene.screens.length;
     for (var si = 0; si < allScreens.length; si++) {
       final sq = allScreens[si];
@@ -1055,9 +1055,11 @@ class Scene3DPainter extends CustomPainter {
       final cellKey = isStatic ? sq : 'moving:${si - nStatic}:${sq.width}x${sq.height}';
       drawn.add(_Face(path, 0, mid.z - sq.bias, sq.id, false, false, (c) {
         // Up close the screen is cut into patches; they all show parts of one picture of the ad (not the ad drawn again for each patch).
-        final img = _screenImage(cellKey, sq, time, fps: 12, scale: _screenScale(sq, double.infinity, w), budget: budget);
-        if (img != null) {
-          _drawImageCells(c, img, sq, cells, nx, ny);
+        // The same recorded drawing as from further away, played into each patch. It used to be turned into a picture
+        // of up to a million pixels 12 times a second, and the phone waited for each one: the board stuttered up close.
+        final pic = _screenPicture(cellKey, sq, time, fps: 10, budget: budget);
+        if (pic != null) {
+          _drawPictureCells(c, pic, sq, cells, nx, ny);
         } else {
           _blank++;
         }
@@ -1219,22 +1221,6 @@ Matrix4? _quadMatrix(List<Offset> p, double w, double h) {
   return Matrix4(a / w, d / w, 0, g / w, b / h, e / h, 0, hh / h, 0, 0, 1, 0, x0, y0, 0, 1);
 }
 
-/// A picture of an ad made a moment ago: a screen shows it until it is time for a new one, so the ad is not painted
-/// from nothing every frame (and up close it is not painted again for every patch of the screen).
-class _AdImg {
-  _AdImg(this.bucket, this.image, this.scale);
-  final int bucket;
-  final ui.Image image;
-  final double scale;
-}
-
-/// The latest pictures, the most recently used last. Old ones are let go so the phone memory stays small.
-final Map<Object, _AdImg> _adImgs = <Object, _AdImg>{};
-const int _kMaxAdImgs = 32;
-
-/// All the pictures kept together may hold at most this many pixels (about 48 MB).
-const int _kMaxAdPixels = 12000000;
-
 double _devicePixelRatio() {
   try {
     final views = ui.PlatformDispatcher.instance.views;
@@ -1242,84 +1228,6 @@ double _devicePixelRatio() {
   } catch (_) {
     return 2.0;
   }
-}
-
-/// How sharp the picture of a screen is made: as sharp as the pixels of the phone where the screen shows (a TV that
-/// fills the phone gets a big, crisp picture; a small far one a small picture). [area] is the space it takes on the
-/// phone screen (infinite: up close, as wide as the view [viewW]).
-double _screenScale(ScreenQuad sq, double area, double viewW) {
-  final maxDim = math.max(sq.width, sq.height);
-  final cap = math.min(6.0, 2048 / maxDim);
-  final onScreen = area.isFinite ? math.sqrt(area / (sq.width * sq.height)) : viewW * 1.3 / sq.width;
-  final want = onScreen * _devicePixelRatio();
-  // Only a few sharpnesses, so a screen that grows a little as the camera glides in keeps the same size of picture
-  // (a new size every frame made the first seconds of a room jerky).
-  var step = 1.0;
-  for (final s in const [1.0, 1.5, 2.0, 3.0, 4.0, 6.0]) {
-    step = s;
-    if (s >= want) break;
-  }
-  // A picture holds at most about a million pixels (still sharper than the phone shows it): bigger ones took so long to
-  // make that the phone stopped a moment each time, over and over, like a thump.
-  final pixelCap = math.sqrt(_kPicturePixels / (sq.width * sq.height));
-  return math.min(math.min(step, math.max(1.0, cap)), math.max(1.0, pixelCap));
-}
-
-/// The most pixels one screen picture may hold.
-const double _kPicturePixels = 1100000;
-
-/// The pictures made fresh in one frame may hold at most this many pixels together (the first one always may).
-const int _kFramePixels = 2400000;
-
-/// The picture of [sq] for this moment: made fresh when it is time ([fps] times a second) and the frame still has
-/// [budget] left (pictures, then pixels), otherwise the one made a moment ago.
-ui.Image? _screenImage(Object key, ScreenQuad sq, double time, {required double fps, required double scale, required List<int> budget}) {
-  final bucket = (time * fps).floor();
-  final have = _adImgs.remove(key);
-  if (have != null) _adImgs[key] = have;
-  // A new sharpness alone does not make a new picture: it is used the next time the picture is made anyway (a moment later).
-  final stale = have == null || have.bucket != bucket || have.scale < scale * 0.5;
-  final px = (sq.width * scale).round() * (sq.height * scale).round();
-  final roomy = budget[1] == _kFramePixels || budget[1] >= px;
-  // A screen with no picture yet gets a quick plain one when the frame is already full; the sharp one comes a moment later.
-  // A screen with no picture at all may use the frame's allowance for first pictures, so it is never left black.
-  final first = have == null && budget[0] <= 0 && budget.length > 2 && budget[2] > 0;
-  if (stale && (budget[0] > 0 || first) && (roomy || have == null)) {
-    if (!roomy) scale = 1.0;
-    if (first) {
-      budget[2]--;
-    } else {
-      budget[0]--;
-    }
-    budget[1] -= roomy ? px : (sq.width * sq.height).round();
-    final rec = ui.PictureRecorder();
-    final c = Canvas(rec);
-    c.scale(scale);
-    c.clipRect(Rect.fromLTWH(0, 0, sq.width, sq.height));
-    ngmyMakingScreenPicture = true;
-    try {
-      sq.paint(c, Size(sq.width, sq.height), time);
-    } finally {
-      ngmyMakingScreenPicture = false;
-    }
-    final pic = rec.endRecording();
-    final img = pic.toImageSync(math.max(1, (sq.width * scale).round()), math.max(1, (sq.height * scale).round()));
-    pic.dispose();
-    have?.image.dispose();
-    _adImgs[key] = _AdImg(bucket, img, scale);
-    var pixels = 0;
-    for (final a in _adImgs.values) {
-      pixels += a.image.width * a.image.height;
-    }
-    while (_adImgs.length > 1 && (_adImgs.length > _kMaxAdImgs || pixels > _kMaxAdPixels)) {
-      final k = _adImgs.keys.first;
-      final old = _adImgs.remove(k)!;
-      pixels -= old.image.width * old.image.height;
-      old.image.dispose();
-    }
-    return img;
-  }
-  return have?.image;
 }
 
 class _AdPic {
@@ -1417,20 +1325,19 @@ void _drawPictureQuad(Canvas canvas, ui.Picture pic, ScreenQuad sq, List<Offset>
   canvas.restore();
 }
 
-final Paint _imgPaint = Paint()
-  ..filterQuality = FilterQuality.high
-  ..isAntiAlias = true;
 
-/// A screen cut into [nx] by [ny] patches: each patch shows its own part of the one picture.
-void _drawImageCells(Canvas canvas, ui.Image img, ScreenQuad sq, List<(int, int, List<Offset>)> cells, int nx, int ny) {
+/// A screen cut into [nx] by [ny] patches (up close, when part of it is behind the camera): each patch plays its own part
+/// of the one recorded drawing.
+void _drawPictureCells(Canvas canvas, ui.Picture pic, ScreenQuad sq, List<(int, int, List<Offset>)> cells, int nx, int ny) {
   final cw = sq.width / nx, ch = sq.height / ny;
-  final sx = img.width / sq.width, sy = img.height / sq.height;
   for (final (i, j, pts) in cells) {
     final m = _quadMatrix(pts, cw, ch);
     if (m == null) continue;
     canvas.save();
     canvas.transform(m.storage);
-    canvas.drawImageRect(img, Rect.fromLTWH(i * cw * sx, j * ch * sy, cw * sx, ch * sy), Rect.fromLTWH(0, 0, cw, ch), _imgPaint);
+    canvas.clipRect(Rect.fromLTWH(0, 0, cw, ch));
+    canvas.translate(-i * cw, -j * ch);
+    canvas.drawPicture(pic);
     canvas.restore();
   }
 }

@@ -23,6 +23,12 @@ int _total = 0;
 int _totalAtLastSummary = 0;
 Timer? _summaryTimer;
 
+/// Stops the summary timer (it otherwise runs for the whole visit). Used by tests that close the app shell.
+void ngmyNetTraceStop() {
+  _summaryTimer?.cancel();
+  _summaryTimer = null;
+}
+
 String _caller() {
   final lines = StackTrace.current.toString().split('\n');
   final picked = <String>[];

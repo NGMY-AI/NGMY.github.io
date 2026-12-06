@@ -1,0 +1,75 @@
+# NGMY performance rules
+
+The app has been made fast several times and slowly became laggy again each time, because new features brought
+back patterns that were already known to cause lag. These rules stop that. Most of them are checked by
+`test/ngmy_perf_guard_test.dart`, which runs in the **Guard the app speed** step of
+`.github/workflows/deploy-pages.yml`. If a check fails, the deploy stops and the last fast version stays live.
+
+Read this before adding a screen, a game, a timer or an animation. Change a limit in the guard test only when the
+owner asks for that exact change.
+
+## Drawing
+
+1. **Never call `toImageSync` (or `toImage`) while a frame is being drawn.** It makes the phone wait for the graphics
+   chip, which shows as a stutter: the screen pauses for a moment, then carries on. Record the drawing with
+   `PictureRecorder` and play it back with `canvas.drawPicture`. This is what `ngmy_3d.dart` and
+   `ngmy_screen_cache.dart` do. *(checked)*
+2. **Dispose a recorded `ui.Picture` one or two frames after it was last shown, not in the same frame.** Use a
+   post-frame callback or the retired list in `ngmy_3d.dart`, never a `Future.delayed` timer (timers break the tests).
+3. **The 3D engine re-records at most 2 screens per frame, plus up to 8 that have never been drawn.** It keeps at most
+   400 recordings. *(checked)*
+4. **Do not create new objects for every face or person on every frame.** The engine reuses its face objects
+   (`_plainFace`). The city keeps one built body per person. Near people are posed at most 20 times a second, far
+   walkers 10, and far people standing still 5. *(checked)*
+5. **When the last 3D view closes, release what the game kept** (`ngmy3dReleaseKept`). On a phone, a page that holds
+   too much memory is closed by the browser and reloads to the home screen. *(checked)*
+6. **No `BackdropFilter` blur except in `ngmy_platform_graphics.dart`**, which turns it off on the web. *(checked)*
+
+## Rebuilding
+
+7. **Never call `setState` on a whole page from a per-frame callback** (`FrameLoop`, a ticker, an animation
+   listener). Move only the thing that changes: a `Cam3` camera redraws the 3D view by itself, and a `ValueNotifier`
+   with a `ValueListenableBuilder` can update one small label. The billboard drone shot is checked: the page may
+   rebuild at most twice in one second of flying. *(checked)*
+8. **Home and the bottom tabs sit still when nobody touches them.** In light mode, home must not request a single
+   frame while idle. An endless `AnimationController..repeat()` whose value the look does not use is forbidden; stop
+   it (see `NgmyHomeBrandBadge`). Each bottom tab may rebuild at most 300 widgets a second while idle, and
+   Communicate at most 5,000, because its background and advisor glow move on purpose. Checked by
+   `test/ngmy_perf_home_guard_test.dart`. *(checked)*
+9. **Give a non-stop animation its own `RepaintBoundary`**, so it does not repaint the whole screen around it. To move
+   many small things, move them while painting (`Flow`, `CustomPainter` with `repaint:`) instead of rebuilding them
+   (see `_LoveWorldBackground`).
+10. **Keep long lists lazy** (`ListView.builder` / `SliverList`). Do not build hundreds of children in a `Column`.
+11. **Do heavy work outside `build` and `initState`.** Parse JSON, sort big lists and decode files after the first
+   frame, and keep the result.
+
+## Timers and polling
+
+12. **Every file that starts a `Timer.periodic` must also cancel it** (in `dispose`, or when its screen is hidden).
+    The only exceptions are the two intended app-wide ones: `ngmy_signal_alerts.dart` (once a minute) and
+    `ngmy_net_trace.dart`. *(checked)*
+13. **No repeating timer faster than 100 ms outside games and live video.** Use `FrameLoop` or an
+    `AnimationController` instead, because they pause when nothing is drawn. *(checked)*
+14. **App-wide checks run no more often than every 2 seconds** (the alarm and reminder watchers). *(checked)*
+15. **Ask the server only while something is waiting.** Help & Services checks every 5 seconds only while a card
+    payment is pending, using a one-shot timer that is cancelled in `dispose`. *(checked)*
+
+## Loading
+
+16. **Big screens are deferred imports** (`deferred as`), opened through `NgmyDeferred` and added to
+    `ngmyAppWarmList()` in `main.dart` so they download in the background after home appears. The number of deferred
+    imports in `main.dart` may only go up, and the arcade games stay deferred. *(checked)* The startup file
+    `main.dart.js` may not go over 9.6 MB; it was 9.23 MB on 2026-12-06. The deploy workflow checks this after the
+    build. *(checked)*
+17. **Do not touch the 6-second warm delay in `main.dart`** or any of the app sizing / black-bar code (see the layout
+    guard).
+18. **Shrink pictures when they are read:** `pickImage(maxWidth: ...)`, and `cacheWidth` / `cacheHeight` on
+    `Image.memory` / `Image.network` for thumbnails. A full phone photo decodes to about 12 megapixels. *(checked for
+    the billboard studio)*
+
+## Before you push a big feature
+
+- Run `flutter test test/ngmy_perf_guard_test.dart test/ngmy_perf_home_guard_test.dart`.
+- For the 3D city, build `tool/perf_home_bench.dart` (`?bb=1` for the billboard) with
+  `flutter build web --release -t tool/perf_home_bench.dart -o build/perf`, serve it, and watch the `PERF` lines.
+  Aim for no frame over 16 ms of build time while nothing is happening.

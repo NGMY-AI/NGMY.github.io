@@ -3486,15 +3486,19 @@ class _LoveWorldBackground extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return AnimatedBuilder(
-      animation: still ? const AlwaysStoppedAnimation<double>(0) : Listenable.merge([ctrl, floatCtrl]),
-      builder: (context, _) {
-        final t = ctrl.value;
-        final emojiOpacity = isDark ? 0.18 : 0.34;
-        return Stack(
-          fit: StackFit.expand,
-          children: [
-            Container(
+    final Listenable motion = still ? const AlwaysStoppedAnimation<double>(0) : Listenable.merge([ctrl, floatCtrl]);
+    final emojiOpacity = isDark ? 0.18 : 0.34;
+    // The same look as before, but nothing is rebuilt as it moves: the glow behind is one small box that follows the
+    // clock, and the twelve floating hearts are built once and only moved while painting (a Flow). Before, all of it
+    // was built and laid out again 60 times a second (about 6,400 rebuilds a second while the tab just sat there).
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        AnimatedBuilder(
+          animation: motion,
+          builder: (context, _) {
+            final t = ctrl.value;
+            return Container(
               decoration: BoxDecoration(
                 gradient: RadialGradient(
                   center: Alignment(0.2 + math.sin(t * math.pi * 2) * 0.3, -0.3 + math.cos(t * math.pi * 2) * 0.2),
@@ -3505,54 +3509,80 @@ class _LoveWorldBackground extends StatelessWidget {
                       : [const Color(0xFFFCE7F3), const Color(0xFFF3F7FF), const Color(0xFFFFFFFF)],
                 ),
               ),
-            ),
-            ...List.generate(12, (i) {
-              final angle = (i / 12) * math.pi * 2 + t * math.pi;
-              final r = 0.25 + (i % 3) * 0.08;
-              final x = 0.5 + math.cos(angle) * r;
-              final y = 0.35 + math.sin(angle) * r * 0.6 + floatCtrl.value * 0.02;
-              return Positioned(
-                left: MediaQuery.sizeOf(context).width * x - 8,
-                top: MediaQuery.sizeOf(context).height * y,
-                child: Opacity(
-                  opacity: emojiOpacity + (i % 4) * (isDark ? 0.06 : 0.08),
-                  child: Text(['💕', '✨', '💜', '🌸', '💖'][i % 5], style: TextStyle(fontSize: 12 + (i % 3) * 4.0)),
-                ),
-              );
-            }),
-            Positioned(
-              top: -80,
-              right: -40,
-              child: Container(
-                width: 200,
-                height: 200,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  gradient: RadialGradient(
-                    colors: [const Color(0xFFEC4899).withValues(alpha: isDark ? 0.25 : 0.14), Colors.transparent],
-                  ),
-                ),
+            );
+          },
+        ),
+        Flow(
+          delegate: _LoveWorldHearts(ctrl: ctrl, floatCtrl: floatCtrl, still: still, size: MediaQuery.sizeOf(context)),
+          children: [
+            for (var i = 0; i < 12; i++)
+              Opacity(
+                opacity: emojiOpacity + (i % 4) * (isDark ? 0.06 : 0.08),
+                child: Text(['💕', '✨', '💜', '🌸', '💖'][i % 5], style: TextStyle(fontSize: 12 + (i % 3) * 4.0)),
               ),
-            ),
-            Positioned(
-              bottom: 100,
-              left: -60,
-              child: Container(
-                width: 180,
-                height: 180,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  gradient: RadialGradient(
-                    colors: [const Color(0xFF9333EA).withValues(alpha: isDark ? 0.2 : 0.1), Colors.transparent],
-                  ),
-                ),
-              ),
-            ),
           ],
-        );
-      },
+        ),
+        Positioned(
+          top: -80,
+          right: -40,
+          child: Container(
+            width: 200,
+            height: 200,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              gradient: RadialGradient(
+                colors: [const Color(0xFFEC4899).withValues(alpha: isDark ? 0.25 : 0.14), Colors.transparent],
+              ),
+            ),
+          ),
+        ),
+        Positioned(
+          bottom: 100,
+          left: -60,
+          child: Container(
+            width: 180,
+            height: 180,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              gradient: RadialGradient(
+                colors: [const Color(0xFF9333EA).withValues(alpha: isDark ? 0.2 : 0.1), Colors.transparent],
+              ),
+            ),
+          ),
+        ),
+      ],
     );
   }
+}
+
+/// Puts the floating hearts of [_LoveWorldBackground] where they are at this moment, without building them again.
+class _LoveWorldHearts extends FlowDelegate {
+  _LoveWorldHearts({required this.ctrl, required this.floatCtrl, required this.still, required this.size})
+      : super(repaint: still ? null : Listenable.merge([ctrl, floatCtrl]));
+
+  final AnimationController ctrl;
+  final AnimationController floatCtrl;
+  final bool still;
+  final Size size;
+
+  @override
+  void paintChildren(FlowPaintingContext context) {
+    final t = still ? 0.0 : ctrl.value;
+    final fl = still ? 0.0 : floatCtrl.value;
+    for (var i = 0; i < context.childCount; i++) {
+      final angle = (i / 12) * math.pi * 2 + t * math.pi;
+      final r = 0.25 + (i % 3) * 0.08;
+      final x = 0.5 + math.cos(angle) * r;
+      final y = 0.35 + math.sin(angle) * r * 0.6 + fl * 0.02;
+      context.paintChild(i, transform: Matrix4.translationValues(size.width * x - 8, size.height * y, 0));
+    }
+  }
+
+  @override
+  BoxConstraints getConstraintsForChild(int i, BoxConstraints constraints) => const BoxConstraints();
+
+  @override
+  bool shouldRepaint(_LoveWorldHearts old) => old.still != still || old.size != size || old.ctrl != ctrl || old.floatCtrl != floatCtrl;
 }
 
 /// Hold ~3 seconds or double-tap to copy a message.
