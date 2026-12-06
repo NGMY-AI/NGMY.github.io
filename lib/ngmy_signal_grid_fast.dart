@@ -47,7 +47,9 @@ class _NgmyFastSystemScreenState extends State<NgmyFastSystemScreen> {
     // Fast open: the last screen saved on this phone shows at once, the fresh one replaces it when it arrives.
     unawaited(_loadCached());
     unawaited(_reload());
-    _timer = Timer.periodic(const Duration(seconds: 30), (_) => unawaited(_reload()));
+    _timer = Timer.periodic(const Duration(seconds: 30), (_) {
+      if (mounted && ngmyScreenVisible(context)) unawaited(_reload());
+    });
   }
 
   @override

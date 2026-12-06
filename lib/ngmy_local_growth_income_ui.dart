@@ -23,6 +23,7 @@ import 'ngmy_nav.dart';
 import 'ngmy_help_services.dart' show showNgmyHelpServicesPage;
 import 'ngmy_network_resilience.dart';
 import 'ngmy_worksheet_helpers.dart';
+import 'ngmy_visible.dart';
 
 String _ngmyLocalProfileDisplayName(UserData live) {
   final full = live.fullName?.trim();
@@ -165,7 +166,7 @@ class _NgmyLocalGrowthIncomeScreenState extends State<NgmyLocalGrowthIncomeScree
     // Each pull is a wallet fetch plus deposit-status fetches; resume also pulls.
     _balancePoll = Timer.periodic(const Duration(seconds: 30), (_) {
       final s = WidgetsBinding.instance.lifecycleState;
-      if (s == AppLifecycleState.hidden || s == AppLifecycleState.paused) return;
+      if (s == AppLifecycleState.hidden || s == AppLifecycleState.paused || !mounted || !ngmyScreenVisible(context)) return;
       unawaited(_pullCloudWallet());
     });
     _earningsTick = Timer.periodic(const Duration(seconds: 2), (_) {

@@ -313,7 +313,10 @@ class NgmyHomeVoteAdStore {
     _loaded = true;
     _expireIfNeeded(persistCloud: false);
 
-    if (forceCloud) {
+    // Asked again only when the last answer is more than 2 minutes old: going back to home used to ask the server
+    // every time. (An admin saving a campaign updates it at once; refreshFromCloud still always asks.)
+    final last = _lastCloudAt;
+    if (forceCloud && (last == null || DateTime.now().difference(last) > const Duration(minutes: 2))) {
       // ignore: unawaited_futures
       _refreshFromCloud();
     }
@@ -322,8 +325,12 @@ class NgmyHomeVoteAdStore {
 
   static Future<NgmyHomeVoteAdCampaign> refreshFromCloud() => _refreshFromCloud();
 
+  /// When the server was last asked (see [load]).
+  static DateTime? _lastCloudAt;
+
   static Future<NgmyHomeVoteAdCampaign> _refreshFromCloud() async {
     if (!await ngmyCanReachCloud()) return _cache;
+    _lastCloudAt = DateTime.now();
     try {
       final row = await ngmyFetchSettingsValueViaRest(kNgmyHomeVoteAdSettingsKey);
       if (row != null && row.isNotEmpty) {

@@ -19,6 +19,7 @@ import 'ngmy_ui_lang.dart';
 import 'ngmy_state_picker.dart';
 import 'ngmy_stripe_payments.dart';
 import 'ngmy_upload_shrink.dart';
+import 'ngmy_visible.dart';
 
 // The House Care membership, the post-work sheet, the live job board and the admin list.
 part 'ngmy_house_care_sheets.dart';

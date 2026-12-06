@@ -15,6 +15,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'ngmy_edge_invoke.dart';
 import 'ngmy_push_notifications.dart';
+import 'ngmy_visible.dart';
 
 class NgmySignalAlerts {
   NgmySignalAlerts._();
@@ -28,7 +29,10 @@ class NgmySignalAlerts {
   /// Starts once per app run; calling it again does nothing.
   static void start() {
     if (_timer != null) return;
-    _timer = Timer.periodic(const Duration(seconds: 60), (_) => unawaited(_tick()));
+    // Only while the app is on screen: a phone in a pocket does not ask the server every minute.
+    _timer = Timer.periodic(const Duration(seconds: 60), (_) {
+      if (ngmyScreenVisible()) unawaited(_tick());
+    });
     Future<void>.delayed(const Duration(seconds: 20), () => unawaited(_tick()));
   }
 

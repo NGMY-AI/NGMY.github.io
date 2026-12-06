@@ -7,6 +7,7 @@ import 'ngmy_cashier_storage.dart';
 import 'ngmy_nav.dart';
 import 'ngmy_overlay_guard.dart';
 import 'ngmy_worksheet_helpers.dart';
+import 'ngmy_visible.dart';
 
 bool _cashierAlertOpen = false;
 final Set<String> _cashierSessionAlerted = {};
@@ -23,7 +24,9 @@ void ngmyStartCashierReminderWatcher(String userEmail) {
   _cashierPollTimer?.cancel();
   _cashierPollTimer = Timer.periodic(
     const Duration(seconds: 8),
-    (_) => unawaited(ngmyCheckCashierRemindersNow(userEmail: email)),
+    (_) {
+      if (ngmyScreenVisible()) unawaited(ngmyCheckCashierRemindersNow(userEmail: email));
+    },
   );
   unawaited(ngmyCheckCashierRemindersNow(userEmail: email));
 }

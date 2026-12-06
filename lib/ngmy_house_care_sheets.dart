@@ -605,7 +605,9 @@ class _LiveWorkFeedState extends State<_LiveWorkFeed> with SingleTickerProviderS
   void initState() {
     super.initState();
     _load();
-    _timer = Timer.periodic(const Duration(seconds: 6), (_) => _load());
+    _timer = Timer.periodic(const Duration(seconds: 6), (_) {
+      if (mounted && ngmyScreenVisible(context)) _load();
+    });
   }
 
   @override

@@ -26,8 +26,15 @@ void ngmyInvalidateCloudReachabilityCache() {
   _lastReachable = true;
 }
 
+/// Tests only: when set, [ngmyCanReachCloud] answers this without asking (the speed guard counts the calls the app
+/// would make while online; in a test every request gets an instant refusal, nothing reaches the server).
+@visibleForTesting
+bool? ngmyTestCloudReachable;
+
 /// True when the device reports online and a short Supabase probe succeeds (or recently did).
 Future<bool> ngmyCanReachCloud() async {
+  final forced = ngmyTestCloudReachable;
+  if (forced != null) return forced;
   if (!await ngmyDeviceIsOnline()) {
     _lastReachable = false;
     return false;

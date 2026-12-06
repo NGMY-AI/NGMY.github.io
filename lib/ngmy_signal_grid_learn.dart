@@ -761,7 +761,9 @@ class _NgmySignalGridLearnScreenState extends State<NgmySignalGridLearnScreen> w
         if (mounted) setState(() => _pushOk = v);
       }));
       // Every 20 seconds, so a signal that flips is shown quickly.
-      _timer = Timer.periodic(const Duration(seconds: 20), (_) => unawaited(_refresh()));
+      _timer = Timer.periodic(const Duration(seconds: 20), (_) {
+        if (mounted && ngmyScreenVisible(context)) unawaited(_refresh());
+      });
     }
   }
 

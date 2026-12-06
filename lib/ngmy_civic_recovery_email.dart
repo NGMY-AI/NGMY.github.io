@@ -11,6 +11,7 @@ import 'ngmy_hud_tech_shell.dart';
 import 'ngmy_password_reset_otp.dart';
 import 'ngmy_supabase_auth.dart';
 import 'utils.dart';
+import 'ngmy_visible.dart';
 
 const _kSavedEmailsPref = 'ngmy_saved_login_emails_v1';
 
@@ -317,7 +318,7 @@ class _NgmyCodesInboxPageState extends State<NgmyCodesInboxPage> with WidgetsBin
     WidgetsBinding.instance.addObserver(this);
     _reload();
     _refreshTimer = Timer.periodic(const Duration(seconds: 15), (_) {
-      if (mounted && !_busy) unawaited(_reload(silent: true));
+      if (mounted && !_busy && ngmyScreenVisible(context)) unawaited(_reload(silent: true));
     });
   }
 

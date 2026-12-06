@@ -23,6 +23,10 @@ int _total = 0;
 int _totalAtLastSummary = 0;
 Timer? _summaryTimer;
 
+/// Every request recorded so far, oldest first, as "KIND label via caller" (debug builds and tests only).
+@visibleForTesting
+final List<String> ngmyNetTraceLog = [];
+
 /// Stops the summary timer (it otherwise runs for the whole visit). Used by tests that close the app shell.
 void ngmyNetTraceStop() {
   _summaryTimer?.cancel();
@@ -40,6 +44,7 @@ String _caller() {
         line.contains('ngmy_web_rest_proxy') ||
         line.contains('ngmy_db_relay') ||
         line.contains('package:http/') ||
+        line.contains('<asynchronous suspension>') ||
         line.contains('dart-sdk') ||
         line.contains('dart:')) {
       continue;
@@ -61,6 +66,7 @@ void ngmyNetTrace(String kind, String label) {
   final line = '[net] +${t.toStringAsFixed(1)}s #$_total $key (x$n) via ${_caller()}';
   debugPrint(line);
   ngmyNetTraceSink(line);
+  if (ngmyNetTraceLog.length < 5000) ngmyNetTraceLog.add('$key via ${_caller()}');
   _summaryTimer ??= Timer.periodic(const Duration(seconds: 15), (_) => _summary());
 }
 

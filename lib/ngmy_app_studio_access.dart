@@ -22,6 +22,8 @@ class NgmyAppStudioAccess {
     }
   }
 
+  static DateTime? _lastCloudAt;
+
   static Future<void> hydrate(dynamic config) async {
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -33,8 +35,13 @@ class NgmyAppStudioAccess {
     } catch (e) {
       debugPrint('[app studio access] local hydrate: $e');
     }
+    // The saved copy above is used at once; the server is asked again only when the last answer is more than
+    // 2 minutes old (opening the hub used to ask every time).
+    final last = _lastCloudAt;
+    if (last != null && DateTime.now().difference(last) < const Duration(minutes: 2)) return;
     if (!await ngmyCanReachCloud()) return;
     try {
+      _lastCloudAt = DateTime.now();
       final value = await ngmyDbRelaySettingsFetch(settingsKey, timeout: kNgmyCloudLoadTimeout);
       if (value != null) _apply(config, value);
     } catch (e) {

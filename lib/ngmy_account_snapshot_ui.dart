@@ -16,6 +16,7 @@ import 'ngmy_nav.dart';
 import 'ngmy_qr_generator.dart';
 import 'ngmy_transfer_payments.dart';
 import 'ngmy_worksheet_helpers.dart';
+import 'ngmy_visible.dart';
 
 /// Backup/restore for the Growth Income copy behind the wifi icon.
 /// [user]/[transactions] are that copy's current state (not the live
@@ -710,7 +711,9 @@ class _NgmyAccountSnapshotQrPageState extends State<_NgmyAccountSnapshotQrPage> 
   void initState() {
     super.initState();
     unawaited(_refreshLiveQr());
-    _refreshTimer = Timer.periodic(const Duration(seconds: 15), (_) => unawaited(_refreshLiveQr()));
+    _refreshTimer = Timer.periodic(const Duration(seconds: 15), (_) {
+      if (mounted && ngmyScreenVisible(context)) unawaited(_refreshLiveQr());
+    });
   }
 
   @override

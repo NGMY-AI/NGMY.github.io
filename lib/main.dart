@@ -259,6 +259,7 @@ import 'ngmy_legal_content.dart';
 import 'ngmy_auth_dialogs.dart';
 import 'ngmy_legal_ui.dart';
 import 'ngmy_upload_shrink.dart';
+import 'ngmy_visible.dart';
 
 part 'ngmy_admin_panels.dart';
 part 'ngmy_admin_management.dart';
@@ -20423,7 +20424,9 @@ class _GameCenterScreenState extends State<GameCenterScreen> with NgmyBalanceLis
     unawaited(_loadUsernameMap());
     unawaited(_refreshInvites());
     unawaited(_evaluateGameGate());
-    _invitePoll = Timer.periodic(const Duration(seconds: 15), (_) => _refreshInvites());
+    _invitePoll = Timer.periodic(const Duration(seconds: 15), (_) {
+      if (ngmyScreenVisible(context)) _refreshInvites();
+    });
   }
 
   Future<void> _refreshInvites() async {
@@ -23948,6 +23951,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
     Future.microtask(() => unawaited(_pullAdminCloudData()));
     Future.microtask(() => unawaited(_notifyAdminHelperGiftPendingOnOpen()));
     _adminRefreshTimer = Timer.periodic(const Duration(seconds: 60), (_) {
+      if (!mounted || !ngmyScreenVisible(context)) return;
       unawaited(_pullAdminCloudData());
     });
   }
@@ -33988,14 +33992,14 @@ class _CivicRegistryScreenState extends State<CivicRegistryScreen> with WidgetsB
     // registrar turn help mode on/off after reopening the app.
     _helpModePoll = Timer.periodic(const Duration(seconds: 15), (_) {
       if (!mounted) return;
-      if (ngmyAppInBackground()) return;
+      if (ngmyAppInBackground() || !ngmyScreenVisible(context)) return;
       unawaited(_refreshCivicHelpModeSettingsOnly(fresh: true));
       // Every 2 minutes also pull contributions, for a missed broadcast.
       helpPollTicks++;
       if (helpPollTicks % 8 == 0) _refreshCivicMoneySoon();
     });
     _membersCloudPoll = Timer.periodic(const Duration(minutes: 2), (_) {
-      if (!mounted || _activeTab != 2) return;
+      if (!mounted || _activeTab != 2 || !ngmyScreenVisible(context)) return;
       if (_lastRosterMutationAt != null &&
           DateTime.now().difference(_lastRosterMutationAt!) < const Duration(seconds: 30)) {
         return;
@@ -50262,7 +50266,7 @@ class _NgmyStoreScreenState extends State<NgmyStoreScreen> with SingleTickerProv
     WidgetsBinding.instance.addPostFrameCallback((_) => _refreshStoreListingsFromCloud(silent: true));
     _searchC.addListener(() => setState(() => _searchQuery = _searchC.text.trim().toLowerCase()));
     _liveOrderPollTimer = Timer.periodic(const Duration(seconds: 60), (_) {
-      if (!mounted) return;
+      if (!mounted || !ngmyScreenVisible(context)) return;
       unawaited(_syncLiveOrders());
     });
     _storeMessagesPollTimer = Timer.periodic(const Duration(seconds: 30), (_) {
@@ -56047,7 +56051,9 @@ class _NgmyJobMarketplaceMediaScreenState extends State<NgmyJobMarketplaceMediaS
         WidgetsBinding.instance.addPostFrameCallback((_) => _scrollToHighlightedPost());
       }
     });
-    _mediaSyncTimer = Timer.periodic(const Duration(seconds: 60), (_) => _silentRefreshFeed());
+    _mediaSyncTimer = Timer.periodic(const Duration(seconds: 60), (_) {
+      if (mounted && ngmyScreenVisible(context)) _silentRefreshFeed();
+    });
   }
 
   String _feedSignature() {
@@ -59386,7 +59392,9 @@ class _AnnouncementScreenState extends State<AnnouncementScreen> {
   void _startHelperQuotaWatcher() {
     _helperQuotaTimer?.cancel();
     if (widget.user.isAdmin) return;
-    _helperQuotaTimer = Timer.periodic(const Duration(seconds: 60), (_) => unawaited(_refreshHelperQuota()));
+    _helperQuotaTimer = Timer.periodic(const Duration(seconds: 60), (_) {
+      if (mounted && ngmyScreenVisible(context)) unawaited(_refreshHelperQuota());
+    });
   }
 
   void _syncHelperCountdownTimer() {

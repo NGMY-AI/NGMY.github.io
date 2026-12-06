@@ -52,20 +52,30 @@ class NgmyPhoneRequiredGate extends StatefulWidget {
   State<NgmyPhoneRequiredGate> createState() => _NgmyPhoneRequiredGateState();
 }
 
-class _NgmyPhoneRequiredGateState extends State<NgmyPhoneRequiredGate> {
-  Timer? _timer;
+class _NgmyPhoneRequiredGateState extends State<NgmyPhoneRequiredGate> with WidgetsBindingObserver {
+  DateTime? _lastAsked;
 
   @override
   void initState() {
     super.initState();
-    // The phone lives in the account in the cloud: fetch it when the app opens and keep checking, so every
-    // device shows the same number and a number typed on another phone appears here too.
+    // The phone lives in the account in the cloud: fetch it when the app opens, and again when you come back to the
+    // app (a number typed on another phone then appears here too). It used to ask every 2 minutes while the app sat
+    // open: one server read per phone every 2 minutes, which with many users is a lot of load for nothing.
+    WidgetsBinding.instance.addObserver(this);
     WidgetsBinding.instance.addPostFrameCallback((_) => _resolve());
-    _timer = Timer.periodic(const Duration(minutes: 2), (_) => _resolve());
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed) return;
+    final last = _lastAsked;
+    if (last != null && DateTime.now().difference(last) < const Duration(minutes: 2)) return;
+    _resolve();
   }
 
   Future<void> _resolve() async {
     if (!mounted) return;
+    _lastAsked = DateTime.now();
     try {
       await widget.onResolvePhoneFromCloud?.call();
     } catch (_) {}
@@ -73,7 +83,7 @@ class _NgmyPhoneRequiredGateState extends State<NgmyPhoneRequiredGate> {
 
   @override
   void dispose() {
-    _timer?.cancel();
+    WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
 

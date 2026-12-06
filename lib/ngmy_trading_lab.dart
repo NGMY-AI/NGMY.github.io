@@ -9,6 +9,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import 'ngmy_edge_invoke.dart';
+import 'ngmy_visible.dart';
 
 const _kSymbols = ['BTC-USD', 'ETH-USD', 'SOL-USD', 'XRP-USD', 'DOGE-USD', 'LTC-USD', 'ADA-USD'];
 const _kTimeframes = {60: '1m', 300: '5m', 900: '15m', 3600: '1h'};
@@ -49,7 +50,9 @@ class _NgmyTradingLabScreenState extends State<NgmyTradingLabScreen> {
     super.initState();
     unawaited(_loadSummary());
     unawaited(_analyze());
-    _refresh = Timer.periodic(const Duration(seconds: 30), (_) => unawaited(_loadSummary()));
+    _refresh = Timer.periodic(const Duration(seconds: 30), (_) {
+      if (mounted && ngmyScreenVisible(context)) unawaited(_loadSummary());
+    });
   }
 
   @override

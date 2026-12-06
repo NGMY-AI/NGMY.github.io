@@ -55,6 +55,33 @@ owner asks for that exact change.
 15. **Ask the server only while something is waiting.** Help & Services checks every 5 seconds only while a card
     payment is pending, using a one-shot timer that is cancelled in `dispose`. *(checked)*
 
+## Server calls (the app must stay fast with a million users)
+
+Every request below is multiplied by the number of users, so one extra read per phone per minute is about 17,000
+reads a second at a million users. `test/ngmy_perf_home_guard_test.dart` counts the real requests the app makes, with
+the app told it is online and every request refused, so nothing reaches the server.
+
+A. **Load only what is open.** Opening the app asks only for home (at most 6 requests). Opening a bottom tab asks
+   at most 3, and only for that tab. *(checked)*
+B. **Nothing while idle.** Sitting on home, or on any menu, for 2½ minutes makes no request at all. *(checked)*
+C. **Keep what was loaded, for a short while.** Re-opening a menu shows what it already has. It asks again only
+   when the last answer is old: home cards after 90 seconds, the vote-ad campaign and the app-studio switch after
+   2 minutes. Opening a tab again straight away makes no request. Saving from this phone forgets the kept copy.
+   *(checked)*
+D. **Opening a menu never writes to the server.** Communicate used to run the admin's full settings save on every
+   open, from every phone. Now only the admin saves the tidied advisor list. The referral entry is sent only when
+   it changed, or once a day. *(checked)*
+E. **A repeating check skips its turn when nobody can see it.** Call `ngmyScreenVisible(context)` from
+   `lib/ngmy_visible.dart` first: the app must be on screen and that page not covered. Any file that polls the
+   server every 2 minutes or more often must do this. The only exception is the file-transfer heartbeat during a
+   transfer. *(checked)*
+F. **Check things when the app comes back, not on a clock.** The phone-number check runs when the app opens and when
+   you return to it (at most once every 2 minutes), not every 2 minutes while idle. *(checked)*
+G. **Live updates (realtime) only where needed.** Realtime is admin-only today and pauses when the app is hidden.
+   Keep it that way.
+H. **Lists that grow with users are paged**, and queries filter on indexed columns (email, id, key). Never download
+   a whole table to the phone.
+
 ## Loading
 
 16. **Big screens are deferred imports** (`deferred as`), opened through `NgmyDeferred` and added to

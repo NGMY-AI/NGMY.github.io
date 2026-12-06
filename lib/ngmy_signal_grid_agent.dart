@@ -15,6 +15,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'ngmy_edge_invoke.dart';
 import 'ngmy_push_notifications.dart';
 import 'ngmy_signal_alerts.dart';
+import 'ngmy_visible.dart';
 
 part 'ngmy_signal_grid_learn.dart';
 part 'ngmy_signal_grid_quiz.dart';
@@ -78,7 +79,9 @@ class _NgmySignalGridAgentScreenState extends State<NgmySignalGridAgentScreen> {
     unawaited(_reload(live: false).then((_) {
       if (mounted) unawaited(_reload(live: true));
     }));
-    _timer = Timer.periodic(const Duration(seconds: 60), (_) => unawaited(_reload(live: true)));
+    _timer = Timer.periodic(const Duration(seconds: 60), (_) {
+      if (mounted && ngmyScreenVisible(context)) unawaited(_reload(live: true));
+    });
   }
 
   static const _cacheKey = 'ngmy_signal_grid_status_cache';

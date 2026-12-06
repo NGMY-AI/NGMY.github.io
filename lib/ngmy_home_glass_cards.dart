@@ -591,9 +591,21 @@ String homeCardsDeckFingerprint(List<NgmySpendingEntry> cards) {
   return buf.toString();
 }
 
+/// The cards last read from the server for each account, and when. Going back to home within 90 seconds uses them
+/// instead of downloading them again; saving cards from this phone forgets them (see [pushSavedHomeCardsToCloud]).
+final Map<String, (DateTime, List<NgmySpendingEntry>)> _homeCardsFetched = {};
+
 Future<List<NgmySpendingEntry>?> fetchHomeCardsFromCloud(String userEmail) async {
   final email = userEmail.toLowerCase().trim();
   if (email.isEmpty) return null;
+  final kept = _homeCardsFetched[email];
+  if (kept != null && DateTime.now().difference(kept.$1) < const Duration(seconds: 90)) return List.of(kept.$2);
+  final cards = await _fetchHomeCardsNow(email);
+  if (cards != null) _homeCardsFetched[email] = (DateTime.now(), List.of(cards));
+  return cards;
+}
+
+Future<List<NgmySpendingEntry>?> _fetchHomeCardsNow(String email) async {
   try {
     final rows = await ngmyDbRelaySelect(
       'home_cards',
@@ -646,6 +658,7 @@ Future<bool> pushSavedHomeCardsToCloud(String userEmail, List<NgmySpendingEntry>
       timeout: kNgmyCloudWriteTimeout,
     );
     if (!ok) throw Exception('relay upsert failed');
+    _homeCardsFetched.remove(email);
     return true;
   } catch (e) {
     if (_homeCardsTableMissing(e)) {

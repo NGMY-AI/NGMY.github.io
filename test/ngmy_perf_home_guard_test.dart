@@ -10,6 +10,7 @@ import 'package:ngmy/ngmy_helper_alarm_watcher.dart';
 import 'package:ngmy/ngmy_item_reminder_service.dart';
 import 'package:ngmy/ngmy_medicine_reminder_service.dart';
 import 'package:ngmy/ngmy_net_trace.dart';
+import 'package:ngmy/ngmy_network_resilience.dart';
 
 // Speed guard for the home screen and the bottom tabs (see PERFORMANCE_RULES.md). Opens the real app shell with an
 // empty account, taps every bottom tab, and counts what keeps rebuilding while nobody touches the phone. A screen that
@@ -103,6 +104,72 @@ void main() {
       FlutterError.onError = onError;
     }
   });
+
+  testWidgets('menus only ask the server for what is open, and nothing while idle', (tester) async {
+    // The app is told it is online; in a test every request gets an instant refusal, so nothing reaches the server.
+    // Each request is counted where it leaves the app (lib/ngmy_net_trace.dart).
+    final onError = FlutterError.onError;
+    FlutterError.onError = (d) {
+      if (d.exceptionAsString().contains('overflowed')) return;
+      onError?.call(d);
+    };
+    ngmyTestCloudReachable = true;
+    try {
+      await _serverCalls(tester);
+    } finally {
+      ngmyTestCloudReachable = null;
+      FlutterError.onError = onError;
+    }
+  });
+}
+
+/// Lets [seconds] of app time pass, letting real background work (refused requests) finish as it goes.
+Future<void> _wait(WidgetTester tester, int seconds) async {
+  for (var i = 0; i < seconds; i++) {
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 30)));
+    await tester.pump(const Duration(seconds: 1));
+  }
+}
+
+Future<void> _serverCalls(WidgetTester tester) async {
+  ngmyNetTraceLog.clear();
+  await _openShell(tester);
+  await _wait(tester, 20);
+  final startup = List.of(ngmyNetTraceLog);
+  // ignore: avoid_print
+  print('startup: ${startup.length} requests');
+  expect(startup.length, lessThanOrEqualTo(6), reason: 'opening the app asks only for home: $startup');
+
+  ngmyNetTraceLog.clear();
+  await _wait(tester, 150);
+  expect(ngmyNetTraceLog, isEmpty, reason: 'nothing may be asked while the app sits on home (a phone in a pocket)');
+
+  final bar = tester.getRect(find.byType(NgmySculptedBottomNavFrame).first);
+  Future<List<String>> open(int k) async {
+    ngmyNetTraceLog.clear();
+    await tester.tapAt(Offset(bar.left + bar.width * (k + 0.5) / 7, bar.center.dy));
+    await _wait(tester, 6);
+    return List.of(ngmyNetTraceLog);
+  }
+
+  for (var k = 1; k < 7; k++) {
+    final calls = await open(k);
+    // ignore: avoid_print
+    print('bottom tab $k: ${calls.length} requests');
+    expect(calls.length, lessThanOrEqualTo(3), reason: 'opening bottom tab $k loads only what it shows: $calls');
+    // Opening a menu never saves anything to the server (the referral entry is the one exception: it is sent until it
+    // has once arrived, then once a day; here every request is refused, so it is tried each time).
+    final writes = calls.where((c) => c.contains(' op=up') || c.contains(' op=i') || c.contains(' op=d')).where((c) => !c.contains('key=d16'));
+    expect(writes, isEmpty, reason: 'opening bottom tab $k wrote to the server: $writes');
+  }
+  // Opened again straight away, a menu uses what it already has.
+  await open(2);
+  expect(await open(3), isEmpty, reason: 'bottom tab 3 opened again within a minute asked the server again');
+
+  ngmyNetTraceLog.clear();
+  await _wait(tester, 150);
+  expect(ngmyNetTraceLog, isEmpty, reason: 'nothing may be asked while the app sits on a menu');
+  await _closeShell(tester);
 }
 
 Future<void> _homeAndTabs(WidgetTester tester) async {

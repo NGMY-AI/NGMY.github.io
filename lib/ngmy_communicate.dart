@@ -2991,7 +2991,10 @@ class _NgmyCommunicateWorldScreenState extends State<NgmyCommunicateWorldScreen>
     _floatCtrl = AnimationController(vsync: this, duration: const Duration(milliseconds: 3200))..repeat(reverse: true);
     if (ngmyNormalizeAdvisorRosterInConfig(widget.config)) {
       unawaited(NgmyCommunicateAvatarCache.persistConfigProfilesLocally(widget.config));
-      unawaited(widget.onPersistConfig?.call() ?? Future<bool>.value(false));
+      // Only the admin saves the tidied list for everyone. Before, opening this tab on any phone ran the admin's full
+      // save of the whole app settings (several writes, plus the loan lists), on every open: heavy for one tap, and
+      // with many users all of them writing the same shared settings.
+      if (_isAdmin) unawaited(widget.onPersistConfig?.call() ?? Future<bool>.value(false));
     }
     unawaited(_prepAvatars());
     unawaited(_warmAiKey());

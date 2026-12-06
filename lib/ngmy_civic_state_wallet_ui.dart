@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'ngmy_civic_state_wallet.dart';
 import 'ngmy_light_notice_dialog.dart';
 import 'ngmy_nav.dart';
+import 'ngmy_visible.dart';
 
 class _WalletTone {
   _WalletTone(this.isDark);
@@ -164,7 +165,7 @@ class _NgmyCivicStateWalletScreenState extends State<NgmyCivicStateWalletScreen>
     NgmyCivicWalletRefresh.addListener(_reload);
     unawaited(_refreshCloud());
     _livePoll = Timer.periodic(const Duration(seconds: 15), (_) {
-      if (!mounted) return;
+      if (!mounted || !ngmyScreenVisible(context)) return;
       _reload();
       final last = _lastCloudRefreshAt;
       if (last == null || DateTime.now().difference(last) >= const Duration(seconds: 5)) {

@@ -129,6 +129,39 @@ void main() {
       }
     });
 
+    test('a repeating check that asks the server skips its turn when nobody can see the screen', () {
+      // Work for screens that are not open (the app in a pocket, a page covered by another) made the app lag, and with
+      // a million users every such check is a million requests for nothing. Use ngmyScreenVisible (lib/ngmy_visible.dart).
+      // The file transfer keeps its short heartbeat while a transfer is running, on purpose.
+      const allowed = {'lib/ngmy_transfer_rendezvous.dart'};
+      final net = RegExp(r'ngmyDbRelay|ngmyEdgeInvoke|Supabase\.instance|supabase\.from|ngmyFetchSettings|ngmyUpsertSettings|http\.(get|post)\(');
+      final every = RegExp(r'Timer\.periodic\(\s*(const )?Duration\((seconds|minutes|milliseconds): (\d+)\)');
+      final checks = RegExp(r'ngmyScreenVisible|ngmyAppInBackground|lifecycleState|AppLifecycleState');
+      final bad = <String>[];
+      for (final f in _libFiles()) {
+        final src = _read(f.path);
+        if (allowed.contains(_rel(f)) || !net.hasMatch(src) || checks.hasMatch(src)) continue;
+        final often = every.allMatches(src).where((m) {
+          final n = int.parse(m.group(3)!);
+          final secs = switch (m.group(2)) { 'minutes' => n * 60.0, 'seconds' => n * 1.0, _ => n / 1000 };
+          return secs <= 120;
+        });
+        if (often.isNotEmpty) bad.add(_rel(f));
+      }
+      expect(bad, isEmpty);
+    });
+
+    test('the phone number is checked when the app opens or comes back, not on a timer', () {
+      final src = _read('lib/ngmy_phone_required_gate.dart');
+      expect(src.contains('Timer.periodic('), isFalse, reason: 'one server read per phone every 2 minutes while idle');
+      expect(src.contains('didChangeAppLifecycleState'), isTrue);
+    });
+
+    test('opening Communicate never saves the shared app settings from a normal user phone', () {
+      final src = _read('lib/ngmy_communicate.dart');
+      expect(src.contains('if (_isAdmin) unawaited(widget.onPersistConfig?.call()'), isTrue);
+    });
+
     test('Help and Services only asks the server while a payment is waiting', () {
       final src = _read('lib/ngmy_help_services.dart');
       expect(src.contains('Timer.periodic('), isFalse, reason: 'its check is a one-shot timer started only while a payment is waiting');

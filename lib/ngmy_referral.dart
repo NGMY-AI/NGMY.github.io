@@ -239,16 +239,32 @@ Future<void> ngmyRegisterReferralCodesForUser(dynamic user) async {
   final value = _indexValueForUser(user);
   final email = (value['email'] ?? '').toString().trim();
   if (email.isEmpty) return;
+  // Sent again only when it changed, or once a day: it used to be written to the server every time the profile tab
+  // was opened, by every user, with the same values.
+  final sig = jsonEncode(value);
+  final sentKey = 'ngmy_refcode_sent_${email.toLowerCase()}';
+  SharedPreferences? prefs;
   try {
+    prefs = await SharedPreferences.getInstance();
+    final last = prefs.getString(sentKey) ?? '';
+    final bar = last.indexOf('|');
+    if (bar > 0) {
+      final at = DateTime.fromMillisecondsSinceEpoch(int.tryParse(last.substring(0, bar)) ?? 0);
+      if (last.substring(bar + 1) == sig && DateTime.now().difference(at) < const Duration(hours: 24)) return;
+    }
+  } catch (_) {}
+  try {
+    var allOk = true;
     for (final code in ngmyReferralCodesForEmail(email)) {
       final normalized = ngmyNormalizeReferralCode(code);
       if (normalized.isEmpty) continue;
-      await ngmyDbRelaySettingsUpsert(
+      allOk = await ngmyDbRelaySettingsUpsert(
         _referralIndexKey(normalized),
         {...value, 'referralCode': normalized},
         timeout: kNgmyCloudWriteTimeout,
-      );
+      ) && allOk;
     }
+    if (allOk) await prefs?.setString(sentKey, '${DateTime.now().millisecondsSinceEpoch}|$sig');
   } catch (e) {
     debugPrint('[referral] register index: $e');
   }
