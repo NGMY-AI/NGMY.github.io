@@ -139,7 +139,7 @@
 
   <script>
     (function () {
-      var embedded = '20261206205909';
+      var embedded = '20261206210457';
       var base = window.__NGMY_BASE_PATH__ || '/';
       var KEY = 'ngmy_deploy_id';
       function forceRefreshForBuild(serverBuild, opts) {
@@ -960,7 +960,7 @@
 
       var KEY = "ngmy_deploy_id";
 
-      var CURRENT = "20261206205909";
+      var CURRENT = "20261206210457";
 
       function showError(msg) {
 
@@ -1177,7 +1177,7 @@
 
   <script>
     (function () {
-      var deployId = '20261206205909';
+      var deployId = '20261206210457';
       var loadAttempts = 0;
       var swScope = window.__NGMY_BASE_PATH__ || '/';
       var cacheBootActive = false;
@@ -1690,8 +1690,47 @@
     })();
   </script>
 
-  <script type="module" src="ngmy_studio_fast_export.js?v=20261206205909"></script>
+  <script type="module" src="ngmy_studio_fast_export.js?v=20261206210457"></script>
   <script src="ngmy_voice_capture.js"></script>
+
+  <!-- Top edge colour for iPhone Safari (iOS 26 and later). Safari no longer uses theme-color: it colours the strip
+       under the clock from an opaque, full-width fixed element touching the top edge, and when there is none it
+       softly blurs whatever is under the clock. This strip gives it the app's own background colour instead. It is
+       fixed (out of the page flow), lets every tap through, sits 7px above the screen so only 5px show, and moves
+       nothing. It is separate from the page sizing above and from the head meta settings. -->
+  <style>
+    #ngmy-top-edge { display: none; }
+    @supports (-webkit-touch-callout: none) {
+      #ngmy-top-edge {
+        display: block;
+        position: fixed;
+        top: -7px;
+        left: 0;
+        width: 100%;
+        height: 12px;
+        z-index: 2147483000;
+        pointer-events: none;
+        background-color: #121212;
+      }
+      html.ngmy-app-light #ngmy-top-edge { background-color: #ffffff; }
+    }
+  </style>
+  <div id="ngmy-top-edge" aria-hidden="true"></div>
+  <script>
+    (function () {
+      // Safari keeps the colour it first read from the strip, so when the app switches light/dark the strip is put
+      // back as a fresh copy and Safari reads the new colour.
+      var root = document.documentElement;
+      var light = root.classList.contains('ngmy-app-light');
+      new MutationObserver(function () {
+        var now = root.classList.contains('ngmy-app-light');
+        if (now === light) return;
+        light = now;
+        var strip = document.getElementById('ngmy-top-edge');
+        if (strip) strip.replaceWith(strip.cloneNode(true));
+      }).observe(root, { attributes: true, attributeFilter: ['class'] });
+    })();
+  </script>
 
 </body>
 
