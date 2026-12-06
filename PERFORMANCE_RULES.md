@@ -31,14 +31,6 @@ owner asks for that exact change.
    stretched, soft picture and the top of every screen looked blurred on iPhone. Do not remove it; it changes no
    size. *(checked)*
 
-7c. **Nothing important in the band iPhone Safari blurs.** iPhone Safari softly blurs the page under the clock and
-   about 34 points below it. This is the phone's own effect; the app draws no blur there, and a guard checks that.
-   On iPhone Safari, the app shell (`NgmyTopClear` in `lib/ngmy_top_clear.dart`) tells its pages the top of the
-   screen is 34 points lower, so titles and top buttons start below the band. Use `MediaQuery.paddingOf(context).top`
-   for a header's top space and it works by itself. `test/ngmy_perf_home_guard_test.dart` checks that no text or icon
-   of home or a bottom tab sits in the band. Do not change the head meta settings in `web/index.html` for this.
-   *(checked)*
-
 ## Rebuilding
 
 7. **Never call `setState` on a whole page from a per-frame callback** (`FrameLoop`, a ticker, an animation

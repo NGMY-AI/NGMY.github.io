@@ -54,7 +54,6 @@ import 'ngmy_admin_game_timers.dart';
 import 'ngmy_clock_day.dart';
 import 'ngmy_offline_icons.dart' show NgmyOfflineGlyphWarmup, ngmyLoadEmojiFontLater;
 import 'ngmy_crisp_frames.dart';
-import 'ngmy_top_clear.dart';
 import 'ngmy_modern_chat_icon.dart';
 import 'ngmy_arcade_catalog.dart';
 import 'ngmy_arcade_host.dart';
@@ -18859,9 +18858,8 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
           child: Stack(
             clipBehavior: Clip.none,
             children: [
-              // On iPhone Safari the page headers start below the band the phone blurs (see NgmyTopClear).
               Positioned.fill(
-                child: NgmyTopClear(child: _idx == 0
+                child: _idx == 0
                     ? _buildHomeTabWidget()
                     : Builder(
                         builder: (context) {
@@ -18885,7 +18883,7 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
                             ],
                           );
                         },
-                      )),
+                      ),
               ),
               Positioned(
                 left: 15,

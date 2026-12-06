@@ -1,7 +1,4 @@
-import 'dart:io';
-
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:ngmy/main.dart' as app;
@@ -14,7 +11,6 @@ import 'package:ngmy/ngmy_item_reminder_service.dart';
 import 'package:ngmy/ngmy_medicine_reminder_service.dart';
 import 'package:ngmy/ngmy_net_trace.dart';
 import 'package:ngmy/ngmy_network_resilience.dart';
-import 'package:ngmy/ngmy_top_clear.dart';
 
 // Speed guard for the home screen and the bottom tabs (see PERFORMANCE_RULES.md). Opens the real app shell with an
 // empty account, taps every bottom tab, and counts what keeps rebuilding while nobody touches the phone. A screen that
@@ -113,22 +109,6 @@ List<String> _blursOverTop(WidgetTester tester, String where) {
   return hits;
 }
 
-/// Every text or icon whose top is inside the top [band] points (it would sit in the blurred band).
-List<String> _textInBand(WidgetTester tester, String where, double band) {
-  final hits = <String>[];
-  void visit(RenderObject r) {
-    if (r is RenderParagraph && r.hasSize && r.size.height > 1) {
-      final y = r.localToGlobal(Offset.zero).dy;
-      if (y < band && y + r.size.height > 0) hits.add('$where: "${r.text.toPlainText().trim()}" at ${y.toStringAsFixed(0)}');
-    }
-    r.visitChildren(visit);
-  }
-  for (final v in tester.binding.renderViews) {
-    visit(v);
-  }
-  return hits;
-}
-
 void main() {
   // Saved settings start empty, as on a new phone (no plugin is there in a test).
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -175,45 +155,6 @@ void main() {
     } finally {
       FlutterError.onError = onError;
     }
-  });
-
-  testWidgets('on iPhone Safari the titles and top buttons start below the band the phone blurs', (tester) async {
-    // iPhone Safari softly blurs the page under the clock and a little below it (its own effect, not the app's). The
-    // headers of home and every bottom tab must start below that band: the status bar plus kNgmySafariTopBlurDepth.
-    final onError = FlutterError.onError;
-    FlutterError.onError = (d) {
-      if (d.exceptionAsString().contains('overflowed')) return;
-      onError?.call(d);
-    };
-    ngmyTopClearForce = true;
-    try {
-      tester.view.physicalSize = const Size(1290, 2796);
-      tester.view.devicePixelRatio = 3;
-      tester.view.padding = const FakeViewPadding(top: 177, bottom: 102);
-      addTearDown(tester.view.reset);
-      const band = 59 + kNgmySafariTopBlurDepth; // 93 points on this phone, as measured on the owner's screenshots
-      await _openShell(tester, keepSize: true);
-      final bad = <String>[..._textInBand(tester, 'home', band)];
-      final bar = tester.getRect(find.byType(NgmySculptedBottomNavFrame).first);
-      for (var k = 1; k < 7; k++) {
-        await tester.tapAt(Offset(bar.left + bar.width * (k + 0.5) / 7, bar.center.dy));
-        for (var i = 0; i < 6; i++) {
-          await tester.pump(const Duration(milliseconds: 500));
-        }
-        bad.addAll(_textInBand(tester, 'bottom tab $k', band));
-      }
-      expect(bad, isEmpty, reason: 'a title or icon inside the band iPhone Safari blurs looks soft');
-      await _closeShell(tester);
-    } finally {
-      ngmyTopClearForce = null;
-      FlutterError.onError = onError;
-    }
-  });
-
-  test('the app shell keeps its pages below the band iPhone Safari blurs', () {
-    final main = File('lib/main.dart').readAsStringSync();
-    expect(main, contains('child: NgmyTopClear(child: _idx == 0'));
-    expect(kNgmySafariTopBlurDepth, greaterThanOrEqualTo(34));
   });
 
   testWidgets('menus only ask the server for what is open, and nothing while idle', (tester) async {
