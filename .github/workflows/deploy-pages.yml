@@ -87,7 +87,7 @@ jobs:
       - name: Guard the app speed
         run: |
           set -e
-          flutter test test/ngmy_perf_guard_test.dart test/ngmy_perf_home_guard_test.dart test/ngmy_screen_once_test.dart test/ngmy_deferred_warm_test.dart
+          flutter test test/ngmy_perf_guard_test.dart test/ngmy_perf_home_guard_test.dart test/ngmy_screen_once_test.dart test/ngmy_deferred_warm_test.dart test/ngmy_billboard_camera_test.dart
 
       - name: Build web and sync docs/
         run: |

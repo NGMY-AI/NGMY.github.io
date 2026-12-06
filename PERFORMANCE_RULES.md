@@ -25,6 +25,12 @@ owner asks for that exact change.
    too much memory is closed by the browser and reloads to the home screen. *(checked)*
 6. **No `BackdropFilter` blur except in `ngmy_platform_graphics.dart`**, which turns it off on the web. *(checked)*
 
+7b. **A still screen must stay sharp.** Screens that sit still draw no frames, which is what makes them fast. On the
+   web, `ngmyKeepCrispOnWeb()` (`lib/ngmy_crisp_frames.dart`, started in `main()`) asks for a few fresh frames
+   whenever the page is resized, shown again, turned, or changes screen scale. Without it, the browser kept a
+   stretched, soft picture and the top of every screen looked blurred on iPhone. Do not remove it; it changes no
+   size. *(checked)*
+
 ## Rebuilding
 
 7. **Never call `setState` on a whole page from a per-frame callback** (`FrameLoop`, a ticker, an animation

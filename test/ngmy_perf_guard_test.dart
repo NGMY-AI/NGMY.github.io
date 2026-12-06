@@ -183,6 +183,19 @@ void main() {
     });
   });
 
+  group('a still screen stays sharp', () {
+    test('after the page is resized or shown again, the web app draws a fresh frame', () {
+      // A still screen draws nothing (that is what made it fast). The browser can then keep a stretched, soft picture
+      // after it comes back from the background or its bars move: the top of every screen looked blurred on iPhone.
+      expect(_read('lib/main.dart'), contains('ngmyKeepCrispOnWeb();'));
+      final web = _read('lib/ngmy_crisp_frames_web.dart');
+      for (final event in ["'resize'", "'pageshow'", "'visibilitychange'", "'orientationchange'"]) {
+        expect(web, contains(event));
+      }
+      expect(web, contains('scheduleForcedFrame()'));
+    });
+  });
+
   group('no blur over the app', () {
     test('BackdropFilter only in the one helper that turns it off on the web', () {
       final bad = [

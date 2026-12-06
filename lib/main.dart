@@ -53,6 +53,7 @@ import 'ngmy_admin_alerts.dart';
 import 'ngmy_admin_game_timers.dart';
 import 'ngmy_clock_day.dart';
 import 'ngmy_offline_icons.dart' show NgmyOfflineGlyphWarmup, ngmyLoadEmojiFontLater;
+import 'ngmy_crisp_frames.dart';
 import 'ngmy_modern_chat_icon.dart';
 import 'ngmy_arcade_catalog.dart';
 import 'ngmy_arcade_host.dart';
@@ -726,6 +727,9 @@ void main() async {
   // The emoji font is fetched once the app is already showing (it no longer holds up the first screen).
   if (kIsWeb) {
     Future<void>.delayed(const Duration(seconds: 3), ngmyLoadEmojiFontLater);
+    // A still screen draws nothing (fast), so after the page is resized or shown again a fresh frame is asked for:
+    // otherwise the browser could keep a stretched, soft picture at the top of the screen.
+    ngmyKeepCrispOnWeb();
   }
 }
 
