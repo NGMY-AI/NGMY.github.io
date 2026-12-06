@@ -17,10 +17,12 @@ import 'package:ngmy/ngmy_network_resilience.dart';
 // is rebuilt again and again while it just sits there makes every menu feel slow and drains the battery: the NGMY badge
 // on home did that 60 times a second, and the Communicate background about 6,400 widgets a second.
 
-Future<void> _openShell(WidgetTester tester) async {
-  tester.view.physicalSize = const Size(1170, 2532);
-  tester.view.devicePixelRatio = 3;
-  addTearDown(tester.view.reset);
+Future<void> _openShell(WidgetTester tester, {bool keepSize = false}) async {
+  if (!keepSize) {
+    tester.view.physicalSize = const Size(1170, 2532);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+  }
   final user = app.UserData(email: 'perf-guard@example.test', username: 'Guard');
   await tester.pumpWidget(
     MaterialApp(
@@ -86,6 +88,27 @@ Future<(int, int)> _idleSecond(WidgetTester tester) async {
   return (rebuilds, frames);
 }
 
+/// Every blur, frosted glass or filter layer whose top edge is in the top 240 points of the screen (status bar and
+/// page title), with the widgets that made it.
+List<String> _blursOverTop(WidgetTester tester, String where) {
+  final hits = <String>[];
+  void visit(RenderObject r) {
+    final t = r.runtimeType.toString();
+    if (r is RenderBox && r.hasSize && r.size.height > 1 && (t.contains('BackdropFilter') || t.contains('ImageFilter'))) {
+      final y = r.localToGlobal(Offset.zero).dy;
+      if (y < 240) {
+        final c = r.debugCreator;
+        hits.add('$where: $t at ${y.toStringAsFixed(0)} <= ${c is DebugCreator ? c.element.debugGetCreatorChain(6) : ''}');
+      }
+    }
+    r.visitChildren(visit);
+  }
+  for (final v in tester.binding.renderViews) {
+    visit(v);
+  }
+  return hits;
+}
+
 void main() {
   // Saved settings start empty, as on a new phone (no plugin is there in a test).
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -100,6 +123,35 @@ void main() {
     };
     try {
       await _homeAndTabs(tester);
+    } finally {
+      FlutterError.onError = onError;
+    }
+  });
+
+  testWidgets('nothing blurs the top of home or the bottom tabs (the title and the round buttons stay sharp)', (tester) async {
+    final onError = FlutterError.onError;
+    FlutterError.onError = (d) {
+      if (d.exceptionAsString().contains('overflowed')) return;
+      onError?.call(d);
+    };
+    try {
+      // An iPhone 15 Pro Max: 430 by 932 points, three pixels a point, with the clock and the home bar.
+      tester.view.physicalSize = const Size(1290, 2796);
+      tester.view.devicePixelRatio = 3;
+      tester.view.padding = const FakeViewPadding(top: 177, bottom: 102);
+      addTearDown(tester.view.reset);
+      await _openShell(tester, keepSize: true);
+      final bad = <String>[..._blursOverTop(tester, 'home')];
+      final bar = tester.getRect(find.byType(NgmySculptedBottomNavFrame).first);
+      for (var k = 1; k < 7; k++) {
+        await tester.tapAt(Offset(bar.left + bar.width * (k + 0.5) / 7, bar.center.dy));
+        for (var i = 0; i < 6; i++) {
+          await tester.pump(const Duration(milliseconds: 500));
+        }
+        bad.addAll(_blursOverTop(tester, 'bottom tab $k'));
+      }
+      expect(bad, isEmpty, reason: 'a blur or frosted layer over the top band makes the title and buttons look soft');
+      await _closeShell(tester);
     } finally {
       FlutterError.onError = onError;
     }

@@ -680,30 +680,75 @@ String billboardShotName(double secs) {
 }
 
 /// The ways the camera can move during the 30 second shot, chosen with the Camera button: (id, emoji, name, what it does).
+/// Every move follows the same 30 second clock, so changing the move in the middle of a show carries on from the same second.
 const List<(String, String, String, String)> kBillboardCameraMoves = [
   ('drone', '🚁', 'Drone tour', 'Flies round every board: dives, whips past and rises up.'),
-  ('glide', '🕊️', 'Slow glide', 'Drifts slowly across the front of the boards, calm and steady.'),
+  ('crane', '🏗️', 'Crane rise', 'Starts low at the ground and rises high like a film crane, tilting down.'),
+  ('vertigo', '🌀', 'Dolly zoom', 'The vertigo shot: the camera moves in while the lens zooms out.'),
+  ('whip', '💨', 'Whip pan', 'Holds on a board, then whips fast to the next one.'),
+  ('fpv', '🛸', 'FPV dive', 'A racing drone: dives from the sky, skims the boards and pulls up.'),
+  ('helix', '🧬', 'Spiral rise', 'Circles round and round while climbing higher and wider.'),
+  ('hero', '🦸', 'Low hero sweep', 'Low to the ground looking up, sweeping across the front.'),
+  ('truck', '🎞️', 'Parallax truck', 'Slides sideways on a straight track: near and far boards slide past.'),
+  ('rack', '🔍', 'Rack focus', 'The eye moves from one board to another with a soft lens breath.'),
+  ('birdseye', '🦅', 'Bird eye drop', 'Starts straight down from high above, then drops to eye level.'),
+  ('rampfly', '⚡', 'Speed-ramp fly-through', 'Flies through the boards, slow then fast then slow.'),
+  ('swing', '🎡', '360 swing', 'Swings all the way round one way, then back the other way.'),
+  ('tiltup', '⬆️', 'Tilt-up reveal', 'Looks at the ground, tilts up to reveal the board, then pulls back.'),
+  ('pushthrough', '🚪', 'Push-through', 'Pushes forward past each board to the next one.'),
+  ('zoomcut', '🔎', 'Zoom cut', 'Zooms fast into a board and cuts to the next, zooming out.'),
+  ('flash', '✨', 'Flash cut', 'Cuts from board to board with a bright flash of light.'),
+  ('wipe', '↔️', 'Slide wipe', 'Each board slides away sideways to the next.'),
+  ('fade', '🌗', 'Fade between boards', 'A slow push on each board, with a soft fade through black.'),
   ('orbit', '🔄', 'Steady orbit', 'One even circle all the way round, at the same speed.'),
-  ('push', '🎯', 'Gentle push-in', 'Starts wide and moves slowly closer to the boards.'),
   ('still', '📷', 'Still shot', 'The camera does not move: a clean fixed view.'),
-  ('pan', '↔️', 'Smooth pan', 'Stays in one place and turns slowly along the boards.'),
-  ('cuts', '✂️', 'Cut between boards', 'Jumps from one board to the next, each held still.'),
-  ('fade', '🌗', 'Fade between boards', 'Like the cuts, with a soft fade through black between boards.'),
 ];
+
+/// The moves that change view on purpose in an instant (a cut) or very fast (a whip, a wipe).
+const Set<String> kBillboardCutMoves = {'zoomcut', 'flash', 'fade', 'whip', 'wipe'};
 
 /// The saved choice of camera move on this phone.
 const String _kCameraMovePrefs = 'ngmy_billboard_camera_move_v1';
+
+/// One moment of a camera move: where the camera is, what it looks at, the zoom of the lens (1 is normal), and how
+/// much of a dark (fade) or light (flash) cover lies over the picture, 0 to 1.
+class BbCamFrame {
+  const BbCamFrame(this.eye, this.look, {this.lens = 1, this.dark = 0, this.light = 0});
+  final V3 eye, look;
+  final double lens, dark, light;
+
+  BbCamFrame blend(BbCamFrame to, double k) => BbCamFrame(
+        eye + (to.eye - eye) * k,
+        look + (to.look - look) * k,
+        lens: lens + (to.lens - lens) * k,
+        dark: dark + (to.dark - dark) * k,
+        light: light + (to.light - light) * k,
+      );
+}
 
 double _smooth(double x) {
   final t = x.clamp(0.0, 1.0);
   return t * t * (3 - 2 * t);
 }
 
+/// 0 up to 1 and back down to 0, smooth at both ends ([x] from 0 to 1).
+double _pingPong(double x) => _smooth(1 - (2 * (x - x.floorToDouble()) - 1).abs());
+
 /// The eye that looks at [look] from [dist] away, turned [yaw] round and [pitch] down (the same angles as the camera).
 V3 _eyeFor(V3 look, double dist, double yaw, double pitch) =>
     look - V3(math.sin(yaw) * math.cos(pitch), -math.sin(pitch), -math.cos(yaw) * math.cos(pitch)) * dist;
 
-/// The fixed views used by the cut and fade moves: each board from the front, or four angles of a single board.
+/// A board of the layout: its middle, the way it faces (as a camera turn), its width and height.
+typedef _Board = (V3 c, double yaw, double w, double h);
+
+List<_Board> _boardsOf(BbTemplate tp) {
+  if (tp.places.isEmpty) return [(V3(tp.cx, tp.poleH + tp.th / 2, tp.cz), 0.0, tp.w, tp.h)];
+  return [
+    for (final p in tp.places) (V3(p.x, tp.poleH + p.lift + tp.h * p.scale / 2, p.z), -p.yaw, tp.w * p.scale, tp.h * p.scale),
+  ];
+}
+
+/// The fixed views used by the cuts, whips and wipes: each board from the front, or four angles of a single board.
 List<(V3, V3)> _boardViews(BbTemplate tp) {
   final centre = V3(tp.cx, tp.poleH + tp.th / 2, tp.cz);
   if (tp.places.isEmpty) {
@@ -715,56 +760,162 @@ List<(V3, V3)> _boardViews(BbTemplate tp) {
       (_eyeFor(centre, d * 1.1, 0.9, 0.3), centre),
     ];
   }
-  return [
-    for (final p in tp.places)
-      () {
-        final bw = tp.w * p.scale, bh = tp.h * p.scale;
-        final c = V3(p.x, tp.poleH + p.lift + bh / 2, p.z);
-        final f = V3(math.sin(p.yaw), 0, math.cos(p.yaw));
-        return (c + f * (bw * 1.6) + V3(0, bh * 0.15, 0), c);
-      }(),
-  ];
+  return [for (final b in _boardsOf(tp)) (_eyeFor(b.$1, b.$3 * 1.6, b.$2, 0.12), b.$1)];
 }
 
-/// Where the camera is, what it looks at, and how dark the fade is (0 to 1), [secs] into the shot, for [move].
-(V3 eye, V3 look, double fade) billboardMoveShot(String move, BbTemplate tp, double secs) {
+/// A smooth path through [pts] (a Catmull-Rom curve) at [u] from 0 to 1.
+V3 _along(List<V3> pts, double u) {
+  final n = pts.length - 1;
+  final x = (u.clamp(0.0, 1.0) * n);
+  final i = math.min(n - 1, x.floor());
+  V3 p(int k) => pts[k.clamp(0, n)];
+  return _cr(p(i - 1), p(i), p(i + 1), p(i + 2), x - i);
+}
+
+/// The camera [secs] into the shot for [move] on the layout [tp].
+BbCamFrame billboardMoveShot(String move, BbTemplate tp, double secs) {
   final s = secs.clamp(0.0, kBillboardShotSecs);
   final u = s / kBillboardShotSecs;
   final centre = V3(tp.cx, tp.poleH + tp.th / 2, tp.cz);
   final d = tp.span * 1.9;
-  V3 low(V3 e) => V3(e.x, math.max(e.y, 18), e.z);
+  final top = tp.poleH + tp.th;
+  final f = _frameFor(move, tp, s, u, centre, d, top);
+  // Never lower than a person's height off the ground.
+  return BbCamFrame(V3(f.eye.x, math.max(f.eye.y, 18), f.eye.z), f.look, lens: f.lens, dark: f.dark, light: f.light);
+}
+
+BbCamFrame _frameFor(String move, BbTemplate tp, double s, double u, V3 centre, double d, double top) {
   switch (move) {
-    case 'glide':
-      return (low(_eyeFor(centre, d * 0.95, 0.45 - 0.55 + 1.1 * _smooth(u), 0.18)), centre, 0);
-    case 'orbit':
-      return (low(_eyeFor(centre, d * 1.05, 0.45 + math.pi * 2 * u, 0.24)), centre, 0);
-    case 'push':
+    case 'crane':
       final k = _smooth(u);
-      return (low(_eyeFor(centre, d * (1.3 - 0.7 * k), 0.45 - 0.1 * k, 0.25 - 0.1 * k)), centre, 0);
-    case 'still':
-      return (low(_eyeFor(centre, d, 0.45, 0.22)), centre, 0);
-    case 'pan':
-      const yaw = 0.45;
-      final right = V3(math.cos(yaw), 0, math.sin(yaw));
-      final look = centre + right * (tp.tw * 0.45 * math.sin(math.pi * 2 * u - math.pi / 2));
-      return (low(_eyeFor(centre, d * 0.8, yaw, 0.15)), look, 0);
-    case 'cuts':
-    case 'fade':
-      final views = _boardViews(tp);
-      final each = kBillboardShotSecs / views.length;
-      final i = math.min(views.length - 1, (s / each).floor());
-      var fade = 0.0;
-      if (move == 'fade') {
-        // Darkest right at the change, fading out and back in over about half a second each side.
-        final toEdge = math.min(s - i * each, (i + 1) * each - s);
-        if (i > 0 || s > each / 2) fade = (1 - toEdge / 0.5).clamp(0.0, 1.0);
-        if (s < 0.5) fade = 0;
+      return BbCamFrame(_eyeFor(centre, d * (0.65 + 0.45 * k), 0.25 + 0.35 * k, -0.08 + 0.85 * k), centre);
+    case 'vertigo':
+      // Two slow dolly zooms there and back: the board keeps its size while the world behind it stretches.
+      final k = _pingPong(u);
+      final dist = d * (1.35 - 0.8 * k);
+      return BbCamFrame(_eyeFor(centre, dist, 0.45, 0.1), centre, lens: (dist / (d * 0.9)).clamp(0.6, 1.6));
+    case 'helix':
+      return BbCamFrame(_eyeFor(centre, d * (0.55 + 0.6 * u), 0.45 + math.pi * 3 * _smooth(u) , 0.02 + 0.7 * _smooth(u)), centre);
+    case 'hero':
+      final yaw = -0.9 + 1.8 * _smooth(u);
+      final eye = centre + V3(-math.sin(yaw), 0, math.cos(yaw)) * (d * 0.62);
+      return BbCamFrame(V3(eye.x, 20, eye.z), centre + V3(0, tp.th * 0.25, 0));
+    case 'truck':
+      final x = (-0.9 + 1.8 * _smooth(u)) * math.max(tp.tw, tp.w) * 0.8;
+      final eye = V3(tp.cx + x, centre.y * 0.85, tp.cz + math.max(tp.depth, 12) / 2 + d * 0.45);
+      return BbCamFrame(eye, eye + V3(0, -d * 0.04, -d * 0.45));
+    case 'rack':
+      final boards = _boardsOf(tp);
+      final eye = _eyeFor(centre, d * (1.05 - 0.15 * u), 0.5, 0.14);
+      // Five looks of six seconds: the eye eases from one board to the next, and the lens breathes in and out.
+      final seg = s / 6;
+      final i = seg.floor();
+      final k = _smooth((seg - i - 0.55) / 0.45);
+      V3 target(int n) => boards.length == 1 ? centre + V3((n.isEven ? -1 : 1) * tp.w * 0.28, 0, 0) : boards[n % boards.length].$1;
+      final look = target(i) + (target(i + 1) - target(i)) * k;
+      return BbCamFrame(eye, look, lens: 1.12 + 0.12 * math.sin(math.pi * k));
+    case 'birdseye':
+      final k = _smooth(u * 1.4);
+      final high = centre + V3(0, d * 1.6, d * 0.12);
+      final low = _eyeFor(centre, d * 0.85, 0.45, 0.1);
+      return BbCamFrame(high + (low - high) * k, centre);
+    case 'fpv':
+      final boards = _boardsOf(tp);
+      final pts = <V3>[centre + V3(d * 0.4, d * 1.3, d * 1.6), centre + V3(d * 0.1, d * 0.4, d * 0.9)];
+      for (final b in boards) {
+        pts.add(_eyeFor(b.$1, b.$3 * 1.0, b.$2 + 0.5, -0.05) + V3(0, -b.$4 * 0.3, 0));
+        pts.add(_eyeFor(b.$1, b.$3 * 0.9, b.$2 - 0.5, 0.05));
       }
-      return (low(views[i].$1), views[i].$2, fade);
+      pts.add(centre + V3(-d * 0.5, d * 0.9, -d * 0.4));
+      // A racing drone is never at one speed: quick dives, slower turns.
+      final r = u + 0.06 * math.sin(math.pi * 6 * u);
+      final eye = _along(pts, r);
+      final ahead = _along(pts, math.min(1.0, r + 0.04));
+      final look = ahead + (centre - ahead) * 0.45;
+      return BbCamFrame(eye, look);
+    case 'rampfly':
+      final pts = <V3>[
+        centre + V3(-d * 1.2, d * 0.35, d * 1.1),
+        centre + V3(-tp.tw * 0.3, -tp.th * 0.15, math.max(tp.depth, 20) * 0.6 + tp.w * 0.4),
+        centre + V3(tp.tw * 0.35, 0, -math.max(tp.depth, 20) * 0.6 - tp.w * 0.4),
+        centre + V3(d * 1.1, d * 0.5, -d * 1.2),
+      ];
+      final r = u + 0.07 * math.sin(math.pi * 4 * u);
+      final eye = _along(pts, r);
+      return BbCamFrame(eye, centre + (_along(pts, math.min(1.0, r + 0.05)) - centre) * 0.3);
+    case 'swing':
+      return BbCamFrame(_eyeFor(centre, d * 0.95, 0.45 + math.pi * math.sin(math.pi * 2 * s / 15), 0.18 + 0.08 * math.sin(math.pi * 2 * s / 7.5)), centre);
+    case 'tiltup':
+      final k1 = _smooth(s / 12), k2 = _smooth((s - 12) / 18);
+      final ground = V3(centre.x, 0, centre.z + d * 0.2);
+      final look = ground + (centre - ground) * k1;
+      final eye = _eyeFor(centre, d * (0.55 + 0.6 * k2), 0.35, 0.02 + 0.3 * k2);
+      return BbCamFrame(eye, look);
+    case 'pushthrough':
+      final pts = <V3>[];
+      for (final b in _boardsOf(tp)) {
+        pts.add(_eyeFor(b.$1, b.$3 * 2.0, b.$2, 0.1));
+        pts.add(_eyeFor(b.$1, b.$3 * 0.75, b.$2 + 0.9, 0.05));
+      }
+      if (pts.length < 3) pts.add(centre + V3(0, top * 0.6, -d * 0.7));
+      final eye = _along(pts, _smooth(u) * 0.15 + u * 0.85);
+      final ahead = _along(pts, math.min(1.0, u + 0.06));
+      return BbCamFrame(eye, ahead + (centre - ahead) * 0.5);
+    case 'zoomcut':
+    case 'flash':
+    case 'fade':
+    case 'whip':
+    case 'wipe':
+      return _segmentShot(move, tp, s);
+    case 'orbit':
+      return BbCamFrame(_eyeFor(centre, d * 1.05, 0.45 + math.pi * 2 * u, 0.24), centre);
+    case 'still':
+      return BbCamFrame(_eyeFor(centre, d, 0.45, 0.22), centre);
     default:
       final (eye, look) = billboardShot(tp, s);
-      return (eye, look, 0);
+      return BbCamFrame(eye, look);
   }
+}
+
+/// The moves that go from board to board: each board is held for a share of the 30 seconds, and the change is a cut,
+/// a flash, a fade, a whip or a slide.
+BbCamFrame _segmentShot(String move, BbTemplate tp, double s) {
+  final views = _boardViews(tp);
+  final each = kBillboardShotSecs / views.length;
+  final i = math.min(views.length - 1, (s / each).floor());
+  final t = s - i * each; // seconds into this board
+  final (eye0, look0) = views[i];
+  final (eye1, look1) = views[math.min(views.length - 1, i + 1)];
+  final last = i == views.length - 1;
+  // A slow push in on every held board, so nothing ever sits dead still.
+  final push = 1 - 0.12 * (t / each);
+  V3 pushed(V3 e, V3 l) => l + (e - l) * push;
+  switch (move) {
+    case 'zoomcut':
+      // The lens zooms out as the board starts and zooms fast in at its end, then cuts to the next board.
+      final zIn = _smooth((t - each * 0.75) / (each * 0.25));
+      final zOut = 1 - _smooth(t / 0.8);
+      return BbCamFrame(pushed(eye0, look0), look0, lens: (last ? 1.0 : 1 + 0.9 * zIn) - (i == 0 ? 0 : 0.25 * zOut));
+    case 'flash':
+      final light = i == 0 ? 0.0 : math.max(0.0, 1 - t / 0.45);
+      return BbCamFrame(pushed(eye0, look0), look0, light: light * 0.85);
+    case 'fade':
+      final toEdge = math.min(t, each - t);
+      var dark = (1 - toEdge / 0.5).clamp(0.0, 1.0);
+      if (i == 0 && t < each / 2) dark = 0;
+      if (last && t > each / 2) dark = 0;
+      return BbCamFrame(pushed(eye0, look0), look0, dark: dark);
+    case 'whip':
+    case 'wipe':
+      final span = move == 'whip' ? 0.45 : 0.8;
+      final k = last ? 0.0 : _smooth((t - (each - span)) / span);
+      if (move == 'whip') {
+        // The camera stays and turns fast to the next board, then flies there in the next hold.
+        return BbCamFrame(pushed(eye0, look0), look0 + (look1 - look0) * k);
+      }
+      return BbCamFrame(eye0 + (eye1 - eye0) * k, look0 + (look1 - look0) * k);
+  }
+  return BbCamFrame(eye0, look0);
 }
 
 const String _kPrefs = 'ngmy_billboard_studio_v1';
@@ -794,8 +945,17 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
   /// How the camera moves during the shot (see [kBillboardCameraMoves]); kept on this phone.
   String cameraMove = 'drone';
 
-  /// How dark the fade between boards is right now (only the dark cover is redrawn, not the page).
-  final ValueNotifier<double> _fade = ValueNotifier(0);
+  /// The dark (fade) or light (flash) cover over the picture right now: only this cover is redrawn, not the page.
+  final ValueNotifier<Color> _cover = ValueNotifier(const Color(0x00000000));
+
+  /// Whole seconds into the show, for the little clock (it changes once a second, not every frame).
+  final ValueNotifier<int> _sec = ValueNotifier(0);
+
+  /// When the move is changed in the middle of a show: where the camera was and when, so it glides into the new
+  /// move instead of jumping (the show itself carries on from the same second).
+  BbCamFrame? _blendFrom;
+  double _blendAt = 0;
+  static const double _blendSecs = 0.9;
   bool get flying => shotSecs >= 0;
 
   /// True while everything on the screen but the billboard is hidden (tap the screen to bring the buttons back).
@@ -820,7 +980,8 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
   void dispose() {
     _loop.stop();
     cam.dispose();
-    _fade.dispose();
+    _cover.dispose();
+    _sec.dispose();
     super.dispose();
   }
 
@@ -861,8 +1022,20 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
       _stopShot(done: true);
       return;
     }
-    final (eye, look, fade) = billboardMoveShot(cameraMove, tpl, s);
-    if (_fade.value != fade) _fade.value = fade;
+    var frame = billboardMoveShot(cameraMove, tpl, s);
+    final from = _blendFrom;
+    if (from != null) {
+      final k = (s - _blendAt) / _blendSecs;
+      if (k >= 1) {
+        _blendFrom = null;
+      } else {
+        frame = from.blend(frame, k <= 0 ? 0 : k * k * (3 - 2 * k));
+      }
+    }
+    _showCover(frame);
+    if (_sec.value != s.floor()) _sec.value = s.floor();
+    final eye = frame.eye, look = frame.look;
+    cam.lens = frame.lens;
     final v = look - eye;
     final d = math.max(8.0, v.len);
     cam.setView(target: look, dist: d, yaw: math.atan2(v.x, -v.z), pitch: math.asin((-v.y / d).clamp(-1.0, 1.0)));
@@ -870,8 +1043,17 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
     shotSecs = s;
   }
 
+  void _showCover(BbCamFrame frame) {
+    final c = frame.light > 0
+        ? Color.fromRGBO(255, 248, 225, frame.light.clamp(0.0, 1.0))
+        : Color.fromRGBO(0, 0, 0, frame.dark.clamp(0.0, 1.0));
+    if (_cover.value != c) _cover.value = c;
+  }
+
   void startShot() {
     cam.minPitch = -1.4;
+    _blendFrom = null;
+    _sec.value = 0;
     _clock
       ..reset()
       ..start();
@@ -885,9 +1067,11 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
 
   void _stopShot({bool done = false}) {
     _loop.stop();
-    _fade.value = 0;
+    _cover.value = const Color(0x00000000);
+    _blendFrom = null;
     _clock.stop();
     cam.minPitch = 0.02;
+    cam.lens = 1;
     setState(() {
       shotSecs = -1;
       hideUi = false;
@@ -910,8 +1094,13 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
   /// Picks how the camera moves. It is used at once (also in the middle of a shot) and kept on this phone.
   void setCameraMove(String id) {
     if (!kBillboardCameraMoves.any((m) => m.$1 == id)) return;
+    if (flying && id != cameraMove) {
+      // The show goes on from the same second: only the way the camera moves changes, with a short glide into it.
+      final s = _clock.elapsedMilliseconds / 1000.0;
+      _blendFrom = BbCamFrame(cam.target - _viewDir() * cam.dist, cam.target, lens: cam.lens);
+      _blendAt = s;
+    }
     setState(() => cameraMove = id);
-    _fade.value = 0;
     unawaited(SharedPreferences.getInstance().then((p) => p.setString(_kCameraMovePrefs, id)).catchError((_) => false));
   }
 
@@ -927,41 +1116,49 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
             const Text('How the camera moves', style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.w900)),
             const SizedBox(height: 4),
-            const Text('Used straight away, and kept on this phone.', style: TextStyle(color: Colors.white60, fontSize: 12.5)),
+            const Text('Used straight away, also in the middle of a show (it carries on from the same second). Kept on this phone.', style: TextStyle(color: Colors.white60, fontSize: 12.5)),
             const SizedBox(height: 12),
             ConstrainedBox(
-              constraints: BoxConstraints(maxHeight: MediaQuery.of(ctx).size.height * 0.66),
-              child: ListView(
+              constraints: BoxConstraints(maxHeight: MediaQuery.of(ctx).size.height * 0.7),
+              // Two moves in every row.
+              child: GridView.count(
                 shrinkWrap: true,
+                crossAxisCount: 2,
+                mainAxisSpacing: 10,
+                crossAxisSpacing: 10,
+                childAspectRatio: 1.45,
                 children: [
                   for (final m in kBillboardCameraMoves)
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 8),
-                      child: GestureDetector(
-                        onTap: () {
-                          Navigator.pop(ctx);
-                          setCameraMove(m.$1);
-                        },
-                        child: Container(
-                          padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
-                          decoration: BoxDecoration(
-                            color: cameraMove == m.$1 ? const Color(0xFF1E3A8A) : const Color(0xFF1F2937),
-                            borderRadius: BorderRadius.circular(16),
-                            border: Border.all(color: cameraMove == m.$1 ? const Color(0xFFF5C14B) : Colors.white12, width: cameraMove == m.$1 ? 2 : 1),
-                          ),
-                          child: Row(children: [
-                            Text(m.$2, style: const TextStyle(fontSize: 24)),
-                            const SizedBox(width: 12),
-                            Expanded(
-                              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                                Text(m.$3, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 14)),
-                                const SizedBox(height: 2),
-                                Text(m.$4, style: const TextStyle(color: Colors.white60, fontSize: 11.5, height: 1.25)),
-                              ]),
-                            ),
-                            if (cameraMove == m.$1) const Icon(Icons.check_circle_rounded, color: Color(0xFFF5C14B), size: 20),
-                          ]),
+                    GestureDetector(
+                      key: ValueKey('bb-cam-${m.$1}'),
+                      onTap: () {
+                        Navigator.pop(ctx);
+                        setCameraMove(m.$1);
+                      },
+                      child: Container(
+                        padding: const EdgeInsets.fromLTRB(10, 9, 10, 8),
+                        decoration: BoxDecoration(
+                          color: cameraMove == m.$1 ? const Color(0xFF1E3A8A) : const Color(0xFF1F2937),
+                          borderRadius: BorderRadius.circular(16),
+                          border: Border.all(color: cameraMove == m.$1 ? const Color(0xFFF5C14B) : Colors.white12, width: cameraMove == m.$1 ? 2 : 1),
                         ),
+                        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                          Row(children: [
+                            Text(m.$2, style: const TextStyle(fontSize: 22)),
+                            const Spacer(),
+                            if (kBillboardCutMoves.contains(m.$1))
+                              Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
+                                decoration: BoxDecoration(color: const Color(0xFF3B0764), borderRadius: BorderRadius.circular(9)),
+                                child: const Text('transition', style: TextStyle(color: Color(0xFFE9D5FF), fontWeight: FontWeight.w800, fontSize: 9.5)),
+                              ),
+                            if (cameraMove == m.$1) const Padding(padding: EdgeInsets.only(left: 4), child: Icon(Icons.check_circle_rounded, color: Color(0xFFF5C14B), size: 18)),
+                          ]),
+                          const SizedBox(height: 5),
+                          Text(m.$3, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 13.5)),
+                          const SizedBox(height: 2),
+                          Expanded(child: Text(m.$4, overflow: TextOverflow.fade, style: const TextStyle(color: Colors.white60, fontSize: 11, height: 1.25))),
+                        ]),
                       ),
                     ),
                 ],
@@ -972,6 +1169,9 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
       ),
     );
   }
+
+  /// The way the camera looks right now (from its eye towards its target), one unit long.
+  V3 _viewDir() => V3(math.sin(cam.yaw) * math.cos(cam.pitch), -math.sin(cam.pitch), -math.cos(cam.yaw) * math.cos(cam.pitch));
 
   String get _cameraMoveName => kBillboardCameraMoves.firstWhere((m) => m.$1 == cameraMove, orElse: () => kBillboardCameraMoves.first).$3;
 
@@ -1249,15 +1449,31 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
       backgroundColor: Colors.black,
       body: Stack(children: [
         Positioned.fill(child: Scene3DView(scene: scene, cam: cam, background: const Color(0xFF0E1218), sky: true)),
-        // The fade between boards: only this dark cover changes during the shot.
+        // The fade or flash between boards: only this cover changes during the shot.
         Positioned.fill(
           child: IgnorePointer(
-            child: ValueListenableBuilder<double>(
-              valueListenable: _fade,
-              builder: (context, v, _) => v <= 0 ? const SizedBox.shrink() : ColoredBox(color: Colors.black.withValues(alpha: v)),
+            child: ValueListenableBuilder<Color>(
+              valueListenable: _cover,
+              builder: (context, c, _) => c.a <= 0 ? const SizedBox.shrink() : ColoredBox(color: c),
             ),
           ),
         ),
+        // A little clock while the show plays, so it is plain it carries on (it changes once a second).
+        if (flying && !hideUi)
+          Positioned(
+            top: pad.top + 10,
+            right: 12,
+            child: IgnorePointer(
+              child: ValueListenableBuilder<int>(
+                valueListenable: _sec,
+                builder: (context, v, _) => Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                  decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.55), borderRadius: BorderRadius.circular(12)),
+                  child: Text('0:${v.toString().padLeft(2, '0')} / 0:30', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 12)),
+                ),
+              ),
+            ),
+          ),
         if (!flying)
           Positioned(
             top: pad.top + 8,
