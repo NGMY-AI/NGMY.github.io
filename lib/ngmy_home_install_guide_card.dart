@@ -129,7 +129,8 @@ class _NgmyHomeInstallGuideCardState extends State<NgmyHomeInstallGuideCard> wit
     final titleColor = widget.isDark ? Colors.white : const Color(0xFF0F172A);
     final bodyColor = widget.isDark ? Colors.white.withValues(alpha: 0.88) : const Color(0xFF334155);
 
-    return AnimatedBuilder(
+    // Its own repaint layer: the card breathes and shines non-stop, and that no longer repaints the whole home screen.
+    return RepaintBoundary(child: AnimatedBuilder(
       animation: Listenable.merge([_pulse, _shimmer, _orbit, _slidePop]),
       builder: (context, _) {
         final pop = Curves.easeOutCubic.transform(_slidePop.value.clamp(0.0, 1.0));
@@ -240,7 +241,7 @@ class _NgmyHomeInstallGuideCardState extends State<NgmyHomeInstallGuideCard> wit
           },
         );
       },
-    );
+    ));
   }
 }
 

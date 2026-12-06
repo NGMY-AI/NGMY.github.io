@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:ngmy/ngmy_billboard_studio.dart';
 
 // Speed guards. The app got slow again more than once, weeks after it had been made fast, because a new feature brought
@@ -32,6 +33,9 @@ String _body(String src, String signature) {
 }
 
 void main() {
+  // Saved settings start empty, as on a new phone (no plugin is there in a test).
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
   group('pictures are never turned into pixels while a frame is drawn', () {
     test('no toImageSync anywhere in the app', () {
       // toImageSync makes the phone wait for the graphics chip in the middle of a frame. It was the cause of the

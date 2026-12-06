@@ -31,11 +31,12 @@ owner asks for that exact change.
    listener). Move only the thing that changes: a `Cam3` camera redraws the 3D view by itself, and a `ValueNotifier`
    with a `ValueListenableBuilder` can update one small label. The billboard drone shot is checked: the page may
    rebuild at most twice in one second of flying. *(checked)*
-8. **Home and the bottom tabs sit still when nobody touches them.** In light mode, home must not request a single
-   frame while idle. An endless `AnimationController..repeat()` whose value the look does not use is forbidden; stop
-   it (see `NgmyHomeBrandBadge`). Each bottom tab may rebuild at most 300 widgets a second while idle, and
-   Communicate at most 5,000, because its background and advisor glow move on purpose. Checked by
-   `test/ngmy_perf_home_guard_test.dart`. *(checked)*
+8. **Home and the bottom tabs sit still when nobody touches them.** An endless `AnimationController..repeat()` whose
+   value the look does not use is forbidden; stop it (see `NgmyHomeBrandBadge`, which is now still in light mode).
+   While idle, home may rebuild at most 2,000 widgets a second; the "save NGMY like an app" card moves on purpose and
+   uses about 1,800. Each other bottom tab may rebuild at most 300 widgets a second, and Communicate at most 5,000,
+   because its background and advisor glow move on purpose. Checked by `test/ngmy_perf_home_guard_test.dart`, with
+   empty saved settings, the way a new phone starts. *(checked)*
 9. **Give a non-stop animation its own `RepaintBoundary`**, so it does not repaint the whole screen around it. To move
    many small things, move them while painting (`Flow`, `CustomPainter` with `repaint:`) instead of rebuilding them
    (see `_LoveWorldBackground`).
