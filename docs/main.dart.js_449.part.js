@@ -1,7 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
-B=c[2]
-C=c[117]
-var z=a.updateTypes([]);(function constants(){C.b00=new A.D("Restore QR",null,B.cL,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["l+ZEbzmKNZyvUjHVPKee5XJ4nwU="]=a.current})($__dart_deferred_initializers__);
+B=c[115]
+var z=a.updateTypes([]);(function constants(){B.a2W=new A.Q(20,8,20,120)})()};
+(a=>{a["SKqjW+AlX6eZva7OFn2F7wMBIyE="]=a.current})($__dart_deferred_initializers__);

@@ -18,9 +18,9 @@ x=1
 break}s=o.a
 r=s==null?"":s
 q=r.toLowerCase()
-if(A.hVY(s)){x=5
+if(A.hW6(s)){x=5
 break}p=!0
-if(!A.I3(q))if(!A.hW3(q)){if(!A.cU(q,"socket",0))if(!A.cU(q,"network",0))s=A.cU(q,"connection",0)
+if(!A.I3(q))if(!A.hWc(q)){if(!A.cU(q,"socket",0))if(!A.cU(q,"network",0))s=A.cU(q,"connection",0)
 else s=p
 else s=p
 p=s}if(!p){x=5
@@ -37,4 +37,4 @@ B=c[2]
 C=a.updateHolder(c[42],C)
 var z=a.updateTypes([])
 var y={c:A.as("+error,text(n?,n?)"),f:A.as("~")}};
-(a=>{a["Dw3Xz3Wp1EYEgvsuAKvfD4g3NOc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["E7lxfhxoC4PHY/vRaCJvnC68hLk="]=a.current})($__dart_deferred_initializers__);
