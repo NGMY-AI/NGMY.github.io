@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,B,C,D={
-igB(a9,b0,b1,b2,b3){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5=C.n.ao(22050*b0,1000),a6=a5*2,a7=new DataView(new ArrayBuffer(44+a6)),a8=new D.crw(a7)
+igC(a9,b0,b1,b2,b3){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5=C.n.ao(22050*b0,1000),a6=a5*2,a7=new DataView(new ArrayBuffer(44+a6)),a8=new D.crx(a7)
 a8.$2(0,"RIFF")
 a7.setUint32(4,36+a6,!0)
 a8.$2(8,"WAVE")
@@ -71,19 +71,19 @@ case"saw":d=C.h.F(i/6.283185307179586,1)*1.2-0.6
 break
 default:d=Math.sin(i)
 break}a0=d*(Math.min(1,h/120)*Math.pow(f,1.6))}a7.setInt16(44+h*2,C.n.D(C.h.S(a0*0.8*32e3),-32768,32767),!0)}return J.eW(C.dN.gaT(a7))},
-dI(d,e,f,g,h,i){return D.igD(d,e,f,g,h,i)},
-igD(d,e,f,g,h,i){var x=0,w=B.j(y.f),v=1,u=[],t,s,r,q,p,o
-var $async$dI=B.e(function(j,k){if(j===1){u.push(k)
+dJ(d,e,f,g,h,i){return D.igE(d,e,f,g,h,i)},
+igE(d,e,f,g,h,i){var x=0,w=B.j(y.f),v=1,u=[],t,s,r,q,p,o
+var $async$dJ=B.e(function(j,k){if(j===1){u.push(k)
 x=v}for(;;)switch(x){case 0:v=3
 t=""+C.h.S(d)+"|"+f+"|"+i+"|"+B.v(g)+"|"+e
-s=$.igA.bY(0,t,new D.cry(d,f,i,g,e))
-if($.crv.length<12){q=B.a5R()
+s=$.igB.bY(0,t,new D.crz(d,f,i,g,e))
+if($.crw.length<12){q=B.a5R()
 q.OW(C.aVH)
-$.crv.push(q)}q=$.hIO
-$.hIO=q+1
-r=$.crv[C.n.F(q,$.crv.length)]
+$.crw.push(q)}q=$.hIP
+$.hIP=q+1
+r=$.crw[C.n.F(q,$.crw.length)]
 x=6
-return B.b(J.i39(r,new B.a66(s,null),h),$async$dI)
+return B.b(J.i3a(r,new B.a66(s,null),h),$async$dJ)
 case 6:v=1
 x=5
 break
@@ -95,9 +95,9 @@ case 2:x=1
 break
 case 5:return B.h(null,w)
 case 1:return B.f(u.at(-1),w)}})
-return B.i($async$dI,w)},
-crw:function crw(d){this.a=d},
-cry:function cry(d,e,f,g,h){var _=this
+return B.i($async$dJ,w)},
+crx:function crx(d){this.a=d},
+crz:function crz(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -109,17 +109,17 @@ C=c[2]
 D=a.updateHolder(c[45],D)
 A=c[142]
 var z=a.updateTypes([])
-D.crw.prototype={
+D.crx.prototype={
 $2(d,e){var x,w,v,u
 for(x=e.length,w=this.a,v=w.$flags|0,u=0;u<x;++u){v&2&&B.ak(w,9)
 w.setUint8(d+u,e.charCodeAt(u))}},
 $S:778}
-D.cry.prototype={
+D.crz.prototype={
 $0(){var x=this
-return D.igB(x.a,x.b,x.c,x.d,x.e)},
+return D.igC(x.a,x.b,x.c,x.d,x.e)},
 $S:268};(function inheritance(){var x=a.inherit
-x(D.crw,B.j2)
-x(D.cry,B.j1)})()
+x(D.crx,B.j2)
+x(D.crz,B.j1)})()
 var y={h:B.as("N<F>"),b:B.as("F"),f:B.as("~")};(function constants(){var x=a.makeConstList
 A.CS=new B.u(1,0.09019607843137255,0.09019607843137255,0.10196078431372549,C.q)
 A.mw=new B.u(1,0.10588235294117647,0.10588235294117647,0.12156862745098039,C.q)
@@ -142,8 +142,8 @@ A.dH8=x([1,2,3,4,5,6,7,8],y.h)
 A.dMq=x([1,0.18,0.06],y.h)
 A.eDk={"SPARK PAINTER":0,"MANDALA MAKER":1,"TITLE ANIMATOR":2,"PALETTE LAB":3,"GRAVITY TOY":4,"FIREWORK DESIGNER":5,"CIRCUIT LAB":6,"PERIODIC TABLE":7,"BODY EXPLORER":8,"SPIN THE WHEEL":9,"FOCUS TIMER":10,"MEMORY MATCH":11,"LUCKY POCKET":12,"ELECTRONICS LAB":13,"CONSTRUCTION LAB":14,"AI INVENTOR":15,"MAGNET LAB":16,"RADIO LAB":17,"POWER PLANT":18,"POWER GRID":19,"INTERNET JOURNEY":20,"ROBOT CODER":21,"BUG SMASHER":22,"ROCKET LANDER":23,"DATA SNAKE":24,"BINARY 2048":25,"SIGNAL BREAKER":26,"PASSWORD LAB":27,"WAVE LAB":28,"BUG HUNT":29,"OPTICS LAB":30,"ATOM BUILDER":31,"PIXEL TV":32}
 A.aMj=new B.bl(A.eDk,["sparkle","sparkle","whoosh","click","bounce","pop","tech","lab","organic","click","tech","bubble","click","tech","tech","tech","tech","tech","tech","tech","tech","tech","pop","space","bubble","click","zap","click","tech","click","sparkle","lab","tech"],B.as("bl<n,n>"))
-A.ae8=new B.H(!0,C.aE,null,null,null,null,10.5,C.C,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})();(function staticFields(){$.igA=B.S(B.as("n"),B.as("dG"))
-$.crv=B.a([],B.as("N<alB>"))
-$.hIO=0
+A.ae8=new B.H(!0,C.aE,null,null,null,null,10.5,C.C,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})();(function staticFields(){$.igB=B.S(B.as("n"),B.as("dG"))
+$.crw=B.a([],B.as("N<alB>"))
+$.hIP=0
 $.avF="music"})()};
-(a=>{a["PHG0cSwa4sGaPKDDMGc5Cj9N+xE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["NXgOOX6ODpqdtDOcJprV1kvp8qY="]=a.current})($__dart_deferred_initializers__);
