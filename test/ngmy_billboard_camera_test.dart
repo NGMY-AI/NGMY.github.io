@@ -84,7 +84,7 @@ void main() {
     expect(near.lens, lessThan(far.lens));
   });
 
-  testWidgets('the grid shows the moves two in a row, the choice is kept, and a change keeps the show going', (tester) async {
+  testWidgets('the grid shows the moves two in a row, the choice is kept, and a change starts the shot again', (tester) async {
     tester.view.physicalSize = const Size(1170, 2532);
     tester.view.devicePixelRatio = 3;
     addTearDown(tester.view.reset);
@@ -110,7 +110,7 @@ void main() {
     expect(find.textContaining('Camera: Crane rise'), findsOneWidget);
     expect((await SharedPreferences.getInstance()).getString('ngmy_billboard_camera_move_v1'), 'crane');
 
-    // Start the show, let some real time pass, then change the move: the show carries on from the same second.
+    // Start the show, let some real time pass, then change the move: the shot starts again from 0:00 with the new move.
     key.currentState!.startShot();
     for (var i = 0; i < 15; i++) {
       await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));
@@ -123,7 +123,9 @@ void main() {
     await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
     await tester.pump(const Duration(milliseconds: 33));
     expect(key.currentState!.flying, isTrue);
-    expect(key.currentState!.shotSecs, greaterThanOrEqualTo(before), reason: 'changing the move must not start the show again');
+    expect(key.currentState!.shotSecs, lessThan(0.5), reason: 'changing the move starts the full 30 seconds again');
+    expect(key.currentState!.shotSecs, lessThan(before));
+    expect(key.currentState!.cameraMove, 'helix');
 
     // Still no rebuild of the page while the show plays.
     final element = key.currentContext! as Element;
@@ -147,6 +149,91 @@ void main() {
     await tester.pumpWidget(MaterialApp(home: NgmyBillboardStudioPage(key: key2)));
     await tester.pump(const Duration(milliseconds: 100));
     expect(key2.currentState!.cameraMove, 'helix');
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('the zoom of a move reaches the camera while the shot plays', (tester) async {
+    tester.view.physicalSize = const Size(1170, 2532);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final key = GlobalKey<NgmyBillboardStudioState>();
+    await tester.pumpWidget(MaterialApp(home: NgmyBillboardStudioPage(key: key)));
+    await tester.pump(const Duration(milliseconds: 50));
+    key.currentState!.setCameraMove('vertigo');
+    key.currentState!.startShot();
+    for (var i = 0; i < 10; i++) {
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));
+      await tester.pump(const Duration(milliseconds: 33));
+    }
+    final want = billboardMoveShot('vertigo', kBbTemplates.first, key.currentState!.shotSecs).lens;
+    expect(want, isNot(closeTo(1, 0.02)));
+    expect(key.currentState!.cam.lens, closeTo(want, 0.05), reason: 'setView must not put the lens back to normal');
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('record mode: a switch next to Edit, and a 3, 2, 1 before the shot starts', (tester) async {
+    tester.view.physicalSize = const Size(1170, 2532);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final key = GlobalKey<NgmyBillboardStudioState>();
+    await tester.pumpWidget(MaterialApp(home: NgmyBillboardStudioPage(key: key)));
+    await tester.pump(const Duration(milliseconds: 50));
+
+    // Right next to Edit, on the same row.
+    final edit = tester.getRect(find.textContaining('Edit'));
+    final rec = tester.getRect(find.byKey(const ValueKey('bb-record-mode')));
+    expect((rec.center.dy - edit.center.dy).abs(), lessThan(4));
+    expect(rec.left - edit.right, inInclusiveRange(0, 30));
+    expect(find.text('REC'), findsNothing);
+
+    // Off: the shot starts at once, as before.
+    await tester.tap(find.textContaining('30 second drone shot'));
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(key.currentState!.flying, isTrue);
+    expect(find.byKey(const ValueKey('bb-countdown')), findsNothing);
+    await tester.tap(find.textContaining('Stop the drone'));
+    await tester.pump(const Duration(milliseconds: 50));
+
+    // On: it shows clearly, and the shot waits for 3, 2, 1.
+    await tester.tap(find.byKey(const ValueKey('bb-record-mode')));
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(key.currentState!.recordMode, isTrue);
+    expect(find.text('REC'), findsOneWidget);
+    await tester.tap(find.textContaining('30 second drone shot'));
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(find.text('3'), findsOneWidget);
+    expect(key.currentState!.flying, isFalse);
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.text('2'), findsOneWidget);
+    expect(key.currentState!.flying, isFalse);
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.text('1'), findsOneWidget);
+    expect(key.currentState!.flying, isFalse);
+    await tester.pump(const Duration(milliseconds: 950));
+    await tester.pump(const Duration(milliseconds: 150));
+    expect(key.currentState!.flying, isTrue, reason: 'the shot starts after the 1');
+    expect(find.byKey(const ValueKey('bb-countdown')), findsNothing);
+
+    // The page itself is not rebuilt for every frame of the countdown.
+    key.currentState!.setCameraMove('drone');
+    await tester.tap(find.textContaining('Stop the drone'));
+    await tester.pump(const Duration(milliseconds: 50));
+    final element = key.currentContext! as Element;
+    var builds = 0;
+    debugOnRebuildDirtyWidget = (e, _) {
+      if (identical(e, element)) builds++;
+    };
+    try {
+      await tester.tap(find.textContaining('30 second drone shot'));
+      for (var i = 0; i < 60; i++) {
+        await tester.pump(const Duration(milliseconds: 40));
+      }
+    } finally {
+      debugOnRebuildDirtyWidget = null;
+    }
+    expect(builds, lessThanOrEqualTo(3));
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 1));
   });

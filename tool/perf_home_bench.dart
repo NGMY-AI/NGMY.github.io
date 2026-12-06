@@ -14,7 +14,11 @@ void main() {
     // The Billboard studio playing its 30 second drone shot over and over.
     final key = GlobalKey<NgmyBillboardStudioState>();
     Timer.periodic(const Duration(seconds: 33), (_) => key.currentState?.startShot());
-    Timer(const Duration(seconds: 3), () => key.currentState?.startShot());
+    final move = Uri.base.queryParameters['move'];
+    Timer(const Duration(seconds: 3), () {
+      if (move != null) key.currentState?.setCameraMove(move);
+      key.currentState?.startShot();
+    });
     runApp(MaterialApp(debugShowCheckedModeBanner: false, home: Stack(children: [NgmyBillboardStudioPage(key: key), const Positioned(left: 0, right: 0, top: 0, child: IgnorePointer(child: _Stats()))])));
     return;
   }
@@ -63,15 +67,16 @@ class _StatsState extends State<_Stats> {
     SchedulerBinding.instance.addTimingsCallback(_frames.addAll);
     _t = Timer.periodic(const Duration(seconds: 2), (_) {
       if (_frames.isEmpty) return;
-      var worstB = 0.0, worstR = 0.0, sumB = 0.0, jank = 0;
+      var worstB = 0.0, worstR = 0.0, sumB = 0.0, sumR = 0.0, jank = 0;
       for (final f in _frames) {
         final b = f.buildDuration.inMicroseconds / 1000, r = f.rasterDuration.inMicroseconds / 1000;
         sumB += b;
+        sumR += r;
         if (b > worstB) worstB = b;
         if (r > worstR) worstR = r;
         if (b + r > 16.7) jank++;
       }
-      final line = 'PERF frames=${_frames.length} avgBuild=${(sumB / _frames.length).toStringAsFixed(1)} worstBuild=${worstB.toStringAsFixed(1)} worstRaster=${worstR.toStringAsFixed(1)} jank=$jank';
+      final line = 'PERF frames=${_frames.length} avgBuild=${(sumB / _frames.length).toStringAsFixed(1)} avgRaster=${(sumR / _frames.length).toStringAsFixed(1)} worstBuild=${worstB.toStringAsFixed(1)} worstRaster=${worstR.toStringAsFixed(1)} jank=$jank';
       // ignore: avoid_print
       print(line);
       _frames.clear();

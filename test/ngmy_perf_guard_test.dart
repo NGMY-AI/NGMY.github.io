@@ -106,6 +106,27 @@ void main() {
       expect(tick, isNotEmpty);
       expect(tick.contains('setState('), isFalse, reason: 'setState in a per-frame tick rebuilds the whole page 60 times a second');
     });
+
+    test('billboard playback runs on the frame time and its camera math stays tiny', () {
+      final src = _read('lib/ngmy_billboard_studio.dart');
+      final tick = _body(src, 'void _tick()');
+      expect(tick, contains('_shotNow()'), reason: 'the shot must move by the time of each frame, or the camera steps unevenly (judder)');
+      expect(tick.contains('elapsedMilliseconds'), isFalse);
+      expect(_body(src, 'double _shotNow()'), contains('_loop.stamp'));
+      // One frame of every camera move on every billboard: far below a frame (16 ms), measured over a whole 30 second shot.
+      final sw = Stopwatch()..start();
+      var frames = 0;
+      for (final tp in kBbTemplates) {
+        for (final m in kBillboardCameraMoves) {
+          for (var s = 0.0; s < kBillboardShotSecs; s += 1 / 60) {
+            billboardMoveShot(m.$1, tp, s);
+            frames++;
+          }
+        }
+      }
+      final perFrameMs = sw.elapsedMicroseconds / 1000 / frames;
+      expect(perFrameMs, lessThan(0.2), reason: 'the camera of one frame took $perFrameMs ms');
+    });
   });
 
   group('timers', () {

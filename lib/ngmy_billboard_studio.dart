@@ -927,7 +927,7 @@ class NgmyBillboardStudioPage extends StatefulWidget {
   State<NgmyBillboardStudioPage> createState() => NgmyBillboardStudioState();
 }
 
-class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
+class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with SingleTickerProviderStateMixin {
   final BbContent content = BbContent();
   late final Cam3 cam = Cam3(yaw: 0.5, pitch: 0.25, dist: 420, target: const V3(0, 120, 0))
     ..minDist = 30
@@ -951,12 +951,22 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
   /// Whole seconds into the show, for the little clock (it changes once a second, not every frame).
   final ValueNotifier<int> _sec = ValueNotifier(0);
 
-  /// When the move is changed in the middle of a show: where the camera was and when, so it glides into the new
-  /// move instead of jumping (the show itself carries on from the same second).
+  /// When the move is changed in the middle of a show: where the camera was and when, so it glides into the start of
+  /// the new move instead of jumping (the show starts again from 0:00 with the new move).
   BbCamFrame? _blendFrom;
   double _blendAt = 0;
   static const double _blendSecs = 0.9;
   bool get flying => shotSecs >= 0;
+
+  /// Record mode: the 30 second shot waits for a big 3, 2, 1 on the screen before it starts (time to start the phone
+  /// screen recording and put the phone down).
+  bool recordMode = false;
+
+  /// The 3, 2, 1 before a shot in record mode (three seconds); only the countdown is redrawn while it runs.
+  late final AnimationController _count;
+
+  /// True while the 3, 2, 1 is on the screen.
+  bool countingDown = false;
 
   /// True while everything on the screen but the billboard is hidden (tap the screen to bring the buttons back).
   bool hideUi = false;
@@ -967,6 +977,13 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
   @override
   void initState() {
     super.initState();
+    _count = AnimationController(vsync: this, duration: const Duration(seconds: 3))
+      ..addStatusListener((st) {
+        if (st == AnimationStatus.completed && mounted) {
+          setState(() => countingDown = false);
+          startShot();
+        }
+      });
     scene = buildBillboardScene(tpl, content);
     _frameBoard();
     unawaited(_loadMove());
@@ -979,6 +996,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
   @override
   void dispose() {
     _loop.stop();
+    _count.dispose();
     cam.dispose();
     _cover.dispose();
     _sec.dispose();
@@ -1015,9 +1033,20 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
     } catch (_) {}
   }
 
+  /// The time of the first drawn frame of the shot. The shot runs on the time of each frame (when it will be shown),
+  /// not on the moment this code happens to run, so every frame moves the camera by an even step and nothing judders.
+  Duration? _shotStart;
+
+  double _shotNow() {
+    final stamp = _loop.stamp;
+    if (stamp == null) return _clock.elapsedMicroseconds / 1e6; // under the test framework
+    final start = _shotStart ??= stamp;
+    return math.max(0, (stamp - start).inMicroseconds / 1e6);
+  }
+
   void _tick() {
     if (!flying || !mounted) return;
-    final s = _clock.elapsedMilliseconds / 1000.0;
+    final s = _shotNow();
     if (s >= kBillboardShotSecs) {
       _stopShot(done: true);
       return;
@@ -1035,10 +1064,11 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
     _showCover(frame);
     if (_sec.value != s.floor()) _sec.value = s.floor();
     final eye = frame.eye, look = frame.look;
-    cam.lens = frame.lens;
     final v = look - eye;
     final d = math.max(8.0, v.len);
     cam.setView(target: look, dist: d, yaw: math.atan2(v.x, -v.z), pitch: math.asin((-v.y / d).clamp(-1.0, 1.0)));
+    // After setView, which puts the lens back to normal: the zoom of the move (the view is drawn later in this frame).
+    cam.lens = frame.lens;
     // Only the camera moves (it redraws the 3D view by itself); rebuilding the whole page every frame made the shot stutter.
     shotSecs = s;
   }
@@ -1050,10 +1080,35 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
     if (_cover.value != c) _cover.value = c;
   }
 
+  /// The 30 second shot button: in record mode first a 3, 2, 1 on the screen, otherwise the shot starts at once.
+  void tapShot() {
+    if (flying || countingDown) return;
+    if (!recordMode) {
+      startShot();
+      return;
+    }
+    setState(() {
+      countingDown = true;
+      note = '';
+    });
+    _count.forward(from: 0);
+  }
+
+  void _cancelCountdown() {
+    _count.stop();
+    setState(() => countingDown = false);
+  }
+
+  void toggleRecordMode() {
+    if (countingDown) _cancelCountdown();
+    setState(() => recordMode = !recordMode);
+  }
+
   void startShot() {
     cam.minPitch = -1.4;
     _blendFrom = null;
     _sec.value = 0;
+    _shotStart = null;
     _clock
       ..reset()
       ..start();
@@ -1095,10 +1150,16 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
   void setCameraMove(String id) {
     if (!kBillboardCameraMoves.any((m) => m.$1 == id)) return;
     if (flying && id != cameraMove) {
-      // The show goes on from the same second: only the way the camera moves changes, with a short glide into it.
-      final s = _clock.elapsedMilliseconds / 1000.0;
+      // The shot starts again from 0:00 with the new move (the full 30 seconds), with a short glide from where the
+      // camera is into the start of the new move.
       _blendFrom = BbCamFrame(cam.target - _viewDir() * cam.dist, cam.target, lens: cam.lens);
-      _blendAt = s;
+      _blendAt = 0;
+      _sec.value = 0;
+      _shotStart = null;
+      _clock
+        ..reset()
+        ..start();
+      shotSecs = 0;
     }
     setState(() => cameraMove = id);
     unawaited(SharedPreferences.getInstance().then((p) => p.setString(_kCameraMovePrefs, id)).catchError((_) => false));
@@ -1442,6 +1503,44 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
         ),
       );
 
+  /// The record mode switch next to Edit: a grey dot when off, a glowing red dot and REC when on.
+  Widget _recordButton() {
+    const red = Color(0xFFF87171);
+    return Semantics(
+      button: true,
+      toggled: recordMode,
+      label: 'Record mode',
+      child: GestureDetector(
+        key: const ValueKey('bb-record-mode'),
+        onTap: toggleRecordMode,
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+          decoration: BoxDecoration(
+            color: recordMode ? red.withValues(alpha: 0.3) : Colors.black.withValues(alpha: 0.6),
+            borderRadius: BorderRadius.circular(20),
+            border: Border.all(color: recordMode ? red : Colors.white38),
+          ),
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            Container(
+              width: 14,
+              height: 14,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: recordMode ? const Color(0xFFEF4444) : Colors.transparent,
+                border: Border.all(color: recordMode ? Colors.white : red, width: 2),
+                boxShadow: recordMode ? const [BoxShadow(color: Color(0xAAEF4444), blurRadius: 8)] : null,
+              ),
+            ),
+            if (recordMode) ...[
+              const SizedBox(width: 6),
+              const Text('REC', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 13, letterSpacing: 1)),
+            ],
+          ]),
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final pad = MediaQuery.of(context).padding;
@@ -1488,6 +1587,13 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
               Expanded(child: Text('Billboard studio · ${tpl.name}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 16, shadows: [Shadow(blurRadius: 6)]))),
             ]),
           ),
+        // Record mode: the big 3, 2, 1 before the shot starts.
+        if (countingDown)
+          Positioned.fill(
+            child: IgnorePointer(
+              child: RepaintBoundary(child: Center(child: _BbCountdown(progress: _count))),
+            ),
+          ),
         // While the drone flies and everything is hidden, a tap anywhere brings the buttons back.
         if (flying && hideUi)
           Positioned.fill(
@@ -1506,17 +1612,99 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> {
                   decoration: BoxDecoration(color: const Color(0xFF14532D).withValues(alpha: 0.95), borderRadius: BorderRadius.circular(12), border: Border.all(color: const Color(0xFF4ADE80))),
                   child: Text(note, style: const TextStyle(color: Colors.white, fontSize: 12.5, fontWeight: FontWeight.w700)),
                 ),
-              Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
-                if (!flying) _pill('🪧 Choose billboard', _templateSheet, color: const Color(0xFFF5C14B)),
-                if (!flying) _pill('✏️ Edit', _editSheet, color: const Color(0xFF4ADE80)),
-                if (flying) _pill('⏹ Stop the drone', _stopShot, color: const Color(0xFFF87171), on: true),
-                if (flying) _pill('👁 Hide everything', () => setState(() => hideUi = true), color: const Color(0xFFE2E8F0)),
-                _pill('🎥 Camera: $_cameraMoveName', _cameraSheet, color: const Color(0xFFC084FC)),
-                if (!flying) _pill('🎬 30 second drone shot', startShot, on: true),
-              ]),
+              if (countingDown)
+                _pill('✕ Cancel', _cancelCountdown, color: const Color(0xFFF87171))
+              else
+                Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
+                  if (!flying) _pill('🪧 Choose billboard', _templateSheet, color: const Color(0xFFF5C14B)),
+                  if (!flying) _pill('✏️ Edit', _editSheet, color: const Color(0xFF4ADE80)),
+                  if (!flying) _recordButton(),
+                  if (flying) _pill('⏹ Stop the drone', _stopShot, color: const Color(0xFFF87171), on: true),
+                  if (flying) _pill('👁 Hide everything', () => setState(() => hideUi = true), color: const Color(0xFFE2E8F0)),
+                  _pill('🎥 Camera: $_cameraMoveName', _cameraSheet, color: const Color(0xFFC084FC)),
+                  if (!flying) _pill('🎬 30 second drone shot', tapShot, on: true),
+                ]),
             ]),
           ),
       ]),
     );
   }
+}
+
+/// The big 3, 2, 1 of record mode: each number grows in and fades while a red ring fills round it, one a second.
+class _BbCountdown extends StatelessWidget {
+  const _BbCountdown({required this.progress});
+
+  /// 0 to 1 over the three seconds.
+  final Animation<double> progress;
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: progress,
+      builder: (context, _) {
+        final t = progress.value * 3;
+        final n = (3 - t.floor()).clamp(1, 3);
+        final p = (t - t.floor()).clamp(0.0, 1.0);
+        final grow = Curves.easeOutBack.transform(math.min(1.0, p / 0.35));
+        final fade = p < 0.8 ? 1.0 : (1 - p) / 0.2;
+        return SizedBox(
+          width: 190,
+          height: 190,
+          child: CustomPaint(
+            painter: _BbRingPainter(p),
+            child: Center(
+              child: Opacity(
+                opacity: fade.clamp(0.0, 1.0),
+                child: Transform.scale(
+                  scale: 0.6 + 0.4 * grow,
+                  child: Text(
+                    '$n',
+                    key: const ValueKey('bb-countdown'),
+                    style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 104,
+                      fontWeight: FontWeight.w900,
+                      height: 1,
+                      shadows: [Shadow(color: Color(0xCCEF4444), blurRadius: 24), Shadow(blurRadius: 8)],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _BbRingPainter extends CustomPainter {
+  _BbRingPainter(this.p);
+  final double p;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final c = size.center(Offset.zero);
+    final r = size.shortestSide / 2 - 6;
+    canvas.drawCircle(c, r, Paint()..color = const Color(0x99000000));
+    canvas.drawCircle(c, r, Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 6
+      ..color = const Color(0x33FFFFFF));
+    canvas.drawArc(
+      Rect.fromCircle(center: c, radius: r),
+      -math.pi / 2,
+      math.pi * 2 * p,
+      false,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 6
+        ..strokeCap = StrokeCap.round
+        ..color = const Color(0xFFEF4444),
+    );
+  }
+
+  @override
+  bool shouldRepaint(_BbRingPainter old) => old.p != p;
 }
