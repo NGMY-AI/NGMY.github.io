@@ -1,15 +1,15 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-b1a(d,e){var y
-if(e!=null){y=new MediaRecorder(d,B.E5(e))
+b1f(d,e){var y
+if(e!=null){y=new MediaRecorder(d,B.E6(e))
 y.toString
 return y}y=new MediaRecorder(d)
 y.toString
 return y},
-c5j(d){var y=MediaRecorder.isTypeSupported(d)
+c5n(d){var y=MediaRecorder.isTypeSupported(d)
 y.toString
 return y}}
 B=c[0]
 A=a.updateHolder(c[65],A)
 var z=a.updateTypes([])};
-(a=>{a["Eab4y1YXx91WtjLoM6qdpgLTtwM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["XbOUxpCg608Czz4gecxuvK91LZU="]=a.current})($__dart_deferred_initializers__);

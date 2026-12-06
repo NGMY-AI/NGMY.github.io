@@ -3,6 +3,6 @@ $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
 B=c[73]
 var z=a.updateTypes([]);(function constants(){B.QH=new A.a_(62609,"MaterialIcons",!1)
-B.apl=new A.Q(18,10,18,10)
+B.apl=new A.R(18,10,18,10)
 B.a4n=new A.a_(61044,"MaterialIcons",!1)})()};
-(a=>{a["w47zQtC6/ELiIBVckZXj+1R3nl8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["qJuPMnQKAMHBFLzsP9kt89zJ/9M="]=a.current})($__dart_deferred_initializers__);
