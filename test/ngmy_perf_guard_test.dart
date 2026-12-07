@@ -107,6 +107,24 @@ void main() {
       expect(tick.contains('setState('), isFalse, reason: 'setState in a per-frame tick rebuilds the whole page 60 times a second');
     });
 
+    test('the billboard scenes keep their number of faces (the 3D view draws every face, every frame)', () {
+      // Measured on 2026-12-06 with the realistic trees, cars, planters and floodlights. Each layout may grow by at most
+      // 5% before this fails; more detail must be paid for by fewer faces elsewhere.
+      const caps = {
+        'highway': 3552, 'tower': 3569, 'neon': 3356, 'roof': 1593, 'screen': 3480, 'gate': 3432,
+        'duo': 4792, 'line3': 6184, 'far3': 6376, 'skyline': 8074, 'lines6': 10945, 'scatter': 7723,
+      };
+      for (final tp in kBbTemplates) {
+        final n = buildBillboardScene(tp, BbContent()).polys.length;
+        expect(n, lessThanOrEqualTo((caps[tp.id] ?? 3600) * 1.05), reason: '${tp.id} has $n faces');
+      }
+      // The props are built once with the scene (no drawing work of their own per frame).
+      final props = _read('lib/ngmy_billboard_props.dart');
+      for (final bad in ['Timer', 'Ticker', 'AnimationController', 'toImage']) {
+        expect(props.contains(bad), isFalse, reason: 'billboard props must not animate or make pictures: $bad');
+      }
+    });
+
     test('billboard playback runs on the frame time and its camera math stays tiny', () {
       final src = _read('lib/ngmy_billboard_studio.dart');
       final tick = _body(src, 'void _tick()');

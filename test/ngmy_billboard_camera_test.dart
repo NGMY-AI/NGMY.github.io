@@ -205,7 +205,24 @@ void main() {
     await tester.pump(const Duration(milliseconds: 100));
     expect(find.text('3'), findsOneWidget);
     expect(key.currentState!.flying, isFalse);
-    await tester.pump(const Duration(seconds: 1));
+    // The same buttons as during the shot, and no Cancel.
+    expect(find.textContaining('Cancel'), findsNothing);
+    expect(find.textContaining('Stop the drone'), findsOneWidget);
+    expect(find.textContaining('Hide everything'), findsOneWidget);
+    expect(find.textContaining('Camera:'), findsOneWidget);
+    // Changing the camera during the countdown starts it over, with the new move.
+    await tester.pump(const Duration(milliseconds: 1200));
+    expect(find.text('2'), findsOneWidget);
+    key.currentState!.setCameraMove('tiltup');
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(find.text('3'), findsOneWidget);
+    expect(find.textContaining('Camera: Tilt-up'), findsOneWidget);
+    // Hide everything works during the countdown, the 3, 2, 1 stays, and the shot keeps everything hidden.
+    await tester.tap(find.textContaining('Hide everything'));
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(find.textContaining('Stop the drone'), findsNothing);
+    expect(find.byKey(const ValueKey('bb-countdown')), findsOneWidget);
+    await tester.pump(const Duration(milliseconds: 900));
     expect(find.text('2'), findsOneWidget);
     expect(key.currentState!.flying, isFalse);
     await tester.pump(const Duration(seconds: 1));
@@ -215,6 +232,10 @@ void main() {
     await tester.pump(const Duration(milliseconds: 150));
     expect(key.currentState!.flying, isTrue, reason: 'the shot starts after the 1');
     expect(find.byKey(const ValueKey('bb-countdown')), findsNothing);
+    expect(key.currentState!.hideUi, isTrue, reason: 'hidden during the countdown stays hidden for the shot');
+    expect(key.currentState!.cameraMove, 'tiltup');
+    await tester.tapAt(const Offset(200, 400));
+    await tester.pump(const Duration(milliseconds: 50));
 
     // The page itself is not rebuilt for every frame of the countdown.
     key.currentState!.setCameraMove('drone');

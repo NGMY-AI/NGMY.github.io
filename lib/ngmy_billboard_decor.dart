@@ -3,12 +3,13 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import 'ngmy_3d.dart';
+import 'ngmy_billboard_props.dart';
 
 // What stands round a billboard so it is a place and not a stick with a board: a footing, a catwalk with a rail, lamps, beacons, braces, a service hut,
-// a fence, a truck, cones, bushes and flowers, and then extras that make each kind of board its own (a highway barrier, a tower ladder, neon tubes
+// a fence, a pickup, cones, shrub planters and ground floodlights, and then extras that make each kind of board its own (a highway barrier, a tower ladder, neon tubes
 // and a glowing street, a stage with speakers, a gate with towers and flags). All in the board's own space: the face looks toward +z, y is up.
 
-const Color _steel = Color(0xFF4B5563), _conc = Color(0xFF9CA3AF), _dark = Color(0xFF111827), _leaf = Color(0xFF3F8F4D), _lamp = Color(0xFFFFF1A8);
+const Color _steel = Color(0xFF4B5563), _conc = Color(0xFF9CA3AF), _dark = Color(0xFF111827), _lamp = Color(0xFFFFF1A8);
 
 /// Adds the surroundings of one board to [out]. [place] puts a point of the board's own space into the scene (the board's turn and position).
 void billboardDecor(
@@ -94,29 +95,20 @@ void billboardDecor(
   }
   box(0, 24, -150, bw * 1.68, 2, 2, _steel);
   box(0, 10, -150, bw * 1.68, 2, 2, _steel);
-  // Traffic cones, bushes and flowers.
+  // Traffic cones.
   for (final x in [-bw * 0.55, -bw * 0.5, bw * 0.55]) {
     cyl(x, 0, 95, x, 18, 95, 8, const Color(0xFFF97316), sides: 8, r1: 2.5);
     box(x, 1.5, 95, 18, 3, 18, _dark);
   }
-  for (var i = 0; i < 6; i++) {
-    final x = -bw * 0.48 + i * bw * 0.19;
-    ball(x, 9, 56 + (i.isEven ? 0 : 18), 12 + (i % 3) * 3, _leaf, shine: 0.05);
-    for (var j = 0; j < 3; j++) {
-      ball(x - 6 + j * 6, 21, 62 + (i.isEven ? 0 : 18), 2.6, const [Color(0xFFF472B6), Color(0xFFFACC15), Color(0xFFFFFFFF)][(i + j) % 3], shine: 0.1);
-    }
+  // At the foot of the board: two concrete planters with low shrubs, and two ground floodlights lighting the face.
+  final pw = math.min(bw * 0.3, 150.0);
+  for (final x in const [-1.0, 1.0]) {
+    bbPlanter(d, place, yaw, V3(x * bw * 0.3, 0, 64), pw, x > 0 ? 3 : 1);
+    bbFloodlight(d, place, yaw, V3(x * bw * 0.13, 0, 86), V3(x * bw * 0.2, (yBottom + yTop) / 2, 2));
   }
-  // A parked pickup truck.
+  // A parked pickup.
   final tx = -bw * 0.72 - 40;
-  box(tx, 14, 140, 120, 16, 52, const Color(0xFFDC2626), shine: 0.3);
-  box(tx - 18, 30, 140, 50, 16, 48, const Color(0xFFDC2626), shine: 0.3);
-  box(tx - 18, 31, 140, 40, 12, 49, const Color(0xFF93C5FD), shine: 0.5);
-  box(tx + 36, 24, 140, 48, 4, 48, const Color(0xFF7F1D1D));
-  for (final dx in const [-34.0, 34.0]) {
-    for (final dz in const [-26.0, 26.0]) {
-      cyl(tx + dx, 9, 140 + dz, tx + dx, 9, 140 + dz + (dz > 0 ? 5 : -5), 9, _dark, sides: 10);
-    }
-  }
+  bbCar(d, (p) => place(V3(tx + p.x, p.y, 140 + p.z)), BbCarStyle.pickup, kBbCarPaints[4]);
 
   // ── What makes each kind its own ──
   switch (kind) {
@@ -126,19 +118,16 @@ void billboardDecor(
         box(i * bw * 0.16, 12, 210, bw * 0.14, 24, 14, _conc, shine: 0.05);
         box(i * bw * 0.16, 25, 210, bw * 0.12, 3, 9, const Color(0xFFFACC15));
       }
+      // The road strip lies on the ground (the ground tier, like the main road), so it never covers the cars on it.
+      d.order = 1;
       d.quad(place(V3(-bw * 1.0, 0.6, 250)), place(V3(bw * 1.0, 0.6, 250)), place(V3(bw * 1.0, 0.6, 400)), place(V3(-bw * 1.0, 0.6, 400)), const Color(0xFF2B2F38), normal: const V3(0, 1, 0));
+      d.order = 2;
       for (var i = -4; i <= 4; i++) {
         d.quad(place(V3(i * bw * 0.22, 0.9, 322)), place(V3(i * bw * 0.22 + bw * 0.1, 0.9, 322)), place(V3(i * bw * 0.22 + bw * 0.1, 0.9, 328)), place(V3(i * bw * 0.22, 0.9, 328)), const Color(0xFFF8FAFC), normal: const V3(0, 1, 0));
       }
-      for (final (x, c) in [(-bw * 0.3, const Color(0xFF2563EB)), (bw * 0.22, const Color(0xFFFACC15))]) {
-        box(x, 14, 290, 74, 14, 34, c, shine: 0.4);
-        box(x - 4, 27, 290, 40, 12, 30, const Color(0xFF93C5FD), shine: 0.5);
-        for (final dx in const [-24.0, 24.0]) {
-          for (final dz in const [-17.0, 17.0]) {
-            cyl(x + dx, 7, 290 + dz, x + dx, 7, 290 + dz + (dz > 0 ? 4 : -4), 7, _dark, sides: 10);
-          }
-        }
-      }
+      // A sedan one way and an SUV the other, each in its own lane.
+      bbCar(d, (p) => place(V3(-bw * 0.3 + p.x, p.y, 290 + p.z)), BbCarStyle.sedan, kBbCarPaints[1]);
+      bbCar(d, (p) => place(V3(bw * 0.22 - p.x, p.y, 360 - p.z)), BbCarStyle.suv, kBbCarPaints[0]);
     case 'tower':
       // Bands on the pole, a ladder cage, a base platform with a fence, an antenna and a big beacon on top.
       for (final y in [yBottom * 0.3, yBottom * 0.6, yBottom - 30]) {

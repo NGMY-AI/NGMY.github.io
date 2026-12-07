@@ -10,6 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'ngmy_3d.dart';
 import 'ngmy_billboard_decor.dart';
+import 'ngmy_billboard_props.dart';
 import 'ngmy_city_ads.dart';
 import 'ngmy_construction_homescene.dart';
 import 'ngmy_frame_loop.dart';
@@ -447,10 +448,10 @@ Scene3D buildBillboardScene(BbTemplate tp, BbContent content) {
   // A few trees and lamp posts, so there is something to fly past.
   const spots = [(-700.0, 330.0), (700.0, 380.0), (-1100.0, -420.0), (1100.0, -480.0), (-1300.0, 100.0), (1350.0, 30.0), (0.0, -900.0), (-1500.0, -300.0), (1550.0, -200.0)];
   final tb = MeshBuilder()..order = 2;
-  for (final (x, z) in spots) {
+  for (var i = 0; i < spots.length; i++) {
+    final (x, z) = spots[i];
     if (tp.id == 'roof' && z > 200) continue;
-    tb.cyl(V3(x, 0, z), V3(x, 55, z), 7, const Color(0xFF6B4A32), sides: 6);
-    tb.ball(V3(x, 98, z), 46, const Color(0xFF3F8F4D), lat: 3, lon: 6);
+    bbTree(tb, V3(x, 0, z), i);
   }
   for (final x in const [-400.0, 400.0, -900.0, 900.0, -1400.0, 1400.0]) {
     tb.cyl(V3(x, 0, 580), V3(x, 90, 580), 3, steel, sides: 5);
@@ -980,8 +981,11 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
     _count = AnimationController(vsync: this, duration: const Duration(seconds: 3))
       ..addStatusListener((st) {
         if (st == AnimationStatus.completed && mounted) {
+          // Hide everything set during the countdown stays on for the shot.
+          final hidden = hideUi;
           setState(() => countingDown = false);
           startShot();
+          if (hidden) setState(() => hideUi = true);
         }
       });
     scene = buildBillboardScene(tpl, content);
@@ -1096,8 +1100,14 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
 
   void _cancelCountdown() {
     _count.stop();
-    setState(() => countingDown = false);
+    setState(() {
+      countingDown = false;
+      hideUi = false;
+    });
   }
+
+  /// The shot is playing or its 3, 2, 1 is on the screen: the same buttons show for both.
+  bool get _live => flying || countingDown;
 
   void toggleRecordMode() {
     if (countingDown) _cancelCountdown();
@@ -1149,6 +1159,10 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
   /// Picks how the camera moves. It is used at once (also in the middle of a shot) and kept on this phone.
   void setCameraMove(String id) {
     if (!kBillboardCameraMoves.any((m) => m.$1 == id)) return;
+    if (countingDown && id != cameraMove) {
+      // During the 3, 2, 1 the countdown starts over, and then the new move plays.
+      _count.forward(from: 0);
+    }
     if (flying && id != cameraMove) {
       // The shot starts again from 0:00 with the new move (the full 30 seconds), with a short glide from where the
       // camera is into the start of the new move.
@@ -1573,7 +1587,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
               ),
             ),
           ),
-        if (!flying)
+        if (!_live)
           Positioned(
             top: pad.top + 8,
             left: 8,
@@ -1594,36 +1608,33 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
               child: RepaintBoundary(child: Center(child: _BbCountdown(progress: _count))),
             ),
           ),
-        // While the drone flies and everything is hidden, a tap anywhere brings the buttons back.
-        if (flying && hideUi)
+        // While the drone flies (or counts down) and everything is hidden, a tap anywhere brings the buttons back.
+        if (_live && hideUi)
           Positioned.fill(
             child: GestureDetector(behavior: HitTestBehavior.opaque, onTap: () => setState(() => hideUi = false)),
           ),
-        if (!(flying && hideUi))
+        if (!(_live && hideUi))
           Positioned(
             left: 10,
             right: 10,
             bottom: pad.bottom + 12,
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              if (note.isNotEmpty && !flying)
+              if (note.isNotEmpty && !_live)
                 Container(
                   margin: const EdgeInsets.only(bottom: 8),
                   padding: const EdgeInsets.all(10),
                   decoration: BoxDecoration(color: const Color(0xFF14532D).withValues(alpha: 0.95), borderRadius: BorderRadius.circular(12), border: Border.all(color: const Color(0xFF4ADE80))),
                   child: Text(note, style: const TextStyle(color: Colors.white, fontSize: 12.5, fontWeight: FontWeight.w700)),
                 ),
-              if (countingDown)
-                _pill('✕ Cancel', _cancelCountdown, color: const Color(0xFFF87171))
-              else
-                Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
-                  if (!flying) _pill('🪧 Choose billboard', _templateSheet, color: const Color(0xFFF5C14B)),
-                  if (!flying) _pill('✏️ Edit', _editSheet, color: const Color(0xFF4ADE80)),
-                  if (!flying) _recordButton(),
-                  if (flying) _pill('⏹ Stop the drone', _stopShot, color: const Color(0xFFF87171), on: true),
-                  if (flying) _pill('👁 Hide everything', () => setState(() => hideUi = true), color: const Color(0xFFE2E8F0)),
-                  _pill('🎥 Camera: $_cameraMoveName', _cameraSheet, color: const Color(0xFFC084FC)),
-                  if (!flying) _pill('🎬 30 second drone shot', tapShot, on: true),
-                ]),
+              Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
+                if (!_live) _pill('🪧 Choose billboard', _templateSheet, color: const Color(0xFFF5C14B)),
+                if (!_live) _pill('✏️ Edit', _editSheet, color: const Color(0xFF4ADE80)),
+                if (!_live) _recordButton(),
+                if (_live) _pill('⏹ Stop the drone', countingDown ? _cancelCountdown : _stopShot, color: const Color(0xFFF87171), on: true),
+                if (_live) _pill('👁 Hide everything', () => setState(() => hideUi = true), color: const Color(0xFFE2E8F0)),
+                _pill('🎥 Camera: $_cameraMoveName', _cameraSheet, color: const Color(0xFFC084FC)),
+                if (!_live) _pill('🎬 30 second drone shot', tapShot, on: true),
+              ]),
             ]),
           ),
       ]),

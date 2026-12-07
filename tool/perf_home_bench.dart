@@ -4,6 +4,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:ngmy/main.dart' as app;
+import 'package:ngmy/ngmy_3d.dart';
 import 'package:ngmy/ngmy_billboard_studio.dart';
 
 void main() {
@@ -15,6 +16,19 @@ void main() {
     final key = GlobalKey<NgmyBillboardStudioState>();
     Timer.periodic(const Duration(seconds: 33), (_) => key.currentState?.startShot());
     final move = Uri.base.queryParameters['move'];
+    // ?cam=yaw,pitch,dist,x,y,z&tpl=id: a still view for a picture (no shot).
+    final camQ = Uri.base.queryParameters['cam'];
+    if (camQ != null) {
+      final v = camQ.split(',').map(double.parse).toList();
+      Timer(const Duration(seconds: 2), () {
+        final st = key.currentState!;
+        final tplQ = Uri.base.queryParameters['tpl'];
+        if (tplQ != null) st.setTemplateForTest(tplQ);
+        Timer(const Duration(milliseconds: 500), () => st.cam.setView(target: V3(v[3], v[4], v[5]), dist: v[2], yaw: v[0], pitch: v[1]));
+      });
+      runApp(MaterialApp(debugShowCheckedModeBanner: false, home: NgmyBillboardStudioPage(key: key)));
+      return;
+    }
     Timer(const Duration(seconds: 3), () {
       if (move != null) key.currentState?.setCameraMove(move);
       key.currentState?.startShot();
