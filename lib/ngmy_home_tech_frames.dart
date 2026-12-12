@@ -11,6 +11,7 @@ import 'ngmy_deferred.dart';
 import 'ngmy_hud_tech_shell.dart';
 import 'ngmy_platform_graphics.dart';
 import 'ngmy_vault_arcade.dart' deferred as vault;
+import 'ngmy_cone_canyon.dart' deferred as cone;
 import 'ngmy_signal_grid_agent.dart' deferred as sg_agent;
 import 'main.dart' show ngmyEmailIsAdmin;
 import 'ngmy_civic_registry_cloud.dart' show ngmyCurrentAuthEmail;
@@ -91,6 +92,15 @@ class _NgmyHomeTechFramesPanelState extends State<NgmyHomeTechFramesPanel> {
             opacity: CurvedAnimation(parent: anim, curve: Curves.easeOutCubic),
             child: NgmyDeferred(load: vault.loadLibrary, build: () => vault.NgmyVaultArcadeScreen()),
           ),
+        ),
+      );
+      return;
+    }
+    // Neural Link opens the Cone Canyon 3D car game.
+    if (spec.kind == _TechKind.neural) {
+      await Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) => NgmyDeferred(load: cone.loadLibrary, build: () => cone.NgmyConeCanyonScreen()),
         ),
       );
       return;
@@ -217,7 +227,7 @@ class _TechFrameSpec {
   static const neural = _TechFrameSpec(
     kind: _TechKind.neural,
     title: 'NEURAL LINK',
-    subtitle: 'Sync pulse · live',
+    subtitle: 'Cone Canyon · 3D car game',
     badge: 'NODE A',
     colors: [Color(0xFF22D3EE), Color(0xFF6366F1)],
     icon: Icons.hub_rounded,
