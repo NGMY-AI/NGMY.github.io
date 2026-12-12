@@ -1,9 +1,9 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A={
-aXo(d,e){var y=document.createElement("canvas")
+aXq(d,e){var y=document.createElement("canvas")
 y.width=e
 y.height=d
 return y}}
-A=a.updateHolder(c[68],A)
+A=a.updateHolder(c[69],A)
 var z=a.updateTypes([])};
-(a=>{a["54UkRi/svpjklvc67ksgcnFP1D8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["l5bBPt4OMVfnLyREca0YNxtrN5U="]=a.current})($__dart_deferred_initializers__);
