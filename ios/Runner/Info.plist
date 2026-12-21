@@ -29,7 +29,15 @@
 	<key>NSMotionUsageDescription</key>
 	<string>NGMY Paper Trace uses motion sensors to keep your reference image aligned on paper while you trace.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>NGMY uses the camera to scan product barcodes in Purchases.</string>
+	<string>NGMY uses the camera to take photos and videos you add, scan documents and codes, and for video calls.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>NGMY uses the microphone when you talk to an advisor, record a voice note or video, or join a call.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>NGMY turns your speech into text when you talk to the NGMY Helper or an advisor.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>NGMY lets you choose photos and videos to add to your posts, documents, cards and profile.</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsLocalNetworking</key>

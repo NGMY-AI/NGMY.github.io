@@ -1,0 +1,40 @@
+# Checks that the iPhone app builds (an iPhone app can only be built on a Mac, and GitHub lends one for free).
+# It is not signed and not sent anywhere: signing and sending to the App Store is added once the owner has an Apple
+# Developer account and has saved its keys as repository secrets.
+name: Build the iPhone app
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ios/**'
+      - '.github/workflows/phone-apps.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phone-apps
+  cancel-in-progress: true
+
+jobs:
+  iphone:
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Build the iPhone app (not signed)
+        run: |
+          set -o pipefail
+          flutter build ios --release --no-codesign 2>&1 | tee build.log
+      - name: Show what went wrong
+        if: failure()
+        run: |
+          msg=$(grep -iE "error|requires a higher|minimum|not found" build.log | tail -12 | tr '\n' '|' | cut -c1-900)
+          echo "::error::$msg"

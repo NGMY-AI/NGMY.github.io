@@ -53,3 +53,8 @@ _site/
 *.secrets.local
 .ngmy_phone_unlock_link.txt
 .ngmy_payment_links.txt
+
+# The Android upload key and its passwords — never commit
+/android/key.properties
+*.jks
+*.keystore
