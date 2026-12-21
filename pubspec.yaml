@@ -64,6 +64,11 @@ dependencies:
   pdf: ^3.12.0
   image: ^4.8.0
   sensors_plus: ^6.1.1
+
+# app_links 7 does not build together with this Android build version; 6.4.1 works the same.
+dependency_overrides:
+  app_links: 6.4.1
+
 dev_dependencies:
   flutter_test:
     sdk: flutter

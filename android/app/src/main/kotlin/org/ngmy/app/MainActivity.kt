@@ -1,4 +1,4 @@
-package com.example.ngmy
+package org.ngmy.app
 
 import io.flutter.embedding.android.FlutterActivity
 
