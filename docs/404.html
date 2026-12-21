@@ -139,7 +139,7 @@
 
   <script>
     (function () {
-      var embedded = '20261212164753';
+      var embedded = '20261221035452';
       var base = window.__NGMY_BASE_PATH__ || '/';
       var KEY = 'ngmy_deploy_id';
       function forceRefreshForBuild(serverBuild, opts) {
@@ -258,7 +258,20 @@
       }
       var pendingDeploy = null;
       try { pendingDeploy = localStorage.getItem('ngmy_pending_deploy'); } catch (e2) {}
+      // A newer version normally arrives by itself (the service worker stores it and the next opening switches to it).
+      // Clearing everything and downloading the whole app again is only the way out for a phone that is still on an
+      // older version after several openings.
+      var stuck = false;
       if (isNewContext && pendingDeploy && pendingDeploy !== embedded) {
+        try {
+          var opens = (parseInt(localStorage.getItem('ngmy_pending_opens') || '0', 10) || 0) + 1;
+          stuck = opens >= 5;
+          localStorage.setItem('ngmy_pending_opens', stuck ? '0' : String(opens));
+        } catch (e4) {}
+      } else if (isNewContext) {
+        try { localStorage.removeItem('ngmy_pending_opens'); } catch (e5) {}
+      }
+      if (stuck) {
         forceRefreshForBuild(pendingDeploy, { deferIfVisible: false });
       } else {
         checkForUpdate({ silent: true, onLoad: true });
@@ -960,7 +973,7 @@
 
       var KEY = "ngmy_deploy_id";
 
-      var CURRENT = "20261212164753";
+      var CURRENT = "20261221035452";
 
       function showError(msg) {
 
@@ -1177,7 +1190,7 @@
 
   <script>
     (function () {
-      var deployId = '20261212164753';
+      var deployId = '20261221035452';
       var loadAttempts = 0;
       var swScope = window.__NGMY_BASE_PATH__ || '/';
       var cacheBootActive = false;
@@ -1403,7 +1416,7 @@
       function registerServiceWorkerAndWait() {
         if (!('serviceWorker' in navigator)) return Promise.resolve(null);
         return navigator.serviceWorker
-          .register('ngmy_service_worker.js?v=' + deployId, { scope: swScope })
+          .register('ngmy_service_worker.js', { scope: swScope, updateViaCache: 'none' })
           .then(function (reg) {
             if (navigator.serviceWorker.controller) return reg;
             return navigator.serviceWorker.ready.then(function () { return reg; }).catch(function () { return reg; });
@@ -1548,74 +1561,31 @@
         }
       }
 
-      // A new version of the app was published: its helper is put in and takes over, and the app then starts on it.
-      // The files that did not change (the engine, fonts, pictures) are kept on the phone and only the changed ones are
-      // downloaded. Before, everything saved was wiped and the whole app (tens of MB) downloaded again after every
-      // update, which is what kept the Loading NGMY screen up so long.
-      function adoptNewServiceWorker(onReady) {
-        if (!('serviceWorker' in navigator)) return false;
-        var controller = navigator.serviceWorker.controller;
-        if (!controller) return false;
-        var scriptV = '';
-        try { scriptV = new URL(controller.scriptURL).searchParams.get('v') || ''; } catch (e) {}
-        if (scriptV === deployId) return false;
-        var key = 'ngmy_sw_adopt_' + deployId;
+      // An update is downloaded quietly while the app is used and waits. When the app is opened the next time it switches
+      // to it here, from the copy already on the phone, so nobody ever waits for a download.
+      function switchToReadyUpdate(onReady) {
+        if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller) return false;
         try {
-          if (sessionStorage.getItem(key) === '1') return false;
-          sessionStorage.setItem(key, '1');
-        } catch (e2) {}
+          // Once per opening, and never in a page that is only being reloaded in the middle of something.
+          if (sessionStorage.getItem('ngmy_sw_switch') === '1') return false;
+          sessionStorage.setItem('ngmy_sw_switch', '1');
+        } catch (e) { return false; }
         var finished = false;
         var go = function () {
           if (finished) return;
           finished = true;
           onReady();
         };
-        // Taking too long (a very slow line): the old full clean-up, as before.
-        var slow = setTimeout(function () {
-          if (finished) return;
-          finished = true;
-          bustStaleServiceWorker();
-        }, 45000);
-        navigator.serviceWorker.addEventListener('controllerchange', function () {
-          clearTimeout(slow);
-          go();
-        }, { once: true });
-        navigator.serviceWorker.register('ngmy_service_worker.js?v=' + deployId, { scope: swScope }).catch(function () {
-          clearTimeout(slow);
-          if (finished) return;
-          finished = true;
-          bustStaleServiceWorker();
-        });
-        return true;
-      }
-
-      function bustStaleServiceWorker() {
-        if (!('serviceWorker' in navigator)) return false;
-        var controller = navigator.serviceWorker.controller;
-        if (!controller) return false;
-        var scriptV = '';
-        try { scriptV = new URL(controller.scriptURL).searchParams.get('v') || ''; } catch (e) {}
-        if (scriptV === deployId) return false;
-        var key = 'ngmy_sw_bust_' + deployId;
-        try {
-          if (sessionStorage.getItem(key) === '1') return false;
-        } catch (e2) {}
-        var finished = false;
-        var done = function () {
-          if (finished) return;
-          finished = true;
-          try { sessionStorage.setItem(key, '1'); } catch (e3) {}
-          location.reload();
-        };
-        setTimeout(done, 4000);
-        navigator.serviceWorker.getRegistrations().then(function (regs) {
-          return Promise.all(regs.map(function (r) { return r.unregister(); }));
-        }).then(function () {
-          if (!('caches' in window)) return;
-          return caches.keys().then(function (keys) {
-            return Promise.all(keys.filter(function (k) { return k.indexOf('ngmy-pwa-') === 0; }).map(function (k) { return caches.delete(k); }));
-          });
-        }).then(done).catch(done);
+        setTimeout(go, 3000);
+        navigator.serviceWorker.getRegistration().then(function (reg) {
+          if (!reg || !reg.waiting) { go(); return; }
+          navigator.serviceWorker.addEventListener('controllerchange', function () {
+            if (finished) return;
+            finished = true;
+            location.reload();
+          }, { once: true });
+          reg.waiting.postMessage({ type: 'SWITCH_NOW' });
+        }).catch(go);
         return true;
       }
 
@@ -1624,7 +1594,7 @@
           showPayReturnDone();
           return;
         }
-        if (adoptNewServiceWorker(startApp)) return;
+        if (switchToReadyUpdate(startApp)) return;
 
         var bootTimer = setTimeout(function () {
           showBootstrapError('NGMY is still loading. Tap Reload. If you are offline, connect once and wait for the home screen.');
@@ -1690,7 +1660,7 @@
     })();
   </script>
 
-  <script type="module" src="ngmy_studio_fast_export.js?v=20261212164753"></script>
+  <script type="module" src="ngmy_studio_fast_export.js?v=20261221035452"></script>
   <script src="ngmy_voice_capture.js"></script>
 
   <!-- Top edge colour for iPhone Safari (iOS 26 and later). Safari no longer uses theme-color: it colours the strip

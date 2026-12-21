@@ -1,23 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-ajo(d,e,f){return B.iCv(d,e,f)},
-iCv(d,e,f){var x=0,w=A.j(y.a),v,u,t,s,r
-var $async$ajo=A.e(function(g,h){if(g===1)return A.f(h,w)
-for(;;)switch(x){case 0:try{u=A.i6([d],f)
-s=(self.URL||self.webkitURL).createObjectURL(u)
-s.toString
-t=s
-s=A.nr(t)
-s.download=e
-s.click();(self.URL||self.webkitURL).revokeObjectURL(t)
-v=!0
-x=1
-break}catch(q){v=!1
-x=1
-break}case 1:return A.h(v,w)}})
-return A.i($async$ajo,w)}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C
 A=c[0]
-B=a.updateHolder(c[64],B)
-var z=a.updateTypes([])
-var y={a:A.as("P")}};
-(a=>{a["kx1cyip+JaYaMyhdTsi/1rk7e40="]=a.current})($__dart_deferred_initializers__);
+B=c[2]
+C=c[97]
+var z=a.updateTypes([]);(function constants(){C.LY=new A.H(!0,B.ab,null,null,null,null,13,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["BQrG0Ack6XWrpsK6z0u4ficFHTE="]=a.current})($__dart_deferred_initializers__);
