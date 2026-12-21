@@ -61,9 +61,6 @@ class _NgmyHomeTechFramesPanelState extends State<NgmyHomeTechFramesPanel> {
     // Web only: that is where its notifications are shown (and tests never get a stray timer).
     if (kIsWeb) {
       NgmySignalAlerts.start();
-      // Fetch the Signal Grid screens' code quietly a little after the home screen is up, so the first tap
-      // opens it at once instead of waiting for the download.
-      Future<void>.delayed(const Duration(seconds: 8), () => sg_agent.loadLibrary().catchError((_) {}));
     }
   }
 
@@ -138,6 +135,7 @@ class _NgmyHomeTechFramesPanelState extends State<NgmyHomeTechFramesPanel> {
     // Light mode is calm: the clocks stop and the cards stay still. The shared HUD clock moves the cards ~11 times a
     // second without asking the phone to redraw the whole home page 60 times a second (it did before, in dark mode).
     return NgmyHudMotion(
+      restAfter: const Duration(seconds: 5),
       builder: (context, pulse, scan, orbit) {
         // Twice the previous shrink (300→270 was −30; now −60 more → 210).
         const gap = 10.0;
@@ -593,7 +591,11 @@ class _HudFramePainter extends CustomPainter {
           colors.first.withValues(alpha: 0.0),
         ],
       ).createShader(Rect.fromLTWH(0, sy - 18, size.width, 36));
+    // Kept inside the card, so it never shows between two cards when the motion rests.
+    canvas.save();
+    canvas.clipRRect(r);
     canvas.drawRect(Rect.fromLTWH(6, sy - 18, size.width - 12, 36), scanPaint);
+    canvas.restore();
 
     // Tiny orbit ticks
     final cx = size.width - 22;

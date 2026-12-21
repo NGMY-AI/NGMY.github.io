@@ -470,10 +470,6 @@ Future<NgmyLaunchBootstrap> ngmyLoadLaunchBootstrap() async {
     if (config != null) {
       unawaited(ngmyHydrateAppBrandingFromAllBackups(config));
       unawaited(ngmyHydrateCivicSelfEnrollmentFromAllBackups(config));
-      if (currentUser != null && ngmyEmailIsAdmin(currentUser!.email)) {
-        unawaited(ngmyHydrateCommunicateSettingsFromAllBackups(config));
-        unawaited(ngmyHydrateHelpCenterHubFromAllBackups(config));
-      }
     } else {
       unawaited(NgmyCommunicateAvatarCache.hydrateRamFromDisk());
     }
@@ -10115,7 +10111,10 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
     if (!await ngmyCanReachCloud()) return;
     if (mounted && _appOffline) setState(() => _appOffline = false);
     try {
-      if (_ngmySessionIsAdmin(_currentUser)) {
+      // Every account and every transaction is downloaded only while the admin has those pages open (the Admin
+      // Dashboard loads them itself when it opens). Otherwise an admin's phone reads its own account, like everyone's.
+      if (_ngmySessionIsAdmin(_currentUser) &&
+          (NgmyFeatureSyncSession.adminDashboardActive || NgmyFeatureSyncSession.growthIncomeAdminActive)) {
         await _refreshAdminCloudSnapshot(lightweight: false);
         if (NgmyFeatureSyncSession.growthIncomeAdminActive) {
           await _refreshPendingTransactionsFromCloud();
@@ -10128,6 +10127,8 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
       } else {
         final key = _currentUser!.email.toLowerCase().trim();
         await _syncSessionFromCloudAfterLogin(key);
+        // New requests still reach the admin's alerts.
+        if (_ngmySessionIsAdmin(_currentUser)) await _refreshAdminOperationalRequestsFromCloud();
       }
     } catch (e, st) {
       debugPrint('[sync] cloud catch-up: $e\n$st');
@@ -10489,7 +10490,8 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
           _sessionBecameLiveAt = DateTime.now();
           ngmyRememberLoginCredentials(_currentUser!.email, _currentUser!.passwordHash);
           await _clearLoggedOutFlag();
-          unawaited(_persistSessionImmediately());
+          // Everything was just read from the phone: writing it all back at once only slowed the start.
+          if (!_launchCacheHydrated || widget.launchBootstrap.currentUser == null) unawaited(_persistSessionImmediately());
           unawaited(ngmyEnsurePrivilegedCloudSession());
         }
       }
@@ -10839,8 +10841,10 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
           unawaited(_archiveAndPurgeOldApprovedWalletRequests(online: true));
         }
         unawaited(_refreshAdminOperationalRequestsFromCloud());
-        unawaited(_refreshAdminUsersFromCloud());
-        unawaited(_refreshAdminCloudSnapshot(lightweight: true));
+        if (NgmyFeatureSyncSession.adminDashboardActive || NgmyFeatureSyncSession.growthIncomeAdminActive) {
+          unawaited(_refreshAdminUsersFromCloud());
+          unawaited(_refreshAdminCloudSnapshot(lightweight: true));
+        }
       }
       if (_allowConfigDiffNotifications) {
         unawaited(_notifyStoreMarketDayListings());
@@ -14443,17 +14447,10 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
     await NgmyCommunicateAvatarCache.persistConfigProfilesLocally(_config);
   }
 
-  Future<void> _deferredLocalConfigHydrates() async {
+  /// What the menus need from the server, read when the first menu of this visit is opened.
+  Future<void> _hydrateMenuSettings() async {
+    if (!mounted) return;
     try {
-      final pinBackup = await NgmyCivicRegistryPins.loadLocalBackup();
-      if (pinBackup.global.trim().isNotEmpty && _config.civicRegistryPin.trim().isEmpty) {
-        _config.civicRegistryPin = pinBackup.global.trim();
-      }
-      _config.civicRegistryPinsByState = NgmyCivicRegistryPins.mergeMaps(
-        pinBackup.byState,
-        _config.civicRegistryPinsByState,
-      );
-      await ngmyHydrateManagementListsFromAllBackups(_config);
       // Civic rows in their usual order, the feature settings rows alongside them (not one after another).
       await Future.wait([
         () async {
@@ -14470,6 +14467,25 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
         ngmyHydrateFeatureSettingsTogether(_config),
       ]);
       if (mounted) _scheduleDeferredStartupRebuild();
+    } catch (e) {
+      debugPrint('[ngmy] menu settings: $e');
+    }
+  }
+
+  Future<void> _deferredLocalConfigHydrates() async {
+    try {
+      final pinBackup = await NgmyCivicRegistryPins.loadLocalBackup();
+      if (pinBackup.global.trim().isNotEmpty && _config.civicRegistryPin.trim().isEmpty) {
+        _config.civicRegistryPin = pinBackup.global.trim();
+      }
+      _config.civicRegistryPinsByState = NgmyCivicRegistryPins.mergeMaps(
+        pinBackup.byState,
+        _config.civicRegistryPinsByState,
+      );
+      await ngmyHydrateManagementListsFromAllBackups(_config);
+      // The Civic Registry rows and the prices / switches of the tools are only for menus, so they are read when the
+      // first menu is opened, never while the app is opening (the copies kept on the phone are used until then).
+      NgmyMenuOpened.whenOpened(_hydrateMenuSettings);
     } catch (e) {
       debugPrint('[ngmy] deferred config hydrate: $e');
     }
@@ -14832,12 +14848,13 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
                 await ngmyHydratePrivilegedCivicSettingsFromEdge(_config, user: localCurrent);
                 await ngmyHydrateManagementListsFromAllBackups(_config);
               }
-              await ngmyHydrateCivicRegistryMembersFromAllBackups(_config, _allUsers);
-              await NgmyCivicHelperGifts.hydrateFromCloud(_config);
+              // The member list is read again when a menu opens; here only on a phone that has none yet.
+              if (_config.civicRegistryMembers.isEmpty) {
+                await ngmyHydrateCivicRegistryMembersFromAllBackups(_config, _allUsers);
+              }
             }(),
           ]);
           if (bootstrapAdmin) {
-            await ngmyHydrateFeatureSettingsTogether(_config, includeBranding: false);
             await ngmyApplyStoreSellAccessFromSettings(_config);
           }
           _mergeOperationalManagementListsIntoConfig(_config, localConfigSnapshot);
@@ -17578,6 +17595,7 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
     _ngmySessionMainTabIdx = i;
     setState(() {
       _idx = i;
+      if (i != 0) NgmyMenuOpened.fire();
       _visitedTabs.add(i);
     });
     if (i == 0) {
@@ -18258,16 +18276,6 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
     WidgetsBinding.instance.addPostFrameCallback((_) => _promptPushNotificationsIfNeeded());
     WidgetsBinding.instance.addPostFrameCallback((_) => _maybeOpenCivicEnrollDeepLink());
     WidgetsBinding.instance.addPostFrameCallback((_) => _maybeOpenMediaPostDeepLink());
-    // The saved Slides documents are read from the phone right away, so the Slides tab shows them the moment it opens.
-    // Slides is its own download now: it is fetched in the background a few seconds after the first screen shows,
-    // then its saved documents are read, so opening the start of the app is not slowed by it.
-    Future<void>.delayed(const Duration(seconds: 7), () async {
-      if (!mounted) return;
-      try {
-        await slides.loadLibrary();
-        if (mounted) await slides.ngmySlidesPreload(widget.user.email);
-      } catch (_) {}
-    });
     ngmyStartItemReminderWatcher(widget.user.email);
     ngmyStartMedicineReminderWatcher(widget.user.email);
     ngmyStartCashierReminderWatcher(widget.user.email);
@@ -19169,15 +19177,6 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
     Future<void>.delayed(const Duration(seconds: 6), () {
       if (mounted) unawaited(ngmyWarmDeferred(ngmyAppWarmList()));
     });
-    // The two bottom-bar tabs that are their own download (Market Hub and Slides) come down first, right after the
-    // home screen has drawn, so tapping them never shows a loading circle. Only on the web (a phone app has them built in).
-    if (kIsWeb) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        Future<void>.delayed(const Duration(milliseconds: 1500), () {
-          if (mounted) unawaited(ngmyWarmDeferred([markethub.loadLibrary, slides.loadLibrary], together: 2));
-        });
-      });
-    }
     _smokeCtrl =AnimationController(vsync: this, duration: const Duration(seconds: 10));
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
@@ -60891,33 +60890,10 @@ class _NicknameAdminPanelState extends State<_NicknameAdminPanel> {
   }
 }
 
-/// Every part of the app that is its own download, in the order they are loaded in the background after the home
-/// screen opens (the most used first). A new deferred menu must be added here too, or it shows a loading circle.
-List<Future<void> Function()> ngmyAppWarmList() => [
-      // The menus opened most come first; the big arcade games last.
-      growthui.loadLibrary,
-      markethub.loadLibrary,
-      slides.loadLibrary,
-      helpcenter.loadLibrary,
-      docscan.loadLibrary,
-      ...ngmyStudioHubWarm(),
-      bizcardstudio.loadLibrary,
-      menustudio.loadLibrary,
-      bizess.loadLibrary,
-      walletui.loadLibrary,
-      ...ngmyCivicStateWalletWarm(),
-      ...ngmyHomeTechFramesWarm(),
-      ...ngmyHomeGlassCardsWarm(),
-      commui.loadLibrary,
-      repairflow.loadLibrary,
-      lightning.loadLibrary,
-      worksheets.loadLibrary,
-      pricescan.loadLibrary,
-      appbuilder.loadLibrary,
-      fungames.loadLibrary,
-      ...ngmyRegisterAiToolsWarm(),
-      ...ngmyArcadeWarm(),
-    ];
+/// The menus whose code is made ready before they are opened: none. The owner's rule (2026-12-20): nothing of a menu
+/// runs until it is tapped. Running every menu's code after the start (277 files, 8 MB) made the first half minute
+/// stutter. Their files are still kept on the phone by the service worker, so a menu opens quickly, also offline.
+List<Future<void> Function()> ngmyAppWarmList() => const [];
 
 /// Runs the given loads at the same time instead of one after another, and waits for all of them. One that fails
 /// does not stop the others. Used for the small settings rows read from the cloud: each used to wait for the one

@@ -96,11 +96,11 @@ class _NgmyHomeInstallGuideCardState extends State<NgmyHomeInstallGuideCard> wit
   @override
   void initState() {
     super.initState();
-    _pulse = AnimationController(vsync: this, duration: const Duration(milliseconds: 1800))..repeat(reverse: true);
-    _shimmer = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400))..repeat();
-    _orbit = AnimationController(vsync: this, duration: const Duration(seconds: 5))..repeat();
+    _pulse = AnimationController(vsync: this, duration: const Duration(milliseconds: 1200));
+    _shimmer = AnimationController(vsync: this, duration: const Duration(milliseconds: 1200));
+    _orbit = AnimationController(vsync: this, duration: const Duration(milliseconds: 1200));
     _slidePop = AnimationController(vsync: this, duration: const Duration(milliseconds: 620));
-    _slidePop.forward();
+    _moveOnce();
     _timer = Timer.periodic(const Duration(seconds: _kSlideSeconds), (_) => _advanceSlide());
   }
 
@@ -109,8 +109,16 @@ class _NgmyHomeInstallGuideCardState extends State<NgmyHomeInstallGuideCard> wit
     _slidePop.reverse().then((_) {
       if (!mounted) return;
       setState(() => _index = (_index + 1) % _slides.length);
-      _slidePop.forward(from: 0);
+      _moveOnce();
     });
+  }
+
+  /// The card moves for a moment when a new step comes in, then stands still. It used to move without a stop, which
+  /// kept the whole phone busy drawing the home screen for as long as it was open.
+  void _moveOnce() {
+    for (final c in [_slidePop, _pulse, _shimmer, _orbit]) {
+      c.forward(from: 0);
+    }
   }
 
   @override

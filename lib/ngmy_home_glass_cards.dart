@@ -1877,6 +1877,7 @@ class NgmyHomeBrandBadge extends StatefulWidget {
 class _NgmyHomeBrandBadgeState extends State<NgmyHomeBrandBadge> with TickerProviderStateMixin {
   late final AnimationController _pulse;
   late final AnimationController _shimmer;
+  bool _shone = false;
 
   @override
   void initState() {
@@ -1894,9 +1895,11 @@ class _NgmyHomeBrandBadgeState extends State<NgmyHomeBrandBadge> with TickerProv
     if (isLight) {
       _pulse.stop();
       _shimmer.stop();
-    } else if (!_pulse.isAnimating) {
-      _pulse.repeat(reverse: true);
-      _shimmer.repeat();
+    } else if (!_shone) {
+      // Dark mode: it shines once when home appears, then rests (it used to redraw 60 times a second for ever).
+      _shone = true;
+      _pulse.repeat(reverse: true, count: 2);
+      _shimmer.forward(from: 0);
     }
   }
 

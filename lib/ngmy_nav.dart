@@ -5,10 +5,46 @@ import 'ngmy_nav_stub.dart' if (dart.library.html) 'ngmy_nav_web.dart' as nav_pl
 /// Root navigator — used for web swipe-back and reliable one-step [pop].
 final GlobalKey<NavigatorState> ngmyRootNavigatorKey = GlobalKey<NavigatorState>();
 
+/// Work that only menus need (their prices, switches and lists) waits here until somebody opens a menu, so opening the
+/// app does nothing for menus that are not used. Each job runs once per app run.
+class NgmyMenuOpened {
+  NgmyMenuOpened._();
+
+  static bool _opened = false;
+  static final List<Future<void> Function()> _waiting = [];
+
+  /// Runs [job] when the first menu opens, or now when one was opened already.
+  static void whenOpened(Future<void> Function() job) {
+    if (_opened) {
+      job();
+    } else {
+      _waiting.add(job);
+    }
+  }
+
+  /// A menu was opened (a page, or a bottom tab other than home).
+  static void fire() {
+    if (_opened) return;
+    _opened = true;
+    final jobs = List.of(_waiting);
+    _waiting.clear();
+    for (final job in jobs) {
+      job();
+    }
+  }
+
+  @visibleForTesting
+  static void resetForTest() {
+    _opened = false;
+    _waiting.clear();
+  }
+}
+
 class NgmyHistoryObserver extends NavigatorObserver {
   @override
   void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) {
     if (route is PopupRoute) return;
+    if (previousRoute != null) NgmyMenuOpened.fire();
     nav_platform.onNavigatorDidPush();
   }
 

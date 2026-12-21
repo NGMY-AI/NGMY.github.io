@@ -42,11 +42,12 @@ class NgmySculptedBottomNavFrame extends StatefulWidget {
 
 class _NgmySculptedBottomNavFrameState extends State<NgmySculptedBottomNavFrame> with SingleTickerProviderStateMixin {
   late final AnimationController _breathe;
+  bool _breathed = false;
 
   @override
   void initState() {
     super.initState();
-    _breathe = AnimationController(vsync: this, duration: const Duration(milliseconds: 3200))..repeat(reverse: true);
+    _breathe = AnimationController(vsync: this, duration: const Duration(milliseconds: 1600));
   }
 
   @override
@@ -63,6 +64,7 @@ class _NgmySculptedBottomNavFrameState extends State<NgmySculptedBottomNavFrame>
 
     if (!isDark) {
       // Light mode: a still white bar with a soft grey shadow. No blue edge, no breathing glow.
+      _breathed = false;
       if (_breathe.isAnimating) _breathe.stop(canceled: false);
       return SizedBox(
         height: height,
@@ -81,7 +83,12 @@ class _NgmySculptedBottomNavFrameState extends State<NgmySculptedBottomNavFrame>
         ),
       );
     }
-    if (!_breathe.isAnimating) _breathe.repeat(reverse: true);
+    // Dark mode: the glow breathes once when the bar appears, then rests. It used to breathe for ever, which redrew the
+    // screen 60 times a second on every tab.
+    if (!_breathed) {
+      _breathed = true;
+      _breathe.repeat(reverse: true, count: 2);
+    }
 
     // Its own repaint layer: the breathing glow no longer repaints the screen above it every frame.
     return SizedBox(

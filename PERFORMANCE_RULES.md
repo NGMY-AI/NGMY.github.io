@@ -41,8 +41,8 @@ owner asks for that exact change.
    of one frame must stay under 0.2 ms. *(checked)*
 8. **Home and the bottom tabs sit still when nobody touches them.** An endless `AnimationController..repeat()` whose
    value the look does not use is forbidden; stop it (see `NgmyHomeBrandBadge`, which is now still in light mode).
-   While idle, home may rebuild at most 2,000 widgets a second; the "save NGMY like an app" card moves on purpose and
-   uses about 1,800. Each other bottom tab may rebuild at most 300 widgets a second, and Communicate at most 5,000,
+   While idle, home may rebuild at most 2,000 widgets a second; home and the bottom bar move for a few seconds when
+   they appear and then rest, in light and dark mode *(checked)*. Each other bottom tab may rebuild at most 300 widgets a second, and Communicate at most 5,000,
    because its background and advisor glow move on purpose. Checked by `test/ngmy_perf_home_guard_test.dart`, with
    empty saved settings, the way a new phone starts. *(checked)*
 9. **Give a non-stop animation its own `RepaintBoundary`**, so it does not repaint the whole screen around it. To move
@@ -69,7 +69,9 @@ Every request below is multiplied by the number of users, so one extra read per 
 reads a second at a million users. `test/ngmy_perf_home_guard_test.dart` counts the real requests the app makes, with
 the app told it is online and every request refused, so nothing reaches the server.
 
-A. **Load only what is open.** Opening the app asks only for home (at most 6 requests). Opening a bottom tab asks
+A. **Load only what is open.** What menus need from the server (their prices, switches, the Civic Registry lists) goes
+   through `NgmyMenuOpened.whenOpened`, never into the app start; all accounts load only in the Admin Dashboard.
+   Opening the app asks only for home (at most 6 requests). Opening a bottom tab asks
    at most 3, and only for that tab. *(checked)*
 B. **Nothing while idle.** Sitting on home, or on any menu, for 2½ minutes makes no request at all. *(checked)*
 C. **Keep what was loaded, for a short while.** Re-opening a menu shows what it already has. It asks again only
@@ -92,8 +94,9 @@ H. **Lists that grow with users are paged**, and queries filter on indexed colum
 
 ## Loading
 
-16. **Big screens are deferred imports** (`deferred as`), opened through `NgmyDeferred` and added to
-    `ngmyAppWarmList()` in `main.dart` so they download in the background after home appears. The number of deferred
+16. **Big screens are deferred imports** (`deferred as`), opened through `NgmyDeferred`. **Nothing of a menu
+    runs before it is tapped** (the owner's rule, 2026-12-20): `ngmyAppWarmList()` stays empty. The service worker stores
+    every menu's file on the phone without running it, so menus open quickly and offline. *(checked)* The number of deferred
     imports in `main.dart` may only go up, and the arcade games stay deferred. *(checked)* The startup file
     `main.dart.js` may not go over 9.6 MB; it was 9.23 MB on 2026-12-06. The deploy workflow checks this after the
     build. *(checked)*

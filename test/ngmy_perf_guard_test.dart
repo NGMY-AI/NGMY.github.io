@@ -54,6 +54,47 @@ void main() {
     expect(html.indexOf('<div id="ngmy-top-edge"'), greaterThan(html.indexOf('function drawnHeight()')), reason: 'kept apart from the page sizing');
   });
 
+  group('nothing of a menu runs until it is opened (the owner asked for this on 2026-12-20)', () {
+    // Running the code of every menu after the start (277 files) and reading every menu's settings from the server
+    // kept the phone busy for the whole first half minute.
+    test('no menu code is run in the background after the start', () {
+      final main = _read('lib/main.dart');
+      expect(main, contains('List<Future<void> Function()> ngmyAppWarmList() => const [];'));
+      expect(RegExp(r'ngmyWarmDeferred\(').allMatches(main).length, 1, reason: 'only the (empty) list is warmed');
+      expect(_read('lib/ngmy_home_tech_frames.dart'), isNot(contains('sg_agent.loadLibrary().catchError')));
+    });
+
+    test('the menus settings wait for the first menu, and the whole member list for the Admin Dashboard', () {
+      final main = _read('lib/main.dart');
+      final start = _body(main, 'Future<void> _deferredLocalConfigHydrates() async');
+      expect(start, contains('NgmyMenuOpened.whenOpened(_hydrateMenuSettings)'));
+      expect(start, isNot(contains('ngmyHydrateFeatureSettingsTogether')));
+      expect(start, isNot(contains('ngmyHydrateCivic')));
+      expect(_body(main, 'Future<void> _catchUpCloudDataAfterConnect() async'), contains('NgmyFeatureSyncSession.adminDashboardActive'));
+    });
+
+    test('the home screen and the bottom bar come to rest: no endless motion', () {
+      for (final f in ['lib/ngmy_bottom_nav_frame.dart', 'lib/ngmy_home_install_guide_card.dart']) {
+        for (final m in RegExp(r'\.repeat\(([^)]*)\)').allMatches(_read(f))) {
+          expect(m.group(1), contains('count:'), reason: '$f moves for ever, which redraws the phone 60 times a second');
+        }
+      }
+      expect(_read('lib/ngmy_home_tech_frames.dart'), contains('restAfter: const Duration(seconds: 5)'));
+    });
+
+    test('an update is stored quietly and never makes the phone download the whole app again', () {
+      final sw = _read('web/ngmy_service_worker.js');
+      // The page holds the version number, so it is never copied from an older version (that made every update wipe
+      // the phone's copy and download about 19 MB again on the next open).
+      expect(sw, contains("rev + '-__NGMY_DEPLOY_ID__'"));
+      expect(sw, contains('if (!self.registration.active) await self.skipWaiting();'), reason: 'never swapped under an open app');
+      expect(sw, contains('criticalPartUrls()'), reason: 'every menu is stored for offline use');
+      final html = _read('web/index.html');
+      expect(html, contains("postMessage({ type: 'SWITCH_NOW' })"));
+      expect(html, isNot(contains('adoptNewServiceWorker')), reason: 'the start does not wait for a download');
+    });
+  });
+
   group('pictures are never turned into pixels while a frame is drawn', () {
     test('no toImageSync anywhere in the app', () {
       // toImageSync makes the phone wait for the graphics chip in the middle of a frame. It was the cause of the

@@ -159,7 +159,12 @@ function relFromUrl(url) {
 }
 
 function revForUrl(url) {
-  return PRECACHE_REVS[relFromUrl(url)] || '';
+  var rel = relFromUrl(url);
+  var rev = PRECACHE_REVS[rel] || '';
+  // The page itself carries the version number, written in after these hashes are made, so its hash looks the same in
+  // every update. It must never be reused from an older version: the old page next to the new app made the next open
+  // delete everything kept on the phone and download the whole app again, after every single update.
+  return rev && (rel === './' || /\.html$/.test(rel)) ? rev + '-__NGMY_DEPLOY_ID__' : rev;
 }
 
 /** Stores [res] tagged with its deploy content hash so later deploys can reuse it. */
@@ -183,16 +188,34 @@ async function reuseUnchangedFromOldCaches(cache) {
   for (var k of keys) {
     var old = await caches.open(k);
     var reqs = await old.keys();
-    for (var req of reqs) {
+    await eachTogether(reqs, 8, async (req) => {
       var url = new URL(req.url);
       var want = revForUrl(url);
-      if (!want) continue;
+      if (!want) return;
       var hit = await old.match(req);
-      if (!hit || hit.headers.get(REV_HEADER) !== want) continue;
-      if (await cache.match(req)) continue;
+      if (!hit || hit.headers.get(REV_HEADER) !== want) return;
+      if (await cache.match(req)) return;
       await cache.put(req, hit);
+    });
+  }
+}
+
+/** Runs [job] for every item, [together] at a time (one after another made an update take very long). */
+async function eachTogether(items, together, job) {
+  var next = 0;
+  async function worker() {
+    while (next < items.length) {
+      var item = items[next++];
+      try {
+        await job(item);
+      } catch (e) {
+        ngmySwQuiet('[ngmy-sw] job', e);
+      }
     }
   }
+  var all = [];
+  for (var i = 0; i < together; i++) all.push(worker());
+  await Promise.all(all);
 }
 
 const CRITICAL_OFFLINE_URLS = [
@@ -386,12 +409,11 @@ self.addEventListener('install', (event) => {
       // photos, other wasm variants, twemoji, …) is cached the first time the
       // app requests it — precaching all published files cost ~100 MB and
       // ~390 requests on every first visit and every deploy.
-      const allCritical = CRITICAL_OFFLINE_URLS.concat(criticalPartUrls());
-      for (const url of allCritical) {
-        await precacheUrl(cache, url);
-      }
+      await eachTogether(CRITICAL_OFFLINE_URLS.concat(criticalPartUrls()), 4, (url) => precacheUrl(cache, url));
       await cacheAbsoluteShell(cache);
-      await self.skipWaiting();
+      // An update waits until the app is opened the next time (SWITCH_NOW below). Taking over while the app is in use
+      // would hand the open, older app menu files of the newer version.
+      if (!self.registration.active) await self.skipWaiting();
     })(),
   );
 });
@@ -400,11 +422,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(CACHE_NAME);
-      const allCritical = CRITICAL_OFFLINE_URLS.concat(criticalPartUrls());
-      for (const url of allCritical) {
-        const hit = await cache.match(url);
-        if (!hit) await precacheUrl(cache, url);
-      }
+      // Nothing is downloaded here: the page waits for this step, and the install already stored everything.
       await cacheAbsoluteShell(cache);
       const ready = await shellCachedIn(cache);
 
@@ -599,6 +617,18 @@ self.addEventListener('message', (event) => {
         title: data.title,
         body: data.body,
       }),
+    );
+    return;
+  }
+
+  // The app was just opened and this newer version is ready: take over now, unless another window is still using
+  // the older one.
+  if (data.type === 'SWITCH_NOW') {
+    event.waitUntil(
+      (async () => {
+        const open = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+        if (open.length <= 1) await self.skipWaiting();
+      })(),
     );
     return;
   }

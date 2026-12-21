@@ -310,7 +310,11 @@ class NgmyCalmIconTile extends StatelessWidget {
 
 /// Shared pulse / scan / orbit clocks — same motion language as home tech frames.
 class NgmyHudMotion extends StatefulWidget {
-  const NgmyHudMotion({super.key, required this.builder});
+  const NgmyHudMotion({super.key, required this.builder, this.restAfter});
+
+  /// When given, the frames move for this long after they appear (or are scrolled) and then stand still, so a screen
+  /// nobody touches costs nothing. Home uses it; without it the frames move for as long as they are shown.
+  final Duration? restAfter;
 
   final Widget Function(BuildContext context, double pulse, double scan, double orbit) builder;
 
@@ -332,13 +336,16 @@ class _NgmyHudMotionState extends State<NgmyHudMotion> {
   bool _scrolling = false;
   bool _calm = false;
   bool _tickerEnabled = true;
+  int _movedMs = 0;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     _calm = NgmyHudInk.calm(context);
     // Like the animation clocks before: still while the page is hidden under another screen.
-    _tickerEnabled = TickerMode.valuesOf(context).enabled;
+    final shown = TickerMode.valuesOf(context).enabled;
+    if (shown && !_tickerEnabled) _movedMs = 0;
+    _tickerEnabled = shown;
     _syncClock();
   }
 
@@ -349,14 +356,18 @@ class _NgmyHudMotionState extends State<NgmyHudMotion> {
     super.dispose();
   }
 
-  bool get _shouldMove => !_scrolling && !_calm && _tickerEnabled;
+  bool get _rested => widget.restAfter != null && _movedMs >= widget.restAfter!.inMilliseconds;
+
+  bool get _shouldMove => !_scrolling && !_calm && _tickerEnabled && !_rested;
 
   void _syncClock() {
     if (_shouldMove) {
       if (!_clock.isRunning) _clock.start();
       _timer ??= Timer.periodic(const Duration(milliseconds: _tickMs), (_) {
         if (!mounted || !_shouldMove) return;
+        _movedMs += _tickMs;
         setState(() {});
+        if (_rested) _syncClock();
       });
     } else {
       _clock.stop();
@@ -368,6 +379,7 @@ class _NgmyHudMotionState extends State<NgmyHudMotion> {
   void _setScrolling(bool v) {
     if (_scrolling == v) return;
     _scrolling = v;
+    if (!v) _movedMs = 0;
     _syncClock();
   }
 
