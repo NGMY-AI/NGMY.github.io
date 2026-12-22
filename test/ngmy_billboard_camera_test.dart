@@ -10,8 +10,8 @@ double _jump(BbCamFrame a, BbCamFrame b) => (a.eye - b.eye).len + (a.look - b.lo
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
-  test('about twenty moves, each with a name, an icon and a few words', () {
-    expect(kBillboardCameraMoves.length, inInclusiveRange(18, 22));
+  test('about twenty-four moves, each with a name, an icon and a few words', () {
+    expect(kBillboardCameraMoves.length, inInclusiveRange(22, 28));
     expect({for (final m in kBillboardCameraMoves) m.$1}.length, kBillboardCameraMoves.length, reason: 'no id twice');
     for (final m in kBillboardCameraMoves) {
       expect(m.$2, isNotEmpty);
@@ -59,7 +59,8 @@ void main() {
     for (final tp in kBbTemplates) {
       final boards = (tp.places.isEmpty ? 4 : tp.places.length) * billboardViewRounds(tp);
       final each = kBillboardShotSecs / boards;
-      for (final id in kBillboardCutMoves) {
+      // The swoop and the sky hop fly for longer than a cut; they have their own test below.
+      for (final id in kBillboardCutMoves.difference({'wipe', 'skyhop'})) {
         var last = billboardMoveShot(id, tp, 0);
         for (var s = 1 / 60; s <= kBillboardShotSecs; s += 1 / 60) {
           final f = billboardMoveShot(id, tp, s);
@@ -255,6 +256,125 @@ void main() {
       debugOnRebuildDirtyWidget = null;
     }
     expect(builds, lessThanOrEqualTo(3));
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  test('the swoop and the sky hop fly smoothly from board to board without any cut', () {
+    for (final tp in kBbTemplates) {
+      for (final id in ['wipe', 'skyhop']) {
+        var last = billboardMoveShot(id, tp, 0);
+        for (var s = 1 / 60; s <= kBillboardShotSecs; s += 1 / 60) {
+          final f = billboardMoveShot(id, tp, s);
+          // A fast whoosh between boards far apart is fine, a cut (the whole way in one frame) is not.
+          expect(_jump(f, last), lessThan((tp.span * 0.12 + 4) * 1.8), reason: '$id on ${tp.id} jumped at $s');
+          expect((f.lens - last.lens).abs(), lessThan(0.05), reason: '$id lens jumped at $s');
+          last = f;
+        }
+      }
+    }
+  });
+
+  test('the new transitions really do something round each change', () {
+    final tp = kBbTemplates.first;
+    final each = kBillboardShotSecs / ((tp.places.isEmpty ? 4 : tp.places.length) * billboardViewRounds(tp));
+    expect(billboardMoveShot('punch', tp, each - 0.01).light, greaterThan(0.8), reason: 'white burst at the change');
+    expect(billboardMoveShot('punch', tp, each * 1.5).light, 0);
+    expect(billboardMoveShot('spin', tp, each - 0.02).lens, greaterThan(1.3), reason: 'closing in on the spin');
+    expect(billboardMoveShot('zoomcut', tp, each - 0.01).lens, greaterThan(2), reason: 'hard zoom into the cut');
+    final hold = billboardMoveShot('glitch', tp, each * 1.5);
+    expect(hold.dark + hold.light, 0, reason: 'no glitch in the middle of a board');
+    var flicker = 0;
+    for (var s = each - 0.4; s < each + 0.25; s += 1 / 60) {
+      final f = billboardMoveShot('glitch', tp, s);
+      if (f.dark > 0 || f.light > 0) flicker++;
+    }
+    expect(flicker, greaterThan(3), reason: 'it flickers round the change');
+    final top = billboardMoveShot('skyhop', tp, each - 0.9);
+    expect(top.eye.y, greaterThan(billboardMoveShot('skyhop', tp, each * 1.5).eye.y + tp.span * 0.5), reason: 'high in the sky between boards');
+  });
+
+  testWidgets('pin a top three: three in a row at the top of the sheet and on the screen, kept on this phone', (tester) async {
+    tester.view.physicalSize = const Size(1170, 2532);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final key = GlobalKey<NgmyBillboardStudioState>();
+    await tester.pumpWidget(MaterialApp(home: NgmyBillboardStudioPage(key: key)));
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(find.byKey(const ValueKey('bb-quick-pins')), findsNothing, reason: 'nothing pinned yet');
+
+    Future<void> openSheet() async {
+      await tester.tap(find.textContaining('Camera:'));
+      for (var i = 0; i < 12; i++) {
+        await tester.pump(const Duration(milliseconds: 60));
+      }
+    }
+
+    await openSheet();
+    expect(find.text('Empty pin'), findsNWidgets(3));
+    for (final id in ['birdseye', 'spin', 'punch']) {
+      await tester.scrollUntilVisible(find.byKey(ValueKey('bb-pin-$id')), 120, scrollable: find.byType(Scrollable).last);
+      await Scrollable.ensureVisible(tester.element(find.byKey(ValueKey('bb-pin-$id'))), alignment: 0.5);
+      await tester.pump(const Duration(milliseconds: 50));
+      await tester.tap(find.byKey(ValueKey('bb-pin-$id')));
+      await tester.pump(const Duration(milliseconds: 50));
+    }
+    expect(key.currentState!.pins, ['birdseye', 'spin', 'punch']);
+    expect(key.currentState!.cameraMove, 'drone', reason: 'pinning does not change the move');
+    expect(find.text('Empty pin'), findsNothing);
+    // Three in a row.
+    final r = [for (final id in ['birdseye', 'spin', 'punch']) tester.getRect(find.byKey(ValueKey('bb-top-$id')))];
+    expect((r[0].top - r[1].top).abs(), lessThan(1));
+    expect((r[1].top - r[2].top).abs(), lessThan(1));
+    expect(r[1].left, greaterThan(r[0].right));
+    expect(r[2].left, greaterThan(r[1].right));
+    // A fourth is not taken.
+    await tester.scrollUntilVisible(find.byKey(const ValueKey('bb-pin-crane')), -120, scrollable: find.byType(Scrollable).last);
+    await Scrollable.ensureVisible(tester.element(find.byKey(const ValueKey('bb-pin-crane'))), alignment: 0.5);
+    await tester.pump(const Duration(milliseconds: 50));
+    await tester.tap(find.byKey(const ValueKey('bb-pin-crane')));
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(key.currentState!.pins, ['birdseye', 'spin', 'punch']);
+    expect(find.byKey(const ValueKey('bb-pins-full')), findsOneWidget);
+    // Unpin one, pin the other.
+    await tester.tap(find.byKey(const ValueKey('bb-unpin-spin')));
+    await tester.pump(const Duration(milliseconds: 50));
+    await tester.scrollUntilVisible(find.byKey(const ValueKey('bb-pin-crane')), -120, scrollable: find.byType(Scrollable).last);
+    await Scrollable.ensureVisible(tester.element(find.byKey(const ValueKey('bb-pin-crane'))), alignment: 0.5);
+    await tester.pump(const Duration(milliseconds: 50));
+    await tester.tap(find.byKey(const ValueKey('bb-pin-crane')));
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(key.currentState!.pins, ['birdseye', 'punch', 'crane']);
+    expect(find.byKey(const ValueKey('bb-pins-full')), findsNothing);
+    // Tapping a top cell uses it.
+    await tester.tap(find.byKey(const ValueKey('bb-top-punch')));
+    for (var i = 0; i < 12; i++) {
+      await tester.pump(const Duration(milliseconds: 60));
+    }
+    expect(key.currentState!.cameraMove, 'punch');
+    expect((await SharedPreferences.getInstance()).getStringList('ngmy_billboard_camera_pins_v1'), ['birdseye', 'punch', 'crane']);
+
+    // On the screen: three in a row, one tap to change the move, also during the show.
+    final q = [for (final id in ['birdseye', 'punch', 'crane']) tester.getRect(find.byKey(ValueKey('bb-quick-$id')))];
+    expect((q[0].top - q[2].top).abs(), lessThan(1));
+    expect(q[2].left, greaterThan(q[0].right));
+    key.currentState!.startShot();
+    await tester.pump(const Duration(milliseconds: 50));
+    await tester.tap(find.byKey(const ValueKey('bb-quick-birdseye')));
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(key.currentState!.cameraMove, 'birdseye');
+    expect(key.currentState!.flying, isTrue);
+    await tester.tap(find.textContaining('Stop the drone'));
+    await tester.pump(const Duration(milliseconds: 50));
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 1));
+
+    // Opened again: the pins come back.
+    final key2 = GlobalKey<NgmyBillboardStudioState>();
+    await tester.pumpWidget(MaterialApp(home: NgmyBillboardStudioPage(key: key2)));
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(key2.currentState!.pins, ['birdseye', 'punch', 'crane']);
+    expect(find.byKey(const ValueKey('bb-quick-crane')), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 1));
   });
