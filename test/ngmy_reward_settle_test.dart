@@ -1,6 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ngmy/main.dart';
-import 'package:ngmy/ngmy_local_growth_income_ui.dart';
 
 AppTransaction _t(String id, String details, {double amount = 1, TransactionType type = TransactionType.reimbursement, TransactionStatus status = TransactionStatus.approved}) => AppTransaction(
       id: id,
@@ -14,7 +13,6 @@ AppTransaction _t(String id, String details, {double amount = 1, TransactionType
     );
 
 void main() {
-  trailTests();
   retentionTests();
   test('crown and clock-in rewards are settled once on the server, other money is not', () {
     expect(ngmyIsServerRewardTransaction(_t('crown_a@x.com_20261025', 'Crown daily reward (King)')), isTrue);
@@ -39,21 +37,6 @@ AppTransaction _at(String id, TransactionType type, double amount, int hour, {Tr
       status: status,
       timestamp: DateTime(2026, 10, 25, hour),
     );
-
-void trailTests() {
-  test('wallet history shows the balance before and after each move', () {
-    final trail = ngmyBalanceTrail([
-      _at('dep', TransactionType.deposit, 20, 8),
-      _at('bet', TransactionType.adminRemove, 5, 9),
-      _at('crown', TransactionType.reimbursement, 1, 10),
-      _at('rej', TransactionType.withdrawal, 50, 11, status: TransactionStatus.rejected),
-    ], 16);
-    expect(trail['crown'], (before: 15.0, after: 16.0));
-    expect(trail['rej'], (before: 16.0, after: 16.0));
-    expect(trail['bet'], (before: 20.0, after: 15.0));
-    expect(trail['dep'], (before: 0.0, after: 20.0));
-  });
-}
 
 void retentionTests() {
   test('wallet history keeps two months; games, civic and waiting requests are not purged', () {

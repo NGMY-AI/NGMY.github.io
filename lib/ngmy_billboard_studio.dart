@@ -732,6 +732,18 @@ double _smooth(double x) {
   return t * t * (3 - 2 * t);
 }
 
+/// Snappy ease: slow away, very fast in the middle, hard soft stop. This is what makes a move feel like a film shot.
+double _snap(double x) {
+  final t = x.clamp(0.0, 1.0);
+  return t < 0.5 ? 4 * t * t * t : 1 - math.pow(-2 * t + 2, 3) / 2;
+}
+
+/// 0 up to 1 and back to 0 every [period] seconds, with a snappy ease (a stop at each end, fast in between).
+double _swing(double s, double period) {
+  final x = s / period;
+  return _snap(1 - (2 * (x - x.floorToDouble()) - 1).abs());
+}
+
 /// 0 up to 1 and back down to 0, smooth at both ends ([x] from 0 to 1).
 double _pingPong(double x) => _smooth(1 - (2 * (x - x.floorToDouble()) - 1).abs());
 
@@ -773,6 +785,15 @@ V3 _along(List<V3> pts, double u) {
   return _cr(p(i - 1), p(i), p(i + 1), p(i + 2), x - i);
 }
 
+/// A smooth closed loop through [pts] (it comes back to the first point and goes round again) at [u]; 1 is a full lap.
+V3 _loop(List<V3> pts, double u) {
+  final n = pts.length;
+  final x = (u - u.floorToDouble()) * n;
+  final i = x.floor();
+  V3 p(int k) => pts[((k % n) + n) % n];
+  return _cr(p(i - 1), p(i), p(i + 1), p(i + 2), x - i);
+}
+
 /// The camera [secs] into the shot for [move] on the layout [tp].
 BbCamFrame billboardMoveShot(String move, BbTemplate tp, double secs) {
   final s = secs.clamp(0.0, kBillboardShotSecs);
@@ -785,42 +806,53 @@ BbCamFrame billboardMoveShot(String move, BbTemplate tp, double secs) {
   return BbCamFrame(V3(f.eye.x, math.max(f.eye.y, 18), f.eye.z), f.look, lens: f.lens, dark: f.dark, light: f.light);
 }
 
+// Every move works in quick beats (several passes in the 30 seconds), not one slow move stretched over the whole show.
 BbCamFrame _frameFor(String move, BbTemplate tp, double s, double u, V3 centre, double d, double top) {
   switch (move) {
     case 'crane':
-      final k = _smooth(u);
-      return BbCamFrame(_eyeFor(centre, d * (0.65 + 0.45 * k), 0.25 + 0.35 * k, -0.08 + 0.85 * k), centre);
+      // Three crane moves: rises high tilting down while swinging round, then swoops back down to the ground.
+      final k = _swing(s, 10);
+      return BbCamFrame(_eyeFor(centre, d * (0.6 + 0.55 * k), 0.25 + 2.4 * u, -0.06 + 0.95 * k), centre);
     case 'vertigo':
-      // Two slow dolly zooms there and back: the board keeps its size while the world behind it stretches.
-      final k = _pingPong(u);
+      // Three dolly zooms there and back: the board keeps its size while the world behind it stretches.
+      final k = _swing(s, 10);
       final dist = d * (1.35 - 0.8 * k);
-      return BbCamFrame(_eyeFor(centre, dist, 0.45, 0.1), centre, lens: (dist / (d * 0.9)).clamp(0.6, 1.6));
+      return BbCamFrame(_eyeFor(centre, dist, 0.45 + 0.5 * math.sin(math.pi * 2 * u), 0.1), centre, lens: (dist / (d * 0.9)).clamp(0.6, 1.6));
     case 'helix':
-      return BbCamFrame(_eyeFor(centre, d * (0.55 + 0.6 * u), 0.45 + math.pi * 3 * _smooth(u) , 0.02 + 0.7 * _smooth(u)), centre);
+      // Two and a half turns, with surges of speed, climbing and dropping three times.
+      final k = _swing(s, 10);
+      return BbCamFrame(_eyeFor(centre, d * (0.5 + 0.6 * k), 0.45 + math.pi * 5 * u + 0.5 * math.sin(math.pi * 6 * u), 0.04 + 0.7 * k), centre);
     case 'hero':
-      final yaw = -0.9 + 1.8 * _smooth(u);
-      final eye = centre + V3(-math.sin(yaw), 0, math.cos(yaw)) * (d * 0.62);
+      // Low to the ground looking up, sweeping fast from side to side three times.
+      final yaw = -1.0 + 2.0 * _swing(s, 10);
+      final eye = centre + V3(-math.sin(yaw), 0, math.cos(yaw)) * (d * 0.6);
       return BbCamFrame(V3(eye.x, 20, eye.z), centre + V3(0, tp.th * 0.25, 0));
     case 'truck':
-      final x = (-0.9 + 1.8 * _smooth(u)) * math.max(tp.tw, tp.w) * 0.8;
+      // Three fast slides along the front, back and forth.
+      final x = (-0.95 + 1.9 * _swing(s, 10)) * math.max(tp.tw, tp.w) * 0.8;
       final eye = V3(tp.cx + x, centre.y * 0.85, tp.cz + math.max(tp.depth, 12) / 2 + d * 0.45);
       return BbCamFrame(eye, eye + V3(0, -d * 0.04, -d * 0.45));
     case 'rack':
       final boards = _boardsOf(tp);
-      final eye = _eyeFor(centre, d * (1.05 - 0.15 * u), 0.5, 0.14);
-      // Five looks of six seconds: the eye eases from one board to the next, and the lens breathes in and out.
-      final seg = s / 6;
+      final eye = _eyeFor(centre, d * (1.05 - 0.15 * u), 0.5 + 0.4 * math.sin(math.pi * 2 * u), 0.14);
+      // Ten looks of three seconds: the eye snaps from one board to the next, and the lens breathes in and out.
+      final seg = s / 3;
       final i = seg.floor();
-      final k = _smooth((seg - i - 0.55) / 0.45);
+      final k = _snap((seg - i - 0.6) / 0.4);
       V3 target(int n) => boards.length == 1 ? centre + V3((n.isEven ? -1 : 1) * tp.w * 0.28, 0, 0) : boards[n % boards.length].$1;
       final look = target(i) + (target(i + 1) - target(i)) * k;
       return BbCamFrame(eye, look, lens: 1.12 + 0.12 * math.sin(math.pi * k));
     case 'birdseye':
-      final k = _smooth(u * 1.4);
-      final high = centre + V3(0, d * 1.6, d * 0.12);
-      final low = _eyeFor(centre, d * 0.85, 0.45, 0.1);
-      return BbCamFrame(high + (low - high) * k, centre);
+      // Four drops from different sides: straight down from high above, a fast dive to eye level, a low sweep round
+      // the board, then a fast climb back up for the next drop.
+      final n = (s / 7.5).floor();
+      final ph = s / 7.5 - n;
+      final h = ph < 0.3 ? 1 - _snap(ph / 0.3) : (ph < 0.8 ? 0.0 : _snap((ph - 0.8) / 0.2));
+      final yaw = 0.45 + 1.57 * (n + _smooth(ph));
+      final landing = math.max(0.0, 1 - (ph - 0.32).abs() / 0.12);
+      return BbCamFrame(_eyeFor(centre, d * (0.78 + 0.92 * h), yaw, 0.1 + 1.32 * h), centre, lens: 1 + 0.15 * _smooth(landing));
     case 'fpv':
+      // A racing drone: two laps of diving from the sky, skimming the boards and pulling up.
       final boards = _boardsOf(tp);
       final pts = <V3>[centre + V3(d * 0.4, d * 1.3, d * 1.6), centre + V3(d * 0.1, d * 0.4, d * 0.9)];
       for (final b in boards) {
@@ -828,29 +860,33 @@ BbCamFrame _frameFor(String move, BbTemplate tp, double s, double u, V3 centre, 
         pts.add(_eyeFor(b.$1, b.$3 * 0.9, b.$2 - 0.5, 0.05));
       }
       pts.add(centre + V3(-d * 0.5, d * 0.9, -d * 0.4));
-      // A racing drone is never at one speed: quick dives, slower turns.
-      final r = u + 0.06 * math.sin(math.pi * 6 * u);
-      final eye = _along(pts, r);
-      final ahead = _along(pts, math.min(1.0, r + 0.04));
-      final look = ahead + (centre - ahead) * 0.45;
+      // Two laps round one to three boards; one lap round a big layout (it is already a long, fast flight).
+      final laps = boards.length <= 3 ? 2 : 1;
+      final r = laps * u + 0.05 * math.sin(math.pi * 4 * u);
+      final eye = _loop(pts, r);
+      final ahead = _loop(pts, r + 0.04);
+      final look = ahead + (centre - ahead) * 0.5;
       return BbCamFrame(eye, look);
     case 'rampfly':
+      // Three fly-throughs, back and forth: slow, then a burst of speed, then slow.
       final pts = <V3>[
         centre + V3(-d * 1.2, d * 0.35, d * 1.1),
         centre + V3(-tp.tw * 0.3, -tp.th * 0.15, math.max(tp.depth, 20) * 0.6 + tp.w * 0.4),
         centre + V3(tp.tw * 0.35, 0, -math.max(tp.depth, 20) * 0.6 - tp.w * 0.4),
         centre + V3(d * 1.1, d * 0.5, -d * 1.2),
       ];
-      final r = u + 0.07 * math.sin(math.pi * 4 * u);
-      final eye = _along(pts, r);
-      return BbCamFrame(eye, centre + (_along(pts, math.min(1.0, r + 0.05)) - centre) * 0.3);
+      final r = _swing(s, 20);
+      return BbCamFrame(_along(pts, r), centre + (_along(pts, r) - centre) * 0.3);
     case 'swing':
-      return BbCamFrame(_eyeFor(centre, d * 0.95, 0.45 + math.pi * math.sin(math.pi * 2 * s / 15), 0.18 + 0.08 * math.sin(math.pi * 2 * s / 7.5)), centre);
+      return BbCamFrame(_eyeFor(centre, d * 0.95, 0.45 + math.pi * math.sin(math.pi * 2 * s / 7.5), 0.18 + 0.1 * math.sin(math.pi * 2 * s / 3.75)), centre);
     case 'tiltup':
-      final k1 = _smooth(s / 12), k2 = _smooth((s - 12) / 18);
+      // Three reveals: looks at the ground, tilts up fast to the board, pulls back, then goes back in for the next one.
+      final ph = (s % 10) / 10;
+      final k1 = ph < 0.35 ? _snap(ph / 0.35) : (ph < 0.8 ? 1.0 : 1 - _snap((ph - 0.8) / 0.2));
+      final k2 = ph < 0.35 ? 0.0 : (ph < 0.75 ? _snap((ph - 0.35) / 0.4) : 1 - _snap((ph - 0.75) / 0.25));
       final ground = V3(centre.x, 0, centre.z + d * 0.2);
       final look = ground + (centre - ground) * k1;
-      final eye = _eyeFor(centre, d * (0.55 + 0.6 * k2), 0.35, 0.02 + 0.3 * k2);
+      final eye = _eyeFor(centre, d * (0.55 + 0.6 * k2), 0.35 + 0.6 * u, 0.02 + 0.3 * k2);
       return BbCamFrame(eye, look);
     case 'pushthrough':
       final pts = <V3>[];
@@ -859,8 +895,10 @@ BbCamFrame _frameFor(String move, BbTemplate tp, double s, double u, V3 centre, 
         pts.add(_eyeFor(b.$1, b.$3 * 0.75, b.$2 + 0.9, 0.05));
       }
       if (pts.length < 3) pts.add(centre + V3(0, top * 0.6, -d * 0.7));
-      final eye = _along(pts, _smooth(u) * 0.15 + u * 0.85);
-      final ahead = _along(pts, math.min(1.0, u + 0.06));
+      // Two laps round a few boards (one round a big layout), each one pushing hard past every board.
+      final laps = pts.length <= 6 ? 2 : 1;
+      final eye = _loop(pts, laps * u);
+      final ahead = _loop(pts, laps * u + 0.06);
       return BbCamFrame(eye, ahead + (centre - ahead) * 0.5);
     case 'zoomcut':
     case 'flash':
@@ -869,7 +907,8 @@ BbCamFrame _frameFor(String move, BbTemplate tp, double s, double u, V3 centre, 
     case 'wipe':
       return _segmentShot(move, tp, s);
     case 'orbit':
-      return BbCamFrame(_eyeFor(centre, d * 1.05, 0.45 + math.pi * 2 * u, 0.24), centre);
+      // Two even circles.
+      return BbCamFrame(_eyeFor(centre, d * 1.05, 0.45 + math.pi * 4 * u, 0.24), centre);
     case 'still':
       return BbCamFrame(_eyeFor(centre, d, 0.45, 0.22), centre);
     default:
@@ -880,8 +919,15 @@ BbCamFrame _frameFor(String move, BbTemplate tp, double s, double u, V3 centre, 
 
 /// The moves that go from board to board: each board is held for a share of the 30 seconds, and the change is a cut,
 /// a flash, a fade, a whip or a slide.
+/// How many times each board (or angle) is shown in the 30 seconds, so a view is held about 4 seconds at most.
+int billboardViewRounds(BbTemplate tp) {
+  final n = tp.places.isEmpty ? 4 : tp.places.length;
+  return math.max(1, (kBillboardShotSecs / n / 4).ceil());
+}
+
 BbCamFrame _segmentShot(String move, BbTemplate tp, double s) {
-  final views = _boardViews(tp);
+  final one = _boardViews(tp);
+  final views = [for (var r = 0; r < billboardViewRounds(tp); r++) ...one];
   final each = kBillboardShotSecs / views.length;
   final i = math.min(views.length - 1, (s / each).floor());
   final t = s - i * each; // seconds into this board

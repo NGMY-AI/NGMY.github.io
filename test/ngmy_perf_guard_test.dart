@@ -273,7 +273,7 @@ void main() {
       for (final name in ['markethub', 'slides', 'docscan', 'bizcardstudio', 'helpcenter', 'menustudio', 'bizess', 'walletui', 'commui']) {
         expect(RegExp(" deferred as $name;").hasMatch(main), isTrue, reason: '$name must stay a deferred import');
       }
-      expect(' deferred as '.allMatches(main).length, greaterThanOrEqualTo(17), reason: 'no screen that was lazy may become eager again');
+      expect(' deferred as '.allMatches(main).length, greaterThanOrEqualTo(16), reason: 'no screen that was lazy may become eager again (16 since Growth Income, one of them, was removed on 2026-12-21)');
     });
 
     test('the arcade games stay their own download', () {

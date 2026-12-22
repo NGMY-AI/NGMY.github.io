@@ -74,12 +74,12 @@ void main() {
 
     // Pages whose list slides up under the clock when scrolled (no dark band at the top), like the Advisors page.
     const underTheClock = {
-      'lib/main.dart': 3, // My Profile, Invest, Documents
+      'lib/main.dart': 3, // My Profile, Documents and others (Invest was removed with Growth Income)
       'lib/ngmy_slides_studio.dart': 1, // NGMY Slides
       'lib/ngmy_construction_lab.dart': 1, // Construction Lab
       'lib/ngmy_construction_learn.dart': 1,
       'lib/ngmy_doc_share_gate_ui.dart': 1,
-      'lib/ngmy_local_growth_income_ui.dart': 1,
+      // Growth Income's own page was removed on the owner's request (2026-12-21).
       'lib/ngmy_account_snapshot_ui.dart': 1,
       'lib/ngmy_market_hub_screen.dart': 1,
       'lib/ngmy_worksheets.dart': 1,

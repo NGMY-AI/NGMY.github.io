@@ -112,9 +112,9 @@ List<Map<String, dynamic>> _managementListFromPayload(dynamic raw) {
 List<Map<String, dynamic>> _loanApplicationsForCloudSync(List<Map<String, dynamic>> apps) {
   return apps.map((raw) {
     final app = Map<String, dynamic>.from(raw);
-    for (final k in ngmyLoanPhotoKeys) {
+    for (final k in const ['idFrontRef', 'idBackRef', 'selfieRef', 'titleFrontRef', 'titleBackRef']) {
       final v = (app[k] ?? '').toString().trim();
-      // Cloud payload keeps only storage URLs — base64/local paths stay in NgmyLoanPhotosStore.
+      // Old loan rows: only storage links are sent, never pictures or phone paths.
       if (!v.startsWith('supabase://')) {
         app[k] = '';
       }
@@ -184,7 +184,6 @@ Future<Map<String, dynamic>?> _fetchManagementOperationalListsCloud() async {
 }
 
 Future<bool> _persistManagementOperationalListsAuthoritative(AppConfig config) async {
-  await NgmyLoanStore.ensureAllCloudPhotoRefs(config.loanApplications);
   await _persistManagementOperationalListsLocal(config);
   final payload = _managementOperationalListsPayload(config, forCloud: true);
   final sigPayload = Map<String, dynamic>.from(payload)..remove('savedAt');
@@ -268,17 +267,11 @@ void _applyManagementOperationalListsPayload(AppConfig config, Map<String, dynam
 Future<void> ngmyHydrateManagementListsFromAllBackups(AppConfig config) async {
   final local = await _loadManagementOperationalListsLocal();
   if (local != null) _applyManagementOperationalListsPayload(config, local);
-  await NgmyLoanPhotosStore.applyTo(config.loanApplications);
-  await NgmyLoanStatusStore.applyTo(config.loanApplications);
-  await NgmyLoanStatusCloud.fetchAndApply(config.loanApplications);
-  await NgmyLoanPaymentsStore.applyTo(config.loanApplications);
-  await NgmyLoanPaymentsCloud.fetchAndApply(config.loanApplications);
   if (await ngmyCanReachCloud()) {
     final email = ngmyCurrentAuthEmail();
     if (email.isNotEmpty) {
       final isAdmin = ngmyEmailIsAdmin(email);
-      final allowAdminBulkFetch =
-          NgmyFeatureSyncSession.adminDashboardActive || NgmyFeatureSyncSession.loansActive;
+      final allowAdminBulkFetch = NgmyFeatureSyncSession.adminDashboardActive;
       if (!isAdmin || allowAdminBulkFetch) {
         final data = await ngmyPrivateListsFetch(email: email);
         if (data != null && data['networkEmpty'] != true) {
@@ -318,55 +311,7 @@ Future<void> ngmyHydrateManagementListsFromAllBackups(AppConfig config) async {
         }
       }
     }
-    await NgmyLoanPhotosStore.applyTo(config.loanApplications);
-    await NgmyLoanStatusStore.applyTo(config.loanApplications);
-    await NgmyLoanStatusCloud.fetchAndApply(config.loanApplications);
-    await NgmyLoanPaymentsStore.applyTo(config.loanApplications);
-    await NgmyLoanPaymentsCloud.fetchAndApply(config.loanApplications);
   }
-  for (final app in config.loanApplications) {
-    await NgmyLoanPhotosStore.saveForApp(app);
-  }
-}
-
-/// User loan screen — pull latest approve/reject from cloud before showing status.
-Future<void> ngmyRefreshUserLoanApplications(AppConfig config) async {
-  final snapshot = config.loanApplications.map((e) => Map<String, dynamic>.from(e)).toList();
-  await ngmyHydrateManagementListsFromAllBackups(config);
-  if (snapshot.isNotEmpty) {
-    config.loanApplications = _mergeLoanApplicationsLists(snapshot, config.loanApplications);
-  }
-  await NgmyLoanPhotosStore.applyTo(config.loanApplications);
-  await ngmyFlushCriticalConfigLocalAndCloud(config, cloud: false);
-}
-
-Future<bool> _pushLoanApplicationsColumnOnly(AppConfig config) async {
-  // Never write PII loan arrays to public config — Edge only.
-  final email = ngmyCurrentAuthEmail();
-  if (email.isEmpty) return false;
-  final payload = _managementOperationalListsPayload(config, forCloud: true);
-  return ngmyPrivateListsPersistManagement(email: email, management: payload);
-}
-
-/// User loan submit — upload to authoritative management lists so admin receives applications.
-Future<bool> ngmyUserPersistLoanApplications(AppConfig config) async {
-  await NgmyLoanStore.ensureAllCloudPhotoRefs(config.loanApplications);
-  for (final app in config.loanApplications) {
-    await NgmyLoanPhotosStore.saveForApp(app);
-    ngmyLoanCompactPhotoRefsForListStorage(app);
-  }
-  await _persistManagementOperationalListsLocal(config);
-  await ngmyFlushCriticalConfigLocalAndCloud(config, cloud: false);
-  unawaited(NgmyLoanStatusCloud.pushFromApps(config.loanApplications));
-  unawaited(NgmyLoanPaymentsCloud.pushFromApps(config.loanApplications));
-  if (!await ngmyCanReachCloud()) return true;
-
-  for (var attempt = 0; attempt < 3; attempt++) {
-    final ok = await _persistManagementOperationalListsAuthoritative(config);
-    if (ok) return true;
-    if (attempt < 2) await Future.delayed(Duration(milliseconds: 450 * (attempt + 1)));
-  }
-  return _pushLoanApplicationsColumnOnly(config);
 }
 
 Future<bool> _upsertManagementListColumn(String column, dynamic value) async {
@@ -2536,8 +2481,6 @@ Future<bool> ngmyAdminPersistManagementConfig(AppConfig config) async {
   await ngmyHydrateManagementListsFromAllBackups(config);
   await ngmyFlushCriticalConfigLocalAndCloud(config, cloud: false);
   await _persistManagementOperationalListsLocal(config);
-  unawaited(NgmyLoanStatusCloud.pushFromApps(config.loanApplications));
-  unawaited(NgmyLoanPaymentsCloud.pushFromApps(config.loanApplications));
 
   var cloudOk = false;
   if (await ngmyCanReachCloud()) {

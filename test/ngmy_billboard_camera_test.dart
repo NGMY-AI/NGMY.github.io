@@ -57,7 +57,7 @@ void main() {
 
   test('the transitions only change board where a board ends', () {
     for (final tp in kBbTemplates) {
-      final boards = tp.places.isEmpty ? 4 : tp.places.length;
+      final boards = (tp.places.isEmpty ? 4 : tp.places.length) * billboardViewRounds(tp);
       final each = kBillboardShotSecs / boards;
       for (final id in kBillboardCutMoves) {
         var last = billboardMoveShot(id, tp, 0);
@@ -70,7 +70,7 @@ void main() {
       }
     }
     final tp = kBbTemplates.first;
-    final each = kBillboardShotSecs / (tp.places.isEmpty ? 4 : tp.places.length);
+    final each = kBillboardShotSecs / ((tp.places.isEmpty ? 4 : tp.places.length) * billboardViewRounds(tp));
     expect(billboardMoveShot('fade', tp, each).dark, greaterThan(0.9), reason: 'dark right at the change');
     expect(billboardMoveShot('fade', tp, each * 1.5).dark, 0);
     expect(billboardMoveShot('flash', tp, each + 0.02).light, greaterThan(0.5), reason: 'a flash right after the change');

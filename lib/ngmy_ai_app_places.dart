@@ -88,28 +88,6 @@ extension _NgmyAiAppPlaces on _MainScreenState {
             'Opened News.',
           ),
         ),
-        'game_center': NgmyAiPlace(
-          description: 'Game Center — games and game invites',
-          open: (ctx, _) async {
-            if (!NgmyGameAccess.hasActiveInvestment(u) && !await NgmyGameAccess.canStartGame(u)) {
-              return goTab(ctx, 0, 'Home');
-            }
-            if (!ctx.mounted) return null;
-            unawaited(NgmyNavigator.push(
-              ctx,
-              GameCenterScreen(
-                user: u,
-                config: widget.config,
-                allTransactions: widget.allTransactions,
-                onAddTransaction: widget.onAddTransaction,
-                onDataChanged: widget.onDataChanged,
-                onGoToInvest: () => _goToMainTab(1, refreshLegal: true),
-              ),
-              routeName: kRouteGameCenter,
-            ));
-            return 'Opened Game Center.';
-          },
-        ),
         if (u.isAdmin)
           'admin': NgmyAiPlace(
             description: 'Admin dashboard — requests, payments, members (admins)',
