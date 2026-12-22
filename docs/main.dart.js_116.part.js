@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
-B=c[148]
-var z=a.updateTypes([]);(function constants(){B.Ea=new A.a_(983548,"MaterialIcons",!1)})()};
-(a=>{a["JqdKD8dI1HxsSr3F+8tlV9EfDGk="]=a.current})($__dart_deferred_initializers__);
+B=c[247]
+var z=a.updateTypes([]);(function constants(){B.aYW=new A.D("Download QR",null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["r2bYnwvbKS2uYnK7ZKHLLPbMlPQ="]=a.current})($__dart_deferred_initializers__);
