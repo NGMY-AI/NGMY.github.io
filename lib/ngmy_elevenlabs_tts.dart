@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math' as math;
 
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
@@ -92,7 +93,10 @@ class NgmyElevenLabsTts {
 
     try {
       _activeKey = key;
-      await _player.play(BytesSource(fetched.bytes!, mimeType: mime));
+      // Phones wake their speaker up only when the sound starts, which swallowed the first word ("How was your
+      // day" played as "was your day"). Half a second of quiet in front of the voice gives the speaker time.
+      final audio = mime == 'audio/wav' ? padWavStart(fetched.bytes!) : fetched.bytes!;
+      await _player.play(BytesSource(audio, mimeType: mime));
       _player.onPlayerComplete.first.then((_) {
         if (_activeKey == key) _activeKey = null;
       });
@@ -211,6 +215,40 @@ class NgmyElevenLabsTts {
       debugPrint('[elevenlabs] fetch: $e');
       return (bytes: null, error: e.toString());
     }
+  }
+
+  /// The WAV file [wav] with [ms] milliseconds of silence put in front of the sound. Anything that is not a plain
+  /// PCM WAV comes back as it was.
+  @visibleForTesting
+  static Uint8List padWavStart(Uint8List wav, {int ms = 500}) {
+    String tag(int o) => o + 4 <= wav.length ? String.fromCharCodes(wav.sublist(o, o + 4)) : '';
+    if (wav.length < 44 || tag(0) != 'RIFF' || tag(8) != 'WAVE') return wav;
+    final v = ByteData.sublistView(wav);
+    var rate = 0, align = 0, o = 12;
+    while (o + 8 <= wav.length) {
+      final id = tag(o);
+      final size = v.getUint32(o + 4, Endian.little);
+      if (id == 'fmt ' && o + 24 <= wav.length) {
+        if (v.getUint16(o + 8, Endian.little) != 1) return wav; // not plain PCM
+        rate = v.getUint32(o + 12, Endian.little);
+        align = v.getUint16(o + 20, Endian.little);
+      } else if (id == 'data') {
+        if (rate <= 0 || align <= 0) return wav;
+        final pad = (rate * ms ~/ 1000) * align;
+        final dataStart = o + 8;
+        final dataLen = math.min(size, wav.length - dataStart);
+        final out = Uint8List(dataStart + pad + dataLen);
+        out.setRange(0, dataStart, wav);
+        // The silence (zeros) sits between the header and the sound.
+        out.setRange(dataStart + pad, out.length, wav, dataStart);
+        final ov = ByteData.sublistView(out);
+        ov.setUint32(4, out.length - 8, Endian.little);
+        ov.setUint32(o + 4, pad + dataLen, Endian.little);
+        return out;
+      }
+      o += 8 + size + (size.isOdd ? 1 : 0);
+    }
+    return wav;
   }
 
   /// The Gemini voice of the server: a WAV file of [text] read aloud.
