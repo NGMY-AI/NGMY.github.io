@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'ngmy_speak_button.dart';
 import 'ngmy_local_store.dart';
 import 'ngmy_ai_client.dart';
 import 'ngmy_hub_form_ui.dart';
@@ -662,6 +663,19 @@ class _BibleDictionaryScreenState extends State<_BibleDictionaryScreen> {
                     decoration: BoxDecoration(color: _accent1.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(8)),
                     child: Text(f['REFERENCE']!.trim(), style: const TextStyle(color: _accent1, fontWeight: FontWeight.w800, fontSize: 11)),
                   ),
+                // Listen: reads the verse study aloud, in the same round frame as the close button next to it.
+                Container(
+                  key: const ValueKey('bible-listen'),
+                  margin: const EdgeInsets.only(left: 8),
+                  decoration: BoxDecoration(color: hub.iconButtonBg, shape: BoxShape.circle),
+                  child: NgmySpeakButton(
+                    text: _threadSpeech(thread),
+                    speakKey: 'bible-${thread.id}',
+                    color: _accent1,
+                    size: 15,
+                    padding: const EdgeInsets.all(4),
+                  ),
+                ),
                 GestureDetector(
                   onTap: _closeThread,
                   child: Container(
@@ -731,6 +745,24 @@ class _BibleDictionaryScreenState extends State<_BibleDictionaryScreen> {
     );
   }
 
+  /// The words of a verse study, in reading order, for Listen.
+  String _threadSpeech(NgmyBibleThread thread) {
+    final f = thread.fields;
+    final word = (f['WORD'] ?? '').trim();
+    if (word.isEmpty) return [thread.query, thread.raw].where((t) => t.trim().isNotEmpty).join('. ');
+    String part(String k) => (f[k] ?? '').trim();
+    final ref = part('REFERENCE');
+    return [
+      word,
+      if (ref.isNotEmpty && ref.toLowerCase() != 'general') ref,
+      part('ORIGINAL'),
+      part('MEANING'),
+      part('IN CONTEXT'),
+      part("TEACHER'S NOTE"),
+      for (final fu in thread.followUps) fu.answer,
+    ].where((t) => t.isNotEmpty).join('.\n');
+  }
+
   Widget _followUpBubble(NgmyHubTheme hub, NgmyBibleFollowUp f) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -745,7 +777,10 @@ class _BibleDictionaryScreenState extends State<_BibleDictionaryScreen> {
           ),
         ),
         const SizedBox(height: 6),
-        Text(f.answer, style: TextStyle(color: hub.subtitle, fontSize: 12.5, height: 1.42)),
+        Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Expanded(child: Text(f.answer, style: TextStyle(color: hub.subtitle, fontSize: 12.5, height: 1.42))),
+          NgmySpeakButton(text: f.answer, speakKey: 'bible-fu-${f.answer.hashCode}', color: _accent1, size: 18),
+        ]),
       ],
     );
   }

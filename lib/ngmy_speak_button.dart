@@ -13,6 +13,7 @@ class NgmySpeakButton extends StatefulWidget {
     this.color = Colors.white,
     this.size = 22,
     this.label,
+    this.padding = const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
   });
 
   /// What is read aloud.
@@ -26,6 +27,9 @@ class NgmySpeakButton extends StatefulWidget {
 
   /// A short word next to the icon (for example "Listen"); none when null.
   final String? label;
+
+  /// Room round the icon.
+  final EdgeInsets padding;
 
   @override
   State<NgmySpeakButton> createState() => _NgmySpeakButtonState();
@@ -67,7 +71,7 @@ class _NgmySpeakButtonState extends State<NgmySpeakButton> {
             borderRadius: BorderRadius.circular(20),
             onTap: widget.text.trim().isEmpty ? null : _tap,
             child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
+              padding: widget.padding,
               child: Row(mainAxisSize: MainAxisSize.min, children: [
                 icon,
                 if (widget.label != null) ...[

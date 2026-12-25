@@ -10,6 +10,20 @@ import 'ngmy_ai_client.dart';
 import 'ngmy_edge_invoke.dart';
 
 /// ElevenLabs text-to-speech for translated chat messages (English / Swahili).
+/// AI text without its markdown marks, for showing and for reading aloud: "### Summary" becomes "Summary",
+/// "**rent**" becomes "rent", "- item" bullets lose the dash, links keep their words.
+String ngmyPlainAiText(String text) {
+  var s = text.replaceAll('\r\n', '\n');
+  s = s.replaceAll(RegExp(r'^[ \t]*#{1,6}[ \t]*', multiLine: true), '');
+  s = s.replaceAll(RegExp(r'^[ \t]*([-*+•])[ \t]+', multiLine: true), '• ');
+  s = s.replaceAll(RegExp(r'^[ \t]*(-{3,}|\*{3,}|_{3,})[ \t]*$', multiLine: true), '');
+  s = s.replaceAllMapped(RegExp(r'\[([^\]]+)\]\([^)]+\)'), (m) => m[1]!);
+  s = s.replaceAll(RegExp(r'\*\*|__|`'), '');
+  s = s.replaceAllMapped(RegExp(r'(^|[\s(])\*([^*\n]+)\*(?=[\s).,!?:;]|$)', multiLine: true), (m) => '${m[1]}${m[2]}');
+  s = s.replaceAll(RegExp(r'\n{3,}'), '\n\n');
+  return s.trim();
+}
+
 class NgmyElevenLabsTts {
   NgmyElevenLabsTts._();
 
@@ -69,19 +83,21 @@ class NgmyElevenLabsTts {
   /// [text] cut into parts of at most [max] letters, at the end of a sentence where possible, so a long summary
   /// starts quickly and every part is made in time.
   @visibleForTesting
-  static List<String> chunks(String text, {int max = 650}) {
+  static List<String> chunks(String text, {int first = 200, int max = 450}) {
     final out = <String>[];
     var rest = text.trim();
-    while (rest.length > max) {
+    // The first part is short, so the voice starts after a few seconds; the next parts are made while it plays.
+    while (rest.length > (out.isEmpty ? first : max)) {
+      final lim = out.isEmpty ? first : max;
       var cut = -1;
       for (final mark in ['\n', '. ', '! ', '? ', '; ', ', ', ' ']) {
-        final at = rest.lastIndexOf(mark, max);
-        if (at > max ~/ 3) {
+        final at = rest.lastIndexOf(mark, lim);
+        if (at > lim ~/ 3) {
           cut = at + mark.length;
           break;
         }
       }
-      if (cut <= 0) cut = max;
+      if (cut <= 0) cut = lim;
       out.add(rest.substring(0, cut).trim());
       rest = rest.substring(cut).trim();
     }
@@ -94,6 +110,8 @@ class NgmyElevenLabsTts {
   static Future<({Uint8List? bytes, String mime, String? error})> _voice(String text, String apiKey, String langCode) async {
     final g = await _fetchGeminiSpeech(text: text);
     if (g.bytes != null && g.bytes!.isNotEmpty) return (bytes: g.bytes, mime: 'audio/wav', error: null);
+    // The Gemini voice answered with a clear reason (busy, limit used up): say it, do not wait for the back-up too.
+    if (g.error != null) return (bytes: null, mime: '', error: g.error);
     final e = await _fetchSpeechBytes(apiKey: apiKey, text: text, langCode: langCode);
     if (e.bytes != null && e.bytes!.isNotEmpty) return (bytes: e.bytes, mime: 'audio/mpeg', error: null);
     return (bytes: null, mime: '', error: g.error ?? e.error ?? 'Could not load the voice. Please try again.');
@@ -107,7 +125,8 @@ class NgmyElevenLabsTts {
     required String langCode,
     required String key,
   }) async {
-    final trimmed = text.trim();
+    // Read the words only, never the marks of the AI text (### titles, ** bold, bullets).
+    final trimmed = speechText(text);
     if (trimmed.isEmpty) return (ok: false, error: 'Nothing to read aloud.');
     if (isSpeaking(key)) {
       await stop();
@@ -148,8 +167,15 @@ class NgmyElevenLabsTts {
       if (_activeKey == key) _setActive(null);
       if (!started.isCompleted) started.complete((ok: true, error: null));
     }());
-    return started.future;
+    // Never a spinner for ever: after a minute and a half without any sound, stop and say so.
+    return started.future.timeout(const Duration(seconds: 90), onTimeout: () {
+      if (_activeKey == key) unawaited(stop());
+      return (ok: false, error: 'The voice took too long. Please try again.');
+    });
   }
+
+  /// [text] as words to read: no markdown marks (### titles, ** bold, bullets, links), one space between words.
+  static String speechText(String text) => ngmyPlainAiText(text).replaceAll(RegExp(r'[ \t]+'), ' ').trim();
 
   static Future<({Uint8List? bytes, String? error})> _fetchSpeechBytes({
     required String apiKey,
@@ -297,7 +323,7 @@ class NgmyElevenLabsTts {
   /// The Gemini voice of the server: a WAV file of [text] read aloud.
   static Future<({Uint8List? bytes, String? error})> _fetchGeminiSpeech({required String text}) async {
     try {
-      final data = await ngmyEdgeInvoke({'action': 'geminiTts', 'text': text, 'voice': 'Kore'}, timeout: const Duration(seconds: 50));
+      final data = await ngmyEdgeInvoke({'action': 'geminiTts', 'text': text, 'voice': 'Kore'}, timeout: const Duration(seconds: 75));
       if (data == null) return (bytes: null, error: null);
       final parsed = _parseProxyResponse(200, data);
       // A message from an older server ("Unknown action") is not shown: the back-up voice is tried instead.

@@ -4,6 +4,7 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 
+import 'ngmy_elevenlabs_tts.dart';
 import 'ngmy_platform_graphics.dart';
 import 'package:flutter/services.dart';
 import 'package:share_plus/share_plus.dart';
@@ -7034,6 +7035,7 @@ class _NgmySlideshowPageState extends State<_NgmySlideshowPage> with SingleTicke
   void initState() {
     super.initState();
     _index = widget.startIndex.clamp(0, widget.deck.slides.length - 1);
+    NgmyElevenLabsTts.active.addListener(_onVoiceChanged);
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
     ngmyEnterFullscreen();
     _scheduleAutoAdvance();
@@ -7041,6 +7043,8 @@ class _NgmySlideshowPageState extends State<_NgmySlideshowPage> with SingleTicke
 
   @override
   void dispose() {
+    NgmyElevenLabsTts.active.removeListener(_onVoiceChanged);
+    if (_listenOn) NgmyElevenLabsTts.stop();
     _autoTimer?.cancel();
     _morph.dispose();
     _finaleTimer?.cancel();
@@ -7065,15 +7069,29 @@ class _NgmySlideshowPageState extends State<_NgmySlideshowPage> with SingleTicke
 
   void _scheduleAutoAdvance() {
     _autoTimer?.cancel();
-    if (!_autoPlaying || _finale) return;
+    _waitForVoice = false;
+    if (!_autoPlaying || _finale) {
+      if (_listenOn && _finale) unawaited(NgmyElevenLabsTts.stop());
+      return;
+    }
+    _readSlide();
     final seconds = widget.deck.durationForSlide(_index).clamp(1, 120);
     _autoTimer = Timer(Duration(seconds: seconds), () {
       if (!mounted || !_autoPlaying) return;
-      // Non-stop decks go back to the first slide after the last one.
-      if (_index < widget.deck.slides.length - 1 || widget.deck.loop || _hasFinale) {
-        _next();
+      // Listen is on and the voice is still reading this slide: move on when it has finished.
+      if (_listenOn && NgmyElevenLabsTts.isSpeaking(_voiceKey)) {
+        _waitForVoice = true;
+        return;
       }
+      _advance();
     });
+  }
+
+  void _advance() {
+    // Non-stop decks go back to the first slide after the last one.
+    if (_index < widget.deck.slides.length - 1 || widget.deck.loop || _hasFinale) {
+      _next();
+    }
   }
 
   void _toggleAuto() {
@@ -7082,6 +7100,71 @@ class _NgmySlideshowPageState extends State<_NgmySlideshowPage> with SingleTicke
       _scheduleAutoAdvance();
     } else {
       _autoTimer?.cancel();
+      _waitForVoice = false;
+      // Paused: the voice stops too, and starts again from this slide on Play.
+      if (_listenOn) unawaited(NgmyElevenLabsTts.stop());
+    }
+  }
+
+  // ── Listen: the voice reads every slide while the show plays ──
+  /// On: each slide is read aloud while the show plays (never while it is paused).
+  bool _listenOn = false;
+  bool _waitForVoice = false;
+  String _voiceKey = '';
+  int _reads = 0;
+
+  /// The words of a slide, top to bottom: its title, then its text boxes.
+  String _slideWords(NgmySlide slide) {
+    final boxes = slide.elements.where((e) => e.type == NgmySlideElementType.text && e.text.trim().isNotEmpty).toList()
+      ..sort((a, b) => a.y.compareTo(b.y));
+    final parts = <String>[
+      for (final e in boxes) e.text.replaceAll('*', '').trim(),
+    ];
+    if (slide.title.trim().isNotEmpty && !parts.any((p) => p.contains(slide.title.trim()))) parts.insert(0, slide.title.trim());
+    return parts.join('.\n');
+  }
+
+  void _readSlide() {
+    if (!_listenOn || !_autoPlaying || _finale) return;
+    final words = _slideWords(widget.deck.slides[_index]);
+    // A new name every time, so reading the same slide again (a one-slide loop) never counts as a tap to stop.
+    _voiceKey = 'slides-${identityHashCode(widget.deck)}-$_index-${_reads++}';
+    if (words.trim().isEmpty) {
+      unawaited(NgmyElevenLabsTts.stop());
+      return;
+    }
+    unawaited(NgmyElevenLabsTts.speak(text: words, langCode: 'en', key: _voiceKey).then((r) {
+      if (r.error != null && mounted) {
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(SnackBar(content: Text(r.error!), duration: const Duration(seconds: 3)));
+      }
+    }));
+  }
+
+  void _onVoiceChanged() {
+    // The voice finished this slide after its time was up: go to the next slide now.
+    if (!mounted || !_waitForVoice) return;
+    if (NgmyElevenLabsTts.isSpeaking(_voiceKey)) return;
+    _waitForVoice = false;
+    if (_autoPlaying) _advance();
+  }
+
+  void _toggleListen() {
+    setState(() => _listenOn = !_listenOn);
+    if (_listenOn) {
+      // Playing: reads from the slide on the screen now. Paused: waits for Play.
+      _readSlide();
+      final messenger = ScaffoldMessenger.of(context)..hideCurrentSnackBar();
+      if (!_autoPlaying) {
+        messenger.showSnackBar(const SnackBar(content: Text('Listen is on. Press Play and the slides are read aloud.'), duration: Duration(milliseconds: 2200), behavior: SnackBarBehavior.floating));
+      }
+    } else {
+      unawaited(NgmyElevenLabsTts.stop());
+      if (_waitForVoice) {
+        _waitForVoice = false;
+        if (_autoPlaying) _advance();
+      }
     }
   }
 
@@ -7387,6 +7470,17 @@ class _NgmySlideshowPageState extends State<_NgmySlideshowPage> with SingleTicke
                         onPressed: _toggleAuto,
                         icon: Icon(_autoPlaying ? Icons.pause_rounded : Icons.play_arrow_rounded),
                         style: IconButton.styleFrom(backgroundColor: Colors.black54),
+                      ),
+                      const SizedBox(width: 8),
+                      // Listen: reads the slides aloud while the show plays.
+                      IconButton.filled(
+                        key: const ValueKey('slides-listen'),
+                        tooltip: _listenOn ? 'Listen is on' : 'Listen',
+                        onPressed: _toggleListen,
+                        icon: Icon(_listenOn ? Icons.volume_up_rounded : Icons.volume_off_rounded),
+                        style: IconButton.styleFrom(
+                          backgroundColor: _listenOn ? const Color(0xFF16A34A) : Colors.black54,
+                        ),
                       ),
                     ],
                   ),

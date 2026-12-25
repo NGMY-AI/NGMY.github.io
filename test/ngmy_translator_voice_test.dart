@@ -78,4 +78,19 @@ void main() {
     await tester.pump();
     expect(find.byIcon(Icons.volume_up_rounded), findsOneWidget);
   });
+
+  test('the AI marks are taken off: no ### at the start of a scan, no ** around words', () {
+    expect(ngmyPlainAiText('### Lease agreement\n**Rent:** 500 dollars\n- Paid monthly\n---\nSee [the law](https://x.y).'),
+        'Lease agreement\nRent: 500 dollars\n• Paid monthly\n\nSee the law.');
+    expect(NgmyElevenLabsTts.speechText('## Summary\nThe *tenant* pays.'), 'Summary\nThe tenant pays.');
+  });
+
+  test('the first part read aloud is short, so the voice starts quickly', () {
+    final text = List.filled(30, 'The tenant pays the rent on the first day of every month. ').join();
+    final parts = NgmyElevenLabsTts.chunks(text);
+    expect(parts.first.length, lessThanOrEqualTo(200));
+    for (final p in parts.skip(1)) {
+      expect(p.length, lessThanOrEqualTo(450));
+    }
+  });
 }

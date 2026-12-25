@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'ngmy_speak_button.dart';
 import 'ngmy_delete_confirm_dialog.dart';
 import 'ngmy_family_book_ui.dart';
 import 'ngmy_family_games_ui.dart';
@@ -3158,7 +3159,9 @@ class _MemberViewDialog extends StatelessWidget {
       insetPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 24),
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 420),
-        child: SingleChildScrollView(
+        // Listen sits in the top right corner of the frame.
+        child: Stack(children: [
+        SingleChildScrollView(
           padding: const EdgeInsets.fromLTRB(18, 16, 18, 18),
           child: Column(
             mainAxisSize: MainAxisSize.min,
@@ -3243,8 +3246,45 @@ class _MemberViewDialog extends StatelessWidget {
             ],
           ),
         ),
+        Positioned(
+          top: 8,
+          right: 8,
+          child: Container(
+            key: const ValueKey('family-member-listen'),
+            decoration: BoxDecoration(
+              color: palette.mutedSurface,
+              shape: BoxShape.circle,
+              border: Border.all(color: palette.cardBorder),
+            ),
+            child: NgmySpeakButton(
+              text: _speech(),
+              speakKey: 'family-member-${member.id}',
+              color: WorksheetPalette.green,
+              size: 20,
+              padding: const EdgeInsets.all(7),
+            ),
+          ),
+        ),
+        ]),
       ),
     );
+  }
+
+  /// The profile as sentences, for Listen.
+  String _speech() {
+    final m = member;
+    final out = <String>[m.name.trim()];
+    if (m.birthDate.trim().isNotEmpty || m.birthPlace.trim().isNotEmpty) {
+      out.add('Born${m.birthDate.trim().isNotEmpty ? ' on ${m.birthDate.trim()}' : ''}${m.birthPlace.trim().isNotEmpty ? ' in ${m.birthPlace.trim()}' : ''}');
+    }
+    if (m.deathDate.trim().isNotEmpty) out.add('Died on ${m.deathDate.trim()}');
+    if (m.occupation.trim().isNotEmpty) out.add('Work: ${m.occupation.trim()}');
+    final parent = _memberName(m.parentId);
+    if (parent != '—') out.add('Parent: $parent');
+    final spouse = _memberName(m.spouseId);
+    if (spouse != '—') out.add('Spouse: $spouse');
+    if (m.notes.trim().isNotEmpty) out.add(m.notes.trim());
+    return out.where((t) => t.isNotEmpty).join('.\n');
   }
 }
 

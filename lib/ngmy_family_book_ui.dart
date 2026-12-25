@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import 'ngmy_elevenlabs_tts.dart';
 import 'ngmy_ai_language.dart';
 import 'ngmy_book_studio.dart';
 import 'ngmy_family_book_header.dart';
@@ -88,6 +89,8 @@ class _FamilyBookScreenState extends State<_FamilyBookScreen> {
 
   @override
   void dispose() {
+    // Closing the book stops the reading.
+    if (NgmyElevenLabsTts.isSpeaking(_listenKey)) NgmyElevenLabsTts.stop();
     _pageCtrl.dispose();
     _titleCtrl.dispose();
     _bodyCtrl.dispose();
@@ -361,12 +364,44 @@ class _FamilyBookScreenState extends State<_FamilyBookScreen> {
 
   /// The top of the book in a gold-edged leather frame: the family name on one line (it shrinks if it is long),
   /// and the tools laid out under it with their names.
-  Widget _header() {
+  static const String _listenKey = 'family-book';
+  bool _listenBusy = false;
+
+  /// Listen: reads the book aloud from the page that is open (the whole book from the cover) to the end.
+  Future<void> _listen() async {
+    if (_listenBusy) return;
+    if (NgmyElevenLabsTts.isSpeaking(_listenKey)) {
+      await NgmyElevenLabsTts.stop();
+      return;
+    }
+    if (_editing) await _saveCurrentPage();
+    final from = _pageIndex < 0 ? 0 : _pageIndex;
+    final text = [
+      if (_pageIndex < 0) _title,
+      for (var i = from; i < _entries.length; i++) '${_entries[i].title.trim()}.\n${_entries[i].body.trim()}',
+    ].where((t) => t.trim().isNotEmpty).join('\n\n');
+    if (text.trim().isEmpty) return;
+    setState(() => _listenBusy = true);
+    final r = await NgmyElevenLabsTts.speak(text: text, langCode: ngmyDetectTextLanguage(text) ?? 'en', key: _listenKey);
+    if (!mounted) return;
+    setState(() => _listenBusy = false);
+    if (r.error != null) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(r.error!), backgroundColor: const Color(0xFFDC2626)));
+    }
+  }
+
+  Widget _header() => ValueListenableBuilder<String?>(
+        valueListenable: NgmyElevenLabsTts.active,
+        builder: (context, active, _) => _headerBar(active == _listenKey),
+      );
+
+  Widget _headerBar(bool reading) {
     final canAi = widget.canEdit && (widget.familyFacts.trim().isNotEmpty || _entries.isNotEmpty);
     final tools = <_HeaderTool>[
       if (canAi) _HeaderTool(Icons.auto_awesome_rounded, 'AI', _aiMenu, hot: true),
       if (widget.canEdit) _HeaderTool(Icons.palette_rounded, 'Cover', _designCover),
       if (widget.canEdit) _HeaderTool(Icons.title_rounded, 'Header', _chooseHeader),
+      if (_entries.isNotEmpty) _HeaderTool(_listenBusy ? Icons.hourglass_top_rounded : (reading ? Icons.stop_circle_outlined : Icons.volume_up_rounded), reading && !_listenBusy ? 'Stop' : 'Listen', _listen),
       if (_entries.isNotEmpty || widget.membersPage.trim().isNotEmpty) _HeaderTool(Icons.print_rounded, 'Print', _printBook),
       if (widget.canEdit && _entries.isNotEmpty && _pageIndex >= 0) _HeaderTool(_editing ? Icons.check_rounded : Icons.edit_rounded, _editing ? 'Save' : 'Edit', _editing ? _saveCurrentPage : () => setState(() => _editing = true)),
       if (widget.canEdit) _HeaderTool(Icons.add_rounded, 'Add page', _addPage),

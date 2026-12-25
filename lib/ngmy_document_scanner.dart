@@ -1011,7 +1011,7 @@ class _NgmyDocumentScannerPageState extends State<_NgmyDocumentScannerPage> with
                 const SizedBox(width: 8),
                 Expanded(
                   child: SelectableText(
-                    turn.answer,
+                    ngmyPlainAiText(turn.answer),
                     style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.5),
                   ),
                 ),
@@ -1030,32 +1030,44 @@ class _NgmyDocumentScannerPageState extends State<_NgmyDocumentScannerPage> with
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-            decoration: BoxDecoration(
-              color: _mint.withValues(alpha: 0.2),
-              borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: _mint.withValues(alpha: 0.5)),
-            ),
-            child: Text(
-              _pages.length > 1 ? 'AI Summary · ${_pages.length} pages' : 'AI Summary',
-              style: const TextStyle(color: _mint, fontWeight: FontWeight.w800, fontSize: 11),
-            ),
+          // The label and Listen on one line, both at the top of the frame.
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                decoration: BoxDecoration(
+                  color: _mint.withValues(alpha: 0.2),
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(color: _mint.withValues(alpha: 0.5)),
+                ),
+                child: Text(
+                  _pages.length > 1 ? 'AI Summary · ${_pages.length} pages' : 'AI Summary',
+                  style: const TextStyle(color: _mint, fontWeight: FontWeight.w800, fontSize: 11),
+                ),
+              ),
+              const Spacer(),
+              Container(
+                decoration: BoxDecoration(
+                  color: _mint.withValues(alpha: 0.12),
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(color: _mint.withValues(alpha: 0.5)),
+                ),
+                child: NgmySpeakButton(
+                  key: const ValueKey('scan-speak-summary'),
+                  text: _result!,
+                  speakKey: 'scan-summary-${_result!.hashCode}',
+                  langCode: _responseLanguage,
+                  color: _mint,
+                  size: 18,
+                  label: 'Listen',
+                ),
+              ),
+            ],
           ),
-          const SizedBox(height: 4),
-          Align(
-            alignment: Alignment.centerRight,
-            child: NgmySpeakButton(
-              key: const ValueKey('scan-speak-summary'),
-              text: _result!,
-              speakKey: 'scan-summary-${_result!.hashCode}',
-              langCode: _responseLanguage,
-              color: _mint,
-              label: 'Listen',
-            ),
-          ),
-          const SizedBox(height: 6),
-          SelectableText(_result!, style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.5)),
+          const SizedBox(height: 12),
+          // The AI writes markdown; show the words without its marks (no ### at the start).
+          SelectableText(ngmyPlainAiText(_result!), style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.5)),
         ],
       ),
     );
@@ -1087,7 +1099,7 @@ class _NgmyDocumentScannerPageState extends State<_NgmyDocumentScannerPage> with
               const SizedBox(width: 8),
               Expanded(
                 child: SelectableText(
-                  turn.answer,
+                  ngmyPlainAiText(turn.answer),
                   style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.5),
                 ),
               ),
