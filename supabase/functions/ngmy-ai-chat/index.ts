@@ -158,6 +158,120 @@ async function geminiImageModels(apiKey: string): Promise<string[]> {
   return known;
 }
 
+// ─── Gemini voice (text to speech) for the Message translator ───────────────────────────────
+// The same Gemini key as the chat. Google renames its voice models, so ask which "tts" models this
+// key has (flash first, it is quick), then fall back to the names known to work.
+let geminiTtsModelCache: { at: number; list: string[] } | null = null;
+async function geminiTtsModels(apiKey: string): Promise<string[]> {
+  const known = ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"];
+  if (geminiTtsModelCache && Date.now() - geminiTtsModelCache.at < 30 * 60 * 1000) return geminiTtsModelCache.list;
+  try {
+    const res = await providerFetch(
+      fetch,
+      "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+      { headers: { "x-goog-api-key": apiKey } },
+      8000,
+    );
+    if (res.ok) {
+      const data = await res.json();
+      const found: { name: string; v: number; pro: boolean }[] = [];
+      for (const m of (data?.models ?? []) as any[]) {
+        const methods: string[] = m?.supportedGenerationMethods ?? [];
+        const name = String(m?.name ?? "").replace(/^models\//, "");
+        if (!methods.includes("generateContent")) continue;
+        if (!/^gemini-.*tts/.test(name)) continue;
+        const v = parseFloat((name.match(/gemini-(\d+(?:\.\d+)?)/) ?? [])[1] ?? "0");
+        found.push({ name, v, pro: /pro/.test(name) });
+      }
+      if (found.length) {
+        found.sort((a, b) => (Number(a.pro) - Number(b.pro)) || (b.v - a.v));
+        const list = [...found.map((f) => f.name), ...known].filter((n, i, a) => a.indexOf(n) === i).slice(0, 4);
+        geminiTtsModelCache = { at: Date.now(), list };
+        return list;
+      }
+    }
+  } catch (e) {
+    if (e instanceof ProviderBusyError || e instanceof ProviderStopError) throw e;
+  }
+  return known;
+}
+
+/** Wraps raw 16-bit mono PCM (what Gemini sends back) in a WAV header, so every phone can play it. */
+function pcmToWav(pcm: Uint8Array, rate: number): Uint8Array {
+  const out = new Uint8Array(44 + pcm.length);
+  const v = new DataView(out.buffer);
+  const w = (o: number, s: string) => { for (let i = 0; i < s.length; i++) out[o + i] = s.charCodeAt(i); };
+  w(0, "RIFF"); v.setUint32(4, 36 + pcm.length, true); w(8, "WAVE");
+  w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+  w(36, "data"); v.setUint32(40, pcm.length, true);
+  out.set(pcm, 44);
+  return out;
+}
+
+function b64ToBytes(b64: string): Uint8Array {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+function bytesToB64(bytes: Uint8Array): string {
+  let s = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+
+const GEMINI_TTS_VOICES = new Set(["Kore", "Puck", "Charon", "Aoede", "Leda", "Zephyr", "Fenrir", "Orus"]);
+
+/** Reads [text] aloud with Gemini. Returns a WAV file as base64, or an error a person can read. */
+async function geminiTts(apiKey: string, text: string, voice: string): Promise<{ audioBase64?: string; error?: string }> {
+  const voiceName = GEMINI_TTS_VOICES.has(voice) ? voice : "Kore";
+  let lastErr = "The voice could not read this message. Please try again.";
+  for (const model of await geminiTtsModels(apiKey)) {
+    let res: Response;
+    try {
+      res = await providerFetch(fetch, `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
+        body: JSON.stringify({
+          // Only the message itself, so the voice never reads out an instruction.
+          contents: [{ parts: [{ text }] }],
+          generationConfig: {
+            responseModalities: ["AUDIO"],
+            speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName } } },
+          },
+        }),
+      }, 40000);
+    } catch (e) {
+      if (e instanceof ProviderBusyError || e instanceof ProviderStopError) throw e;
+      lastErr = "The voice took too long. Please try again.";
+      continue;
+    }
+    if (!res.ok) {
+      const body = scrubSecrets((await res.text()).slice(0, 300));
+      console.log(`geminiTts ${model} HTTP ${res.status}: ${body}`);
+      lastErr = res.status === 429
+        ? "The Gemini voice is busy or its daily limit is used up. Please try again later."
+        : `The Gemini voice is not available right now (${res.status}).`;
+      continue;
+    }
+    const data = await res.json();
+    const part = (data?.candidates?.[0]?.content?.parts ?? []).find((p: any) => p?.inlineData?.data || p?.inline_data?.data);
+    const inline = part?.inlineData ?? part?.inline_data;
+    if (!inline?.data) {
+      lastErr = "The voice sent back no sound. Please try again.";
+      continue;
+    }
+    const mime = String(inline.mimeType ?? inline.mime_type ?? "");
+    const rate = parseInt((mime.match(/rate=(\d+)/) ?? [])[1] ?? "24000", 10) || 24000;
+    const raw = b64ToBytes(String(inline.data));
+    const wav = /wav/i.test(mime) ? raw : pcmToWav(raw, rate);
+    return { audioBase64: bytesToB64(wav) };
+  }
+  return { error: lastErr };
+}
+
 // The chat models this key can use right now. Google retires and renames models, so ask it
 // which ones exist instead of trusting a fixed list (a stale list is what made every advisor
 // reply fail).
@@ -11349,6 +11463,7 @@ serve(async (req) => {
       a7: "passwordResetComplete",
       r1: "dbRelay",
       v1: "elevenlabsTts",
+      v2: "geminiTts",
       m1: "resendEmail",
       i1: "geminiVirtualOutfit",
       i2: "pollinationsImage",
@@ -11810,6 +11925,19 @@ serve(async (req) => {
         return jsonOk({ ok: false, error: "url is required" }, 400);
       }
       return await handleAdvisorBrowserFrame(url);
+    }
+
+    if (action === "geminiTts") {
+      // Message translator voice: the server Gemini key reads the message aloud (the key never leaves the server).
+      const aiGuard = await guardAi(req, "tts", "expensive");
+      if (aiGuard) return aiGuard;
+      const text = String(body?.text ?? "").trim().slice(0, 2500);
+      if (!text) return jsonOk({ ok: false, error: "Nothing to read aloud." }, 400);
+      const apiKey = await resolveServerAiApiKey();
+      if (!apiKey) return jsonOk({ ok: false, error: "The Gemini key is not set on the server." }, 400);
+      const spoken = await geminiTts(apiKey, text, String(body?.voice ?? "Kore"));
+      if (!spoken.audioBase64) return jsonOk({ ok: false, error: spoken.error ?? "The voice failed." });
+      return jsonOk({ ok: true, audioBase64: spoken.audioBase64, mimeType: "audio/wav" });
     }
 
     if (action === "elevenlabsTts") {

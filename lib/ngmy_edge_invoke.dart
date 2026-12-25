@@ -78,6 +78,7 @@ const Map<String, String> kNgmyEdgeActionToWire = {
   'passwordResetComplete': 'a7',
   'dbRelay': 'r1',
   'elevenlabsTts': 'v1',
+  'geminiTts': 'v2',
   'resendEmail': 'm1',
   'geminiVirtualOutfit': 'i1',
   'pollinationsImage': 'i2',

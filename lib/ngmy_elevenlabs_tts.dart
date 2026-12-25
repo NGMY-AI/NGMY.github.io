@@ -65,9 +65,6 @@ class NgmyElevenLabsTts {
     if (trimmed.isEmpty) return (ok: false, error: 'Nothing to read aloud.');
 
     final cleanedKey = sanitizeKey(apiKey);
-    if (cleanedKey.isEmpty) {
-      return (ok: false, error: 'Voice is not available right now. Please try again later.');
-    }
 
     if (isSpeaking(key)) {
       await stop();
@@ -80,14 +77,22 @@ class NgmyElevenLabsTts {
       _webUnlocked = true;
     }
 
-    final fetched = await _fetchSpeechBytes(apiKey: cleanedKey, text: trimmed, langCode: langCode);
+    // The Gemini voice first: it uses the Gemini key kept on the NGMY server (no voice key on the phone).
+    var mime = 'audio/wav';
+    var fetched = await _fetchGeminiSpeech(text: trimmed);
+    final geminiError = fetched.error;
     if (fetched.bytes == null || fetched.bytes!.isEmpty) {
-      return (ok: false, error: fetched.error ?? 'Could not load speech audio. Check ElevenLabs key and try again.');
+      // ElevenLabs stays as a back-up voice.
+      mime = 'audio/mpeg';
+      fetched = await _fetchSpeechBytes(apiKey: cleanedKey, text: trimmed, langCode: langCode);
+    }
+    if (fetched.bytes == null || fetched.bytes!.isEmpty) {
+      return (ok: false, error: geminiError ?? fetched.error ?? 'Could not load the voice. Please try again.');
     }
 
     try {
       _activeKey = key;
-      await _player.play(BytesSource(fetched.bytes!, mimeType: 'audio/mpeg'));
+      await _player.play(BytesSource(fetched.bytes!, mimeType: mime));
       _player.onPlayerComplete.first.then((_) {
         if (_activeKey == key) _activeKey = null;
       });
@@ -205,6 +210,21 @@ class NgmyElevenLabsTts {
     } catch (e) {
       debugPrint('[elevenlabs] fetch: $e');
       return (bytes: null, error: e.toString());
+    }
+  }
+
+  /// The Gemini voice of the server: a WAV file of [text] read aloud.
+  static Future<({Uint8List? bytes, String? error})> _fetchGeminiSpeech({required String text}) async {
+    try {
+      final data = await ngmyEdgeInvoke({'action': 'geminiTts', 'text': text, 'voice': 'Kore'}, timeout: const Duration(seconds: 50));
+      if (data == null) return (bytes: null, error: null);
+      final parsed = _parseProxyResponse(200, data);
+      // A message from an older server ("Unknown action") is not shown: the back-up voice is tried instead.
+      if (parsed.bytes == null && (parsed.error ?? '').toLowerCase().contains('unknown')) return (bytes: null, error: null);
+      return parsed;
+    } catch (e) {
+      debugPrint('[gemini voice] fetch: $e');
+      return (bytes: null, error: null);
     }
   }
 
