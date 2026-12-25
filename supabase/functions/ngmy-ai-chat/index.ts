@@ -349,7 +349,8 @@ async function geminiChat(
         // Every reply has a ceiling; App Builder replies (a whole app as JSON) get the bigger one.
         generationConfig: { maxOutputTokens: appBuilder ? AI_RUNTIME.maxOutputTokensExpensive : AI_RUNTIME.maxOutputTokens },
       }),
-    }, AI_RUNTIME.timeoutMs);
+      // Long writing (a book, a document, a whole app) takes far longer than a chat reply.
+    }, appBuilder ? Math.max(AI_RUNTIME.timeoutMs, 110000) : AI_RUNTIME.timeoutMs);
     if (res.ok) {
       const data = await res.json();
       const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
@@ -3919,9 +3920,9 @@ async function openAiChat(
     body: JSON.stringify({
       model: appBuilder ? "gpt-4o" : "gpt-4o-mini",
       messages: [{ role: "user", content: prompt }],
-      max_tokens: appBuilder ? AI_RUNTIME.maxOutputTokensExpensive : AI_RUNTIME.maxOutputTokens,
+      max_tokens: appBuilder ? Math.min(AI_RUNTIME.maxOutputTokensExpensive, 16384) : AI_RUNTIME.maxOutputTokens,
     }),
-  }, AI_RUNTIME.timeoutMs);
+  }, appBuilder ? Math.max(AI_RUNTIME.timeoutMs, 110000) : AI_RUNTIME.timeoutMs);
   if (!res.ok) throw new Error(scrubSecrets((await res.text()).slice(0, 200)));
   const data = await res.json();
   const text = data?.choices?.[0]?.message?.content;
@@ -3938,7 +3939,7 @@ async function anthropicChat(
   const models = (appBuilder
     ? ["claude-3-5-sonnet-latest", "claude-3-5-haiku-latest"]
     : ["claude-3-5-haiku-latest"]).slice(0, Math.max(1, AI_RUNTIME.maxModelAttempts));
-  const maxTokens = appBuilder ? AI_RUNTIME.maxOutputTokensExpensive : AI_RUNTIME.maxOutputTokens;
+  const maxTokens = appBuilder ? Math.min(AI_RUNTIME.maxOutputTokensExpensive, 8192) : AI_RUNTIME.maxOutputTokens;
   let lastErr = "Anthropic request failed";
   for (const model of models) {
     const res = await providerFetch(fetch, "https://api.anthropic.com/v1/messages", {
@@ -12092,7 +12093,8 @@ serve(async (req) => {
       : [];
     // App Builder sends a full multi-screen app as JSON, which needs a much
     // bigger output budget (and a stronger model) than a short chat reply.
-    const appBuilder = String(body?.mode ?? "") === "appBuilder";
+    // Books, documents, slides and news are long too: they get the same big budget, or the reply is cut off midway.
+    const appBuilder = String(body?.mode ?? "") === "appBuilder" || aiCls === "expensive";
 
     const serverKey = await resolveServerAiApiKey();
     const creds = parseServerAiCreds(serverKey);

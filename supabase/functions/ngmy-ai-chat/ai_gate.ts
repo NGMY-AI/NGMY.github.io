@@ -59,7 +59,8 @@ export const DEFAULT_LIMITS: GateLimits = {
   maxImages: 4,
   maxImageChars: 6_000_000,
   maxOutputTokens: 2048,
-  maxOutputTokensExpensive: 8192,
+  // Gemini counts its thinking in this too, so a 12-page book needs far more than 8192.
+  maxOutputTokensExpensive: 32768,
   timeoutMs: 30000,
   maxModelAttempts: 2,
   providerCooldownSeconds: 60,
