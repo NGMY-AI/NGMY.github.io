@@ -244,7 +244,13 @@ async function geminiTts(apiKey: string, text: string, voice: string): Promise<{
         }),
       }, 40000);
     } catch (e) {
-      if (e instanceof ProviderBusyError || e instanceof ProviderStopError) throw e;
+      if (e instanceof ProviderStopError) throw e;
+      if (e instanceof ProviderBusyError) {
+        // Google's voice has its own, smaller per-minute limit. A busy voice must not switch off the whole AI
+        // (chat, scanner) for everybody: try the other voice model, then say the voice is busy.
+        lastErr = "The voice is busy for a moment. Please try again in a minute.";
+        continue;
+      }
       lastErr = "The voice took too long. Please try again.";
       continue;
     }
@@ -4279,6 +4285,10 @@ function aiJson(body: Record<string, unknown>, status: number, retryAfter = 0): 
 
 /** Login + per-user limits + IP limits + global cap. Returns null when the request may go on to the AI provider. */
 async function guardAi(req: Request, endpoint: string, cls: AiClass): Promise<Response | null> {
+  // The owner (admin) has no AI limit at all: no per-minute, hour or day limit and no app-wide cap.
+  // Only a signed-in admin account counts (the email comes from the login token, never from the request body).
+  const jwtEmail = await resolveJwtEmail(req);
+  if (jwtEmail && isNgmyAdminEmail(jwtEmail)) return null;
   const admin = adminClient();
   const limits = await loadAiLimits(admin);
   const who = await resolveAiWho(req, admin);
@@ -11928,8 +11938,10 @@ serve(async (req) => {
     }
 
     if (action === "geminiTts") {
-      // Message translator voice: the server Gemini key reads the message aloud (the key never leaves the server).
-      const aiGuard = await guardAi(req, "tts", "expensive");
+      // Reading aloud (scanner, translator, Bible, family, slides): the server Gemini key, never on the phone.
+      // A slideshow asks for the voice once a slide, so the voice counts as a normal AI request (20 a minute),
+      // not an expensive one (5 a minute made "You are using AI too fast" after five slides).
+      const aiGuard = await guardAi(req, "tts", "normal");
       if (aiGuard) return aiGuard;
       const text = String(body?.text ?? "").trim().slice(0, 2500);
       if (!text) return jsonOk({ ok: false, error: "Nothing to read aloud." }, 400);

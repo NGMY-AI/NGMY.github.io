@@ -108,7 +108,14 @@ class NgmyElevenLabsTts {
   /// One part read aloud: the Gemini voice first (the Gemini key kept on the NGMY server, no key on the phone),
   /// ElevenLabs as a back-up.
   static Future<({Uint8List? bytes, String mime, String? error})> _voice(String text, String apiKey, String langCode) async {
-    final g = await _fetchGeminiSpeech(text: text);
+    var g = await _fetchGeminiSpeech(text: text);
+    // Busy or too fast (a slideshow asks for the voice slide after slide): wait a moment and try again, twice.
+    for (final wait in const [5, 12]) {
+      final busy = g.bytes == null && RegExp(r'busy|too fast|wait a little|try again in a minute', caseSensitive: false).hasMatch(g.error ?? '');
+      if (!busy) break;
+      await Future<void>.delayed(Duration(seconds: wait));
+      g = await _fetchGeminiSpeech(text: text);
+    }
     if (g.bytes != null && g.bytes!.isNotEmpty) return (bytes: g.bytes, mime: 'audio/wav', error: null);
     // The Gemini voice answered with a clear reason (busy, limit used up): say it, do not wait for the back-up too.
     if (g.error != null) return (bytes: null, mime: '', error: g.error);

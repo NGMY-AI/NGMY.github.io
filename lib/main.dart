@@ -54087,7 +54087,8 @@ class _AnnouncementScreenState extends State<AnnouncementScreen> {
                           if (!paid) return false;
                         }
                         final limit = widget.config.ngmyHelperDailyMessageLimit;
-                        if (limit > 0) {
+                        // The admin has no AI limit.
+                        if (limit > 0 && !widget.user.isAdmin) {
                           final allowed = await NgmyHelperAiLimit.tryConsume(widget.user.email, limit);
                           if (!allowed) {
                             if (mounted) {
