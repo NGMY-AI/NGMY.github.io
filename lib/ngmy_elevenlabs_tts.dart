@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:math' as math;
 
@@ -49,63 +50,105 @@ class NgmyElevenLabsTts {
     }
   }
 
-  static bool isSpeaking(String key) => _activeKey == key && _player.state == PlayerState.playing;
+  /// The key of what is being read aloud right now (null when quiet). Speaker buttons listen to it.
+  static final ValueNotifier<String?> active = ValueNotifier<String?>(null);
+
+  static void _setActive(String? key) {
+    _activeKey = key;
+    active.value = key;
+  }
+
+  /// True from the tap until the last word was read (also in the short gaps between parts of a long text).
+  static bool isSpeaking(String key) => _activeKey == key;
 
   static Future<void> stop() async {
-    _activeKey = null;
+    _setActive(null);
     await _player.stop();
   }
 
+  /// [text] cut into parts of at most [max] letters, at the end of a sentence where possible, so a long summary
+  /// starts quickly and every part is made in time.
+  @visibleForTesting
+  static List<String> chunks(String text, {int max = 650}) {
+    final out = <String>[];
+    var rest = text.trim();
+    while (rest.length > max) {
+      var cut = -1;
+      for (final mark in ['\n', '. ', '! ', '? ', '; ', ', ', ' ']) {
+        final at = rest.lastIndexOf(mark, max);
+        if (at > max ~/ 3) {
+          cut = at + mark.length;
+          break;
+        }
+      }
+      if (cut <= 0) cut = max;
+      out.add(rest.substring(0, cut).trim());
+      rest = rest.substring(cut).trim();
+    }
+    if (rest.isNotEmpty) out.add(rest);
+    return out.where((c) => c.isNotEmpty).toList();
+  }
+
+  /// One part read aloud: the Gemini voice first (the Gemini key kept on the NGMY server, no key on the phone),
+  /// ElevenLabs as a back-up.
+  static Future<({Uint8List? bytes, String mime, String? error})> _voice(String text, String apiKey, String langCode) async {
+    final g = await _fetchGeminiSpeech(text: text);
+    if (g.bytes != null && g.bytes!.isNotEmpty) return (bytes: g.bytes, mime: 'audio/wav', error: null);
+    final e = await _fetchSpeechBytes(apiKey: apiKey, text: text, langCode: langCode);
+    if (e.bytes != null && e.bytes!.isNotEmpty) return (bytes: e.bytes, mime: 'audio/mpeg', error: null);
+    return (bytes: null, mime: '', error: g.error ?? e.error ?? 'Could not load the voice. Please try again.');
+  }
+
+  /// Reads [text] aloud. Returns as soon as the voice starts (or fails); the rest of a long text keeps playing,
+  /// part after part, until the end or until [stop]. Tapping the same [key] again while it reads stops it.
   static Future<({bool ok, String? error})> speak({
-    required String apiKey,
+    String apiKey = '',
     required String text,
     required String langCode,
     required String key,
   }) async {
     final trimmed = text.trim();
     if (trimmed.isEmpty) return (ok: false, error: 'Nothing to read aloud.');
-
-    final cleanedKey = sanitizeKey(apiKey);
-
     if (isSpeaking(key)) {
       await stop();
       return (ok: true, error: null);
     }
-
     await stop();
+    if (kIsWeb && !_webUnlocked) _webUnlocked = true;
+    _setActive(key);
 
-    if (kIsWeb && !_webUnlocked) {
-      _webUnlocked = true;
-    }
-
-    // The Gemini voice first: it uses the Gemini key kept on the NGMY server (no voice key on the phone).
-    var mime = 'audio/wav';
-    var fetched = await _fetchGeminiSpeech(text: trimmed);
-    final geminiError = fetched.error;
-    if (fetched.bytes == null || fetched.bytes!.isEmpty) {
-      // ElevenLabs stays as a back-up voice.
-      mime = 'audio/mpeg';
-      fetched = await _fetchSpeechBytes(apiKey: cleanedKey, text: trimmed, langCode: langCode);
-    }
-    if (fetched.bytes == null || fetched.bytes!.isEmpty) {
-      return (ok: false, error: geminiError ?? fetched.error ?? 'Could not load the voice. Please try again.');
-    }
-
-    try {
-      _activeKey = key;
-      // Phones wake their speaker up only when the sound starts, which swallowed the first word ("How was your
-      // day" played as "was your day"). Half a second of quiet in front of the voice gives the speaker time.
-      final audio = mime == 'audio/wav' ? padWavStart(fetched.bytes!) : fetched.bytes!;
-      await _player.play(BytesSource(audio, mimeType: mime));
-      _player.onPlayerComplete.first.then((_) {
-        if (_activeKey == key) _activeKey = null;
-      });
-      return (ok: true, error: null);
-    } catch (e) {
-      _activeKey = null;
-      debugPrint('[elevenlabs] play failed: $e');
-      return (ok: false, error: 'Could not play audio on this device.');
-    }
+    final cleanedKey = sanitizeKey(apiKey);
+    final parts = chunks(trimmed);
+    final started = Completer<({bool ok, String? error})>();
+    unawaited(() async {
+      var next = _voice(parts.first, cleanedKey, langCode);
+      for (var i = 0; i < parts.length; i++) {
+        final got = await next;
+        if (_activeKey != key) break; // stopped, or another text started
+        if (got.bytes == null) {
+          if (!started.isCompleted) started.complete((ok: false, error: got.error));
+          break;
+        }
+        // The next part is made while this one plays.
+        if (i + 1 < parts.length) next = _voice(parts[i + 1], cleanedKey, langCode);
+        try {
+          // Phones wake their speaker up only when the sound starts, which swallowed the first word ("How was your
+          // day" played as "was your day"). Quiet in front of the voice gives the speaker time.
+          final audio = got.mime == 'audio/wav' ? padWavStart(got.bytes!, ms: i == 0 ? 500 : 120) : got.bytes!;
+          final done = _player.onPlayerStateChanged.firstWhere((s) => s == PlayerState.completed || s == PlayerState.stopped);
+          await _player.play(BytesSource(audio, mimeType: got.mime));
+          if (!started.isCompleted) started.complete((ok: true, error: null));
+          await done;
+        } catch (e) {
+          debugPrint('[voice] play failed: $e');
+          if (!started.isCompleted) started.complete((ok: false, error: 'Could not play audio on this device.'));
+          break;
+        }
+      }
+      if (_activeKey == key) _setActive(null);
+      if (!started.isCompleted) started.complete((ok: true, error: null));
+    }());
+    return started.future;
   }
 
   static Future<({Uint8List? bytes, String? error})> _fetchSpeechBytes({

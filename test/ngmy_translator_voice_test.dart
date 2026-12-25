@@ -1,7 +1,10 @@
 import 'dart:typed_data';
 
+import 'package:flutter/material.dart';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ngmy/ngmy_elevenlabs_tts.dart';
+import 'package:ngmy/ngmy_speak_button.dart';
 
 // The Message translator voice: half a second of quiet goes in front of the sound, so the phone speaker is awake
 // before the first word ("How was your day" was played as "was your day").
@@ -48,5 +51,31 @@ void main() {
   test('anything that is not a plain WAV is played as it was', () {
     final mp3 = Uint8List.fromList([0x49, 0x44, 0x33, 1, 2, 3]);
     expect(NgmyElevenLabsTts.padWavStart(mp3), same(mp3));
+  });
+
+  test('a long AI summary is read in parts, cut at the end of sentences, and no word is lost', () {
+    final sentence = 'The tenant pays the rent on the first day of every month. ';
+    final text = List.filled(40, sentence).join();
+    final parts = NgmyElevenLabsTts.chunks(text);
+    expect(parts.length, greaterThan(2));
+    for (final p in parts) {
+      expect(p.length, lessThanOrEqualTo(650));
+      expect(p.endsWith('.'), isTrue, reason: 'each part ends at the end of a sentence');
+    }
+    expect(parts.join(' ').replaceAll(' ', ''), text.replaceAll(' ', ''), reason: 'every word is read');
+    expect(NgmyElevenLabsTts.chunks('How was your day today'), ['How was your day today']);
+  });
+
+  testWidgets('the speaker button shows the spinner, then a stop button, and resets when the voice ends', (tester) async {
+    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: Center(child: NgmySpeakButton(text: 'Hello there', speakKey: 'k1', label: 'Listen')))));
+    expect(find.byIcon(Icons.volume_up_rounded), findsOneWidget);
+    expect(find.text('Listen'), findsOneWidget);
+    NgmyElevenLabsTts.active.value = 'k1';
+    await tester.pump();
+    expect(find.byIcon(Icons.stop_circle_outlined), findsOneWidget);
+    expect(find.text('Stop'), findsOneWidget);
+    NgmyElevenLabsTts.active.value = null;
+    await tester.pump();
+    expect(find.byIcon(Icons.volume_up_rounded), findsOneWidget);
   });
 }

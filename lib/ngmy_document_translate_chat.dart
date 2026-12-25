@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import 'ngmy_ai_client.dart';
 import 'ngmy_elevenlabs_tts.dart';
+import 'ngmy_speak_button.dart';
 import 'ngmy_modern_chat_prefix.dart';
 import 'ngmy_offline_icons.dart';
 import 'ngmy_translate_payments.dart';
@@ -123,8 +124,6 @@ class _NgmyDocumentTranslatePageState extends State<_NgmyDocumentTranslatePage> 
   String? _wordLesson;
   String? _wordLessonTitle;
   int? _remainingFree;
-  String? _speakingKey;
-  bool _speakingBusy = false;
 
   bool get _paymentsEnabled =>
       widget.user != null && widget.config != null && widget.onCharge != null && widget.onDataChanged != null && widget.onPersistConfig != null;
@@ -254,43 +253,6 @@ class _NgmyDocumentTranslatePageState extends State<_NgmyDocumentTranslatePage> 
     );
   }
 
-  Future<void> _speakText({
-    required String text,
-    required String langCode,
-    required String key,
-  }) async {
-    if (_speakingBusy) return;
-    if (NgmyElevenLabsTts.isSpeaking(key)) {
-      await NgmyElevenLabsTts.stop();
-      if (mounted) setState(() => _speakingKey = null);
-      return;
-    }
-
-    setState(() {
-      _speakingBusy = true;
-      _speakingKey = key;
-    });
-
-    final apiKey = await NgmyElevenLabsTts.resolveApiKey(config: widget.config);
-    final result = await NgmyElevenLabsTts.speak(
-      apiKey: apiKey,
-      text: text,
-      langCode: langCode,
-      key: key,
-    );
-
-    if (!mounted) return;
-    setState(() => _speakingBusy = false);
-    if (result.error != null) {
-      setState(() => _speakingKey = null);
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(result.error!), backgroundColor: const Color(0xFFDC2626)),
-      );
-    } else if (!NgmyElevenLabsTts.isSpeaking(key)) {
-      setState(() => _speakingKey = null);
-    }
-  }
-
   Widget _speakButton({
     required String text,
     required String langCode,
@@ -298,19 +260,8 @@ class _NgmyDocumentTranslatePageState extends State<_NgmyDocumentTranslatePage> 
     required Color color,
     String tooltip = 'Listen',
   }) {
-    final active = _speakingKey == key && (NgmyElevenLabsTts.isSpeaking(key) || _speakingBusy);
-    return IconButton(
-      visualDensity: VisualDensity.compact,
-      padding: EdgeInsets.zero,
-      constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
-      tooltip: active ? 'Stop' : tooltip,
-      onPressed: (_speakingBusy && _speakingKey != key) || text.trim().isEmpty
-          ? null
-          : () => _speakText(text: text, langCode: langCode, key: key),
-      icon: _speakingBusy && _speakingKey == key
-          ? SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2, color: color))
-          : Icon(active ? Icons.stop_circle_outlined : Icons.volume_up_rounded, color: color, size: 22),
-    );
+    // The same speaker as the rest of the Document Scanner: the Gemini voice, stop while it reads.
+    return Tooltip(message: tooltip, child: NgmySpeakButton(text: text, speakKey: key, langCode: langCode, color: color));
   }
 
   Future<void> _learnWord({

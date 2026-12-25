@@ -9,6 +9,8 @@ import 'package:image_picker/image_picker.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'ngmy_document_translate_chat.dart';
+import 'ngmy_elevenlabs_tts.dart';
+import 'ngmy_speak_button.dart';
 import 'ngmy_offline_icons.dart';
 import 'ngmy_document_scan_payments.dart';
 import 'ngmy_gemini_vision.dart';
@@ -191,6 +193,8 @@ class _NgmyDocumentScannerPageState extends State<_NgmyDocumentScannerPage> with
     _framePulse.dispose();
     _inner3d.dispose();
     _flagFx.dispose();
+    // Leaving the scanner stops the voice.
+    NgmyElevenLabsTts.stop();
     _questionC.dispose();
     _scrollC.dispose();
     super.dispose();
@@ -1011,6 +1015,7 @@ class _NgmyDocumentScannerPageState extends State<_NgmyDocumentScannerPage> with
                     style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.5),
                   ),
                 ),
+                NgmySpeakButton(text: turn.answer, speakKey: 'scan-answer-${turn.answer.hashCode}', langCode: _responseLanguage, color: _mint),
               ],
             ),
           ],
@@ -1037,7 +1042,19 @@ class _NgmyDocumentScannerPageState extends State<_NgmyDocumentScannerPage> with
               style: const TextStyle(color: _mint, fontWeight: FontWeight.w800, fontSize: 11),
             ),
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 4),
+          Align(
+            alignment: Alignment.centerRight,
+            child: NgmySpeakButton(
+              key: const ValueKey('scan-speak-summary'),
+              text: _result!,
+              speakKey: 'scan-summary-${_result!.hashCode}',
+              langCode: _responseLanguage,
+              color: _mint,
+              label: 'Listen',
+            ),
+          ),
+          const SizedBox(height: 6),
           SelectableText(_result!, style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.5)),
         ],
       ),
@@ -1074,6 +1091,7 @@ class _NgmyDocumentScannerPageState extends State<_NgmyDocumentScannerPage> with
                   style: const TextStyle(color: Colors.white, fontSize: 14, height: 1.5),
                 ),
               ),
+              NgmySpeakButton(text: turn.answer, speakKey: 'scan-answer-${turn.answer.hashCode}', langCode: _responseLanguage, color: _mint),
             ],
           ),
         ],
