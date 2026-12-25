@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-hul(d){var x=C.a.i(d.toLowerCase())
+hum(d){var x=C.a.i(d.toLowerCase())
 return x.length===0?"device":x},
 b4y(d,e){var x=0,w=A.j(y.e),v,u
 var $async$b4y=A.e(function(f,g){if(f===1)return A.f(g,w)
@@ -19,7 +19,7 @@ var $async$b4x=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=3
 return A.b(A.aB(),$async$b4x)
 case 3:u=f
-t=B.hul(d)
+t=B.hum(d)
 t=A.eu(J.t(u.a,"ngmy_device_transfer_used_"+t))
 v=t==null?0:t
 x=1
@@ -31,7 +31,7 @@ var $async$b4z=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=2
 return A.b(A.aB(),$async$b4z)
 case 2:v=f
-u="ngmy_device_transfer_used_"+B.hul(d)
+u="ngmy_device_transfer_used_"+B.hum(d)
 t=A.eu(J.t(v.a,u))
 x=3
 return A.b(v.aE("Int",u,(t==null?0:t)+1),$async$b4z)
@@ -78,4 +78,4 @@ D=c[326]
 var z=a.updateTypes([])
 var y={a:A.as("lj"),e:A.as("P"),l:A.as("G"),f:A.as("~")};(function constants(){D.h9s=new A.D("Sign in to transfer files between devices.",null,null,null,null,null,null,null,null,null,null,null)
 D.fAf=new A.b3(D.h9s,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)})()};
-(a=>{a["Zr+wv+PdatnPb4CQgGV6Rrvj0EA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["CvBgd8tEm1QYgKnMllX4qPMm1AY="]=a.current})($__dart_deferred_initializers__);
