@@ -13,7 +13,7 @@ return C.a.i(A.aE(x,w,"\n\n"))},
 vj(){var x=0,w=A.j(y.H)
 var $async$vj=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:$.CA=null
-$.a4G().sp(0,null)
+$.a4H().sp(0,null)
 x=2
 return A.b($.hlB().bN(0),$async$vj)
 case 2:return A.h(null,w)}})
@@ -37,31 +37,47 @@ o=C.a.i(C.a.aX(o,u))}if(x!==0)p.push(o)
 x=y.U
 x=A.A(new A.X(p,new B.cgj(),x),x.k("K.E"))
 return x},
-arI(d,e,f){var x=0,w=A.j(y.l),v,u,t,s
-var $async$arI=A.e(function(g,h){if(g===1)return A.f(h,w)
+WL(d,e,f){var x=0,w=A.j(y.l),v,u,t,s,r,q,p,o,n
+var $async$WL=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.cgg(d),$async$arI)
-case 3:t=h
-s=t.a
-if(s!=null&&!C.aG.gar(s)){v=new A.a1V(s,null,"audio/wav")
+return A.b(B.b1X(d),$async$WL)
+case 3:n=h
+u=y.H,t=0
+case 4:if(!(t<2)){x=6
+break}s=D.cOu[t]
+if(n.a==null){r=A.af("busy|too fast|wait a little|try again in a minute",!1,!1,!1,!1)
+q=n.b
+if(q==null)q=""
+p=r.b.test(q)}else p=!1
+if(!p){x=6
+break}x=7
+return A.b(A.bO(new A.bh(1e6*s),null,u),$async$WL)
+case 7:x=8
+return A.b(B.b1X(d),$async$WL)
+case 8:n=h
+case 5:++t
+x=4
+break
+case 6:u=n.a
+if(u!=null&&!C.aG.gar(u)){v=new A.a1W(u,null,"audio/wav")
 x=1
-break}s=t.b
-if(s!=null){v=new A.a1V(null,s,"")
+break}u=n.b
+if(u!=null){v=new A.a1W(null,u,"")
 x=1
-break}x=4
-return A.b(B.cgh(e,f,d),$async$arI)
-case 4:u=h
-s=u.a
-if(s!=null&&!C.aG.gar(s)){v=new A.a1V(s,null,"audio/mpeg")
+break}x=9
+return A.b(B.cgh(e,f,d),$async$WL)
+case 9:o=h
+u=o.a
+if(u!=null&&!C.aG.gar(u)){v=new A.a1W(u,null,"audio/mpeg")
 x=1
-break}s=u.b
-v=new A.a1V(null,s==null?"Could not load the voice. Please try again.":s,"")
+break}u=o.b
+v=new A.a1W(null,u==null?"Could not load the voice. Please try again.":u,"")
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$arI,w)},
-a8U(d,e,f){var x=0,w=A.j(y.t),v,u,t,s,r,q
-var $async$a8U=A.e(function(g,h){if(g===1)return A.f(h,w)
+return A.i($async$WL,w)},
+a8V(d,e,f){var x=0,w=A.j(y.t),v,u,t,s,r,q
+var $async$a8V=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:s=B.fVA(f)
 r=A.af("[ \\t]+",!0,!1,!1,!1)
 q=C.a.i(A.aE(s,r," "))
@@ -70,16 +86,16 @@ x=1
 break}x=$.CA===d?3:4
 break
 case 3:x=5
-return A.b(B.vj(),$async$a8U)
+return A.b(B.vj(),$async$a8V)
 case 5:v=new A.o0(null,!0)
 x=1
 break
 case 4:x=6
-return A.b(B.vj(),$async$a8U)
+return A.b(B.vj(),$async$a8V)
 case 6:s=$.hsV
 if(!s)$.hsV=!0
 $.CA=d
-$.a4G().sp(0,d)
+$.a4H().sp(0,d)
 s=C.a.i("")
 r=A.af("[\\r\\n\\t]",!0,!1,!1,!1)
 u=A.aE(s,r,"")
@@ -90,13 +106,13 @@ v=s.hW(0,C.H8,new B.cgn(d))
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a8U,w)},
+return A.i($async$a8V,w)},
 cgh(d,e,f){var x=0,w=A.j(y.O),v,u,t,s,r,q
 var $async$cgh=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:u=null,t=0
 case 3:if(!(t<3)){x=5
 break}x=6
-return A.b(B.cgi(d,e,D.dlx[t],f),$async$cgh)
+return A.b(B.cgi(d,e,D.dly[t],f),$async$cgh)
 case 6:s=h
 if(s.a!=null){v=s
 x=1
@@ -138,7 +154,7 @@ o.toString
 o=!C.a.q(o,"404")}else o=!1
 if(o){v=q
 x=1
-break}}v=D.eVC
+break}}v=D.eVD
 x=1
 break
 u=2
@@ -181,12 +197,12 @@ k.setUint32(4,m-8,!0)
 k.setUint32(r,p+o,!0)
 return l}t=(q&1)===1?1:0
 u+=8+q+t}return d},
-cgg(d){return B.hZD(d)},
+b1X(d){return B.hZD(d)},
 hZD(d){var x=0,w=A.j(y.O),v,u=2,t=[],s,r,q,p,o,n
-var $async$cgg=A.e(function(e,f){if(e===1){t.push(f)
+var $async$b1X=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:u=4
 x=7
-return A.b(A.fC(A.J(["action","geminiTts","text",d,"voice","Kore"],y.N,y.z),!1,!1,!1,!1,D.bD8),$async$cgg)
+return A.b(A.fC(A.J(["action","geminiTts","text",d,"voice","Kore"],y.N,y.z),!1,!1,!1,!1,D.bD8),$async$b1X)
 case 7:s=f
 if(s==null){v=D.aav
 x=1
@@ -215,7 +231,7 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$cgg,w)},
+return A.i($async$b1X,w)},
 hsU(d,e){var x,w,v,u,t,s,r=null
 if(d===200){v=J.a2(e)
 u=v.h(e,"audioBase64")
@@ -225,7 +241,7 @@ return new A.kd(v,r)}catch(t){w=A.ac(t)
 v=A.v(w)
 return new A.kd(r,"Bad audio from voice proxy: "+v)}v=v.h(e,"error")
 s=v==null?r:J.l(v)
-if(s!=null&&s.length!==0)return new A.kd(r,s)}if(d===404)return D.eV1
+if(s!=null&&s.length!==0)return new A.kd(r,s)}if(d===404)return D.eV2
 return new A.kd(r,d>0?"Voice proxy HTTP "+d:r)},
 fVB:function fVB(){},
 fVC:function fVC(){},
@@ -262,7 +278,7 @@ var $async$$0=A.e(function(a1,a2){if(a1===1){u.push(a2)
 x=v}for(;;)switch(x){case 0:g=t.a
 f=t.b
 e=t.c
-d=B.arI(C.d.gH(g),f,e)
+d=B.WL(C.d.gH(g),f,e)
 s=0,n=t.e,m=n.a,l=t.d
 case 2:if(!(s<g.length)){x=4
 break}x=5
@@ -271,7 +287,7 @@ case 5:r=a2
 if($.CA!==l){x=4
 break}if(r.a==null){if((m.a&30)===0){g=r.b
 m.o0(new A.o0(g,!1))}x=4
-break}if(s+1<g.length)d=B.arI(g[s+1],f,e)
+break}if(s+1<g.length)d=B.WL(g[s+1],f,e)
 v=7
 if(r.c==="audio/wav"){k=r.a
 k.toString
@@ -282,7 +298,7 @@ k=$.hlB()
 i=k.CW
 p=new A.fw(i,A.a0(i).k("fw<1>")).f9(0,new B.cgl())
 x=10
-return A.b(k.u2(0,new A.a5f(q,r.c)),$async$$0)
+return A.b(k.u2(0,new A.a5g(q,r.c)),$async$$0)
 case 10:if((m.a&30)===0)m.o0(new A.o0(null,!0))
 x=11
 return A.b(p,$async$$0)
@@ -304,7 +320,7 @@ case 9:case 3:++s
 x=2
 break
 case 4:if($.CA===l){$.CA=null
-$.a4G().sp(0,null)}if((m.a&30)===0)n.dc(0,new A.o0(null,!0))
+$.a4H().sp(0,null)}if((m.a&30)===0)n.dc(0,new A.o0(null,!0))
 return A.h(null,w)
 case 1:return A.f(u.at(-1),w)}})
 return A.i($async$$0,w)},
@@ -324,12 +340,13 @@ x(A.hi,[B.fVB,B.fVC,B.cgj,B.cgl,B.cgk])
 x(A.iI,[B.cgm,B.cgn])})()
 var y=(function rtii(){var x=A.as
 return{s:x("N<m>"),P:x("cu"),t:x("+error,ok(m?,P)"),O:x("+bytes,error(dE?,m?)"),l:x("+bytes,error,mime(dE?,m?,m)"),N:x("m"),U:x("X<m>"),V:x("c5<+error,ok(m?,P)>"),h:x("bn<+error,ok(m?,P)>"),z:x("@"),H:x("~")}})();(function constants(){var x=a.makeConstList
-D.bD8=new A.bi(75e6)
-D.dlx=x(["eleven_turbo_v2_5","eleven_flash_v2_5","eleven_multilingual_v2"],y.s)
-D.eV1=new A.kd(null,"Voice proxy not deployed (404).")
-D.eVC=new A.kd(null,"Voice proxy unavailable.")
+D.bD8=new A.bh(75e6)
+D.cOu=x([5,12],A.as("N<G>"))
+D.dly=x(["eleven_turbo_v2_5","eleven_flash_v2_5","eleven_multilingual_v2"],y.s)
+D.eV2=new A.kd(null,"Voice proxy not deployed (404).")
+D.eVD=new A.kd(null,"Voice proxy unavailable.")
 D.aav=new A.kd(null,null)})();(function staticFields(){$.CA=null
 $.hsV=!1})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"iCl","hlB",()=>A.a5_())
-x($,"iCm","a4G",()=>A.acY(null))})()};
-(a=>{a["XQ86P/sAsIZgK3zXOnHGB5a0Xx0="]=a.current})($__dart_deferred_initializers__);
+x($,"iCl","hlB",()=>A.a50())
+x($,"iCm","a4H",()=>A.acZ(null))})()};
+(a=>{a["ehOWZKAvTKgIxaclCLwj/bFFSU8="]=a.current})($__dart_deferred_initializers__);

@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,C,B,L,N,O,I,M,P,Q,R,K,S,A={bkP:function bkP(d,e,f){this.a=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,C,B,L,N,O,I,M,P,Q,R,K,S,A={bkQ:function bkQ(d,e,f){this.a=d
 this.b=e
-this.c=f},asN:function asN(d){this.a=d},bne:function bne(d,e,f,g,h,i){var _=this
+this.c=f},asN:function asN(d){this.a=d},bnf:function bnf(d,e,f,g,h,i){var _=this
 _.d=d
 _.e=e
 _.f=$
@@ -24,7 +24,7 @@ this.b=e},ent:function ent(d){this.a=d},enq:function enq(d){this.a=d},eng:functi
 this.b=e},env:function env(d){this.a=d},enn:function enn(d,e){this.a=d
 this.b=e},enw:function enw(d){this.a=d},enm:function enm(d){this.a=d},enx:function enx(d){this.a=d},enl:function enl(d){this.a=d},eny:function eny(d){this.a=d},enk:function enk(d){this.a=d},enz:function enz(d){this.a=d},enj:function enj(d){this.a=d},enA:function enA(d,e){this.a=d
 this.b=e},eni:function eni(d,e){this.a=d
-this.b=e},enB:function enB(d){this.a=d},enh:function enh(d){this.a=d},enC:function enC(d){this.a=d},bkT:function bkT(d,e,f,g,h,i){var _=this
+this.b=e},enB:function enB(d){this.a=d},enh:function enh(d){this.a=d},enC:function enC(d){this.a=d},bkU:function bkU(d,e,f,g,h,i){var _=this
 _.b=d
 _.c=e
 _.d=f
@@ -48,14 +48,14 @@ this.b=e},er0:function er0(d){this.a=d},er1:function er1(d){this.a=d},er2:functi
 this.b=e},er3:function er3(d){this.a=d},er4:function er4(d){this.a=d},er5:function er5(d){this.a=d},eqV:function eqV(d){this.a=d},aOt:function aOt(){},
 i7I(){var x,w,v=C.a([],y.R)
 for(x=y.y,w=0;w<5;++w)v.push(C.c7(16,!1,!1,x))
-return new A.bm7(v,C.c7(5,-1000,!1,y.S),$,B.bB,0,C.a([],y.t),null,null)},
-big:function big(d,e,f,g){var _=this
+return new A.bm8(v,C.c7(5,-1000,!1,y.S),$,B.bB,0,C.a([],y.t),null,null)},
+bih:function bih(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
 as3:function as3(d){this.a=d},
-bmJ:function bmJ(d,e,f,g,h,i,j,k,l,m,n){var _=this
+bmK:function bmK(d,e,f,g,h,i,j,k,l,m,n){var _=this
 _.d=d
 _.e=e
 _.f=f
@@ -108,21 +108,21 @@ e6L:function e6L(d){this.a=d},
 e74:function e74(d){this.a=d},
 e75:function e75(d){this.a=d},
 e76:function e76(d){this.a=d},
-biz:function biz(d,e,f,g,h,i){var _=this
+biA:function biA(d,e,f,g,h,i){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.e=g
 _.f=h
 _.a=i},
-btq:function btq(d,e,f,g,h,i){var _=this
+btr:function btr(d,e,f,g,h,i){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h
 _.f=i},
-ae8:function ae8(d,e,f,g,h,i,j,k){var _=this
+ae9:function ae9(d,e,f,g,h,i,j,k){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -132,7 +132,7 @@ _.f=i
 _.r=j
 _.w=k},
 arS:function arS(d){this.a=d},
-bmD:function bmD(d,e,f,g,h,i,j,k,l,m,n,o){var _=this
+bmE:function bmE(d,e,f,g,h,i,j,k,l,m,n,o){var _=this
 _.d=d
 _.e=e
 _.f=f
@@ -177,13 +177,13 @@ e3T:function e3T(d){this.a=d},
 e3G:function e3G(d){this.a=d},
 e3U:function e3U(d){this.a=d},
 e3F:function e3F(d){this.a=d},
-bhC:function bhC(d,e,f,g){var _=this
+bhD:function bhD(d,e,f,g){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.a=g},
-aqb:function aqb(d){this.a=d},
-bm7:function bm7(d,e,f,g,h,i,j,k){var _=this
+aqc:function aqc(d){this.a=d},
+bm8:function bm8(d,e,f,g,h,i,j,k){var _=this
 _.d=d
 _.e=e
 _.r=_.f=!0
@@ -223,11 +223,11 @@ dMp:function dMp(d){this.a=d},
 dME:function dME(d){this.a=d},
 dMo:function dMo(d){this.a=d},
 aNE:function aNE(){},
-bAm:function bAm(){},
+bAn:function bAn(){},
 aO2:function aO2(){},
-bAt:function bAt(){},
+bAu:function bAu(){},
 aOa:function aOa(){},
-bAx:function bAx(){},
+bAy:function bAy(){},
 hgV(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=C.a([],y.P)
 for(x=B.a.fm(d,C.af("\\s+",!0,!1,!1,!1)),w=x.length,v=0;v<x.length;x.length===w||(0,C.H)(x),++v){u=x[v]
 if(u.length===0)continue
@@ -236,7 +236,7 @@ s=t[0]
 if(t.length>1){r=t[1]
 r=C.cK(B.a.Z(r,".")?"0"+r:r)
 q=r==null?1:r}else q=1
-p=D.dM8.h(0,s[0])
+p=D.dM9.h(0,s[0])
 if(p==null)p=0
 for(r=B.a.aX(s,1).split(""),o=r.length,n=0;n<o;++n){m=r[n]
 if(m==="#")++p
@@ -318,15 +318,15 @@ erA:function erA(d){this.a=d},
 erQ:function erQ(d){this.a=d},
 erz:function erz(d,e){this.a=d
 this.b=e},
-bjT:function bjT(d,e,f,g,h,i){var _=this
+bjU:function bjU(d,e,f,g,h,i){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.e=g
 _.f=h
 _.a=i},
-arE:function arE(d){this.a=d},
-bmw:function bmw(d,e,f,g,h,i,j,k){var _=this
+arF:function arF(d){this.a=d},
+bmx:function bmx(d,e,f,g,h,i,j,k){var _=this
 _.d=d
 _.e=e
 _.f=0
@@ -361,33 +361,33 @@ e_Y:function e_Y(d){this.a=d},
 e08:function e08(d){this.a=d},
 e_X:function e_X(d){this.a=d},
 e09:function e09(d){this.a=d},
-bkL:function bkL(d,e,f,g,h){var _=this
+bkM:function bkM(d,e,f,g,h){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.e=g
 _.a=h},
 aO_:function aO_(){},
-bAr:function bAr(){},
+bAs:function bAs(){},
 aOv:function aOv(){},
-bAD:function bAD(){},
+bAE:function bAE(){},
 i1t(d){return D.aEV[B.n.F(B.n.F(d,12)+12,12)]},
 ilb(d){var x
 switch(d){case"title":x=F.aNd
 break
-case"beat":x=D.dRI
+case"beat":x=D.dRJ
 break
-case"piano":x=D.ea0
+case"piano":x=D.ea1
 break
-case"drums":x=D.e1F
+case"drums":x=D.e1G
 break
-case"palette":x=D.e9X
+case"palette":x=D.e9Y
 break
-case"mandala":x=D.e6n
+case"mandala":x=D.e6o
 break
-case"fireworks":x=D.e2h
+case"fireworks":x=D.e2i
 break
-case"gravity":x=D.e4l
+case"gravity":x=D.e4m
 break
 case"sparks":x=F.aN5
 break
@@ -417,10 +417,10 @@ T=c[288]
 U=c[165]
 H=c[62]
 V=c[296]
-A.bkP.prototype={}
+A.bkQ.prototype={}
 A.asN.prototype={
-S(){return new A.bne(new C.cA(null,y.z),C.a([],y.W),B.bB,B.aw,null,null)}}
-A.bne.prototype={
+S(){return new A.bnf(new C.cA(null,y.z),C.a([],y.W),B.bB,B.aw,null,null)}}
+A.bnf.prototype={
 a1(){var x,w=this
 w.a3()
 x=w.qj(new A.enE(w))
@@ -449,7 +449,7 @@ t=C.a([],o)
 for(r=0;r<8;++r){w=F.E4[r]
 v=!q.as&&q.at===r
 t.push(new E.Gm(w,v,new A.enA(q,r),!1,p))}return E.lW(B.bj,n,"Draw anywhere with one finger and your line is copied around the centre, like a kaleidoscope. More segments make a busier flower.\n\nTurn Mirror on for a symmetrical pattern, turn Spin on to watch it rotate, and use Rainbow for colours that shift as you draw. Share saves a picture.",m,"MANDALA MAKER",C.x(C.a([l,x,new E.fj(s,p,p),new E.fj(t,p,p),new E.fj(C.a([new E.fK(B.pN,"Undo",new A.enB(q),B.c,p),new E.fK(F.x3,"Clear",new A.enC(q),B.c7,p)],o),p,p)],o),B.m,p,B.e,B.O,0,B.p))}}
-A.bkT.prototype={
+A.bkU.prototype={
 a2(a5,a6){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=this,a2=null,a3=a6.a,a4=a6.b
 $.T()
 x=C.L()
@@ -528,7 +528,7 @@ case"sunset":return C.a([v.$3(20,0.9,1),v.$3(340,0.8,0.95),v.$3(300,0.7,0.8),v.$
 default:u=C.a([],u)
 for(x=0;x<5;++x)u.push(v.$3(w.e+(x-2)*22,w.f,0.95-x*0.03))
 return u}},
-aYv(d,e){var x=D.diO[B.n.D(B.h.bb(H.a6K(d).b/360*7),0,6)]+12
+aYv(d,e){var x=D.diP[B.n.D(B.h.bb(H.a6L(d).b/360*7),0,6)]+12
 if(e===0)E.mJ("bell",x,900,0.5)
 else this.z.push(C.cG(C.dF(0,0,0,e,0,0),new A.eqS(x)))},
 c1D(d){return this.aYv(d,0)},
@@ -544,7 +544,7 @@ if(u!=null)u.L(y.q).f.T(C.b6(null,null,null,null,null,B.t,null,C.c(e+" copied",n
 return C.h(null,w)}})
 return C.i($async$QX,w)},
 C(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=p.w*3.141592653589793/180,m=Math.cos(n),l=Math.sin(n),k=Math.cos(n),j=Math.sin(n),i=C.p(24),h=p.gpY(),g=C.a([new C.ad(0,B.I,p.gpY()[2].j(0.35),B.f5,30)],y.V),f=y.p
-h=C.r(o,new C.bJ(B.lw,o,o,new C.C(B.f7,C.x(C.a([C.c("Your gradient",o,o,o,o,o,o,C.n(o,o,B.c.j(0.95),o,o,o,o,o,o,o,o,22,o,o,B.u,o,o,!0,o,o,o,o,o,B.IX,o,o),o,o,o),C.c(""+p.gpY().length+" colours \xb7 "+B.h.R(p.w)+"\xb0",o,o,o,o,o,o,D.fFQ,o,o,o)],f),B.B,o,B.e,B.O,0,B.p),o),o),B.f,o,o,new C.q(o,o,o,i,g,new C.ab(new C.dn(-m,-l),new C.dn(k,j),B.x,h,o,o),B.o),o,190,o,o,o,o,o,o)
+h=C.r(o,new C.bJ(B.lw,o,o,new C.C(B.f7,C.x(C.a([C.c("Your gradient",o,o,o,o,o,o,C.n(o,o,B.c.j(0.95),o,o,o,o,o,o,o,o,22,o,o,B.u,o,o,!0,o,o,o,o,o,B.IX,o,o),o,o,o),C.c(""+p.gpY().length+" colours \xb7 "+B.h.R(p.w)+"\xb0",o,o,o,o,o,o,D.fFR,o,o,o)],f),B.B,o,B.e,B.O,0,B.p),o),o),B.f,o,o,new C.q(o,o,o,i,g,new C.ab(new C.dn(-m,-l),new C.dn(k,j),B.x,h,o,o),B.o),o,190,o,o,o,o,o,o)
 j=C.a([],f)
 for(m=p.y,x=0;x<5;++x){l=x===4?0:8
 k=new C.aL(18,18)
@@ -566,9 +566,9 @@ j=C.M(p.gpY()[0].j(0.6),B.r,1)
 i=C.r(o,D.bZZ,B.f,o,o,new C.q(o,o,o,o,o,new C.ab(B.a5,B.a9,B.x,C.a([p.gpY()[0],p.gpY()[2]],y.O),o,o),B.a6),o,46,o,o,o,o,o,46)
 g=C.E(C.x(C.a([C.c("Preview card",o,o,o,o,o,o,C.n(o,o,p.gpY()[0],o,o,o,o,o,o,o,o,15,o,o,B.u,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),C.c("This is how the colours look together",o,o,o,o,o,o,C.n(o,o,p.gpY()[1].j(0.9),o,o,o,o,o,o,o,o,12,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],f),B.B,o,B.e,B.j,0,B.p),1)
 t=C.p(12)
-l=C.cj(C.a([h,B.ay,m,B.ay,C.r(o,C.B(C.a([i,B.bc,g,C.r(o,D.h99,B.f,o,o,new C.q(p.gpY()[3],o,o,t,o,o,B.o),o,o,o,o,B.oB,o,o,o)],f),B.m,o,B.e,B.j,0,o,o),B.f,o,o,new C.q(k,o,j,l,o,o,B.o),o,o,o,o,B.bR,o,o,o)],f),o,o,B.bH,o,o,B.ah,!1)
+l=C.cj(C.a([h,B.ay,m,B.ay,C.r(o,C.B(C.a([i,B.bc,g,C.r(o,D.h9a,B.f,o,o,new C.q(p.gpY()[3],o,o,t,o,o,B.o),o,o,o,o,B.oB,o,o,o)],f),B.m,o,B.e,B.j,0,o,o),B.f,o,o,new C.q(k,o,j,l,o,o,B.o),o,o,o,o,B.bR,o,o,o)],f),o,o,B.bH,o,o,B.ah,!1)
 j=C.a([],f)
-for(r=0;r<5;++r){q=D.ddU[r]
+for(r=0;r<5;++r){q=D.ddV[r]
 j.push(new E.e_(q.b,p.x===q.a,new A.er_(p,q),o,B.fz,o))}m=p.e
 k=B.n.v(B.h.R(m))
 m=E.j6(new H.pC(1,m,0.8,1).jx(),k,"Hue",360,0,new A.er0(p),m)
@@ -584,11 +584,11 @@ x.a4()},
 aY(){this.ba()
 this.b9()
 this.bF()}}
-A.big.prototype={}
+A.bih.prototype={}
 A.as3.prototype={
 S(){var x=C.a([],y.N),w=C.a([],y.C)
-return new A.bmJ(new C.cA(null,y.z),x,w,B.d6,B.aw,$,B.bB,0,C.a([],y.t),null,null)}}
-A.bmJ.prototype={
+return new A.bmK(new C.cA(null,y.z),x,w,B.d6,B.aw,$,B.bB,0,C.a([],y.t),null,null)}}
+A.bmK.prototype={
 aBc(d,e){var x,w,v=this
 if(!v.CW||e<120||v.fo$-v.cx<55)return
 v.cx=v.fo$
@@ -605,7 +605,7 @@ case"right":return new C.k(x.z,0)
 case"zero":return B.J
 default:return new C.k(0,x.z)}},
 azw(d){var x=this.as,w=this.r,v=w.ah(),u=new H.pC(1,w.ah()*360,0.65,1).jx(),t=this.e
-t.push(new A.big(d,new C.k((w.ah()-0.5)*120,0),x*(0.8+v*0.5),u))
+t.push(new A.bih(d,new C.k((w.ah()-0.5)*120,0),x*(0.8+v*0.5),u))
 if(t.length>140)B.d.cO(t,0)},
 mP(b0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9=this
 if(a9.w.B(0,B.aw))return
@@ -711,7 +711,7 @@ v=a9.ay
 v.toString
 a9.azw(v)}},
 C(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=y.p,l=C.a([C.aK(n,n,n,n,F.oK,n,n,n,new A.e6X(o,d),n,n,n,n,"Share",n)],m),k=C.ch(new A.e6Y(o)),j=C.a([],m)
-for(x=0;x<3;++x){w=D.dhg[x]
+for(x=0;x<3;++x){w=D.dhh[x]
 j.push(new E.e_(w.b,o.x===w.a,new A.e6Z(o,w),w.c,B.aI,n))}v=C.a([],m)
 for(x=0;x<5;++x){u=D.dzb[x]
 v.push(new E.e_(u.b,o.y===u.a,new A.e7_(o,u),u.c,B.aI,n))}t=o.z
@@ -723,7 +723,7 @@ r=E.j6(B.aI,B.n.v(B.h.R(r)),"Ball size",30,6,new A.e72(o),r)
 q=o.CW
 p=q?I.mm:K.rb
 return E.lW(B.aI,l,"A box of balls you control.\n\nDrop: touch and hold to pour balls out.\nWall: drag a line to build a ramp or a cup for the balls.\nPush: drag your finger through the balls to blow them around.\n\nChange the gravity direction (even turn it off), make the balls bouncier, or press Rain for a shower. Share saves a picture.",k,"GRAVITY TOY",C.x(C.a([new E.fj(j,"TOUCH",n),new E.fj(v,"GRAVITY",n),t,s,r,new E.fj(C.a([new E.e_("Sound",q,new A.e73(o),p,B.aI,n),new E.fK(N.a3S,"Rain",new A.e74(o),B.aI,n),new E.fK(D.bTQ,"Clear balls",new A.e75(o),B.c,n),new E.fK(F.x3,"Clear walls",new A.e76(o),B.c7,n)],m),n,n)],m),B.m,n,B.e,B.O,0,B.p))}}
-A.biz.prototype={
+A.biA.prototype={
 a2(d,e){var x,w,v,u,t,s,r,q,p,o,n=this,m=0+e.a,l=0+e.b
 $.T()
 x=C.L()
@@ -771,13 +771,13 @@ l.c=2
 l.r=B.aY.gp(0)
 d.O(m,110,l)}},
 aH(d){return!0}}
-A.btq.prototype={}
-A.ae8.prototype={
+A.btr.prototype={}
+A.ae9.prototype={
 ga_(d){return this.f}}
 A.arS.prototype={
 S(){var x=C.a([],y.M),w=C.a([],y.a)
-return new A.bmD(new C.cA(null,y.z),x,w,B.d6,B.aw,C.a([],y.X),$,B.bB,0,C.a([],y.t),null,null)}}
-A.bmD.prototype={
+return new A.bmE(new C.cA(null,y.z),x,w,B.d6,B.aw,C.a([],y.X),$,B.bB,0,C.a([],y.t),null,null)}}
+A.bmE.prototype={
 a1(){this.a3()
 this.mx()},
 azv(d,e,f){var x,w,v,u,t=this,s=t.w
@@ -786,7 +786,7 @@ x=t.r.ah()
 w=t.w
 v=f==null?t.x:f
 u=e==null?t.y:e
-t.e.push(new A.btq(new C.k(s.a*(0.3+x*0.4),w.b),d,v,u,t.z,C.a([],y.g)))
+t.e.push(new A.btr(new C.k(s.a*(0.3+x*0.4),w.b),d,v,u,t.z,C.a([],y.g)))
 if(t.as)G.dH(260,"",380,2.2,0.25,"tri")},
 b1E(d){return this.azv(d,null,null)},
 bSY(d){var x,w,v,u,t,s,r,q,p=this,o=D.aB5[B.n.F(d.d,4)],n=120+160*d.e,m=new A.e3E(p,d.b)
@@ -858,7 +858,7 @@ r=w.ah()
 q=D.aEW[w.aL(6)]
 l.azv(new C.k(x.a*(0.1+v*0.8),u.b*(0.1+r*0.45)),w.aL(4),q)}},
 C(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=y.p,l=C.a([C.aK(n,n,n,n,F.oK,n,n,n,new A.e3N(o,d),n,n,n,n,"Share",n)],m),k=C.ch(new A.e3O(o)),j=C.a([],m)
-for(x=0;x<6;++x){w=D.cWn[x]
+for(x=0;x<6;++x){w=D.cWo[x]
 j.push(new E.e_(w.b,o.x===w.a,new A.e3P(o,w),w.c,B.bv,n))}v=C.a([],m)
 for(u=0;u<4;++u){t=new C.aL(18,18)
 s=o.y===u
@@ -872,7 +872,7 @@ s=o.Q
 r=o.as
 p=r?I.mm:K.rb
 return E.lW(B.bv,l,"Tap anywhere in the sky and a rocket flies there and bursts.\n\nPick the shape (ball, ring, heart, spiral, weeping willow or star), the colours and how big it is. Auto show launches by itself, and Finale lights a whole volley.\n\nTurn the sound on for the whoosh and the bang.",k,"FIREWORK DESIGNER",C.x(C.a([new E.fj(j,"SHAPE",n),new E.fj(v,"COLOUR",n),t,new E.fj(C.a([new E.e_("Auto show",s,new A.e3S(o),V.arW,B.bv,n),new E.e_("Sound",r,new A.e3T(o),p,B.bv,n),new E.fK(B.kv,"Finale",new A.e3U(o),B.bv,n)],m),n,n)],m),B.m,n,B.e,B.O,0,B.p))}}
-A.bhC.prototype={
+A.bhD.prototype={
 a2(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l=e.a,k=e.b,j=0+l,i=0+k,h=$.T(),g=C.L()
 g.san(D.cba.aC(0,new C.a1(0,0,j,i)))
 d.aG(new C.a1(0,0,j,i),g)
@@ -932,9 +932,9 @@ h=new C.ar(B.U,B.T,B.W,B.X,B.V)
 h.r=C.ap(B.c,m,o).j(n).gp(0)
 d.O(g,v*(1-0.4*o),h)}},
 aH(d){return!0}}
-A.aqb.prototype={
+A.aqc.prototype={
 S(){return A.i7I()}}
-A.bm7.prototype={
+A.bm8.prototype={
 a1(){this.a3()
 this.a2d("house")
 this.mx()},
@@ -974,7 +974,7 @@ case 2:G.dH(5000,"",45,0,0.3,w)
 break
 case 3:G.dH(1100,"",90,0,0.4,w)
 break
-default:G.dH(261.63*Math.pow(2,(D.dbf[B.n.F(e,8)]+12)/12),"",260,0,0.45,"tri")}},
+default:G.dH(261.63*Math.pow(2,(D.dbg[B.n.F(e,8)]+12)/12),"",260,0,0.45,"tri")}},
 mP(d){var x,w,v,u,t,s=this
 if(!s.f)return
 s.y+=d
@@ -985,10 +985,10 @@ for(u=0;u<5;++u){v=w[u]
 t=s.x
 if(v[t])s.b1D(u,t)}}},
 C(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=B.h.D(1-(p.fo$-p.z)/260,0,1),m=56+26*n
-m=C.r(B.A,C.r(o,D.c5f,B.f,o,o,new C.q(o,o,o,o,C.a([new C.ad(0,B.I,B.be.j(0.35+0.5*n),B.J,24+30*n)],y.V),D.eN6,B.a6),o,m,o,o,o,o,o,m),B.f,o,o,o,o,90,o,o,o,o,o,o)
+m=C.r(B.A,C.r(o,D.c5f,B.f,o,o,new C.q(o,o,o,o,C.a([new C.ad(0,B.I,B.be.j(0.35+0.5*n),B.J,24+30*n)],y.V),D.eN7,B.a6),o,m,o,o,o,o,o,m),B.f,o,o,o,o,90,o,o,o,o,o,o)
 x=y.p
 w=C.a([],x)
-for(v=0;v<5;++v){u=D.dcM[v]
+for(v=0;v<5;++v){u=D.dcN[v]
 t=D.a5V[v]
 u=C.a([new C.a6(44,o,C.c(u,o,o,o,o,o,o,new C.I(!0,t,o,o,o,o,10.5,B.u,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,o,o),o)],x)
 for(s=0;s<16;++s)u.push(new C.bz(1,B.b8,C.ay(o,new C.fq(new A.dMw(p,v,s),o),B.y,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,new A.dMx(p,v,s),o,o,o,o,o,o,!1,B.a3),o))
@@ -1009,7 +1009,7 @@ x.a4()},
 aY(){this.ba()
 this.b9()
 this.bF()}}
-A.bAm.prototype={
+A.bAn.prototype={
 t(){var x,w,v
 for(x=this.hk$,w=x.length,v=0;v<x.length;x.length===w||(0,C.H)(x),++v)x[v].a5(0)
 x=this.hj$
@@ -1024,7 +1024,7 @@ x.a4()},
 aY(){this.ba()
 this.b9()
 this.bF()}}
-A.bAt.prototype={
+A.bAu.prototype={
 t(){var x,w,v
 for(x=this.hk$,w=x.length,v=0;v<x.length;x.length===w||(0,C.H)(x),++v)x[v].a5(0)
 x=this.hj$
@@ -1039,7 +1039,7 @@ x.a4()},
 aY(){this.ba()
 this.b9()
 this.bF()}}
-A.bAx.prototype={
+A.bAy.prototype={
 t(){var x,w,v
 for(x=this.hk$,w=x.length,v=0;v<x.length;x.length===w||(0,C.H)(x),++v)x[v].a5(0)
 x=this.hj$
@@ -1106,7 +1106,7 @@ x=B.c.j(0.05)
 w=C.M(B.bv.j(0.3),B.r,1)
 v=y.p
 u=C.a([D.c0I,B.b9,C.E(C.c(p.w==="free"?n:m.a,o,o,o,o,o,o,B.hs,o,o,o),1)],v)
-if(p.at)u.push(D.h6v)
+if(p.at)u.push(D.h6w)
 u=C.B(u,B.m,o,B.e,B.j,0,o,o)
 if(i)t="You played the whole song. Well done!"
 else{t=p.w
@@ -1119,7 +1119,7 @@ if(s)s=B.h.D(p.y/l.length,0,1)
 else{s=p.ch.length
 s=s===0?1:1-s/l.length}B.d.u(t,C.a([B.Q,C.bB(u,C.km(B.bC,o,B.bv,5,o,s,o),B.ap)],v))}k=C.x(C.a([C.r(o,C.x(t,B.B,o,B.e,B.j,0,B.p),B.f,o,o,new C.q(x,o,w,k,o,o,B.o),o,o,o,B.hj,B.hk,o,o,o),B.b6,new C.C(D.bJP,C.ch(new A.erN(p,j)),o)],v),B.m,o,B.e,B.j,0,B.p)
 x=C.a([],v)
-for(r=0;r<6;++r){q=D.dEh[r]
+for(r=0;r<6;++r){q=D.dEi[r]
 x.push(new E.e_(q.b,p.r===q.a,new A.erO(p,q),o,B.bv,o))}w=p.w
 w=C.a([new E.e_(n,w==="free",new A.erP(p),B.a46,B.bv,o),new E.e_("Learn",w==="learn",new A.erR(p),B.r6,B.bv,o),new E.e_("Listen",w==="listen",new A.erS(p),D.bTH,B.bv,o)],v)
 u=C.a([],v)
@@ -1131,7 +1131,7 @@ t=t?"Stop":"Record"
 t=C.a([new E.fK(s,t,new A.erU(p),B.c7,o),new E.fK(B.fO,"Play back",new A.erV(p),B.be,o),new E.fK(B.qX,"Octave",new A.erW(p),B.c,o),new E.fK(B.pI,"Octave",new A.erX(p),B.c,o),new E.e_("Names",p.z,new A.erY(p),o,B.bv,o)],v)
 s=p.as
 return E.lW(B.bv,B.f9,"A two-octave keyboard. Touch the keys, and use several fingers for chords. Slide across the keys to glide.\n\nPick an instrument: piano, organ, bell, pluck, synth or flute.\n\nLEARN: pick a song and the next key to press glows. Press it and the glow moves on. LISTEN: the piano plays the song for you. Both use the songs list: Twinkle Twinkle, Ode to Joy, Happy Birthday, Silent Night, Fur Elise and more.\n\nRECORD saves what you play so you can play it back. Octave moves the keyboard up or down.",k,"PIANO STUDIO",C.x(C.a([new E.fj(x,"SOUND",o),new E.fj(w,"MODE",o),new C.a6(o,40,u,o),new E.fj(t,o,o),E.j6(B.bv,B.h.a7(s,1)+"x","Song speed",1.8,0.5,new A.erQ(p),s)],v),B.m,o,B.e,B.O,0,B.p))}}
-A.bjT.prototype={
+A.bjU.prototype={
 a2(a3,a4){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0=a4.a/14,a1=a0*0.62,a2=a4.b
 for(x=e.f,w=y.O,v=e.e,u=a0-2,t=0+a2,s=e.b,r=e.d,q=e.c,p=r*0.012,o=a2-20,n=0;n<14;++n){m=F.Tn[B.n.F(n,7)]+12*B.n.aq(n,7)
 if(!s.q(0,m)){l=q.h(0,m)
@@ -1153,7 +1153,7 @@ a3.ap(h,j)
 j=new C.ar(B.U,B.T,B.W,B.X,B.V)
 j.r=B.aI.j(0.2+0.2*g).gp(0)
 a3.ap(h,j)}if(x){j=D.aEV[(B.n.F(m,12)+12)%12]
-f=new C.j0(new C.f_(j,d,d,B.d5,d,d,d,d,d,d,D.fSw),B.a8,B.cg,new C.kc(1),d,d,d,d,B.ci,d,B.cM)
+f=new C.j0(new C.f_(j,d,d,B.d5,d,d,d,d,d,d,D.fSx),B.a8,B.cg,new C.kc(1),d,d,d,d,B.ci,d,B.cM)
 f.f3()
 f.a2(a3,new C.k(l+(a0-f.b.c)/2,o))}}for(x=a1/2,a2=0+a2*0.6,u=y.X,n=0;n<13;++n){t=C.a([0,1,3,4,5],u)
 o=B.n.F(n,7)
@@ -1180,14 +1180,14 @@ o.c=3
 o.r=B.aI.j(0.5+0.5*(0.5+0.5*t)).gp(0)
 a3.ap(h,o)}}},
 aH(d){return!0}}
-A.arE.prototype={
-S(){return new A.bmw(C.c7(16,-1000,!1,y.S),C.aS(y.k),$,B.bB,0,C.a([],y.t),null,null)}}
-A.bmw.prototype={
+A.arF.prototype={
+S(){return new A.bmx(C.c7(16,-1000,!1,y.S),C.aS(y.k),$,B.bB,0,C.a([],y.t),null,null)}}
+A.bmx.prototype={
 b1F(d,e){var x,w,v,u=this,t=D.a7m[d].a
 u.d[d]=u.fo$
 if(B.a.Z(t,"n")){x=C.j1(B.a.aX(t,1),null,null)
 E.mJ("synth",x+(u.f===1?12:0),420,0.6)}else if(t==="bass")G.dH(65*(u.f===2?0.8:1),"",380,0.3,0.9,"sine")
-else E.XX(t,u.f,0.8)
+else E.XY(t,u.f,0.8)
 if(!e){C.kl()
 if(u.w&&u.r){w=u.y
 v=u.z
@@ -1211,7 +1211,7 @@ for(;r<t.length;t.length===s||(0,C.H)(t),++r)q.b1F(t[r].a,!0)}},
 C(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=p.z,m=y.Y
 m=C.A(new C.O(D.a7m,new A.e02(),m),m.k("ak.E"))
 x=y.p
-m=C.x(C.a([new C.C(T.a1q,new C.a6(o,70,C.b4(o,o,o,new A.bkL(p.e,n,m,p.w,o),D.fxm),o),o),C.E(new C.C(D.bF1,C.jh(!0,o,o,B.y,D.fyD,new A.e03(p),16,o,B.eg,B.ah,!1),o),1)],x),B.m,o,B.e,B.j,0,B.p)
+m=C.x(C.a([new C.C(T.a1q,new C.a6(o,70,C.b4(o,o,o,new A.bkM(p.e,n,m,p.w,o),D.fxn),o),o),C.E(new C.C(D.bF1,C.jh(!0,o,o,B.y,D.fyE,new A.e03(p),16,o,B.eg,B.ah,!1),o),1)],x),B.m,o,B.e,B.j,0,B.p)
 n=p.y
 n=E.j6(B.c7,""+B.h.R(n),"Tempo",170,60,new A.e04(p),n)
 w=C.a([],x)
@@ -1223,7 +1223,7 @@ r=p.w
 q=r?B.va:L.a3L
 r=r?"Stop rec":"Record"
 return E.lW(B.c7,B.f9,"Sixteen pads. Tap them to play drums, a bass note and four notes of a chord.\n\nPress Record, then tap pads in time with the beat. Whatever you tap goes into a one-bar loop that keeps playing, and you can keep adding more on top, one layer after another. Clear wipes the loop.\n\nThe row of dots shows your loop. The white line is where it is now. Change the Kit for a different sound, and the tempo for faster or slower.",m,"DRUM PADS",C.x(C.a([n,new E.fj(w,"KIT",o),new E.fj(C.a([new E.fK(s,t,new A.e06(p),B.be,o),new E.fK(q,r,new A.e07(p),B.c7,o),new E.e_("Click",p.x,new A.e08(p),B.n1,B.c7,o),new E.fK(F.x3,"Clear",new A.e09(p),B.c,o)],x),o,o)],x),B.m,o,B.e,B.O,0,B.p))}}
-A.bkL.prototype={
+A.bkM.prototype={
 a2(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=e.a,i=j/16,h=e.b
 j=0+j
 x=0+h
@@ -1264,7 +1264,7 @@ x.a4()},
 aY(){this.ba()
 this.b9()
 this.bF()}}
-A.bAr.prototype={
+A.bAs.prototype={
 t(){var x,w,v
 for(x=this.hk$,w=x.length,v=0;v<x.length;x.length===w||(0,C.H)(x),++v)x[v].a5(0)
 x=this.hj$
@@ -1279,14 +1279,14 @@ x.a4()},
 aY(){this.ba()
 this.b9()
 this.bF()}}
-A.bAD.prototype={
+A.bAE.prototype={
 t(){var x,w,v
 for(x=this.hk$,w=x.length,v=0;v<x.length;x.length===w||(0,C.H)(x),++v)x[v].a5(0)
 x=this.hj$
 x===$&&C.d()
 x.t()
 this.bA9()}}
-var z=a.updateTypes(["m(u)","P(ae8)","~()"])
+var z=a.updateTypes(["m(u)","P(ae9)","~()"])
 A.enE.prototype={
 $1(d){var x=this.a,w=B.h.D((d.a-x.w.a)/1e6,0,0.05)
 x.w=d
@@ -1306,11 +1306,11 @@ x=B.h.R(s.x)
 w=s.z
 v=s.r
 u=s.as
-return new C.dS(C.ay(B.c_,C.b4(t,t,t,new A.bkT(s.e,x,w,v,u,t),r),B.y,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,new A.enp(s),new A.enq(s),new A.enr(s),t,t,t,t,t,t,t,t,t,t,t,t,t,t,!1,B.a3),s.d)},
+return new C.dS(C.ay(B.c_,C.b4(t,t,t,new A.bkU(s.e,x,w,v,u,t),r),B.y,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,new A.enp(s),new A.enq(s),new A.enr(s),t,t,t,t,t,t,t,t,t,t,t,t,t,t,!1,B.a3),s.d)},
 $S:239}
 A.enq.prototype={
-$1(d){var x=this.a,w=x.as?B.n.F(x.e.length*37,360):H.a6K(F.E4[x.at]).b,v=x.y,u=C.a([],y.g)
-x.ay=new A.bkP(u,w,v)
+$1(d){var x=this.a,w=x.as?B.n.F(x.e.length*37,360):H.a6L(F.E4[x.at]).b,v=x.y,u=C.a([],y.g)
+x.ay=new A.bkQ(u,w,v)
 u.push(x.aBI(d.b))
 u=x.ay
 u.toString
@@ -1483,7 +1483,7 @@ t.w=s
 x=t.at
 w=t.ax
 v=t.x==="push"?t.ay:u
-return new C.dS(C.ay(B.c_,C.b4(u,u,u,new A.biz(t.e,t.f,x,w,v,u),s),B.y,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,new A.e6S(t),new A.e6T(t),new A.e6U(t),u,u,u,u,u,u,u,u,new A.e6V(t),new A.e6W(t),new A.e6O(t),u,u,u,!1,B.a3),t.d)},
+return new C.dS(C.ay(B.c_,C.b4(u,u,u,new A.biA(t.e,t.f,x,w,v,u),s),B.y,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,new A.e6S(t),new A.e6T(t),new A.e6U(t),u,u,u,u,u,u,u,u,new A.e6V(t),new A.e6W(t),new A.e6O(t),u,u,u,!1,B.a3),t.d)},
 $S:239}
 A.e6T.prototype={
 $1(d){var x=this.a,w=x.ay=d.b
@@ -1571,7 +1571,7 @@ $0(){var x=this.a
 return x.l(B.d.gtD(x.f))},
 $S:0}
 A.e3E.prototype={
-$5$fall$life$size(d,e,f,g,h){var x=this.a,w=this.b,v=new A.ae8(w,d,e,x.fo$,g+x.r.aL(300),h,f,B.J)
+$5$fall$life$size(d,e,f,g,h){var x=this.a,w=this.b,v=new A.ae9(w,d,e,x.fo$,g+x.r.aL(300),h,f,B.J)
 v.w=w
 x.f.push(v)},
 $2(d,e){return this.$5$fall$life$size(d,e,90,1300,3)},
@@ -1587,7 +1587,7 @@ $S:0}
 A.e3O.prototype={
 $2(d,e){var x=null,w=this.a,v=new C.au(e.b,e.d)
 w.w=v
-return new C.dS(C.ay(B.c_,C.b4(x,x,x,new A.bhC(w.e,w.f,w.fo$,x),v),B.y,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,new A.e3L(w),x,x,x,x,x,x,x,x,x,new A.e3M(w),x,x,x,x,!1,B.a3),w.d)},
+return new C.dS(C.ay(B.c_,C.b4(x,x,x,new A.bhD(w.e,w.f,w.fo$,x),v),B.y,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,new A.e3L(w),x,x,x,x,x,x,x,x,x,new A.e3M(w),x,x,x,x,!1,B.a3),w.d)},
 $S:239}
 A.e3M.prototype={
 $1(d){return this.a.b1E(d.b)},
@@ -1724,7 +1724,7 @@ $0(){return this.a.f.U(0,this.b.b)},
 $S:0}
 A.erN.prototype={
 $2(d,e){var x=null,w=e.b,v=new C.au(w,210),u=this.a
-return C.n4(B.iM,new C.a6(w,210,C.b4(x,x,x,new A.bjT(u.f,u.e,u.fo$,this.b,u.z,x),B.aw),x),x,new A.erM(u),new A.erC(u,v),x,new A.erD(u,v),x,x,new A.erE(u))},
+return C.n4(B.iM,new C.a6(w,210,C.b4(x,x,x,new A.bjU(u.f,u.e,u.fo$,this.b,u.z,x),B.aw),x),x,new A.erM(u),new A.erC(u,v),x,new A.erD(u,v),x,x,new A.erE(u))},
 $S:236}
 A.erC.prototype={
 $1(d){var x=this.a,w=x.aZt(d.gfa(),this.b)
@@ -1911,38 +1911,38 @@ x=A.aOv.prototype
 x.bA9=x.t})();(function installTearOffs(){var x=a._instance_1u,w=a._instance_0u
 x(A.aGu.prototype,"gc1L","adt",0)
 w(A.aGw.prototype,"gcCr","cCs",2)})();(function inheritance(){var x=a.mixinHard,w=a.inheritMany,v=a.inherit
-w(C.aF,[A.bkP,A.big,A.btq,A.ae8,A.pl])
-w(C.ah,[A.asN,A.asY,A.as3,A.arS,A.aqb,A.at4,A.arE])
+w(C.aF,[A.bkQ,A.bih,A.btr,A.ae9,A.pl])
+w(C.ah,[A.asN,A.asY,A.as3,A.arS,A.aqc,A.at4,A.arF])
 w(C.ai,[A.aOt,A.aGu,A.aOa,A.aO2,A.aNE,A.aOv,A.aO_])
-v(A.bne,A.aOt)
+v(A.bnf,A.aOt)
 w(C.hi,[A.enE,A.enq,A.enr,A.enp,A.enu,A.env,A.eqT,A.er0,A.er1,A.er2,A.eqV,A.e6T,A.e6U,A.e6S,A.e6W,A.e6O,A.e70,A.e71,A.e72,A.e3E,A.e3V,A.e3M,A.e3L,A.e3R,A.dMw,A.dMy,A.fyK,A.fyL,A.erC,A.erD,A.erE,A.erM,A.erQ,A.e0a,A.e02,A.e01,A.e04])
 w(C.iI,[A.enD,A.ens,A.eng,A.enf,A.eno,A.enn,A.enw,A.enm,A.enx,A.enl,A.eny,A.enk,A.enz,A.enj,A.enA,A.eni,A.enB,A.enh,A.enC,A.eqS,A.eqU,A.eqZ,A.eqY,A.eqX,A.er_,A.eqW,A.er3,A.er4,A.er5,A.e6X,A.e6V,A.e6Z,A.e6R,A.e7_,A.e6Q,A.e6P,A.e6N,A.e6M,A.e73,A.e6L,A.e74,A.e75,A.e76,A.e3N,A.e3P,A.e3K,A.e3Q,A.e3J,A.e3I,A.e3S,A.e3H,A.e3T,A.e3G,A.e3U,A.e3F,A.dMx,A.dMv,A.dMu,A.dMz,A.dMt,A.dMA,A.dMs,A.dMB,A.dMr,A.dMC,A.dMq,A.dMD,A.dMp,A.dME,A.dMo,A.erZ,A.erO,A.erL,A.erP,A.erK,A.erR,A.erJ,A.erS,A.erI,A.erT,A.erH,A.erU,A.erG,A.erV,A.erW,A.erF,A.erX,A.erB,A.erY,A.erA,A.erz,A.e00,A.e05,A.e0_,A.e06,A.e_Z,A.e07,A.e_Y,A.e08,A.e_X,A.e09])
 w(C.jf,[A.ent,A.e6Y,A.e3O,A.erN,A.e03])
-w(C.mY,[A.bkT,A.biz,A.bhC,A.bjT,A.bkL])
-v(A.bAx,A.aOa)
-v(A.bmJ,A.bAx)
-v(A.bAt,A.aO2)
-v(A.bmD,A.bAt)
-v(A.bAm,A.aNE)
-v(A.bm7,A.bAm)
-v(A.bAD,A.aOv)
-v(A.aGw,A.bAD)
-v(A.bAr,A.aO_)
-v(A.bmw,A.bAr)
+w(C.mY,[A.bkU,A.biA,A.bhD,A.bjU,A.bkM])
+v(A.bAy,A.aOa)
+v(A.bmK,A.bAy)
+v(A.bAu,A.aO2)
+v(A.bmE,A.bAu)
+v(A.bAn,A.aNE)
+v(A.bm8,A.bAn)
+v(A.bAE,A.aOv)
+v(A.aGw,A.bAE)
+v(A.bAs,A.aO_)
+v(A.bmx,A.bAs)
 x(A.aOt,C.cl)
 x(A.aNE,C.cl)
-x(A.bAm,E.nV)
+x(A.bAn,E.nV)
 x(A.aO2,C.cl)
-x(A.bAt,E.nV)
+x(A.bAu,E.nV)
 x(A.aOa,C.cl)
-x(A.bAx,E.nV)
+x(A.bAy,E.nV)
 x(A.aO_,C.cl)
-x(A.bAr,E.nV)
+x(A.bAs,E.nV)
 x(A.aOv,C.cl)
-x(A.bAD,E.nV)})()
-C.j9(b.typeUniverse,JSON.parse('{"asN":{"ah":[],"w":[]},"asY":{"ah":[],"w":[]},"bne":{"ai":["asN"]},"bkT":{"aC":[]},"aGu":{"ai":["asY"]},"as3":{"ah":[],"w":[]},"arS":{"ah":[],"w":[]},"aqb":{"ah":[],"w":[]},"bmJ":{"ai":["as3"]},"biz":{"aC":[]},"bmD":{"ai":["arS"]},"bhC":{"aC":[]},"bm7":{"ai":["aqb"]},"at4":{"ah":[],"w":[]},"arE":{"ah":[],"w":[]},"aGw":{"ai":["at4"]},"bjT":{"aC":[]},"bmw":{"ai":["arE"]},"bkL":{"aC":[]}}'))
+x(A.bAE,E.nV)})()
+C.j9(b.typeUniverse,JSON.parse('{"asN":{"ah":[],"w":[]},"asY":{"ah":[],"w":[]},"bnf":{"ai":["asN"]},"bkU":{"aC":[]},"aGu":{"ai":["asY"]},"as3":{"ah":[],"w":[]},"arS":{"ah":[],"w":[]},"aqc":{"ah":[],"w":[]},"bmK":{"ai":["as3"]},"biA":{"aC":[]},"bmE":{"ai":["arS"]},"bhD":{"aC":[]},"bm8":{"ai":["aqc"]},"at4":{"ah":[],"w":[]},"arF":{"ah":[],"w":[]},"aGw":{"ai":["at4"]},"bjU":{"aC":[]},"bmx":{"ai":["arF"]},"bkM":{"aC":[]}}'))
 var y=(function rtii(){var x=C.as
-return{V:x("N<ad>"),O:x("N<u>"),R:x("N<ag<P>>"),g:x("N<k>"),v:x("N<hd>"),C:x("N<+(k,k)>"),L:x("N<+(m,m)>"),D:x("N<+(F,G)>"),P:x("N<+(G,F)>"),n:x("N<+(G,G)>"),c:x("N<+(m,m,Z)>"),s:x("N<m>"),t:x("N<KG>"),p:x("N<w>"),a:x("N<ae8>"),N:x("N<big>"),W:x("N<bkP>"),M:x("N<btq>"),X:x("N<G>"),z:x("cA<ai<ah>>"),e:x("O<+(G,F),G>"),Y:x("O<+(m,m,u),u>"),k:x("+(G,G)"),q:x("lj"),y:x("P"),S:x("G"),H:x("~")}})();(function constants(){var x=a.makeConstList
+return{V:x("N<ad>"),O:x("N<u>"),R:x("N<ag<P>>"),g:x("N<k>"),v:x("N<hd>"),C:x("N<+(k,k)>"),L:x("N<+(m,m)>"),D:x("N<+(F,G)>"),P:x("N<+(G,F)>"),n:x("N<+(G,G)>"),c:x("N<+(m,m,Z)>"),s:x("N<m>"),t:x("N<KG>"),p:x("N<w>"),a:x("N<ae9>"),N:x("N<bih>"),W:x("N<bkQ>"),M:x("N<btr>"),X:x("N<G>"),z:x("cA<ai<ah>>"),e:x("O<+(G,F),G>"),Y:x("O<+(m,m,u),u>"),k:x("+(G,G)"),q:x("lj"),y:x("P"),S:x("G"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.b5m=new C.dn(-0.4,-0.45)
 D.bcT=new C.rW(C.hGc(),C.as("rW<G>"))
 D.aiB=new C.u(1,0.0196078431372549,0.0196078431372549,0.0392156862745098,B.q)
@@ -1956,108 +1956,108 @@ D.bZZ=new C.ae(B.hA,null,B.c,null,null,null)
 D.c0I=new C.ae(B.ll,18,B.bv,null,null,null)
 D.c5f=new C.ae(B.ll,null,B.c,null,null,null)
 D.brk=new C.u(1,0.06274509803921569,0.07450980392156863,0.10196078431372549,B.q)
-D.d5R=x([F.GD,D.brk],y.O)
-D.c8X=new C.ab(B.aZ,B.b1,B.x,D.d5R,null,null)
+D.d5S=x([F.GD,D.brk],y.O)
+D.c8X=new C.ab(B.aZ,B.b1,B.x,D.d5S,null,null)
 D.bj2=new C.u(1,0.054901960784313725,0.06274509803921569,0.12549019607843137,B.q)
-D.dDX=x([D.aiB,D.bj2],y.O)
-D.cba=new C.ab(B.aZ,B.b1,B.x,D.dDX,null,null)
-D.eO1=new C.y(0,"Classic")
-D.eOZ=new C.y(1,"Bright")
-D.ePD=new C.y(2,"Deep")
-D.cL7=x([D.eO1,D.eOZ,D.ePD],C.as("N<+(G,m)>"))
-D.dnC=x([B.c7,B.bv,B.c],y.O)
-D.dy5=x([B.bd,B.bj,B.cb],y.O)
-D.d4a=x([B.eM,B.av,B.iw],y.O)
-D.d7a=x([B.be,B.aI,B.bv],y.O)
-D.aB5=x([D.dnC,D.dy5,D.d4a,D.d7a],C.as("N<ag<u>>"))
-D.ffa=new C.aY("peony","Ball",F.ar2)
-D.fgK=new C.aY("ring","Ring",B.pE)
-D.fj5=new C.aY("heart","Heart",B.hA)
+D.dDY=x([D.aiB,D.bj2],y.O)
+D.cba=new C.ab(B.aZ,B.b1,B.x,D.dDY,null,null)
+D.eO2=new C.y(0,"Classic")
+D.eP_=new C.y(1,"Bright")
+D.ePE=new C.y(2,"Deep")
+D.cL7=x([D.eO2,D.eP_,D.ePE],C.as("N<+(G,m)>"))
+D.dnD=x([B.c7,B.bv,B.c],y.O)
+D.dy6=x([B.bd,B.bj,B.cb],y.O)
+D.d4b=x([B.eM,B.av,B.iw],y.O)
+D.d7b=x([B.be,B.aI,B.bv],y.O)
+D.aB5=x([D.dnD,D.dy6,D.d4b,D.d7b],C.as("N<ag<u>>"))
+D.ffb=new C.aY("peony","Ball",F.ar2)
+D.fgL=new C.aY("ring","Ring",B.pE)
+D.fj6=new C.aY("heart","Heart",B.hA)
 D.bVK=new C.Z(985071,"MaterialIcons",!1)
-D.fgz=new C.aY("spiral","Spiral",D.bVK)
-D.ff8=new C.aY("willow","Willow",B.Qp)
-D.fgF=new C.aY("star","Star",B.ij)
-D.cWn=x([D.ffa,D.fgK,D.fj5,D.fgz,D.ff8,D.fgF],y.c)
+D.fgA=new C.aY("spiral","Spiral",D.bVK)
+D.ff9=new C.aY("willow","Willow",B.Qp)
+D.fgG=new C.aY("star","Star",B.ij)
+D.cWo=x([D.ffb,D.fgL,D.fj6,D.fgA,D.ff9,D.fgG],y.c)
 D.a5V=x([B.c7,B.bv,B.aI,B.bj,B.be],y.O)
-D.dbf=x([0,2,4,7,9,12,9,7],y.X)
-D.dcM=x(["Kick","Snare","Hat","Clap","Bell"],y.s)
-D.f2T=new C.y("analogous","Neighbours")
-D.f3R=new C.y("complementary","Opposites")
-D.fc6=new C.y("triad","Triad")
-D.eWG=new C.y("mono","One colour")
-D.ddU=x([D.f2T,D.f3R,D.fc6,D.eWG,R.aTJ],y.L)
-D.fgN=new C.aY("drop","Drop",B.pR)
-D.feX=new C.aY("wall","Wall",B.xd)
-D.fj7=new C.aY("push","Push",O.D9)
-D.dhg=x([D.fgN,D.feX,D.fj7],y.c)
-D.diO=x([0,2,4,7,9,12,14],y.X)
-D.hW1=new A.pl("Twinkle Twinkle",100,"C C G G A A G:2 F F E E D D C:2 G G F F E E D:2 G G F F E E D:2 C C G G A A G:2 F F E E D D C:2")
-D.hWg=new A.pl("Ode to Joy",110,"E E F G G F E D C C D E E:1.5 D:.5 D:2 E E F G G F E D C C D E D:1.5 C:.5 C:2")
-D.hW7=new A.pl("Mary Had a Little Lamb",108,"E D C D E E E:2 D D D:2 E G G:2 E D C D E E E E D D E D C:3")
-D.hW5=new A.pl("Happy Birthday",96,"G:.75 G:.25 A G C+ B:2 G:.75 G:.25 A G D+ C+:2 G:.75 G:.25 G+ E+ C+ B A:2 F+:.75 F+:.25 E+ C+ D+ C+:2")
-D.hW6=new A.pl("Jingle Bells",120,"E E E:2 E E E:2 E G C:1.5 D:.5 E:4 F F F:1.5 F:.5 F E E E:.5 E:.5 E D D E D:2 G:2")
-D.hW8=new A.pl("Silent Night",70,"G:1.5 A:.5 G E:3 G:1.5 A:.5 G E:3 D+:2 D+ B:3 C+:2 C+ G:3 A:2 A C+:1.5 B:.5 A G:1.5 A:.5 G E:3 A:2 A C+:1.5 B:.5 A G:1.5 A:.5 G E:3 D+:2 D+ F+:1.5 D+:.5 B C+:3 E+:3 C+ G E G:1.5 F:.5 D C:4")
-D.hWa=new A.pl("Fur Elise",120,"E+:.5 D#+:.5 E+:.5 D#+:.5 E+:.5 B:.5 D+:.5 C+:.5 A:1.5 C:.5 E:.5 A:.5 B:1.5 E:.5 G#:.5 B:.5 C+:1.5 E:.5 E+:.5 D#+:.5 E+:.5 D#+:.5 E+:.5 B:.5 D+:.5 C+:.5 A:1.5 C:.5 E:.5 A:.5 B:1.5 E:.5 C+:.5 B:.5 A:3")
-D.hW9=new A.pl("Frere Jacques",104,"C D E C C D E C E F G:2 E F G:2 G:.5 A:.5 G:.5 F:.5 E C G:.5 A:.5 G:.5 F:.5 E C C G- C:2 C G- C:2")
-D.hWb=new A.pl("Row Your Boat",100,"C:1.5 C:1.5 C E:1.5 E D:1.5 E F:1.5 G:3 C+:.33 C+:.33 C+:.33 G:.33 G:.33 G:.33 E:.33 E:.33 E:.33 C:.33 C:.33 C:.33 G:1.5 F:.5 E:1.5 D:.5 C:3")
-D.hWd=new A.pl("Hot Cross Buns",110,"E D C:2 E D C:2 C:.5 C:.5 C:.5 C:.5 D:.5 D:.5 D:.5 D:.5 E D C:2")
-D.hW3=new A.pl("London Bridge",110,"G:1.5 A:.5 G F E F G:2 D E F:2 E F G:2 G:1.5 A:.5 G F E F G:2 D:2 G E C:2")
-D.hWe=new A.pl("When the Saints",112,"C E F G:3 C E F G:3 C E F G:2 E C E D:3 E E D C C E G G:3 G E F G:2 F E C D C:3")
-D.hW0=new A.pl("Yankee Doodle",120,"C C D E C E D G- C C D E C:2 B-:2 C C D E F E D C B- G- A- B- C:2 C:2")
-D.hW4=new A.pl("Old MacDonald",116,"G G G D E E D:2 B B A A G:2 D G G G D E E D:2 B B A A G:2")
-D.hWc=new A.pl("Au Clair de la Lune",90,"C C C D E:2 D:2 C E D D C:4")
-D.hW_=new A.pl("Canon (bass line)",76,"E+:2 D+:2 C+:2 B:2 A:2 G:2 A:2 B:2 C+:2 G:2 A:2 E:2 F:2 C:2 F:2 G:2")
-D.hW2=new A.pl("C Major Scale",100,"C D E F G A B C+ B A G F E D C:2")
-D.hWf=new A.pl("Pentatonic Run",120,"C D E G A G E D C D E G A+ C+:2 A G E D C:2")
-D.J7=x([D.hW1,D.hWg,D.hW7,D.hW5,D.hW6,D.hW8,D.hWa,D.hW9,D.hWb,D.hWd,D.hW3,D.hWe,D.hW0,D.hW4,D.hWc,D.hW_,D.hW2,D.hWf],C.as("N<pl>"))
-D.fhs=new C.aY("down","Down",B.qX)
-D.fg1=new C.aY("up","Up",B.pI)
-D.fiG=new C.aY("left","Left",B.jz)
-D.ffs=new C.aY("right","Right",B.jh)
-D.fhV=new C.aY("zero","Off",B.x2)
-D.dzb=x([D.fhs,D.fg1,D.fiG,D.ffs,D.fhV],y.c)
-D.fex=new C.aY("kick","Kick",B.c7)
-D.ffj=new C.aY("snare","Snare",B.bv)
-D.fgM=new C.aY("hat","Hat",B.aI)
-D.fgU=new C.aY("open","Open hat",B.bd)
-D.fhM=new C.aY("clap","Clap",B.bj)
-D.fhy=new C.aY("tom","Tom",B.cR)
-D.feZ=new C.aY("low","Low tom",B.aA)
-D.fhj=new C.aY("rim","Rim",B.cb)
-D.fhP=new C.aY("cow","Cowbell",B.eM)
-D.fiH=new C.aY("crash","Crash",B.be)
-D.fiV=new C.aY("shake","Shaker",B.fz)
-D.fgL=new C.aY("bass","Bass",B.mK)
-D.fia=new C.aY("n0","C",B.cu)
-D.fg2=new C.aY("n4","E",B.bs)
-D.fgg=new C.aY("n7","G",B.aW)
-D.fft=new C.aY("n9","A",B.cb)
-D.a7m=x([D.fex,D.ffj,D.fgM,D.fgU,D.fhM,D.fhy,D.feZ,D.fhj,D.fhP,D.fiH,D.fiV,D.fgL,D.fia,D.fg2,D.fgg,D.fft],C.as("N<+(m,m,u)>"))
+D.dbg=x([0,2,4,7,9,12,9,7],y.X)
+D.dcN=x(["Kick","Snare","Hat","Clap","Bell"],y.s)
+D.f2U=new C.y("analogous","Neighbours")
+D.f3S=new C.y("complementary","Opposites")
+D.fc7=new C.y("triad","Triad")
+D.eWH=new C.y("mono","One colour")
+D.ddV=x([D.f2U,D.f3S,D.fc7,D.eWH,R.aTJ],y.L)
+D.fgO=new C.aY("drop","Drop",B.pR)
+D.feY=new C.aY("wall","Wall",B.xd)
+D.fj8=new C.aY("push","Push",O.D9)
+D.dhh=x([D.fgO,D.feY,D.fj8],y.c)
+D.diP=x([0,2,4,7,9,12,14],y.X)
+D.hW2=new A.pl("Twinkle Twinkle",100,"C C G G A A G:2 F F E E D D C:2 G G F F E E D:2 G G F F E E D:2 C C G G A A G:2 F F E E D D C:2")
+D.hWh=new A.pl("Ode to Joy",110,"E E F G G F E D C C D E E:1.5 D:.5 D:2 E E F G G F E D C C D E D:1.5 C:.5 C:2")
+D.hW8=new A.pl("Mary Had a Little Lamb",108,"E D C D E E E:2 D D D:2 E G G:2 E D C D E E E E D D E D C:3")
+D.hW6=new A.pl("Happy Birthday",96,"G:.75 G:.25 A G C+ B:2 G:.75 G:.25 A G D+ C+:2 G:.75 G:.25 G+ E+ C+ B A:2 F+:.75 F+:.25 E+ C+ D+ C+:2")
+D.hW7=new A.pl("Jingle Bells",120,"E E E:2 E E E:2 E G C:1.5 D:.5 E:4 F F F:1.5 F:.5 F E E E:.5 E:.5 E D D E D:2 G:2")
+D.hW9=new A.pl("Silent Night",70,"G:1.5 A:.5 G E:3 G:1.5 A:.5 G E:3 D+:2 D+ B:3 C+:2 C+ G:3 A:2 A C+:1.5 B:.5 A G:1.5 A:.5 G E:3 A:2 A C+:1.5 B:.5 A G:1.5 A:.5 G E:3 D+:2 D+ F+:1.5 D+:.5 B C+:3 E+:3 C+ G E G:1.5 F:.5 D C:4")
+D.hWb=new A.pl("Fur Elise",120,"E+:.5 D#+:.5 E+:.5 D#+:.5 E+:.5 B:.5 D+:.5 C+:.5 A:1.5 C:.5 E:.5 A:.5 B:1.5 E:.5 G#:.5 B:.5 C+:1.5 E:.5 E+:.5 D#+:.5 E+:.5 D#+:.5 E+:.5 B:.5 D+:.5 C+:.5 A:1.5 C:.5 E:.5 A:.5 B:1.5 E:.5 C+:.5 B:.5 A:3")
+D.hWa=new A.pl("Frere Jacques",104,"C D E C C D E C E F G:2 E F G:2 G:.5 A:.5 G:.5 F:.5 E C G:.5 A:.5 G:.5 F:.5 E C C G- C:2 C G- C:2")
+D.hWc=new A.pl("Row Your Boat",100,"C:1.5 C:1.5 C E:1.5 E D:1.5 E F:1.5 G:3 C+:.33 C+:.33 C+:.33 G:.33 G:.33 G:.33 E:.33 E:.33 E:.33 C:.33 C:.33 C:.33 G:1.5 F:.5 E:1.5 D:.5 C:3")
+D.hWe=new A.pl("Hot Cross Buns",110,"E D C:2 E D C:2 C:.5 C:.5 C:.5 C:.5 D:.5 D:.5 D:.5 D:.5 E D C:2")
+D.hW4=new A.pl("London Bridge",110,"G:1.5 A:.5 G F E F G:2 D E F:2 E F G:2 G:1.5 A:.5 G F E F G:2 D:2 G E C:2")
+D.hWf=new A.pl("When the Saints",112,"C E F G:3 C E F G:3 C E F G:2 E C E D:3 E E D C C E G G:3 G E F G:2 F E C D C:3")
+D.hW1=new A.pl("Yankee Doodle",120,"C C D E C E D G- C C D E C:2 B-:2 C C D E F E D C B- G- A- B- C:2 C:2")
+D.hW5=new A.pl("Old MacDonald",116,"G G G D E E D:2 B B A A G:2 D G G G D E E D:2 B B A A G:2")
+D.hWd=new A.pl("Au Clair de la Lune",90,"C C C D E:2 D:2 C E D D C:4")
+D.hW0=new A.pl("Canon (bass line)",76,"E+:2 D+:2 C+:2 B:2 A:2 G:2 A:2 B:2 C+:2 G:2 A:2 E:2 F:2 C:2 F:2 G:2")
+D.hW3=new A.pl("C Major Scale",100,"C D E F G A B C+ B A G F E D C:2")
+D.hWg=new A.pl("Pentatonic Run",120,"C D E G A G E D C D E G A+ C+:2 A G E D C:2")
+D.J7=x([D.hW2,D.hWh,D.hW8,D.hW6,D.hW7,D.hW9,D.hWb,D.hWa,D.hWc,D.hWe,D.hW4,D.hWf,D.hW1,D.hW5,D.hWd,D.hW0,D.hW3,D.hWg],C.as("N<pl>"))
+D.fht=new C.aY("down","Down",B.qX)
+D.fg2=new C.aY("up","Up",B.pI)
+D.fiH=new C.aY("left","Left",B.jz)
+D.fft=new C.aY("right","Right",B.jh)
+D.fhW=new C.aY("zero","Off",B.x2)
+D.dzb=x([D.fht,D.fg2,D.fiH,D.fft,D.fhW],y.c)
+D.fey=new C.aY("kick","Kick",B.c7)
+D.ffk=new C.aY("snare","Snare",B.bv)
+D.fgN=new C.aY("hat","Hat",B.aI)
+D.fgV=new C.aY("open","Open hat",B.bd)
+D.fhN=new C.aY("clap","Clap",B.bj)
+D.fhz=new C.aY("tom","Tom",B.cR)
+D.ff_=new C.aY("low","Low tom",B.aA)
+D.fhk=new C.aY("rim","Rim",B.cb)
+D.fhQ=new C.aY("cow","Cowbell",B.eM)
+D.fiI=new C.aY("crash","Crash",B.be)
+D.fiW=new C.aY("shake","Shaker",B.fz)
+D.fgM=new C.aY("bass","Bass",B.mK)
+D.fib=new C.aY("n0","C",B.cu)
+D.fg3=new C.aY("n4","E",B.bs)
+D.fgh=new C.aY("n7","G",B.aW)
+D.ffu=new C.aY("n9","A",B.cb)
+D.a7m=x([D.fey,D.ffk,D.fgN,D.fgV,D.fhN,D.fhz,D.ff_,D.fhk,D.fhQ,D.fiI,D.fiW,D.fgM,D.fib,D.fg3,D.fgh,D.ffu],C.as("N<+(m,m,u)>"))
 D.aEV=x(["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"],y.s)
 D.aEW=x(["peony","ring","heart","spiral","willow","star"],y.s)
-D.f9Y=new C.y("piano","Piano")
-D.f9E=new C.y("organ","Organ")
-D.f3q=new C.y("bell","Bell")
-D.fa0=new C.y("pluck","Pluck")
-D.fbL=new C.y("synth","Synth")
-D.f5g=new C.y("flute","Flute")
-D.dEh=x([D.f9Y,D.f9E,D.f3q,D.fa0,D.fbL,D.f5g],y.L)
-D.exn={C:0,D:1,E:2,F:3,G:4,A:5,B:6}
-D.dM8=new C.bl(D.exn,[0,2,4,5,7,9,11],C.as("bl<m,G>"))
-D.dRI=new A.aqb(null)
-D.e1F=new A.arE(null)
-D.e2h=new A.arS(null)
-D.e4l=new A.as3(null)
-D.e6n=new A.asN(null)
-D.e9X=new A.asY(null)
-D.ea0=new A.at4(null)
-D.dwO=x([B.ix,B.dl],y.O)
-D.eN6=new C.c_(B.A,0.5,B.x,null,0,D.dwO,null,null)
-D.fxm=new C.au(1/0,70)
-D.fyD=new C.iq(4,10,10,1,null)
-D.fFQ=new C.I(!0,B.ae,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.a6h,null,null,null)
-D.fSw=new C.I(!0,B.ao,null,null,null,null,10,B.F,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fP3=new C.I(!0,B.c7,null,null,null,null,11,B.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.h6v=new C.D("\u25cf RECORDING",null,D.fP3,null,null,null,null,null,null,null,null,null)
-D.h99=new C.D("Go",null,B.kd,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["knDIbUwbxXC+UPc6a9sZvO7ZZWk="]=a.current})($__dart_deferred_initializers__);
+D.f9Z=new C.y("piano","Piano")
+D.f9F=new C.y("organ","Organ")
+D.f3r=new C.y("bell","Bell")
+D.fa1=new C.y("pluck","Pluck")
+D.fbM=new C.y("synth","Synth")
+D.f5h=new C.y("flute","Flute")
+D.dEi=x([D.f9Z,D.f9F,D.f3r,D.fa1,D.fbM,D.f5h],y.L)
+D.exo={C:0,D:1,E:2,F:3,G:4,A:5,B:6}
+D.dM9=new C.bl(D.exo,[0,2,4,5,7,9,11],C.as("bl<m,G>"))
+D.dRJ=new A.aqc(null)
+D.e1G=new A.arF(null)
+D.e2i=new A.arS(null)
+D.e4m=new A.as3(null)
+D.e6o=new A.asN(null)
+D.e9Y=new A.asY(null)
+D.ea1=new A.at4(null)
+D.dwP=x([B.ix,B.dl],y.O)
+D.eN7=new C.c_(B.A,0.5,B.x,null,0,D.dwP,null,null)
+D.fxn=new C.au(1/0,70)
+D.fyE=new C.iq(4,10,10,1,null)
+D.fFR=new C.I(!0,B.ae,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.a6h,null,null,null)
+D.fSx=new C.I(!0,B.ao,null,null,null,null,10,B.F,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fP4=new C.I(!0,B.c7,null,null,null,null,11,B.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.h6w=new C.D("\u25cf RECORDING",null,D.fP4,null,null,null,null,null,null,null,null,null)
+D.h9a=new C.D("Go",null,B.kd,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["q4KNO1O8+rxktuBhSa4UXuSlU9s="]=a.current})($__dart_deferred_initializers__);

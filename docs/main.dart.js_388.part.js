@@ -72,7 +72,7 @@ dX3:function dX3(d){this.a=d},
 dX1:function dX1(){},
 dWM:function dWM(d){this.a=d},
 dWN:function dWN(d){this.a=d},
-a2x:function a2x(d,e,f,g){var _=this
+a2y:function a2y(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -95,7 +95,7 @@ fdP:function fdP(d){this.a=d},
 fdQ:function fdQ(d){this.a=d},
 aEm:function aEm(d,e){this.a=d
 this.b=e},
-a0R:function a0R(d){this.a=d},
+a0S:function a0S(d){this.a=d},
 aEn:function aEn(d){this.d=d
 this.c=this.a=null},
 dz1:function dz1(d){this.a=d},
@@ -106,12 +106,12 @@ this.b=e},
 aNW:function aNW(){},
 htD(d){var w=B.a.i(d)
 return"ngmy_live_capture_v1_"+A.v(w.length===0?"guest":Math.abs(B.a.gY(w.toLowerCase())))},
-Xk(d){return C.i_R(d)},
+Xl(d){return C.i_R(d)},
 i_R(d){var w=0,v=A.j(x.F),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g
-var $async$Xk=A.e(function(e,f){if(e===1){s.push(f)
+var $async$Xl=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(A.aB(),$async$Xk)
+return A.b(A.aB(),$async$Xl)
 case 7:r=f
 l=C.htD(d)
 q=A.b_(J.t(r.a,l))
@@ -131,7 +131,7 @@ l=o,j=l.length,i=0
 case 8:if(!(i<l.length)){w=10
 break}n=l[i]
 w=11
-return A.b(C.FI(n.a,n.f),$async$Xk)
+return A.b(C.FI(n.a,n.f),$async$Xl)
 case 11:m=f
 if(m!=null&&m.length!==0)n.e=m
 case 9:l.length===j||(0,A.H)(l),++i
@@ -155,7 +155,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$Xk,v)},
+return A.i($async$Xl,v)},
 P0(d,e){return C.i_S(d,e)},
 i_S(d,e){var w=0,v=A.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i
 var $async$P0=A.e(function(f,g){if(f===1){s.push(g)
@@ -209,18 +209,18 @@ break
 case 12:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$P0,v)},
-a9o(d,e){var w=0,v=A.j(x.H),u
-var $async$a9o=A.e(function(f,g){if(f===1)return A.f(g,v)
+a9p(d,e){var w=0,v=A.j(x.H),u
+var $async$a9p=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:w=2
-return A.b(C.Xk(d),$async$a9o)
+return A.b(C.Xl(d),$async$a9p)
 case 2:u=g
 J.mS(u,new C.cj3(e))
 w=3
-return A.b(C.P0(d,u),$async$a9o)
+return A.b(C.P0(d,u),$async$a9p)
 case 3:w=4
-return A.b(C.b31(e),$async$a9o)
+return A.b(C.b32(e),$async$a9p)
 case 4:return A.h(null,v)}})
-return A.i($async$a9o,v)},
+return A.i($async$a9p,v)},
 asL(d){return B.a.b3(B.n.v(B.n.aq(d,60)),2,"0")+":"+B.a.b3(B.n.v(B.n.F(d,60)),2,"0")},
 pN:function pN(d,e,f,g,h,i,j){var _=this
 _.a=d
@@ -234,7 +234,7 @@ cj4:function cj4(){},
 cj5:function cj5(){},
 cj6:function cj6(){},
 cj3:function cj3(d){this.a=d},
-b34:function b34(d,e,f){var _=this
+b35:function b35(d,e,f){var _=this
 _.a=d
 _.f=_.e=_.d=_.c=_.b=null
 _.r=!1
@@ -248,7 +248,7 @@ _.V$=0
 _.W$=f
 _.ce$=_.bW$=0},
 cj2:function cj2(d){this.a=d},
-b30(){var w,v,u,t=$.hbZ
+b31(){var w,v,u,t=$.hbZ
 if(t!=null)return t
 w=window
 w.toString
@@ -257,17 +257,17 @@ if(v==null){w=A.uu(new A.lf("IndexedDB unavailable"),null)
 u=new A.bn($.bF,x.g)
 u.n_(w)
 return $.hbZ=u}return $.hbZ=B.xh.Hw(v,"ngmy_live_capture_blobs_v1",new C.ciL(),1)},
-a9n(d,e){return C.i_M(d,e)},
+a9o(d,e){return C.i_M(d,e)},
 i_M(d,e){var w=0,v=A.j(x.y),u,t=2,s=[],r,q,p,o
-var $async$a9n=A.e(function(f,g){if(f===1){s.push(g)
+var $async$a9o=A.e(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(C.b30(),$async$a9n)
+return A.b(C.b31(),$async$a9o)
 case 7:r=g
 q=J.mA(r,"blobs","readwrite")
 B.iF.ms(J.mz(q,"blobs"),e,d)
 w=8
-return A.b(J.oP(q),$async$a9n)
+return A.b(J.oP(q),$async$a9o)
 case 8:u=!0
 w=1
 break
@@ -285,20 +285,20 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$a9n,v)},
-a9m(d,e,f){return C.i_L(d,e,f)},
+return A.i($async$a9o,v)},
+a9n(d,e,f){return C.i_L(d,e,f)},
 i_L(d,e,f){var w=0,v=A.j(x.y),u,t=2,s=[],r,q,p,o,n
-var $async$a9m=A.e(function(g,h){if(g===1){s.push(h)
+var $async$a9n=A.e(function(g,h){if(g===1){s.push(h)
 w=t}for(;;)switch(w){case 0:o=e
 if(o.type.length===0&&B.a.i(f).length!==0)o=A.i_([o],B.a.i(f))
 t=4
 w=7
-return A.b(C.b30(),$async$a9m)
+return A.b(C.b31(),$async$a9n)
 case 7:r=h
 q=J.mA(r,"blobs","readwrite")
 B.iF.ms(J.mz(q,"blobs"),o,d)
 w=8
-return A.b(J.oP(q),$async$a9m)
+return A.b(J.oP(q),$async$a9n)
 case 8:u=!0
 w=1
 break
@@ -316,7 +316,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$a9m,v)},
+return A.i($async$a9n,v)},
 ciN(d,e,f){return C.i_N(d,e,f)},
 i_N(a0,a1,a2){var w=0,v=A.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d
 var $async$ciN=A.e(function(a4,a5){if(a4===1){s.push(a5)
@@ -326,13 +326,13 @@ break}w=B.a.Z(a1,"blob:")?3:4
 break
 case 3:t=6
 w=9
-return A.b(E.anH(a1,"blob"),$async$ciN)
+return A.b(E.anI(a1,"blob"),$async$ciN)
 case 9:r=a5
 q=A.aQ1(r.response)
 if(x.d.b(q)){g=q.size
 g.toString
 g=g>0}else g=!1
-if(g){g=C.a9m(a0,q,"")
+if(g){g=C.a9n(a0,q,"")
 u=g
 w=1
 break}t=2
@@ -345,7 +345,7 @@ break
 case 5:w=2
 break
 case 8:case 4:if(B.a.Z(a1,"data:")){try{p=B.a.cd(a1,",")
-if(p<0){g=C.a9n(a0,a1)
+if(p<0){g=C.a9o(a0,a1)
 u=g
 w=1
 break}o=B.a.aw(a1,0,p).toLowerCase()
@@ -361,17 +361,17 @@ g=j
 g=A.aE(g,"-","+")
 j=A.aE(g,"_","/")
 i=B.n.F(J.aa(j),4)
-if(i>0)j=J.bHV(j,J.aa(j)+(4-i),"=")
+if(i>0)j=J.bHW(j,J.aa(j)+(4-i),"=")
 k=B.cN.aM(j)}else{g=n
 k=new Uint8Array(A.c8(new A.cX(A.q5(g,0,g.length,B.cf,!1))))}if(!J.ca(k)){h=A.i_([k],l)
 g=h.size
 g.toString
-if(g>3145728){g=C.a9m(a0,h,"")
+if(g>3145728){g=C.a9n(a0,h,"")
 u=g
 w=1
-break}}}catch(a3){}u=C.a9n(a0,a1)
+break}}}catch(a3){}u=C.a9o(a0,a1)
 w=1
-break}u=C.a9n(a0,a1)
+break}u=C.a9o(a0,a1)
 w=1
 break
 case 1:return A.h(u,v)
@@ -382,7 +382,7 @@ i_K(d,e){var w=0,v=A.j(x.T),u,t=2,s=[],r,q,p,o,n,m,l
 var $async$FI=A.e(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(C.b30(),$async$FI)
+return A.b(C.b31(),$async$FI)
 case 7:r=g
 q=J.mA(r,"blobs","readonly")
 w=8
@@ -421,7 +421,7 @@ i_J(d){var w=0,v=A.j(x.K),u,t=2,s=[],r,q,p,o,n,m
 var $async$asK=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(C.b30(),$async$asK)
+return A.b(C.b31(),$async$asK)
 case 7:r=f
 q=J.mA(r,"blobs","readonly")
 w=8
@@ -455,7 +455,7 @@ w=t}for(;;)switch(w){case 0:if(!B.a.Z(d,"blob:")){u=null
 w=1
 break}t=4
 w=7
-return A.b(E.anH(d,"blob").d5(0,B.t7),$async$ciM)
+return A.b(E.anI(d,"blob").d5(0,B.t7),$async$ciM)
 case 7:r=f
 q=A.aQ1(r.response)
 if(x.d.b(q)){o=C.ciH(q)
@@ -494,7 +494,7 @@ o=q
 o=A.aE(o,"-","+")
 q=A.aE(o,"_","/")
 p=B.n.F(J.aa(q),4)
-if(p>0)q=J.bHV(q,J.aa(q)+(4-p),"=")
+if(p>0)q=J.bHW(q,J.aa(q)+(4-p),"=")
 o=B.cN.aM(q)
 u=o
 w=1
@@ -528,17 +528,17 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$ciH,v)},
-b31(d){return C.i_H(d)},
+b32(d){return C.i_H(d)},
 i_H(d){var w=0,v=A.j(x.H),u=1,t=[],s,r,q,p
-var $async$b31=A.e(function(e,f){if(e===1){t.push(f)
+var $async$b32=A.e(function(e,f){if(e===1){t.push(f)
 w=u}for(;;)switch(w){case 0:u=3
 w=6
-return A.b(C.b30(),$async$b31)
+return A.b(C.b31(),$async$b32)
 case 6:s=f
 r=J.mA(s,"blobs","readwrite")
 B.iF.H0(J.mz(r,"blobs"),d)
 w=7
-return A.b(J.oP(r),$async$b31)
+return A.b(J.oP(r),$async$b32)
 case 7:u=1
 w=5
 break
@@ -550,19 +550,19 @@ case 2:w=1
 break
 case 5:return A.h(null,v)
 case 1:return A.f(t.at(-1),v)}})
-return A.i($async$b31,v)},
+return A.i($async$b32,v)},
 ciL:function ciL(){},
 ciI:function ciI(d,e){this.a=d
 this.b=e},
 ciJ:function ciJ(d){this.a=d},
 ciK:function ciK(d){this.a=d},
-Xj(){var w=window.navigator.userAgent.toLowerCase(),v=!0
+Xk(){var w=window.navigator.userAgent.toLowerCase(),v=!0
 if(!B.a.q(w,"iphone"))if(!B.a.q(w,"ipad"))if(!B.a.q(w,"ipod"))v=B.a.q(w,"safari")&&!B.a.q(w,"chrome")&&!B.a.q(w,"chromium")&&!B.a.q(w,"android")
 return v},
-b33:function b33(d,e,f){this.a=d
+b34:function b34(d,e,f){this.a=d
 this.b=e
 this.c=f},
-b32:function b32(d){var _=this
+b33:function b33(d){var _=this
 _.d=_.c=_.b=_.a=null
 _.e=d
 _.f="audio/webm"
@@ -595,7 +595,7 @@ cj_:function cj_(d){this.a=d},
 ciT:function ciT(){},
 ciP:function ciP(){},
 ciQ:function ciQ(){},
-bFz(d){var w=B.a.i(B.d.gH(d.split(";"))).toLowerCase()
+bFA(d){var w=B.a.i(B.d.gH(d.split(";"))).toLowerCase()
 if(B.a.Z(w,"audio/")||B.a.Z(w,"video/")||B.a.Z(w,"application/"))return w
 return"application/octet-stream"},
 hAc(d){var w,v,u,t,s,r,q,p
@@ -609,7 +609,7 @@ q=t
 q=A.aE(q,"-","+")
 t=A.aE(q,"_","/")
 s=B.n.F(J.aa(t),4)
-if(s>0)t=J.bHV(t,J.aa(t)+(4-s),"=")
+if(s>0)t=J.bHW(t,J.aa(t)+(4-s),"=")
 q=B.cN.aM(t)
 return q}q=u
 q=new Uint8Array(A.c8(new A.cX(A.q5(q,0,q.length,B.cf,!1))))
@@ -628,12 +628,12 @@ cj0(d,e,f){return C.i_P(d,e,f)},
 i_P(d,e,a0){var w=0,v=A.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f
 var $async$cj0=A.e(function(a1,a2){if(a1===1){s.push(a2)
 w=t}for(;;)switch(w){case 0:t=4
-r=C.bFz(e)
+r=C.bFA(e)
 q=null
 w=B.a.Z(d,"blob:")?7:9
 break
 case 7:w=10
-return A.b(E.anH(d,"blob").d5(0,B.t7),$async$cj0)
+return A.b(E.anI(d,"blob").d5(0,B.t7),$async$cj0)
 case 10:p=a2
 o=A.aQ1(p.response)
 if(x.d.b(o)){j=o.size
@@ -686,10 +686,10 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$cj0,v)},
-htC(d,e){var w=B.a.cd(d,","),v=w>=0?B.a.aw(d,0,w):"",u=A.af("data:([^;,]+)",!0,!1,!1,!1).cE(v),t=u==null?null:u.b[1],s=C.bFz(t==null?e:t),r=C.hAc(d)
+htC(d,e){var w=B.a.cd(d,","),v=w>=0?B.a.aw(d,0,w):"",u=A.af("data:([^;,]+)",!0,!1,!1,!1).cE(v),t=u==null?null:u.b[1],s=C.bFA(t==null?e:t),r=C.hAc(d)
 if(r==null||r.length===0)throw A.V(A.bd("Could not decode capture data URL"))
 return A.i_([r],s)},
-i_O(d){var w=C.bFz(d)
+i_O(d){var w=C.bFA(d)
 if(B.a.q(w,"jpeg")||B.a.q(w,"jpg"))return"jpg"
 if(B.a.q(w,"png"))return"png"
 if(B.a.q(w,"audio/mp4")||B.a.q(w,"audio/aac")||B.a.q(w,"audio/m4a"))return"m4a"
@@ -709,7 +709,7 @@ _.f=g
 _.r=h
 _.w=i
 _.a=j},
-bvp:function bvp(){var _=this
+bvq:function bvq(){var _=this
 _.d=$
 _.e=null
 _.f=!1
@@ -717,7 +717,7 @@ _.c=_.a=null},
 fby:function fby(d){this.a=d},
 fbx:function fbx(){},
 fbz:function fbz(){},
-byi:function byi(d,e,f,g){var _=this
+byj:function byj(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -791,8 +791,8 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$aSq,v)},
-a4d(d){var w=0,v=A.j(x.y),u,t,s,r,q,p,o,n,m,l,k,j
-var $async$a4d=A.e(function(e,f){if(e===1)return A.f(f,v)
+a4e(d){var w=0,v=A.j(x.y),u,t,s,r,q,p,o,n,m,l,k,j
+var $async$a4e=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:n=d.f
 m=C.hfr(n)
 l=d.b
@@ -804,43 +804,43 @@ s=t.length>48?B.a.aw(t,0,48):t
 r=s+"."+C.irv(n,d.c)
 q=C.iiL(d)
 w=3
-return A.b(C.fTm(d),$async$a4d)
+return A.b(C.fTm(d),$async$a4e)
 case 3:p=f
 n=p.length!==0
 w=n?4:5
 break
 case 4:j=B.a
 w=6
-return A.b(C.bGY(p,r,m,d.b,q),$async$a4d)
+return A.b(C.bGZ(p,r,m,d.b,q),$async$a4e)
 case 6:if(!j.q(f.toLowerCase(),"could not")){u=!0
 w=1
 break}case 5:w=7
-return A.b(C.aSq(d),$async$a4d)
+return A.b(C.aSq(d),$async$a4e)
 case 7:o=f
 l=o!=null
 w=l&&!B.aG.gar(o)?8:9
 break
 case 8:j=B.a
 w=10
-return A.b(A.ajo(o,r,m,d.b,q),$async$a4d)
+return A.b(A.ajp(o,r,m,d.b,q),$async$a4e)
 case 10:if(!j.q(f.toLowerCase(),"could not")){u=!0
 w=1
 break}case 9:w=n?11:12
 break
 case 11:w=13
-return A.b(C.cj0(p,m,d.b),$async$a4d)
+return A.b(C.cj0(p,m,d.b),$async$a4e)
 case 13:if(f){u=!0
 w=1
-break}case 12:if(l&&!B.aG.gar(o)){u=Q.aib(o,r,m)
+break}case 12:if(l&&!B.aG.gar(o)){u=Q.aic(o,r,m)
 w=1
 break}u=!1
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$a4d,v)},
-bGY(d,e,f,g,h){return C.iwU(d,e,f,g,h)},
+return A.i($async$a4e,v)},
+bGZ(d,e,f,g,h){return C.iwU(d,e,f,g,h)},
 iwU(a7,a8,a9,b0,b1){var w=0,v=A.j(x.N),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6
-var $async$bGY=A.e(function(b2,b3){if(b2===1){s.push(b3)
+var $async$bGZ=A.e(function(b2,b3){if(b2===1){s.push(b3)
 w=t}for(;;)switch(w){case 0:a4=A.hAy(a8,a9)
 a5=B.a.i(B.d.gH(a9.split(";")))
 t=4
@@ -848,7 +848,7 @@ r=null
 w=B.a.Z(a7,"blob:")?7:9
 break
 case 7:w=10
-return A.b(E.anH(a7,"blob").d5(0,B.t7),$async$bGY)
+return A.b(E.anI(a7,"blob").d5(0,B.t7),$async$bGZ)
 case 10:q=b3
 p=A.aQ1(q.response)
 if(x.d.b(p)){j=p.size
@@ -886,7 +886,7 @@ k=B.a.i(b0)
 if(J.aa(l)!==0)J.aN(m,"title",l)
 if(J.aa(k)!==0)J.aN(m,"text",k)
 w=11
-return A.b(J.hmU(n,m),$async$bGY)
+return A.b(J.hmU(n,m),$async$bGZ)
 case 11:j=A.v(a4)
 u="Shared "+j
 w=1
@@ -905,7 +905,7 @@ w=1
 break
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$bGY,v)}},D,W,X,H,L
+return A.i($async$bGZ,v)}},D,W,X,H,L
 J=c[1]
 A=c[0]
 B=c[2]
@@ -1020,7 +1020,7 @@ this.bzz()},
 Fv(){var w=0,v=A.j(x.H),u,t=this,s
 var $async$Fv=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:w=3
-return A.b(C.Xk(t.a.c),$async$Fv)
+return A.b(C.Xl(t.a.c),$async$Fv)
 case 3:s=e
 if(t.c==null){w=1
 break}t.l(new C.dX0(t,s))
@@ -1030,7 +1030,7 @@ a08(d){return this.bPb(d)},
 bPb(d){var w=0,v=A.j(x.H),u=this
 var $async$a08=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:w=2
-return A.b(C.a9o(u.a.c,d.a),$async$a08)
+return A.b(C.a9p(u.a.c,d.a),$async$a08)
 case 2:w=3
 return A.b(u.Fv(),$async$a08)
 case 3:return A.h(null,v)}})
@@ -1095,7 +1095,7 @@ n=A.a([B.i0,B.b5,n],x.W)
 w=A.a([new A.ad(0,B.I,B.b5.j(0.35),B.e_,24)],x.V)
 v=A.aK(o,o,o,o,B.QR,o,o,o,new C.dWQ(this),o,o,o,o,o,o)
 u=x.p
-t=A.E(A.x(A.a([D.h0r,A.c(d?"Recording in progress \u2014 come back here to stop & save.":"Video studio \u2014 record with front or back camera.",o,o,o,o,o,o,B.Ld,o,o,o)],u),B.B,o,B.e,B.j,0,B.p),1)
+t=A.E(A.x(A.a([D.h0s,A.c(d?"Recording in progress \u2014 come back here to stop & save.":"Video studio \u2014 record with front or back camera.",o,o,o,o,o,o,B.Ld,o,o,o)],u),B.B,o,B.e,B.j,0,B.p),1)
 s=B.c.j(0.14)
 r=A.p(14)
 r=A.r(o,D.bYd,B.f,o,o,new A.q(s,o,A.M(B.aY,B.r,1),r,o,o,B.o),o,o,o,o,B.bX,o,o,o)
@@ -1109,8 +1109,8 @@ A.bW(B.L,null,new C.dX4(),w,!0,!0,!0,null,!1,!1,x.H)},
 cDr(d,e){var w=this.d
 w===$&&A.d()
 return A.c9(w,new C.dXc(this,d),null)},
-c4H(d){var w=null,v=C.asL(d.r),u=A.r(B.a9,D.frE,B.f,w,w,new A.q(B.bA,w,w,A.p(16),w,w,B.o),w,w,w,w,I.amB,w,w,w),t=B.c.j(0.05),s=x.p
-return new A.C(B.d7,A.bP7(u,B.c_,A.aI(!1,B.a4,!0,A.p(16),A.aM(!1,A.p(16),!0,new A.C(B.bH,A.B(A.a([A.W(B.ra,B.bW,w,w,w,w),B.bc,A.E(A.x(A.a([A.c(d.b,w,w,w,w,w,w,B.h9,w,w,w),A.c("VIDEO \xb7 "+v+" \xb7 Tap to play",w,w,w,w,w,w,B.F5,w,w,w)],s),B.B,w,B.e,B.j,0,B.p),1),U.QT],s),B.m,w,B.e,B.j,0,w,w),w),w,!0,w,w,w,w,w,w,w,w,w,w,w,new C.dWT(this,d),w,w,w,w,w,w,w),B.f,t,0,w,w,w,w,w,B.aj),w,B.Cs,new A.b8("studio-cap-"+d.a,x.O),new C.dWU(this,d),B.f_,w),w)},
+c4H(d){var w=null,v=C.asL(d.r),u=A.r(B.a9,D.frF,B.f,w,w,new A.q(B.bA,w,w,A.p(16),w,w,B.o),w,w,w,w,I.amB,w,w,w),t=B.c.j(0.05),s=x.p
+return new A.C(B.d7,A.bP8(u,B.c_,A.aI(!1,B.a4,!0,A.p(16),A.aM(!1,A.p(16),!0,new A.C(B.bH,A.B(A.a([A.W(B.ra,B.bW,w,w,w,w),B.bc,A.E(A.x(A.a([A.c(d.b,w,w,w,w,w,w,B.h9,w,w,w),A.c("VIDEO \xb7 "+v+" \xb7 Tap to play",w,w,w,w,w,w,B.F5,w,w,w)],s),B.B,w,B.e,B.j,0,B.p),1),U.QT],s),B.m,w,B.e,B.j,0,w,w),w),w,!0,w,w,w,w,w,w,w,w,w,w,w,new C.dWT(this,d),w,w,w,w,w,w,w),B.f,t,0,w,w,w,w,w,B.aj),w,B.Cs,new A.b8("studio-cap-"+d.a,x.O),new C.dWU(this,d),B.f_,w),w)},
 aR2(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i=null,h=j.c
 h.toString
 w=j.b5r(h)
@@ -1177,7 +1177,7 @@ case 3:if(t.c!=null){t.l(new C.dXh(t))
 if(s.e!=null){r=t.c.L(x.q).f
 s=s.e
 s.toString
-r.T(A.b6(null,null,null,B.eF,B.iq,B.t,null,A.c(s,null,null,null,null,null,null,null,null,null,null),null,B.lF,null,null,null,null,null,null,null,null,null,null))}else if(s.as)t.c.L(x.q).f.T(D.fCR)}case 1:return A.h(u,v)}})
+r.T(A.b6(null,null,null,B.eF,B.iq,B.t,null,A.c(s,null,null,null,null,null,null,null,null,null,null),null,B.lF,null,null,null,null,null,null,null,null,null,null))}else if(s.as)t.c.L(x.q).f.T(D.fCS)}case 1:return A.h(u,v)}})
 return A.i($async$akS,v)},
 akR(){var w=0,v=A.j(x.H),u,t=this,s,r
 var $async$akR=A.e(function(d,e){if(d===1)return A.f(e,v)
@@ -1208,7 +1208,7 @@ case 1:return A.h(u,v)}})
 return A.i($async$acB,v)},
 aD8(d,e,f){var w=null,v=A.p(999),u=A.p(999),t=e?B.c.j(0.12):B.L,s=A.M(e?B.bW:B.aY,B.r,1)
 return A.aM(!1,v,!0,A.r(w,A.c(d,w,w,w,w,w,w,A.n(w,w,B.c,w,w,w,w,w,w,w,w,11,w,w,e?B.F:B.a7,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),B.f,w,w,new A.q(t,w,s,u,w,w,B.o),w,w,w,w,B.oB,w,w,w),w,!0,w,w,w,w,w,w,w,w,w,w,w,f,w,w,w,w,w,w,w)}}
-C.a2x.prototype={
+C.a2y.prototype={
 S(){return new C.aKF()},
 qF(){return this.e.$0()},
 ge4(){return this.d}}
@@ -1218,7 +1218,7 @@ u.a3()
 w=u.a.c.b
 v=$.aA()
 u.d!==$&&A.aV()
-u.d=new A.aw(new A.bh(w,B.b7,B.aN),v)
+u.d=new A.aw(new A.bi(w,B.b7,B.aN),v)
 u.YN()},
 YN(){var w=0,v=A.j(x.H),u,t=this,s,r
 var $async$YN=A.e(function(d,e){if(d===1)return A.f(e,v)
@@ -1244,7 +1244,7 @@ for(;;)switch(w){case 0:m=t.d
 m===$&&A.d()
 s=m.a.a
 r=$.aA()
-q=new A.aw(new A.bh(s,B.b7,B.aN),r)
+q=new A.aw(new A.bi(s,B.b7,B.aN),r)
 s=t.c
 s.toString
 w=3
@@ -1257,7 +1257,7 @@ break}m.sb7(0,p)
 m=t.a
 m.c.b=p
 w=4
-return A.b(C.Xk(m.d),$async$L2)
+return A.b(C.Xl(m.d),$async$L2)
 case 4:o=e
 m=J.cL(o)
 n=m.bp(o,new C.fdN(t))
@@ -1277,19 +1277,19 @@ for(;;)switch(w){case 0:u.l(new C.fdP(u))
 w=2
 return A.b(u.YN(),$async$a09)
 case 2:w=3
-return A.b(C.a4d(u.a.c),$async$a09)
+return A.b(C.a4e(u.a.c),$async$a09)
 case 3:t=e
 if(u.c!=null){u.l(new C.fdQ(u))
 s=x.q
 r=u.c
-if(t)r.L(s).f.T(D.fDu)
-else r.L(s).f.T(D.fAY)}return A.h(null,v)}})
+if(t)r.L(s).f.T(D.fDv)
+else r.L(s).f.T(D.fAZ)}return A.h(null,v)}})
 return A.i($async$a09,v)},
 a07(d){var w=0,v=A.j(x.H),u=this,t
 var $async$a07=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:t=u.a
 w=2
-return A.b(C.a9o(t.d,t.c.a),$async$a07)
+return A.b(C.a9p(t.d,t.c.a),$async$a07)
 case 2:w=3
 return A.b(u.a.qF(),$async$a07)
 case 3:t=u.c
@@ -1306,36 +1306,36 @@ t===$&&A.d()
 t=A.c(t.a.a,n,n,n,n,n,n,B.fR,n,n,n)
 s=o.a.c.r
 r=x.p
-s=A.a([u,B.ay,t,A.c("Video \xb7 "+C.asL(isNaN(s)||s==1/0||s==-1/0?0:B.n.D(B.n.bb(s),0,99999)),n,n,n,n,n,n,D.fRG,n,n,n),B.aO],r)
+s=A.a([u,B.ay,t,A.c("Video \xb7 "+C.asL(isNaN(s)||s==1/0||s==-1/0?0:B.n.D(B.n.bb(s),0,99999)),n,n,n,n,n,n,D.fRH,n,n,n),B.aO],r)
 if(o.f)s.push(new A.a6(n,l?280:140,D.beI,n))
 else{u=o.a.c
 t=u.e
-if(t.length===0)s.push(D.fZp)
+if(t.length===0)s.push(D.fZq)
 else{t=B.a.gY(t)
 q=o.a.c
 p=q.e
-s.push(new C.byi(p,q.f,280,new A.b8("media-"+u.a+"-"+t,x.O)))}}s.push(B.dr)
+s.push(new C.byj(p,q.f,280,new A.b8("media-"+u.a+"-"+t,x.O)))}}s.push(B.dr)
 u=o.e?n:o.gcbF()
-s.push(new A.a6(1/0,n,A.dp(B.DC,n,D.h6R,u,A.br(B.b5,n,n,n,B.c,B.iV,n,n,new A.bc(A.p(14),B.a1),n,n,n)),n))
+s.push(new A.a6(1/0,n,A.dp(B.DC,n,D.h6S,u,A.br(B.b5,n,n,n,B.c,B.iV,n,n,new A.bc(A.p(14),B.a1),n,n,n)),n))
 s.push(B.Y)
 u=B.bW.j(0.6)
-s.push(A.B(A.a([A.E(A.eh(B.R0,n,D.hhB,o.gcua(),A.dq(n,n,n,n,n,n,n,n,n,B.bn,n,B.iV,n,n,new A.bc(A.p(14),B.a1),new A.az(u,1,B.r,-1),n,n,n,n)),1)],r),B.m,n,B.e,B.j,0,n,n))
+s.push(A.B(A.a([A.E(A.eh(B.R0,n,D.hhC,o.gcua(),A.dq(n,n,n,n,n,n,n,n,n,B.bn,n,B.iV,n,n,new A.bc(A.p(14),B.a1),new A.az(u,1,B.r,-1),n,n,n,n)),1)],r),B.m,n,B.e,B.j,0,n,n))
 s.push(B.Y)
-s.push(A.iA(H.atJ,D.fWE,o.gcbC(o),n))
+s.push(A.iA(H.atJ,D.fWF,o.gcbC(o),n))
 return A.bo(!0,new A.bJ(B.b1,n,n,A.r(n,A.cf(A.x(s,B.al,n,B.e,B.j,0,B.p),B.t,n,B.y,n,n,n,n,n,B.ah),B.f,n,new A.aZ(0,520,0,m.a.b*0.88),new A.q(B.fC,n,v,w,n,n,B.o),n,n,n,B.bg,B.anU,n,n,n),n),!0,!1,B.af,!0,!0)}}
 C.aEm.prototype={
 a8(){return"_MicGuideDevice."+this.b}}
-C.a0R.prototype={
+C.a0S.prototype={
 S(){return new C.aEn(D.b2X)}}
 C.aEn.prototype={
 C(d){var w,v,u=this,t=null,s=A.aH(d,B.c3,x.w).w,r=A.p(28),q=A.M(B.bW.j(0.35),B.r,1),p=x.p
-p=A.a([A.at(A.r(t,t,B.f,t,t,new A.q(B.aY,t,t,A.p(99),t,t,B.o),t,4,t,t,t,t,t,40),t,t,t),B.ay,D.frN,B.ak,D.h8G,B.aO,A.bY(B.bE,A.a([u.av5("iPhone",B.zI,D.b2X),u.av5("Android",D.bSv,D.hQr),u.av5("Computer",I.arc,D.hQs)],p),B.bp,t,8,8),B.bI],p)
+p=A.a([A.at(A.r(t,t,B.f,t,t,new A.q(B.aY,t,t,A.p(99),t,t,B.o),t,4,t,t,t,t,t,40),t,t,t),B.ay,D.frO,B.ak,D.h8H,B.aO,A.bY(B.bE,A.a([u.av5("iPhone",B.zI,D.b2X),u.av5("Android",D.bSv,D.hQs),u.av5("Computer",I.arc,D.hQt)],p),B.bp,t,8,8),B.bI],p)
 w=u.cCS(u.d)
 B.d.u(p,new A.O(w,u.gcCQ(),A.U(w).k("O<1,w>")))
 p.push(B.ay)
 w=B.b5.j(0.15)
 v=A.p(14)
-p.push(A.r(t,D.hfQ,B.f,t,t,new A.q(w,t,A.M(B.bn.j(0.35),B.r,1),v,t,t,B.o),t,t,t,t,B.bg,t,t,t))
+p.push(A.r(t,D.hfR,B.f,t,t,new A.q(w,t,A.M(B.bn.j(0.35),B.r,1),v,t,t,B.o),t,t,t,t,B.bg,t,t,t))
 p.push(B.ad)
 p.push(new A.a6(1/0,t,A.bS(B.acR,t,new C.dz1(d),A.br(B.b5,t,t,t,B.c,B.iV,t,t,new A.bc(A.p(14),B.a1),t,t,t)),t))
 return A.bo(!0,new A.bJ(B.b1,t,t,A.r(t,A.cf(A.x(p,B.al,t,B.e,B.j,0,B.p),B.t,t,B.y,t,t,t,t,t,B.ah),B.f,t,new A.aZ(0,520,0,s.a.b*0.88),new A.q(B.fC,t,q,r,t,t,B.o),t,t,t,B.bg,D.bH1,t,t,t),t),!0,!1,B.af,!0,!0)},
@@ -1343,10 +1343,10 @@ av5(d,e,f){var w=null,v=this.d===f,u=A.p(12),t=A.p(12),s=v?B.b5.j(0.35):B.c.j(0.
 return A.aI(!1,B.a4,!0,w,A.aM(!1,u,!0,A.r(w,A.B(A.a([q,B.b9,A.c(d,w,w,w,w,w,w,A.n(w,w,v?B.c:B.aR,w,w,w,w,w,w,w,w,12,w,w,B.F,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],x.p),B.m,w,B.e,B.O,0,w,w),B.f,w,w,new A.q(s,w,r,t,w,w,B.o),w,w,w,w,B.hj,w,w,w),w,!0,w,w,w,w,w,w,w,w,w,w,w,new C.dz0(this,f),w,w,w,w,w,w,w),B.f,B.L,0,w,w,w,w,w,B.aj)},
 cCR(d){var w=null,v=B.a.cd(d,"."),u=v>0,t=u?B.a.aw(d,0,v):"\u2022",s=u?B.a.i(B.a.aX(d,v+1)):d
 u=B.bW.j(0.35)
-return new A.C(B.d7,A.B(A.a([A.r(B.A,A.c(t,w,w,w,w,w,w,B.vW,w,w,w),B.f,w,w,new A.q(u,w,w,w,w,w,B.a6),w,24,w,w,w,w,w,24),B.ar,A.E(A.c(s,w,w,w,w,w,w,D.fMn,w,w,w),1)],x.p),B.B,w,B.e,B.j,0,w,w),w)},
-cCS(d){switch(d.a){case 0:return D.dCI
-case 1:return D.dwU
-case 2:return D.dm4}}}
+return new A.C(B.d7,A.B(A.a([A.r(B.A,A.c(t,w,w,w,w,w,w,B.vW,w,w,w),B.f,w,w,new A.q(u,w,w,w,w,w,B.a6),w,24,w,w,w,w,w,24),B.ar,A.E(A.c(s,w,w,w,w,w,w,D.fMo,w,w,w),1)],x.p),B.B,w,B.e,B.j,0,w,w),w)},
+cCS(d){switch(d.a){case 0:return D.dCJ
+case 1:return D.dwV
+case 2:return D.dm5}}}
 C.aNW.prototype={
 aY(){this.ba()
 this.b9()
@@ -1358,7 +1358,7 @@ w.a4()}}
 C.pN.prototype={
 aj(){var w=this
 return A.J(["id",w.a,"title",w.b,"kind",w.c,"createdAt",w.d.ac().al(),"dataUrl","","mimeType",w.f,"durationSec",w.r],x.N,x.z)}}
-C.b34.prototype={
+C.b35.prototype={
 avr(){var w,v,u,t=this
 if(t.c==null)return t.at
 w=Date.now()
@@ -1414,7 +1414,7 @@ break}if(t.ay!=null){s=t.ax
 r=Date.now()
 q=t.ay
 q.toString
-t.ax=new A.bi(s.a+new A.Y(r,0,!1).by(q).a)
+t.ax=new A.bh(s.a+new A.Y(r,0,!1).by(q).a)
 t.ay=null}t.as=!1
 t.at=t.avr()
 t.f=y.j
@@ -1525,7 +1525,7 @@ p=B.n.v(1000*Date.now())
 o=r.c
 d=r.b
 w=4
-return A.b(C.a9m(p,o,d),$async$Ee)
+return A.b(C.a9n(p,o,d),$async$Ee)
 case 4:n=a1
 w=n?5:7
 break
@@ -1543,7 +1543,7 @@ i=Date.now()
 h=n?"":l
 g=new C.pN(p,m+" "+k,j,new A.Y(i,0,!1),h,d,t.at)
 w=9
-return A.b(C.Xk(q),$async$Ee)
+return A.b(C.Xl(q),$async$Ee)
 case 9:f=a1
 d=A.a([g],x.G)
 B.d.u(d,f)
@@ -1560,8 +1560,8 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$Ee,v)}}
-C.b33.prototype={}
-C.b32.prototype={
+C.b34.prototype={}
+C.b33.prototype={
 ow(d,e,f,g){return this.cZy(d,e,f,g)},
 cZx(d,e,f){return this.ow(d,e,!1,f)},
 cZy(d,e,f,g){var w=0,v=A.j(x.y),u,t=2,s=[],r=this,q,p,o,n,m,l
@@ -1696,7 +1696,7 @@ break
 case 8:w=10
 return A.b(r.a1E(d,e),$async$En)
 case 10:q=a1
-p=J.bHU(q).length!==0?B.d.gH(J.bHU(q)):null
+p=J.bHV(q).length!==0?B.d.gH(J.bHV(q)):null
 if(p==null){r.a="Could not switch camera."
 u=!1
 w=1
@@ -1711,7 +1711,7 @@ try{J.h97(o)}catch(f){}}r.b.addTrack(p)
 l=r.b
 l.toString
 r.YP(l)
-for(l=J.bHT(q),k=l.length,j=0;j<l.length;l.length===k||(0,A.H)(l),++j){n=l[j]
+for(l=J.bHU(q),k=l.length,j=0;j<l.length;l.length===k||(0,A.H)(l),++j){n=l[j]
 try{J.h97(n)}catch(f){}}n=r.id
 w=n!=null?11:12
 break
@@ -1857,7 +1857,7 @@ w=q!=null?5:6
 break
 case 5:t=8
 w=11
-return A.b(J.bHL(q,r.Xw(d)),$async$a3C)
+return A.b(J.bHM(q,r.Xw(d)),$async$a3C)
 case 11:t=2
 w=10
 break
@@ -1886,7 +1886,7 @@ u=!1
 w=1
 break}t=13
 w=16
-return A.b(J.bHL(o,r.Xw(d)),$async$a3C)
+return A.b(J.bHM(o,r.Xw(d)),$async$a3C)
 case 16:u=!0
 w=1
 break
@@ -1949,7 +1949,7 @@ w=q!=null?6:7
 break
 case 6:t=9
 w=12
-return A.b(J.bHL(q,r.Xw(!1)),$async$Ex)
+return A.b(J.bHM(q,r.Xw(!1)),$async$Ex)
 case 12:t=2
 w=11
 break
@@ -1970,7 +1970,7 @@ if(o==null){u=!1
 w=1
 break}t=14
 w=17
-return A.b(J.bHL(o,r.Xw(!0)),$async$Ex)
+return A.b(J.bHM(o,r.Xw(!0)),$async$Ex)
 case 17:t=2
 w=16
 break
@@ -2048,7 +2048,7 @@ A.jF(k,"connect",[j])
 A.jF(j,"connect",[l])
 r.b9N(q)
 i=x.E.a(l.stream)
-h=J.bHT(i)
+h=J.bHU(i)
 w=J.aa(h)===0?9:10
 break
 case 9:r.a="Noise cancellation could not start on this browser."
@@ -2257,7 +2257,7 @@ r.toString
 r=r>0}else r=!1
 if(r){w=1
 break}w=6
-return A.b(A.bP(new A.bi(1000*(C.Xj()?80:50)),null,t),$async$alm)
+return A.b(A.bO(new A.bh(1000*(C.Xk()?80:50)),null,t),$async$alm)
 case 6:case 4:++s
 w=3
 break
@@ -2518,7 +2518,7 @@ if(l!=null&&B.a.i(l).length!==0)r.f=B.a.i(l)}catch(a8){}g=x.B
 r.r=A.fH(m,"dataavailable",new C.ciX(r),!1,g)
 r.w=A.fH(m,"error",new C.ciY(r),!1,g)
 t=31
-if(C.Xj())m.start(1000)
+if(C.Xk())m.start(1000)
 else if(r.y)m.start(500)
 else m.start(500)
 t=5
@@ -2552,7 +2552,7 @@ case 33:g=r.as
 if(g!=null)g.a5(0)
 r.as=A.dD(B.eo,new C.ciZ(r))
 w=39
-return A.b(A.bP(B.h1,null,x.H),$async$mW)
+return A.b(A.bO(B.h1,null,x.H),$async$mW)
 case 39:w=m.state!=="recording"?40:41
 break
 case 40:r.a="Recorder did not enter recording state (state="+A.v(m.state)+")."
@@ -2685,7 +2685,7 @@ v=w}return v.length!==0&&B.d.aS(v,this.gbby())},
 LH(d,e){return this.cJG(d,e)},
 cJG(d,e){var w=0,v=A.j(x.y),u,t=this,s,r,q,p,o,n
 var $async$LH=A.e(function(f,g){if(f===1)return A.f(g,v)
-for(;;)switch(w){case 0:n=C.Xj()?50:15
+for(;;)switch(w){case 0:n=C.Xk()?50:15
 s=x.H,r=t.gbby(),q=0
 case 3:if(!(q<n)){w=5
 break}if(e){p=d.getAudioTracks()
@@ -2695,7 +2695,7 @@ p.toString
 o=p}if(o.length!==0&&B.d.aS(o,r)){u=!0
 w=1
 break}w=6
-return A.b(A.bP(new A.bi(1000*(C.Xj()?120:80)),null,s),$async$LH)
+return A.b(A.bO(new A.bh(1000*(C.Xk()?120:80)),null,s),$async$LH)
 case 6:case 4:++q
 w=3
 break
@@ -2754,9 +2754,9 @@ throw A.V(l==null?A.bd("Could not open camera"):l)
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$a1A,v)},
-aD2(d){switch(d){case"tiktok":return D.eOp
-case"square":return D.eOo
-case"youtube":default:return D.eOH}},
+aD2(d){switch(d){case"tiktok":return D.eOq
+case"square":return D.eOp
+case"youtube":default:return D.eOI}},
 c5E(d){var w,v,u,t,s,r=this.b
 if(r==null)return
 for(r=r.getAudioTracks(),w=r.length,v="[live_capture] "+d,u=v+" audio id=",t=0;t<r.length;r.length===w||(0,A.H)(r),++t){s=r[t]
@@ -2772,7 +2772,7 @@ if(n)o.n(0,"mimeType",e)
 o.n(0,s,128e3)
 if(q)o.n(0,r,25e5)
 w=o
-if(n)try{if(F.c2g(e)){o=F.b_7(d,w)
+if(n)try{if(F.c2h(e)){o=F.b_7(d,w)
 return o}}catch(t){v=A.ac(t)
 $.am.$1("[live_capture] MediaRecorder mime "+e+" failed: "+A.v(v))}try{p=F.b_7(d,q?A.J([s,128e3,r,25e5],p,p):A.J([s,128e3],p,p))
 return p}catch(t){u=A.ac(t)
@@ -2786,10 +2786,10 @@ case"SecurityError":return"Recording is blocked on this connection. Make sure yo
 case"NotSupportedError":return"Recording is not supported in this browser. Try Chrome or Safari."
 default:return"Could not start recording: "+A.v(d)}},
 coD(d){var w,v,u,t,s,r,q="video/mp4;codecs=avc1.42E01E,mp4a.40.2",p="video/webm;codecs=vp8,opus",o="audio/webm;codecs=opus"
-if(C.Xj()){v=x.s
+if(C.Xk()){v=x.s
 u=d?A.a(["video/mp4",q,p,"video/webm"],v):A.a(["video/mp4",q,"audio/mp4","audio/aac",o,"audio/webm"],v)}else{v=x.s
 u=d?A.a(["video/webm;codecs=vp9,opus",p,"video/webm",q,"video/mp4"],v):A.a([o,"audio/webm","audio/ogg;codecs=opus","audio/ogg","audio/mp4"],v)}for(v=u.length,t=0;t<u.length;u.length===v||(0,A.H)(u),++t){w=u[t]
-try{if(F.c2g(w)){s=w
+try{if(F.c2h(w)){s=w
 return s}}catch(r){}}return""},
 bN(a2){var w=0,v=A.j(x.l),u,t=2,s=[],r=this,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1
 var $async$bN=A.e(function(a4,a5){if(a4===1){s.push(a5)
@@ -2808,11 +2808,11 @@ o=e.state
 w=J.z(o,"recording")||J.z(o,"paused")?7:9
 break
 case 7:try{e.requestData()}catch(a3){}w=10
-return A.b(A.bP(A.dF(0,0,0,C.Xj()?250:120,0,0),null,x.H),$async$bN)
+return A.b(A.bO(A.dF(0,0,0,C.Xk()?250:120,0,0),null,x.H),$async$bN)
 case 10:try{e.requestData()}catch(a3){}e.stop()
 w=8
 break
-case 9:if((q.a.a&30)===0)J.a4O(q)
+case 9:if((q.a.a&30)===0)J.a4P(q)
 case 8:t=2
 w=6
 break
@@ -2821,7 +2821,7 @@ d=s.pop()
 n=A.ac(d)
 r.a="Stop failed: "+A.v(n)
 $.am.$1("[live_capture] stop call: "+A.v(n))
-if((q.a.a&30)===0)J.a4O(q)
+if((q.a.a&30)===0)J.a4P(q)
 w=6
 break
 case 3:w=2
@@ -2844,15 +2844,15 @@ k=r.e
 j=0
 case 16:if(!(j<20&&k.length===0)){w=17
 break}try{e.requestData()}catch(a3){}w=18
-return A.b(A.bP(new A.bi(1000*(C.Xj()?900:400)),null,m),$async$bN)
+return A.b(A.bO(new A.bh(1000*(C.Xk()?900:400)),null,m),$async$bN)
 case 18:++j
 w=16
 break
 case 17:w=19
-return A.b(A.bP(A.dF(0,0,0,C.Xj()?5000:900,0,0),null,m),$async$bN)
+return A.b(A.bO(A.dF(0,0,0,C.Xk()?5000:900,0,0),null,m),$async$bN)
 case 19:t=21
 w=24
-return A.b(J.ajJ(p.bk()),$async$bN)
+return A.b(J.ajK(p.bk()),$async$bN)
 case 24:t=2
 w=23
 break
@@ -2865,7 +2865,7 @@ break
 case 23:m=r.f
 if(!(B.a.i(m).length!==0)){m=e.mimeType
 if(m==null)m=r.y||r.z?"video/mp4":"audio/webm"}i=B.a.i(m)
-h=C.bFz(i)
+h=C.bFA(i)
 w=25
 return A.b(r.OY(),$async$bN)
 case 25:r.d=null
@@ -2899,7 +2899,7 @@ if(f.length===0){r.a="Captured, but could not read the recording data."
 u=null
 w=1
 break}r.f=h
-r.x=new C.b33(f,h,g)
+r.x=new C.b34(f,h,g)
 B.d.a6(k)
 u=r.x
 w=1
@@ -2991,8 +2991,8 @@ return A.b(u.zq(),$async$t)
 case 4:return A.h(null,v)}})
 return A.i($async$t,v)}}
 C.aKk.prototype={
-S(){return new C.bvp()}}
-C.bvp.prototype={
+S(){return new C.bvq()}}
+C.bvq.prototype={
 a1(){var w,v,u=this
 u.a3()
 w=A.w4(u.a.c)
@@ -3030,18 +3030,18 @@ w=s.e.style
 w.height=v}},
 C(d){var w,v,u=null,t=this.a
 if(!x.E.b(t.c)){t=t.d
-return A.r(B.A,D.fWv,B.f,u,u,new A.q(B.hL,u,u,A.p(18),u,u,B.o),u,t,u,u,u,u,u,u)}w=t.f
+return A.r(B.A,D.fWw,B.f,u,u,new A.q(B.hL,u,u,A.p(18),u,u,B.o),u,t,u,u,u,u,u,u)}w=t.f
 t=t.d
 v=this.d
 v===$&&A.d()
 return A.bB(w,new A.a6(1/0,t,A.C5(u,B.oW,v),u),B.ap)}}
-C.byi.prototype={
-C(d){var w,v=this,u=null,t=C.bFz(v.d),s=v.c
-if(B.a.i(s).length===0)return A.r(B.A,D.hjk,B.f,u,u,new A.q(B.a_,u,u,A.p(16),u,u,B.o),u,v.e,u,u,u,u,u,u)
+C.byj.prototype={
+C(d){var w,v=this,u=null,t=C.bFA(v.d),s=v.c
+if(B.a.i(s).length===0)return A.r(B.A,D.hjl,B.f,u,u,new A.q(B.a_,u,u,A.p(16),u,u,B.o),u,v.e,u,u,u,u,u,u)
 w=C.i_Q(s,t)
-if(w.length===0)return A.r(B.A,D.fWJ,B.f,u,u,new A.q(B.a_,u,u,A.p(16),u,u,B.o),u,v.e,u,u,u,u,u,u)
-return A.bB(A.p(16),A.ex(new A.a6(1/0,v.e,new P.aa2(w,t,u),u),B.w,!0),B.ap)}}
-var z=a.updateTypes(["ax<~>()","~()","P(pN)","Ws(a_)","w(pN)","P(Cu)","Cu()","a2x(a_)","a0R(a_)","w(m)","pN(a7<@,@>)","G(pN,pN)","a7<m,@>(pN)","P(wy)"])
+if(w.length===0)return A.r(B.A,D.fWK,B.f,u,u,new A.q(B.a_,u,u,A.p(16),u,u,B.o),u,v.e,u,u,u,u,u,u)
+return A.bB(A.p(16),A.ex(new A.a6(1/0,v.e,new P.aa3(w,t,u),u),B.w,!0),B.ap)}}
+var z=a.updateTypes(["ax<~>()","~()","P(pN)","Ws(a_)","w(pN)","P(Cu)","Cu()","a2y(a_)","a0S(a_)","w(m)","pN(a7<@,@>)","G(pN,pN)","a7<m,@>(pN)","P(wy)"])
 C.h3p.prototype={
 $1(d){return new C.Ws(this.a,null)},
 $S:z+3}
@@ -3099,22 +3099,22 @@ $0(){return this.a.r=!1},
 $S:0}
 C.dWZ.prototype={
 $1(d){var w=this.a
-return new C.a2x(this.b,w.a.c,w.gcbE(),null)},
+return new C.a2y(this.b,w.a.c,w.gcbE(),null)},
 $S:z+7}
 C.dXi.prototype={
 $4(d,e,f,g){var w,v=null,u=this.a,t=this.b,s=u.cbD(t),r=x.p,q=A.a([u.cDr(t,e)],r),p=$.oN(),o=p.e
-if(o!=null)B.d.u(q,A.a([B.ad,A.c(o,v,v,v,v,v,v,D.fQ1,v,v,v)],r))
+if(o!=null)B.d.u(q,A.a([B.ad,A.c(o,v,v,v,v,v,v,D.fQ2,v,v,v)],r))
 else{o=p.f
-if(o!=null)B.d.u(q,A.a([B.ad,A.c(o,v,v,v,v,v,v,D.fUF,v,v,v)],r))}q.push(B.ee)
-q.push(D.hbV)
+if(o!=null)B.d.u(q,A.a([B.ad,A.c(o,v,v,v,v,v,v,D.fUG,v,v,v)],r))}q.push(B.ee)
+q.push(D.hbW)
 q.push(B.at)
-q.push(D.fW1)
+q.push(D.fW2)
 q.push(B.ad)
-if(u.f)q.push(D.eFo)
+if(u.f)q.push(D.eFp)
 else{o=u.e
 if(o.length===0){o=B.c.j(0.04)
 w=A.p(16)
-q.push(A.r(v,D.hgD,B.f,v,v,new A.q(o,v,A.M(B.bW.j(0.25),B.r,1),w,v,v,B.o),v,v,v,v,B.ag,v,v,1/0))}else B.d.u(q,new A.O(o,u.gc4G(),A.U(o).k("O<1,w>")))}s=A.a([A.bo(!0,A.x(A.a([s,A.E(A.cj(q,v,v,W.anZ,v,v,B.ah,!1),1)],r),B.al,v,B.e,B.j,0,B.p),!0,!1,B.af,!0,!0)],r)
+q.push(A.r(v,D.hgE,B.f,v,v,new A.q(o,v,A.M(B.bW.j(0.25),B.r,1),w,v,v,B.o),v,v,v,v,B.ag,v,v,1/0))}else B.d.u(q,new A.O(o,u.gc4G(),A.U(o).k("O<1,w>")))}s=A.a([A.bo(!0,A.x(A.a([s,A.E(A.cj(q,v,v,W.anZ,v,v,B.ah,!1),1)],r),B.al,v,B.e,B.j,0,B.p),!0,!1,B.af,!0,!0)],r)
 if(u.x)if(!p.Q){r=p.a
 r=r.at&&r.b!=null}else r=!0
 else r=!1
@@ -3130,7 +3130,7 @@ A.a8(w,!1).P(null)
 return null},
 $S:0}
 C.dX4.prototype={
-$1(d){return D.hQt},
+$1(d){return D.hQu},
 $S:z+8}
 C.dXc.prototype={
 $2(d,e){var w,v,u,t,s,r,q,p,o,n,m=null,l=this.a,k=l.d
@@ -3164,7 +3164,7 @@ n=A.M(B.bC,B.r,1)
 s.push(A.r(B.A,A.W(B.ra,B.bW.j(0.85),m,m,m,52),B.f,m,m,new A.q(r,m,n,p,m,m,B.o),m,o.b,m,m,m,m,m,o.a))}s.push(B.aO)
 if(v){r=q.as
 q=r?"\u23f8 PAUSED":"\u25cf LIVE"
-s.push(A.c(q,m,m,m,m,m,m,A.n(m,m,r?B.Ce:B.bn,m,m,m,m,m,m,m,m,m,m,m,B.u,m,m,!0,m,1.4,m,m,m,m,m,m),m,m,m))}else s.push(A.c(l.gbG7(),m,m,m,m,m,m,D.fTL,B.K,m,m))
+s.push(A.c(q,m,m,m,m,m,m,A.n(m,m,r?B.Ce:B.bn,m,m,m,m,m,m,m,m,m,m,m,B.u,m,m,!0,m,1.4,m,m,m,m,m,m),m,m,m))}else s.push(A.c(l.gbG7(),m,m,m,m,m,m,D.fTM,B.K,m,m))
 s.push(B.aO)
 if(l.r)l=m
 else l=v?l.gcCW():l.gcCt()
@@ -3201,9 +3201,9 @@ C.dWK.prototype={
 $2(d,e){var w,v=this.a
 switch(v.y.a){case 3:return new A.df(e,!1,d,null)
 case 2:w=x.L
-return A.kb(d,new A.bk(e,new A.bp(new A.k(0,v.z*0.35),B.J,w),w.k("bk<bO.T>")),null,!0)
+return A.kb(d,new A.bk(e,new A.bp(new A.k(0,v.z*0.35),B.J,w),w.k("bk<bP.T>")),null,!0)
 case 1:w=x.L
-return A.kb(d,new A.bk(e,new A.bp(new A.k(v.z*0.45,0),B.J,w),w.k("bk<bO.T>")),null,!0)
+return A.kb(d,new A.bk(e,new A.bp(new A.k(v.z*0.45,0),B.J,w),w.k("bk<bP.T>")),null,!0)
 case 0:return d}},
 $S:443}
 C.dWP.prototype={
@@ -3252,8 +3252,8 @@ C.fdI.prototype={
 $0(){return this.a.f=!1},
 $S:0}
 C.fdM.prototype={
-$1(d){var w=null,v=this.a,u=A.aQ(w,B.M,!0,w,!0,B.t,w,A.aR(),v,w,w,w,w,w,2,A.bC(w,w,w,w,w,w,w,w,!0,new A.vS(B.BC,new A.az(B.bW.j(0.5),1,B.r,-1)),w,w,w,w,w,w,w,w,w,w,w,D.hmv,w,w,w,w,w,w,w,w,B.jl,"Name",w,w,w,w,w,w,w,w,w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),B.y,!0,w,!0,w,!1,w,B.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,new C.fdJ(d),w,!1,w,w,!1,w,!0,w,B.ag,w,w,w,w,w,w,w,w,w,w,w,B.jM,!0,B.a8,w,B.as,w,w,w,w)
-return A.es(A.a([A.bM(!1,T.LH,w,w,!0,w,w,w,new C.fdK(d),w,w),A.bM(!1,D.h20,w,w,!0,w,w,w,new C.fdL(d,v),w,w)],x.p),w,w,B.fC,u,w,w,w,w,D.hfr,w)},
+$1(d){var w=null,v=this.a,u=A.aQ(w,B.M,!0,w,!0,B.t,w,A.aR(),v,w,w,w,w,w,2,A.bC(w,w,w,w,w,w,w,w,!0,new A.vS(B.BC,new A.az(B.bW.j(0.5),1,B.r,-1)),w,w,w,w,w,w,w,w,w,w,w,D.hmw,w,w,w,w,w,w,w,w,B.jl,"Name",w,w,w,w,w,w,w,w,w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),B.y,!0,w,!0,w,!1,w,B.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,new C.fdJ(d),w,!1,w,w,!1,w,!0,w,B.ag,w,w,w,w,w,w,w,w,w,w,w,B.jM,!0,B.a8,w,B.as,w,w,w,w)
+return A.es(A.a([A.bM(!1,T.LH,w,w,!0,w,w,w,new C.fdK(d),w,w),A.bM(!1,D.h21,w,w,!0,w,w,w,new C.fdL(d,v),w,w)],x.p),w,w,B.fC,u,w,w,w,w,D.hfs,w)},
 $S:18}
 C.fdJ.prototype={
 $1(d){var w=B.a.i(d)
@@ -3484,94 +3484,94 @@ w(t=C.aKF.prototype,"gcua","L2",0)
 w(t,"gcbF","a09",0)
 u(t,"gcbC","a07",0)
 v(C.aEn.prototype,"gcCQ","cCR",9)
-v(C.b32.prototype,"gbby","cH_",13)})();(function inheritance(){var w=a.mixinHard,v=a.inheritMany,u=a.inherit
+v(C.b33.prototype,"gbby","cH_",13)})();(function inheritance(){var w=a.mixinHard,v=a.inheritMany,u=a.inherit
 v(A.lY,[C.Cu,C.aEm])
 v(A.hi,[C.h3p,C.dXk,C.dWV,C.dX_,C.dWZ,C.dXi,C.dX4,C.dWU,C.dWR,C.dX3,C.fdM,C.fdJ,C.fdN,C.cj4,C.cj6,C.cj3,C.cj2,C.ciL,C.ciI,C.ciJ,C.ciS,C.ciU,C.ciR,C.ciO,C.ciX,C.ciY,C.ciZ,C.ciV,C.ciW,C.cj_,C.ciT,C.ciP,C.ciQ,C.fby,C.fbx,C.fbz])
-v(A.ah,[C.Ws,C.a2x,C.a0R,C.aKk])
-v(A.ai,[C.aNW,C.aKF,C.aEn,C.bvp])
+v(A.ah,[C.Ws,C.a2y,C.a0S,C.aKk])
+v(A.ai,[C.aNW,C.aKF,C.aEn,C.bvq])
 u(C.aFv,C.aNW)
 v(A.iI,[C.dXj,C.dWW,C.dWX,C.dWL,C.dWY,C.dX0,C.dX5,C.dX6,C.dX7,C.dX8,C.dWQ,C.dX9,C.dXa,C.dXb,C.dWS,C.dWT,C.dWP,C.dWO,C.dXd,C.dXg,C.dXh,C.dXe,C.dXf,C.dX2,C.dX1,C.dWM,C.dWN,C.fdH,C.fdI,C.fdK,C.fdL,C.fdO,C.fdP,C.fdQ,C.dz1,C.dz0,C.dz_,C.ciK,C.cj1])
 v(A.jf,[C.dXc,C.dWK,C.cj5])
-v(A.aF,[C.pN,C.b33,C.b32])
-u(C.b34,A.oT)
-u(C.byi,A.av)
+v(A.aF,[C.pN,C.b34,C.b33])
+u(C.b35,A.oT)
+u(C.byj,A.av)
 w(C.aNW,A.f3)})()
-A.j9(b.typeUniverse,JSON.parse('{"Ws":{"ah":[],"w":[]},"a2x":{"ah":[],"w":[]},"a0R":{"ah":[],"w":[]},"aFv":{"ai":["Ws"]},"aKF":{"ai":["a2x"]},"aEn":{"ai":["a0R"]},"b34":{"aC":[]},"aKk":{"ah":[],"w":[]},"bvp":{"ai":["aKk"]},"byi":{"av":[],"w":[]}}'))
+A.j9(b.typeUniverse,JSON.parse('{"Ws":{"ah":[],"w":[]},"a2y":{"ah":[],"w":[]},"a0S":{"ah":[],"w":[]},"aFv":{"ai":["Ws"]},"aKF":{"ai":["a2y"]},"aEn":{"ai":["a0S"]},"b35":{"aC":[]},"aKk":{"ah":[],"w":[]},"bvq":{"ai":["aKk"]},"byj":{"av":[],"w":[]}}'))
 var y={k:"2. Open Recorder Studio and tap Start Video.",j:"Recording \u2014 tap Stop & Save when finished.",d:"Saved. Open it below to play, edit, or download."}
 var x=(function rtii(){var w=A.as
-return{d:w("nG"),Q:w("MT"),J:w("mU"),C:w("rJ"),v:w("Ug"),B:w("e2"),x:w("ax<~>"),V:w("N<ad>"),W:w("N<u>"),k:w("N<md>"),t:w("N<a7<m,@>>"),G:w("N<pN>"),f:w("N<aF>"),s:w("N<m>"),p:w("N<w>"),F:w("ag<pN>"),j:w("ag<@>"),I:w("ag<G>"),Y:w("a7<m,aF>"),P:w("a7<m,@>"),M:w("a7<@,@>"),w:w("iK"),E:w("O7"),A:w("wy"),m:w("pN"),Z:w("aF"),_:w("wO"),N:w("m"),L:w("bp<k>"),D:w("dE"),O:w("b8<m>"),h:w("c5<dE?>"),a:w("c5<~>"),g:w("bn<rJ>"),U:w("bn<dE?>"),b:w("bn<~>"),q:w("lj"),y:w("P"),i:w("F"),z:w("@"),S:w("G"),u:w("O7?"),R:w("pN?"),l:w("b33?"),X:w("aF?"),T:w("m?"),K:w("dE?"),H:w("~")}})();(function constants(){var w=a.makeConstList
+return{d:w("nG"),Q:w("MT"),J:w("mU"),C:w("rJ"),v:w("Ug"),B:w("e2"),x:w("ax<~>"),V:w("N<ad>"),W:w("N<u>"),k:w("N<md>"),t:w("N<a7<m,@>>"),G:w("N<pN>"),f:w("N<aF>"),s:w("N<m>"),p:w("N<w>"),F:w("ag<pN>"),j:w("ag<@>"),I:w("ag<G>"),Y:w("a7<m,aF>"),P:w("a7<m,@>"),M:w("a7<@,@>"),w:w("iK"),E:w("O7"),A:w("wy"),m:w("pN"),Z:w("aF"),_:w("wO"),N:w("m"),L:w("bp<k>"),D:w("dE"),O:w("b8<m>"),h:w("c5<dE?>"),a:w("c5<~>"),g:w("bn<rJ>"),U:w("bn<dE?>"),b:w("bn<~>"),q:w("lj"),y:w("P"),i:w("F"),z:w("@"),S:w("G"),u:w("O7?"),R:w("pN?"),l:w("b34?"),X:w("aF?"),T:w("m?"),K:w("dE?"),H:w("~")}})();(function constants(){var w=a.makeConstList
 D.b7j=new A.bb(B.hU,B.hU,B.hU,B.hU)
 D.bh7=new A.fm(2.5,null,null,null,null,B.bn,null,null,null,null)
 D.beI=new A.cw(B.A,null,null,D.bh7,null)
-D.bCX=new A.bi(35e3)
+D.bCX=new A.bh(35e3)
 D.bFa=new A.R(12,8,12,16)
 D.bH1=new A.R(18,14,18,22)
 D.bKq=new A.R(8,8,8,18)
-D.fIv=new A.I(!0,B.bn,null,null,null,null,12,B.u,null,1.2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.h_q=new A.D("VIDEO",null,D.fIv,null,null,null,null,null,null,null,null,null)
-D.bLV=new A.bz(1,B.b8,D.h_q,null)
+D.fIw=new A.I(!0,B.bn,null,null,null,null,12,B.u,null,1.2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.h_r=new A.D("VIDEO",null,D.fIw,null,null,null,null,null,null,null,null,null)
+D.bLV=new A.bz(1,B.b8,D.h_r,null)
 D.bSv=new A.Z(62819,"MaterialIcons",!1)
 D.bSP=new A.Z(62995,"MaterialIcons",!1)
 D.bVL=new A.Z(985101,"MaterialIcons",!1)
 D.bYd=new A.ae(B.nO,22,B.c,null,null,null)
 D.bZ3=new A.ae(L.I4,22,B.c,null,null,null)
 D.bZt=new A.ae(B.lj,16,B.c,null,null,null)
-D.dm4=w(["1. Open ngmy.org in Chrome, Edge, or Safari.","2. Click Start Video in Recorder Studio.","3. Click Allow in the browser microphone prompt.","4. If blocked: click the lock icon in the address bar \u2192 Site settings \u2192 Microphone \u2192 Allow.","5. On Mac: System Settings \u2192 Privacy & Security \u2192 Microphone \u2192 enable your browser.","6. On Windows: Settings \u2192 Privacy \u2192 Microphone \u2192 allow desktop apps and your browser.","7. Refresh ngmy.org and click Start Video again."],x.s)
+D.dm5=w(["1. Open ngmy.org in Chrome, Edge, or Safari.","2. Click Start Video in Recorder Studio.","3. Click Allow in the browser microphone prompt.","4. If blocked: click the lock icon in the address bar \u2192 Site settings \u2192 Microphone \u2192 Allow.","5. On Mac: System Settings \u2192 Privacy & Security \u2192 Microphone \u2192 enable your browser.","6. On Windows: Settings \u2192 Privacy \u2192 Microphone \u2192 allow desktop apps and your browser.","7. Refresh ngmy.org and click Start Video again."],x.s)
 D.a8m=new C.Cu(0,"instant")
 D.a8n=new C.Cu(1,"slideHorizontal")
-D.dXF=new C.Cu(2,"slideVertical")
-D.dXG=new C.Cu(3,"fade")
-D.a6S=w([D.a8m,D.a8n,D.dXF,D.dXG],A.as("N<Cu>"))
-D.dwU=w(["1. Open ngmy.org in Chrome (recommended).",y.k,"3. When Android asks, tap Allow while using the app.","4. If blocked: tap the lock icon in the address bar \u2192 Permissions \u2192 Microphone \u2192 Allow.","5. Or go to Settings \u2192 Apps \u2192 Chrome \u2192 Permissions \u2192 Microphone \u2192 Allow.","6. Refresh the page and tap Start Video again."],x.s)
-D.dCI=w(["1. Open ngmy.org in Safari (Add to Home Screen works too).",y.k,"3. Tap Allow when ngmy.org asks \u2014 this works with Safari set to Ask or Allow.","4. Recommended: Settings \u2192 Safari \u2192 Microphone \u2192 Ask, then Allow inside ngmy.org when recording.","5. If no prompt appears: tap the AA icon in the address bar \u2192 Website Settings \u2192 Microphone \u2192 Allow.","6. Also check: Settings \u2192 Privacy & Security \u2192 Microphone \u2192 Safari ON.","7. Close Safari completely, reopen ngmy.org, tap Start Video, then Allow."],x.s)
+D.dXG=new C.Cu(2,"slideVertical")
+D.dXH=new C.Cu(3,"fade")
+D.a6S=w([D.a8m,D.a8n,D.dXG,D.dXH],A.as("N<Cu>"))
+D.dwV=w(["1. Open ngmy.org in Chrome (recommended).",y.k,"3. When Android asks, tap Allow while using the app.","4. If blocked: tap the lock icon in the address bar \u2192 Permissions \u2192 Microphone \u2192 Allow.","5. Or go to Settings \u2192 Apps \u2192 Chrome \u2192 Permissions \u2192 Microphone \u2192 Allow.","6. Refresh the page and tap Start Video again."],x.s)
+D.dCJ=w(["1. Open ngmy.org in Safari (Add to Home Screen works too).",y.k,"3. Tap Allow when ngmy.org asks \u2014 this works with Safari set to Ask or Allow.","4. Recommended: Settings \u2192 Safari \u2192 Microphone \u2192 Ask, then Allow inside ngmy.org when recording.","5. If no prompt appears: tap the AA icon in the address bar \u2192 Website Settings \u2192 Microphone \u2192 Allow.","6. Also check: Settings \u2192 Privacy & Security \u2192 Microphone \u2192 Safari ON.","7. Close Safari completely, reopen ngmy.org, tap Start Video, then Allow."],x.s)
 D.bh6=new A.fm(null,null,null,null,null,B.bW,null,null,null,null)
 D.bfA=new A.cw(B.A,null,null,D.bh6,null)
-D.eFo=new A.C(B.eC,D.bfA,null)
-D.eOo=new A.y(1080,1080)
-D.eOp=new A.y(1080,1920)
-D.eOH=new A.y(1920,1080)
+D.eFp=new A.C(B.eC,D.bfA,null)
+D.eOp=new A.y(1080,1080)
+D.eOq=new A.y(1080,1920)
+D.eOI=new A.y(1920,1080)
 D.bWV=new A.ae(B.ey,null,B.c,null,null,null)
-D.fW7=new A.D("Delete",null,B.h9,null,null,null,null,null,null,null,null,null)
-D.d32=w([D.bWV,B.aa,D.fW7],x.p)
-D.frE=new A.c1(B.aK,B.o_,B.j,B.m,null,B.p,null,0,D.d32,null)
+D.fW8=new A.D("Delete",null,B.h9,null,null,null,null,null,null,null,null,null)
+D.d33=w([D.bWV,B.aa,D.fW8],x.p)
+D.frF=new A.c1(B.aK,B.o_,B.j,B.m,null,B.p,null,0,D.d33,null)
 D.c1H=new A.ae(B.lj,22,B.bn,null,null,null)
-D.heL=new A.D("Turn on the microphone",null,B.fR,null,null,null,null,null,null,null,null,null)
-D.bLs=new A.bz(1,B.b8,D.heL,null)
-D.d6W=w([D.c1H,B.ar,D.bLs],x.p)
-D.frN=new A.c1(B.aK,B.e,B.j,B.m,null,B.p,null,0,D.d6W,null)
-D.h4o=new A.D("Could not share this recording. Try again after the video finishes loading.",null,null,null,null,null,null,null,null,null,null,null)
-D.fAY=new A.b3(D.h4o,B.bA,null,null,null,null,null,null,B.iq,null,null,null,null,B.Z,!1,null,null,null,B.t,null)
-D.hig=new A.D("Recording paused \u2014 tap Resume when you are ready to continue.",null,null,null,null,null,null,null,null,null,null,null)
-D.fCR=new A.b3(D.hig,B.i0,null,null,null,null,null,null,B.iq,null,null,null,null,B.fN,!1,null,null,null,B.t,null)
-D.h0E=new A.D("Video ready \u2014 use the share sheet or save from your gallery.",null,null,null,null,null,null,null,null,null,null,null)
-D.fDu=new A.b3(D.h0E,B.b5,null,null,null,null,null,null,B.iq,null,null,null,null,B.Z,!1,null,null,null,B.t,null)
-D.fMn=new A.I(!0,B.c,null,null,null,null,13,B.a7,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fQ1=new A.I(!0,B.eY,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fRG=new A.I(!0,B.aF,null,null,null,null,null,B.a7,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fTL=new A.I(!0,B.aR,null,null,null,null,12,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fUF=new A.I(!0,B.bn,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fW1=new A.D("Videos \u2014 tap to play, swipe left to delete.",null,H.aXf,null,null,null,null,null,null,null,null,null)
-D.fWv=new A.D("Waiting for camera\u2026",null,B.nc,null,null,null,null,null,null,null,null,null)
-D.fWE=new A.D("Delete",null,H.aXj,null,null,null,null,null,null,null,null,null)
-D.fWJ=new A.D("Could not load this video.",null,G.hr,null,B.K,null,null,null,null,null,null,null)
-D.fZp=new A.D("Media unavailable \u2014 storage was full when saved.",null,G.hr,null,null,null,null,null,null,null,null,null)
-D.h0r=new A.D("Recorder Studio",null,B.q8,null,null,null,null,null,null,null,null,null)
-D.fQR=new A.I(!0,B.bn,null,null,null,null,null,B.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.h20=new A.D("Save",null,D.fQR,null,null,null,null,null,null,null,null,null)
-D.h6R=new A.D("Share",null,B.cl,null,null,null,null,null,null,null,null,null)
-D.fH_=new A.I(!0,B.aF,null,null,null,null,12,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.h8G=new A.D("Pick your device below. Follow the steps so videos record with sound.",null,D.fH_,null,null,null,null,null,null,null,null,null)
-D.hbV=new A.D("Your studio library",null,B.ha,null,null,null,null,null,null,null,null,null)
-D.hfr=new A.D("Rename",null,B.kd,null,null,null,null,null,null,null,null,null)
-D.fNs=new A.I(!0,B.ae,null,null,null,null,12,B.a7,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.hfQ=new A.D("Tip: Always tap Start Video first \u2014 then allow the mic when your device asks. Recordings made before the mic is allowed will have no sound.",null,D.fNs,null,null,null,null,null,null,null,null,null)
-D.hgD=new A.D("Nothing here yet \u2014 record your first video.",null,B.nc,null,null,null,null,null,null,null,null,null)
-D.hhB=new A.D("Rename",null,B.cl,null,null,null,null,null,null,null,null,null)
-D.hjk=new A.D("Loading video\u2026",null,G.hr,null,null,null,null,null,null,null,null,null)
-D.hmv=new A.vS(B.BC,S.aff)
+D.heM=new A.D("Turn on the microphone",null,B.fR,null,null,null,null,null,null,null,null,null)
+D.bLs=new A.bz(1,B.b8,D.heM,null)
+D.d6X=w([D.c1H,B.ar,D.bLs],x.p)
+D.frO=new A.c1(B.aK,B.e,B.j,B.m,null,B.p,null,0,D.d6X,null)
+D.h4p=new A.D("Could not share this recording. Try again after the video finishes loading.",null,null,null,null,null,null,null,null,null,null,null)
+D.fAZ=new A.b3(D.h4p,B.bA,null,null,null,null,null,null,B.iq,null,null,null,null,B.Z,!1,null,null,null,B.t,null)
+D.hih=new A.D("Recording paused \u2014 tap Resume when you are ready to continue.",null,null,null,null,null,null,null,null,null,null,null)
+D.fCS=new A.b3(D.hih,B.i0,null,null,null,null,null,null,B.iq,null,null,null,null,B.fN,!1,null,null,null,B.t,null)
+D.h0F=new A.D("Video ready \u2014 use the share sheet or save from your gallery.",null,null,null,null,null,null,null,null,null,null,null)
+D.fDv=new A.b3(D.h0F,B.b5,null,null,null,null,null,null,B.iq,null,null,null,null,B.Z,!1,null,null,null,B.t,null)
+D.fMo=new A.I(!0,B.c,null,null,null,null,13,B.a7,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fQ2=new A.I(!0,B.eY,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fRH=new A.I(!0,B.aF,null,null,null,null,null,B.a7,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fTM=new A.I(!0,B.aR,null,null,null,null,12,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fUG=new A.I(!0,B.bn,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fW2=new A.D("Videos \u2014 tap to play, swipe left to delete.",null,H.aXf,null,null,null,null,null,null,null,null,null)
+D.fWw=new A.D("Waiting for camera\u2026",null,B.nc,null,null,null,null,null,null,null,null,null)
+D.fWF=new A.D("Delete",null,H.aXj,null,null,null,null,null,null,null,null,null)
+D.fWK=new A.D("Could not load this video.",null,G.hr,null,B.K,null,null,null,null,null,null,null)
+D.fZq=new A.D("Media unavailable \u2014 storage was full when saved.",null,G.hr,null,null,null,null,null,null,null,null,null)
+D.h0s=new A.D("Recorder Studio",null,B.q8,null,null,null,null,null,null,null,null,null)
+D.fQS=new A.I(!0,B.bn,null,null,null,null,null,B.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.h21=new A.D("Save",null,D.fQS,null,null,null,null,null,null,null,null,null)
+D.h6S=new A.D("Share",null,B.cl,null,null,null,null,null,null,null,null,null)
+D.fH0=new A.I(!0,B.aF,null,null,null,null,12,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.h8H=new A.D("Pick your device below. Follow the steps so videos record with sound.",null,D.fH0,null,null,null,null,null,null,null,null,null)
+D.hbW=new A.D("Your studio library",null,B.ha,null,null,null,null,null,null,null,null,null)
+D.hfs=new A.D("Rename",null,B.kd,null,null,null,null,null,null,null,null,null)
+D.fNt=new A.I(!0,B.ae,null,null,null,null,12,B.a7,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.hfR=new A.D("Tip: Always tap Start Video first \u2014 then allow the mic when your device asks. Recordings made before the mic is allowed will have no sound.",null,D.fNt,null,null,null,null,null,null,null,null,null)
+D.hgE=new A.D("Nothing here yet \u2014 record your first video.",null,B.nc,null,null,null,null,null,null,null,null,null)
+D.hhC=new A.D("Rename",null,B.cl,null,null,null,null,null,null,null,null,null)
+D.hjl=new A.D("Loading video\u2026",null,G.hr,null,null,null,null,null,null,null,null,null)
+D.hmw=new A.vS(B.BC,S.aff)
 D.b2X=new C.aEm(0,"iphone")
-D.hQr=new C.aEm(1,"android")
-D.hQs=new C.aEm(2,"computer")
-D.hQt=new C.a0R(null)})();(function staticFields(){$.hbZ=null})();(function lazyInitializers(){var w=a.lazyFinal
-w($,"iIE","oN",()=>new C.b34(new C.b32(A.a([],A.as("N<nG>"))),B.bB,$.aA()))})()};
-(a=>{a["wKnFVQqonXEW/QJYS+XuhfcX5VI="]=a.current})($__dart_deferred_initializers__);
+D.hQs=new C.aEm(1,"android")
+D.hQt=new C.aEm(2,"computer")
+D.hQu=new C.a0S(null)})();(function staticFields(){$.hbZ=null})();(function lazyInitializers(){var w=a.lazyFinal
+w($,"iIE","oN",()=>new C.b35(new C.b33(A.a([],A.as("N<nG>"))),B.bB,$.aA()))})()};
+(a=>{a["Ok4BfJg/SaFElPBAP6tbmxADp6k="]=a.current})($__dart_deferred_initializers__);

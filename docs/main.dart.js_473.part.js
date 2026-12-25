@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
 hsI(d){var x=d.la,w=y.w
-w=x.j5(x,new B.cej(),w,w)
+w=x.j5(x,new B.cek(),w,w)
 return w},
 OB(d,e){var x,w,v=C.a.i(e.toLowerCase())
 if(v.length===0)return!1
@@ -9,7 +9,7 @@ x=B.hsI(d).h(0,v)
 if(x==null||x.length===0)return!1
 w=A.bm(x)
 return w!=null&&w.ca(new A.Y(Date.now(),0,!1))},
-cej:function cej(){},
+cek:function cek(){},
 cne(d,e){var x=0,w=A.j(y.m),v,u,t,s
 var $async$cne=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:s=J
@@ -27,15 +27,15 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$cne,w)},
-b4n(d,e){var x=0,w=A.j(y.e),v
-var $async$b4n=A.e(function(f,g){if(f===1)return A.f(g,w)
+b4o(d,e){var x=0,w=A.j(y.e),v
+var $async$b4o=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.cne(d,e),$async$b4n)
+return A.b(B.cne(d,e),$async$b4o)
 case 3:v=g!=null
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b4n,w)},
+return A.i($async$b4o,w)},
 atW(d,e,f,g,h,i){var x=0,w=A.j(y.v),v,u,t,s,r,q,p,o,n
 var $async$atW=A.e(function(j,k){if(j===1)return A.f(k,w)
 for(;;)switch(x){case 0:n=C.a.i(e.toLowerCase())
@@ -43,7 +43,7 @@ if(n.length===0)throw A.V(A.bd("Sign in to save a sync QR code."))
 v=C.a.i(f)
 if(v.length===0||C.a.i(h).length===0)throw A.V(A.bd("Invalid QR code."))
 x=2
-return A.b(A.a9X(),$async$atW)
+return A.b(A.a9Y(),$async$atW)
 case 2:u=k
 t=J.a2(u)
 s=y.u.a(t.h(u,"byEmail"))
@@ -75,9 +75,9 @@ C=c[2]
 B=a.updateHolder(c[37],B)
 D=c[123]
 var z=a.updateTypes([])
-B.cej.prototype={
+B.cek.prototype={
 $2(d,e){return new A.bt(J.l(d),J.l(e),y.F)},
 $S:94};(function inheritance(){var x=a.inherit
-x(B.cej,A.jf)})()
+x(B.cek,A.jf)})()
 var y={F:A.as("bt<m,m>"),w:A.as("m"),e:A.as("P"),b:A.as("@"),u:A.as("a7<@,@>?"),m:A.as("wJ?"),v:A.as("~")};(function constants(){D.aoc=new A.R(20,8,20,120)})()};
-(a=>{a["UouGIfLw0xdHrbi5yswqAwLStgc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["pyx00FXU0KbTU46NOTVVGDK/SpA="]=a.current})($__dart_deferred_initializers__);

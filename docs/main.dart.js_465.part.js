@@ -10,7 +10,7 @@ if(v<24){w=v===1?"":"s"
 return""+v+" hour"+w}w=C.n.aq(w,864e8)
 v=w===1?"":"s"
 return""+w+" day"+v},
-apK:function apK(d,e){this.c=d
+apL:function apL(d,e){this.c=d
 this.a=e},
 aEU:function aEU(d,e,f,g,h,i,j,k,l){var _=this
 _.d="classic"
@@ -70,7 +70,7 @@ break}w=3
 return A.b(A.cp(null,null,!0,null,new B.fxi(e,r,d,t),d,null,!0,!0,x.H),$async$fxf)
 case 3:case 1:return A.h(u,v)}})
 return A.i($async$fxf,v)},
-ix6(d,e,f,g,h,i){return A.iy(e,new B.apX(i,d,g,h,f,null),!1,"NgmyAppBuilderScreen",x.R)},
+ix6(d,e,f,g,h,i){return A.iy(e,new B.apY(i,d,g,h,f,null),!1,"NgmyAppBuilderScreen",x.R)},
 fxi:function fxi(d,e,f,g){var _=this
 _.a=d
 _.b=e
@@ -80,7 +80,7 @@ fxg:function fxg(d,e){this.a=d
 this.b=e},
 fxh:function fxh(d,e){this.a=d
 this.b=e},
-apX:function apX(d,e,f,g,h,i){var _=this
+apY:function apY(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -184,7 +184,7 @@ k=E.frc(l)
 if(k==null){f=J.aa(m)===0?y.h:m
 u=new B.t0(f,null)
 w=1
-break}j=C.S.aN(0,P.aiH(k),null)
+break}j=C.S.aN(0,P.aiI(k),null)
 if(!x.f.b(j)){f=J.aa(m)===0?"Invalid screen JSON from AI.":m
 u=new B.t0(f,null)
 w=1
@@ -192,7 +192,7 @@ break}f=x.z
 i=A.a4(j,d,f)
 E.fNT(A.J(["screens",A.a([i],x.t)],d,f),o.a)
 J.aN(i,"id",a2)
-h=A.c5t(i)
+h=A.c5u(i)
 f=J.aa(m)===0?"Screen updated!":m
 u=new B.t0(f,h)
 w=1
@@ -215,9 +215,9 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$fNC,v)},
-bFj(d,e,f,g,h,i,j){return B.iov(d,e,f,g,h,i,j)},
+bFk(d,e,f,g,h,i,j){return B.iov(d,e,f,g,h,i,j)},
 iov(b4,b5,b6,b7,b8,b9,c0){var w=0,v=A.j(x.U),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3
-var $async$bFj=A.e(function(c1,c2){if(c1===1){s.push(c2)
+var $async$bFk=A.e(function(c1,c2){if(c1===1){s.push(c2)
 w=t}for(;;)switch(w){case 0:b2=A.nf(b5)
 if(b2.b.length===0){u=D.aLG
 w=1
@@ -239,7 +239,7 @@ a9=a9.length===0?"(none)":a9.charCodeAt(0)==0?a9:a9
 q='You are Bolt editing ONE widget in NGMY App Studio.\n\nCRITICAL \u2014 follow exactly:\n- Screen id MUST stay "'+a1+'".\n- layout.children MUST have EXACTLY '+a6+" widgets (same count, same order).\n- ONLY change the widget at index "+a8+" (0-based). Every other child must be identical to the current screen JSON.\n- Apply whatever the user asks: text, labels, colors, design, templates, URLs, fields, collections, navigation.\n- Remember prior conversation \u2014 user expects you to recall earlier messages in this widget chat.\n\nPRIOR CHAT FOR THIS WIDGET:\n"+a9+"\n\nDESIGN \u2014 add any of these to the widget JSON when user asks:\n- backgroundColor, textColor, accentColor (hex #RRGGBB)\n- image url, profile handle, hero emoji/title/subtitle\n- invoiceBuilder: templateId one of "+B.hGv()+"\n- mapView: inApp true (map stays in app), centerLat, centerLng, height, placeholder\n- qrGenerator: mode url|text, placeholder, title, defaultValue, accentColor\n- button: large true/false, action navigate|snack|openurl|clear\n\nWidget at index "+a8+" (edit this):\n"+C.S.au(c0,null)+'\n\nRESPONSE FORMAT:\n1) Short friendly reply (1-2 sentences).\n2) Append exactly ---SCREEN_JSON---\n3) Full screen JSON:\n   {"id":"'+a1+'","title":"...","kind":"custom","data":{"layout":{"type":"column","children":[...]}}}\n\nButtons: {"type":"button","label":"...","target":"<screenId>","action":"navigate|snack|clear|openurl","url":"..."}\nText: {"type":"text","text":"...","style":"title|subtitle|body"}\nLink: {"type":"link","label":"...","url":"https://..."}\nBanner: {"type":"banner","text":"...","variant":"info|warning|success"}\nProgress: {"type":"progress","label":"...","value":0.0-1.0}\nRating: {"type":"rating","label":"...","value":1-5}\nContact: {"type":"contact","name":"...","phone":"...","email":"..."}\nVideo: {"type":"video","url":"https://...mp4","caption":"..."}\nInvoice: {"type":"invoiceBuilder","collection":"invoices","title":"Create invoice","templateId":"modern"}\nMap: {"type":"mapView","collection":"places","inApp":true,"centerLat":40.71,"centerLng":-74.0,"height":280}\nQR: {"type":"qrGenerator","mode":"url","placeholder":"https://...","title":"Scan me","accentColor":"#6366F1"}\n\nScreen ids for navigation: '+C.S.au(a0,null)+"\n\nCurrent full screen JSON:\n"+C.S.au(b7.fz(),null)+'\n\nUNLIMITED BUILDS \u2014 THE webApp WIDGET (this is how you build ANYTHING):\nThe ready-made widgets (forms, lists, stats, menus...) cover ordinary business apps. For ANYTHING that needs its own logic, visuals or interaction \u2014 games (snake, tetris, memory, quiz, puzzles, platformers, card games), calculators, converters, timers, stopwatches, drawing boards, music or drum machines, animations, simulators, charts and graph tools, generators, flashcards, planners with custom layouts, scoreboards, brackets, trackers with custom UI, mini tools, anything unusual \u2014 you MUST write it as a real, fully working web app inside a "webApp" widget. YOU write the whole app yourself in HTML, CSS and JavaScript. Never say you cannot. Never answer with a menu of links or a template for these. If you are unsure whether the ready-made widgets can do it, use webApp.\nThe widget (in a screen\'s data.layout, or as the whole layout): {"type":"webApp","id":"game","htmlRef":"game","height":640}\nFor a full-screen app, make that one widget the whole layout and set "fullBleed": true and "hideAppBar": true next to "layout" inside the screen\'s "data".\nWrite the code AFTER the JSON, one block per htmlRef, exactly in this form (not inside the JSON, not in a code fence):\n---HTML:game---\n<!doctype html>\n<html>...the complete app...</html>\n---END_HTML---\nRules for the code:\n- One self-contained file. No external files, libraries, fonts, images or network calls: inline everything and draw with canvas, SVG, CSS and emoji.\n- Mobile first: touch and tap, big buttons, works at any width (use flex/grid, vh/vw units), no hover-only features, no tiny text. For keyboard games also add on-screen buttons or swipe controls.\n- Make it look polished: a nice dark theme that matches the app colour, rounded corners, smooth animation, readable fonts, satisfying feedback.\n- Make it COMPLETE and truly working: real game or tool logic, scoring, levels or difficulty, win and lose states, restart button, input validation, all the features the user asked for. No placeholders or "coming soon".\n- Use localStorage for anything worth remembering (high scores, lists, settings). It is saved for the user.\n- Do not use alert(), confirm() or prompt(): use on-screen UI instead.\n- Keep each file under about 800 lines.\nYou can mix kinds: ready-made screens (forms, lists) for data, plus webApp screens for the custom parts, wired together with shell.bottomNav and button targets.\n\n\nNGMY App Builder \u2014 FUNCTIONAL apps (not just text!)\n\nRULE: Every app must WORK. Forms SAVE data. Lists SHOW saved data. Settings TOGGLE. Workouts are CHECKABLE.\n\nSCREEN kind: use "custom" with data.layout for interactive apps.\n\nWIDGET TYPES (all functional):\n  column, row, wrap, card, hero, text, button, spacer, divider, image,\n  list, menuGrid, tabs, chip, link, banner, progress, rating, contact, video,\n  form \u2014 MUST include "collection" to save data,\n  dataList \u2014 shows saved records from "collection",\n  switch \u2014 toggles a setting (persists),\n  workoutPlan \u2014 checkable exercises with progress bar,\n  checklist \u2014 checkable items (persists),\n  stat \u2014 shows count from a collection\n\nFORM (saves data):\n{"type":"form","collection":"venues","fields":[\n  {"id":"name","label":"Venue name","type":"text"},\n  {"id":"capacity","label":"Capacity","type":"number"}\n],"submitLabel":"Create Venue","successMessage":"Venue created!","navigateAfter":"venues_list","clearOnSubmit":true}\n\nDATA LIST (shows saved items):\n{"type":"dataList","collection":"venues","titleField":"name","subtitleField":"capacity",\n "emptyText":"No venues yet. Tap Add to create one.","addTarget":"create_venue","addLabel":"Add Venue","allowDelete":true}\n\nDATA LIST ITEM ACTIONS (REAL buttons \u2014 turn one record into another WITHOUT retyping anything):\nUse this any time an item in a list needs to become a record in a different collection (a listing becomes a sale, an applicant becomes a hire, a quote becomes an invoice, a booking becomes a completed session). NEVER make the user re-type data that is already on the record \u2014 copy it.\n{"type":"dataList","collection":"listings","titleField":"title","subtitleField":"price","itemActions":[\n  {"label":"Mark sold","targetCollection":"sales","copyFields":{"title":"item","price":"amount"},"extraFields":{},"removeSource":true,"successMessage":"Sale recorded!"}\n]}\n- copyFields: {"sourceFieldOnThisRecord":"targetFieldOnNewRecord"} \u2014 values are copied as-is, the user never retypes them.\n- extraFields: literal values merged into the new record (e.g. a fixed "status":"sold").\n- removeSource: true deletes the original record after creating the linked one (use for one-shot conversions like "sold"); omit/false to keep both (use for "applied", "booked", etc. where the source should stay).\n- A button per action renders under the row\'s title/subtitle. Tapping it creates the linked record immediately \u2014 no form, no retyping.\n\nSETTINGS (working toggles):\n{"type":"switch","setting":"notifications","label":"Push notifications","subtitle":"Get alerts for bookings","default":true}\n\nDARK / LIGHT MODE (works at runtime \u2014 use setting key dark_mode):\n{"type":"switch","setting":"dark_mode","label":"Dark mode","subtitle":"Turn off for light theme across the whole app","default":true}\nWhen user toggles dark_mode, the app instantly switches light/dark backgrounds and text. Always implement this when user asks for theme settings.\n\nWORKOUT PLAN (interactive):\n{"type":"workoutPlan","planId":"strength_day1","title":"Strength Day 1","exercises":[\n  {"id":"sq","name":"Squats","sets":"3x12"},\n  {"id":"bp","name":"Bench Press","sets":"3x10"}\n]}\n\nVENUE APP EXAMPLE \u2014 home screen:\n{"type":"column","children":[\n  {"type":"hero","emoji":"\ud83c\udfdf\ufe0f","title":"Venue Manager","subtitle":"Create and manage venues"},\n  {"type":"stat","collection":"venues","label":"Venues created"},\n  {"type":"menuGrid","columns":2,"items":[\n    {"label":"My Venues","icon":"venue","target":"venues_list"},\n    {"label":"Add Venue","icon":"add","target":"create_venue"},\n    {"label":"Settings","icon":"settings","target":"settings"},\n    {"label":"Contact","icon":"mail","target":"contact"}\n  ]}\n]}\n\nNEVER use plain text screens for features users can interact with. Use forms + dataList + switches.\n\nBUTTON WIRING:\n{"type":"button","label":"Go to cart","target":"cart","action":"navigate","large":true}\n{"type":"button","label":"Show tip","action":"snack","message":"Thanks for visiting!"}\n{"type":"button","label":"Clear all","action":"clear","collection":"cart"}\n\nSTORE APP MINIMUM SCREENS (when user asks for shop/store):\nhome, add_product (form collection:products), products_list (dataList), cart (dataList collection:cart), checkout (form), settings (switches).\nHome menuGrid: Browse\u2192products_list, Sell\u2192add_product, Cart\u2192cart, Settings\u2192settings.\n\nQR CODE (WORKING \u2014 renders real scannable QR):\nStatic: {"type":"qrCode","data":"https://example.com","label":"Scan to visit"}\nLive generator URL: {"type":"qrGenerator","mode":"url","placeholder":"https://yoursite.com","collection":"qr_codes","allowSave":true}\nLive generator text: {"type":"qrGenerator","mode":"text","placeholder":"Your message","collection":"qr_codes"}\n\nINVOICE APP (use invoiceBuilder \u2014 creates real invoice + optional payment QR):\n{"type":"invoiceBuilder","collection":"invoices","title":"New Invoice"}\nPlus dataList screen: collection invoices, titleField client, subtitleField amount\n\nVIDEO / LINK HUB: form saves video URLs to collection "videos", dataList shows them, button {"action":"openUrl","url":"{{field}}"} or per-item open button on list screen with link field.\n\nWHEN USER ASKS FOR QR / INVOICE / VIDEO APP \u2014 you MUST use qrGenerator, qrCode, invoiceBuilder widgets. Never reply without ---APP_JSON--- when they want to create or change an app.\n\nTIKTOK / REELS / SHORT VIDEO (NEVER use hero+stat+menuGrid \u2014 that is WRONG):\nHome screen MUST be: {"id":"feed","kind":"custom","data":{"fullBleed":true,"hideAppBar":true,"layout":{"type":"reelFeed","collection":"reels"}}}\nInclude shell.bottomNav: Home\u2192feed, Discover\u2192discover, Post\u2192create, Inbox\u2192inbox, Profile\u2192profile\nScreens: feed (reelFeed), create (postComposer mode reel), profile (profile widget). Theme #FE2C55.\n\nFACEBOOK / SOCIAL FEED:\nHome: {"type":"socialFeed","collection":"posts"} with fullBleed. Create screen: postComposer mode post. shell.bottomNav.\n\nGOOGLE / SEARCH:\nHome: {"type":"searchHub","collection":"bookmarks"} fullBleed hideAppBar. Form screen to save bookmarks.\n\nMAPS / NAVIGATION / TRAVEL / UBER-LIKE (NEVER hero+menuGrid):\nHome MUST use mapView fullBleed hideAppBar:\n{"type":"mapView","collection":"places","titleField":"name","subtitleField":"address","latField":"lat","lngField":"lng","height":420,"placeholder":"Search destinations\u2026"}\nAdd form to save places (name, address, lat, lng). dataList of saved trips/places. shell.bottomNav: Map\u2192home, Saved\u2192list, Add\u2192form, Profile\u2192profile.\nPins open Google Maps directions. User can ask for ANY map style app \u2014 delivery, travel, fleet, real estate.\n\nAI CUSTOM TEMPLATES: When user describes ANY app type, design unique layouts \u2014 do NOT default to hero+menuGrid. Use mapView, socialFeed, reelFeed, searchHub, tabs, dataList-first, stat dashboards, or mixed columns as appropriate.\n\nFORBIDDEN for TikTok/Facebook/Google/Map requests: hero + menuGrid hub as the only home screen.\n\n\nUser request for widget at index '+a8+": "+b8+"\n"
 t=4
 w=7
-return A.b(E.aRP(b2,q),$async$bFj)
+return A.b(E.aRP(b2,q),$async$bFk)
 case 7:p=c2
 a0=p.b
 o=a0==null?null:C.a.i(a0)
@@ -258,7 +258,7 @@ j=E.frc(k)
 if(j==null){a0=J.aa(l)===0?y.h:l
 u=new B.t0(a0,null)
 w=1
-break}i=C.S.aN(0,P.aiH(j),null)
+break}i=C.S.aN(0,P.aiI(j),null)
 if(!x.f.b(i)){a0=J.aa(l)===0?"Invalid screen JSON from AI.":l
 u=new B.t0(a0,null)
 w=1
@@ -266,11 +266,11 @@ break}a0=x.z
 h=A.a4(i,a2,a0)
 E.fNT(A.J(["screens",A.a([h],x.t)],a2,a0),n.a)
 J.aN(h,"id",a1)
-g=A.c5t(h)
+g=A.c5u(h)
 f=B.aSp(g)
 if(J.aa(f)!==J.aa(r))if(b9>=0&&b9<J.aa(f)){e=A.bA(r,!0,x.P)
 J.aN(e,b9,J.t(f,b9))
-g=B.aja(b7,e)}else{a0=J.aa(l)===0?"AI changed the widget list \u2014 try a simpler request for this widget only.":l
+g=B.ajb(b7,e)}else{a0=J.aa(l)===0?"AI changed the widget list \u2014 try a simpler request for this widget only.":l
 u=new B.t0(a0,null)
 w=1
 break}a0=J.aa(l)===0?"Widget updated!":l
@@ -295,7 +295,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$bFj,v)},
+return A.i($async$bFk,v)},
 t0:function t0(d,e){this.a=d
 this.b=e},
 b0_(d){return B.hW8(d)},
@@ -330,16 +330,16 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$b0_,v)},
-c5e(d){var w=0,v=A.j(x.S),u,t
-var $async$c5e=A.e(function(e,f){if(e===1)return A.f(f,v)
+c5f(d){var w=0,v=A.j(x.S),u,t
+var $async$c5f=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.b_Y(d),$async$c5e)
+return A.b(B.b_Y(d),$async$c5f)
 case 3:t=f
 u=t.gI(t)
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$c5e,v)},
+return A.i($async$c5f,v)},
 b_Y(d){return B.hW7(d)},
 hW7(d){var w=0,v=A.j(x.C),u,t=2,s=[],r,q,p,o,n,m,l
 var $async$b_Y=A.e(function(e,f){if(e===1){s.push(f)
@@ -356,7 +356,7 @@ w=1
 break}p=C.S.aN(0,q,null)
 if(!x.j.b(p)){u=A.aS(x.N)
 w=1
-break}n=J.b9(p,new B.c59(),x.N).c_(0,new B.c5a())
+break}n=J.b9(p,new B.c5a(),x.N).c_(0,new B.c5b())
 n=A.d8(n,n.$ti.k("K.E"))
 u=n
 w=1
@@ -405,20 +405,20 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$VS,v)},
-apW(d,e){return B.hW9(d,e)},
+apX(d,e){return B.hW9(d,e)},
 hW9(d,e){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n
-var $async$apW=A.e(function(f,g){if(f===1){s.push(g)
+var $async$apX=A.e(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:if(C.a.i(d).length===0||C.a.i(e).length===0){w=1
 break}t=4
 w=7
-return A.b(B.b_Y(d),$async$apW)
+return A.b(B.b_Y(d),$async$apX)
 case 7:r=g
 J.bR(r,C.a.i(e))
 w=8
-return A.b(A.aB(),$async$apW)
+return A.b(A.aB(),$async$apX)
 case 8:q=g
 w=9
-return A.b(q.aE("String","ngmy_bolt_ai_apps_"+C.a.i(d.toLowerCase()),C.S.au(J.qd(r),null)),$async$apW)
+return A.b(q.aE("String","ngmy_bolt_ai_apps_"+C.a.i(d.toLowerCase()),C.S.au(J.qd(r),null)),$async$apX)
 case 9:t=2
 w=6
 break
@@ -432,7 +432,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$apW,v)},
+return A.i($async$apX,v)},
 b00(d){return B.hWb(d)},
 hWb(d){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o
 var $async$b00=A.e(function(e,f){if(e===1){s.push(f)
@@ -465,12 +465,12 @@ for(;;)switch(w){case 0:if(B.hr9(d,e,f)){u=null
 w=1
 break}t=B.haU(d)
 s=B.hro(d)
-if(B.c5y(d)<=0&&t<=0&&s<=0){u=null
+if(B.c5z(d)<=0&&t<=0&&s<=0){u=null
 w=1
 break}w=g&&s>0?3:4
 break
 case 3:w=5
-return A.b(B.c5e(e),$async$b_Z)
+return A.b(B.c5f(e),$async$b_Z)
 case 5:if(i>=s){r=s===1?"":"s"
 u="Free tier includes "+s+" AI-built app"+r+". Subscribe to Bolt AI to create more apps with AI."
 w=1
@@ -485,8 +485,8 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$b_Z,v)},
-c5f(d,e,f){var w=0,v=A.j(x.S),u,t,s,r
-var $async$c5f=A.e(function(g,h){if(g===1)return A.f(h,v)
+c5g(d,e,f){var w=0,v=A.j(x.S),u,t,s,r
+var $async$c5g=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:if(B.hr9(d,e,f)){u=-1
 w=1
 break}t=B.haU(d)
@@ -495,12 +495,12 @@ w=1
 break}s=C.n
 r=t
 w=3
-return A.b(B.b0_(e),$async$c5f)
+return A.b(B.b0_(e),$async$c5g)
 case 3:u=s.D(r-h,0,t)
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$c5f,v)},
+return A.i($async$c5g,v)},
 VR(d,e,f,g,h,i,j,k,l){var w=0,v=A.j(x.y),u,t
 var $async$VR=A.e(function(m,n){if(m===1)return A.f(n,v)
 for(;;)switch(w){case 0:w=3
@@ -511,32 +511,32 @@ w=1
 break}if(e.e==null){u=!1
 w=1
 break}w=4
-return A.b(A.cp(null,null,!0,null,new B.c5d(t),e,null,!0,!0,x.y),$async$VR)
+return A.b(A.cp(null,null,!0,null,new B.c5e(t),e,null,!0,!0,x.y),$async$VR)
 case 4:if(n!==!0||e.e==null){u=!1
 w=1
-break}u=B.aq5(d,e,i,j,k,l)
+break}u=B.aq6(d,e,i,j,k,l)
 w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$VR,v)},
-c59:function c59(){},
 c5a:function c5a(){},
-c5d:function c5d(d){this.a=d},
-c5b:function c5b(d){this.a=d},
+c5b:function c5b(){},
+c5e:function c5e(d){this.a=d},
 c5c:function c5c(d){this.a=d},
+c5d:function c5d(d){this.a=d},
 hrm(d){var w=d.h(0,"apps"),v=x.f
-if(v.b(w))return J.oQ(w,new B.c5w(),x.N,x.z)
+if(v.b(w))return J.oQ(w,new B.c5x(),x.N,x.z)
 if(v.b(d.h(0,"project"))){v=d.h(0,"projectId")
 return A.J([J.l(v==null?"legacy":v),d],x.N,x.z)}return A.S(x.N,x.z)},
-aq3(){var w=0,v=A.j(x.h),u,t=2,s=[],r,q,p,o,n,m
-var $async$aq3=A.e(function(d,e){if(d===1){s.push(e)
+aq4(){var w=0,v=A.j(x.h),u,t=2,s=[],r,q,p,o,n,m
+var $async$aq4=A.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:w=3
-return A.b(A.cg(),$async$aq3)
+return A.b(A.cg(),$async$aq4)
 case 3:if(!e){u=null
 w=1
 break}t=5
 w=8
-return A.b(A.fr("ngmy_app_studio_cloud_slot",null,!1,C.bP),$async$aq3)
+return A.b(A.fr("ngmy_app_studio_cloud_slot",null,!1,C.bP),$async$aq4)
 case 8:r=e
 if(r==null){u=null
 w=1
@@ -563,13 +563,13 @@ case 4:w=2
 break
 case 7:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$aq3,v)},
+return A.i($async$aq4,v)},
 b08(d){var w=0,v=A.j(x.C),u,t,s,r,q
 var $async$b08=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0){u=A.aS(x.N)
 w=1
 break}w=3
-return A.b(B.aq3(),$async$b08)
+return A.b(B.aq4(),$async$b08)
 case 3:t=f
 if(t==null){u=A.aS(x.N)
 w=1
@@ -592,7 +592,7 @@ case 3:if(!a1||C.a.i(d).length===0){u=null
 w=1
 break}t=5
 w=8
-return A.b(B.aq3(),$async$b07)
+return A.b(B.aq4(),$async$b07)
 case 8:r=a1
 if(r==null){u=null
 w=1
@@ -609,7 +609,7 @@ w=1
 break}n=J.t(o,"project")
 if(!j.b(n)){u=null
 w=1
-break}m=A.a7T(A.a4(n,i,h))
+break}m=A.a7U(A.a4(n,i,h))
 l=J.t(o,"runtimeData")
 j=j.b(l)?A.a4(l,i,h):C.cz
 u=new B.Oi(m,j)
@@ -632,10 +632,10 @@ break
 case 7:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$b07,v)},
-a7U(d){var w=0,v=A.j(x.Y),u,t,s,r,q,p,o
-var $async$a7U=A.e(function(e,f){if(e===1)return A.f(f,v)
+a7V(d){var w=0,v=A.j(x.Y),u,t,s,r,q,p,o
+var $async$a7V=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.b08(d),$async$a7U)
+return A.b(B.b08(d),$async$a7V)
 case 3:o=f
 if(o.gar(o)){u=A.a([],x.o)
 w=1
@@ -643,15 +643,15 @@ break}t=A.a([],x.o)
 s=o.gad(o)
 case 4:if(!s.A()){w=5
 break}w=6
-return A.b(B.b07(d,s.gN(s)),$async$a7U)
+return A.b(B.b07(d,s.gN(s)),$async$a7V)
 case 6:r=f
 if(r==null){w=4
 break}q=r.a
 w=7
-return A.b(A.apY(q.a,r.b),$async$a7U)
+return A.b(A.apZ(q.a,r.b),$async$a7V)
 case 7:p=q.bfT(C.a.i(d.toLowerCase()),new A.Y(Date.now(),0,!1).ac().al())
 w=8
-return A.b(B.xw(d,p),$async$a7U)
+return A.b(B.xw(d,p),$async$a7V)
 case 8:t.push(p)
 w=4
 break
@@ -659,16 +659,16 @@ case 5:u=t
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$a7U,v)},
-c5w:function c5w(){},
+return A.i($async$a7V,v)},
+c5x:function c5x(){},
 hWi(d){var w,v,u,t,s,r,q,p=d.h(0,"project"),o=x.f
 if(o.b(p))try{s=x.N
 r=x.z
-w=A.a7T(A.a4(p,s,r))
+w=A.a7U(A.a4(p,s,r))
 v=d.h(0,"runtimeData")
 o=o.b(v)?A.a4(v,s,r):C.cz
 return new B.Oi(w,o)}catch(q){u=A.ac(q)
-$.am.$1("[app bundle fromMap project] "+A.v(u))}if(x.j.b(d.h(0,"screens"))&&d.h(0,"name")!=null)try{o=A.a7T(d)
+$.am.$1("[app bundle fromMap project] "+A.v(u))}if(x.j.b(d.h(0,"screens"))&&d.h(0,"name")!=null)try{o=A.a7U(d)
 return new B.Oi(o,C.cz)}catch(q){t=A.ac(q)
 $.am.$1("[app bundle fromMap flat] "+A.v(t))}return null},
 hWj(d){var w,v,u,t,s
@@ -694,7 +694,7 @@ return A.b(A.b04(t).qm(),$async$aRV)
 case 3:s=B
 r=d
 w=4
-return A.b(B.c5k(t),$async$aRV)
+return A.b(B.c5l(t),$async$aRV)
 case 4:u=new s.Oi(r,f)
 w=1
 break
@@ -709,7 +709,7 @@ r=d.Q
 r=C.a.i(r).length!==0?r:d.b
 t=A.af("[^\\w\\-.]+",!0,!1,!1,!1)
 t=A.aE(r,t,"_")
-u=B.hii(A.aeH(A.J(["ngmyAppBundle",1,"exportedAt",new A.Y(Date.now(),0,!1).ac().al(),"project",s.a.fz(),"runtimeData",s.b],x.N,x.z),null,"  "),t.toLowerCase()+".ngmy.json")
+u=B.hii(A.aeI(A.J(["ngmyAppBundle",1,"exportedAt",new A.Y(Date.now(),0,!1).ac().al(),"project",s.a.fz(),"runtimeData",s.b],x.N,x.z),null,"  "),t.toLowerCase()+".ngmy.json")
 w=1
 break
 case 1:return A.h(u,v)}})
@@ -721,7 +721,7 @@ if(m==null){u=null
 w=1
 break}t=4
 w=7
-return A.b(A.apY(m.a.a,m.b),$async$aSl)
+return A.b(A.apZ(m.a.a,m.b),$async$aSl)
 case 7:t=2
 w=6
 break
@@ -794,16 +794,16 @@ break
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$aQV,v)},
-ahD(){var w=0,v=A.j(x.T),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g
-var $async$ahD=A.e(function(d,e){if(d===1){s.push(e)
+ahE(){var w=0,v=A.j(x.T),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g
+var $async$ahE=A.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b($.zL.co().Nn(!1,D.dvC,C.wW,!0),$async$ahD)
+return A.b($.zL.co().Nn(!1,D.dvD,C.wW,!0),$async$ahE)
 case 7:r=e
 w=r!=null&&J.cM(r.a)?8:9
 break
 case 8:w=10
-return A.b(B.aQV(J.eD(r.a)),$async$ahD)
+return A.b(B.aQV(J.eD(r.a)),$async$ahE)
 case 10:q=e
 if(q!=null&&C.a.i(q).length!==0){u=q
 w=1
@@ -820,7 +820,7 @@ case 3:w=2
 break
 case 6:t=12
 w=15
-return A.b(A.Mi(),$async$ahD)
+return A.b(A.Mi(),$async$ahE)
 case 15:o=e
 if(o!=null&&C.a.i(o).length!==0){u=o
 w=1
@@ -837,7 +837,7 @@ case 11:w=2
 break
 case 14:t=17
 w=20
-return A.b($.zL.co().apC(!1,C.a2K,!0),$async$ahD)
+return A.b($.zL.co().apC(!1,C.a2K,!0),$async$ahE)
 case 20:m=e
 if(m==null||J.ca(m.a)){u=null
 w=1
@@ -862,22 +862,22 @@ case 16:w=2
 break
 case 19:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$ahD,v)},
-aj1(d){return B.isD(d)},
+return A.i($async$ahE,v)},
+aj2(d){return B.isD(d)},
 isD(d){var w=0,v=A.j(x.b2),u,t=2,s=[],r,q,p,o,n,m,l,k,j
-var $async$aj1=A.e(function(e,f){if(e===1){s.push(f)
+var $async$aj2=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(B.ahD(),$async$aj1)
+return A.b(B.ahE(),$async$aj2)
 case 7:r=f
-if(r==null||C.a.i(r).length===0){u=D.dQB
+if(r==null||C.a.i(r).length===0){u=D.dQC
 w=1
-break}if(!B.hrb(r)){u=D.dQA
+break}if(!B.hrb(r)){u=D.dQB
 w=1
 break}w=8
-return A.b(B.aSl(d,r),$async$aj1)
+return A.b(B.aSl(d,r),$async$aj2)
 case 8:q=f
-if(q==null){u=D.dQz
+if(q==null){u=D.dQA
 w=1
 break}u=new B.Fp(q,null)
 w=1
@@ -895,12 +895,12 @@ w=1
 break}$.am.$1("[app bundle import] LateInit: "+A.v(p))
 t=10
 w=13
-return A.b(A.Mi(),$async$aj1)
+return A.b(A.Mi(),$async$aj2)
 case 13:n=f
 w=n!=null&&C.a.i(n).length!==0&&B.hrb(n)?14:15
 break
 case 14:w=16
-return A.b(B.aSl(d,n),$async$aj1)
+return A.b(B.aSl(d,n),$async$aj2)
 case 16:m=f
 if(m!=null){u=new B.Fp(m,null)
 w=1
@@ -913,7 +913,7 @@ w=12
 break
 case 9:w=3
 break
-case 12:u=D.dQC
+case 12:u=D.dQD
 w=1
 break
 w=6
@@ -922,7 +922,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$aj1,v)},
+return A.i($async$aj2,v)},
 Oi:function Oi(d,e){this.a=d
 this.b=e},
 Fp:function Fp(d,e){this.a=d
@@ -935,7 +935,7 @@ _.e=f
 _.a=g},
 hGv(){return new A.O(F.Jg,new B.fNE(),x.k).aJ(0,", ")},
 fNE:function fNE(){},
-aSp(d){var w,v,u=E.aj9(d)
+aSp(d){var w,v,u=E.aja(d)
 if(u==null)return A.a([],x.t)
 w=u.h(0,"children")
 if(!x.j.b(w))return A.a([],x.t)
@@ -943,7 +943,7 @@ v=J.cJ(w,x.f)
 v=A.ct(v,new B.fTe(),v.$ti.k("K.E"),x.P)
 v=A.A(v,A.a0(v).k("K.E"))
 return v},
-aja(d,e){var w,v,u,t=E.aj9(d)
+ajb(d,e){var w,v,u,t=E.aja(d)
 if(t==null){t=x.z
 t=A.J(["type","column"],t,t)}w=x.N
 v=x.z
@@ -954,14 +954,14 @@ t=A.dC(d.d,w,v)
 t.n(0,"layout",u)
 return d.cPr(t,C.io)},
 hke(d){var w,v,u,t,s,r,q,p,o,n
-if(E.aj9(d)!=null)return d
+if(E.aja(d)!=null)return d
 switch(d.c.a){case 1:w=x.t
 v=A.a([],w)
 u=d.d.h(0,"items")
 if(x.j.b(u))for(t=J.aJ(u),s=x.f,r=x.N,q=x.z;t.A();){p=t.gN(t)
 if(s.b(p))v.push(A.a4(p,r,q))}t=x.N
 s=x.z
-return B.aja(d,A.a([A.J(["type","text","text",d.b,"style","title"],t,s),A.J(["type","menuGrid","columns",2,"items",v],t,s)],w))
+return B.ajb(d,A.a([A.J(["type","text","text",d.b,"style","title"],t,s),A.J(["type","menuGrid","columns",2,"items",v],t,s)],w))
 case 0:w=d.d
 t=w.h(0,"heroEmoji")
 t=J.l(t==null?"\u2728":t)
@@ -972,12 +972,12 @@ s=A.J(["type","hero","emoji",t,"title",d.b,"subtitle",J.l(s==null?"":s)],r,q)
 t=w.h(0,"buttonLabel")
 t=J.l(t==null?"Get started":t)
 w=w.h(0,"buttonTargetScreenId")
-return B.aja(d,A.a([s,A.J(["type","button","label",t,"target",J.l(w==null?"":w)],r,q)],x.t))
+return B.ajb(d,A.a([s,A.J(["type","button","label",t,"target",J.l(w==null?"":w)],r,q)],x.t))
 case 2:w=x.N
 t=x.z
 s=A.J(["type","text","text",d.b,"style","title"],w,t)
 r=d.d.h(0,"body")
-return B.aja(d,A.a([s,A.J(["type","text","text",J.l(r==null?"":r),"style","subtitle"],w,t)],x.t))
+return B.ajb(d,A.a([s,A.J(["type","text","text",J.l(r==null?"":r),"style","subtitle"],w,t)],x.t))
 case 3:w=x.N
 t=x.z
 s=A.a([A.J(["type","text","text",d.b,"style","title"],w,t)],x.t)
@@ -988,10 +988,10 @@ o=r.h(0,"fields")
 n=r.h(0,"submitLabel")
 n=J.l(n==null?"Submit":n)
 r=r.h(0,"successMessage")
-s.push(A.J(["type","form","collection",q,"fields",o,"submitLabel",n,"successMessage",J.l(r==null?"Saved!":r)],w,t))}return B.aja(d,s)
+s.push(A.J(["type","form","collection",q,"fields",o,"submitLabel",n,"successMessage",J.l(r==null?"Saved!":r)],w,t))}return B.ajb(d,s)
 default:w=x.N
 t=x.z
-return B.aja(d,A.a([A.J(["type","text","text",d.b,"style","title"],w,t),A.J(["type","text","text","Tap + Add widget below to build this screen.","style","subtitle"],w,t)],x.t))}},
+return B.ajb(d,A.a([A.J(["type","text","text",d.b,"style","title"],w,t),A.J(["type","text","text","Tap + Add widget below to build this screen.","style","subtitle"],w,t)],x.t))}},
 hI0(d,e){var w,v,u,t,s,r="https://example.com",q=e.length!==0?C.d.gH(e).a:""
 switch(d){case"button":return A.J(["type","button","label","Continue","target",q,"action","navigate","large",!0],x.N,x.z)
 case"outlined_button":return A.J(["type","outlined_button","label","Learn more","target",q],x.N,x.z)
@@ -1074,7 +1074,7 @@ case"video":return"Video"
 case"dark_mode":return"Dark mode toggle"
 default:return d.length===0?"Text":d[0].toUpperCase()+C.a.aX(d,1)}},
 fTe:function fTe(){},
-aq1:function aq1(d,e,f,g,h,i,j,k,l,m,n,o,p,q){var _=this
+aq2:function aq2(d,e,f,g,h,i,j,k,l,m,n,o,p,q){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -1149,7 +1149,7 @@ this.b=e
 this.c=f},
 dKi:function dKi(d){this.a=d},
 dKj:function dKj(){},
-bgR:function bgR(d,e,f,g,h,i){var _=this
+bgS:function bgS(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -1159,7 +1159,7 @@ _.a=i},
 Lk:function Lk(d,e,f){this.c=d
 this.d=e
 this.a=f},
-ah5:function ah5(d,e,f,g,h,i,j,k,l,m){var _=this
+ah6:function ah6(d,e,f,g,h,i,j,k,l,m){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -1173,12 +1173,12 @@ _.a=m},
 fmb:function fmb(d){this.a=d},
 fma:function fma(d,e){this.a=d
 this.b=e},
-bqW:function bqW(d,e,f){this.c=d
+bqX:function bqX(d,e,f){this.c=d
 this.e=e
 this.a=f},
 f1T:function f1T(d,e){this.a=d
 this.b=e},
-byO:function byO(d,e,f,g){var _=this
+byP:function byP(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -1186,7 +1186,7 @@ _.a=g},
 fmd:function fmd(d){this.a=d},
 fmc:function fmc(d,e){this.a=d
 this.b=e},
-adf:function adf(d,e,f){this.c=d
+adg:function adg(d,e,f){this.c=d
 this.d=e
 this.a=f},
 cIk:function cIk(d){this.a=d},
@@ -1194,13 +1194,13 @@ cIl:function cIl(d,e){this.a=d
 this.b=e},
 cIj:function cIj(d,e){this.a=d
 this.b=e},
-boA:function boA(d,e,f,g,h){var _=this
+boB:function boB(d,e,f,g,h){var _=this
 _.d=d
 _.e=e
 _.f=f
 _.r=g
 _.a=h},
-a2S:function a2S(d,e,f,g,h,i,j,k,l,m,n,o,p,q){var _=this
+a2T:function a2T(d,e,f,g,h,i,j,k,l,m,n,o,p,q){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -1315,7 +1315,7 @@ fm7:function fm7(d){this.a=d},
 aCF:function aCF(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bi4:function bi4(){this.d=$
+bi5:function bi5(){this.d=$
 this.c=this.a=null},
 dlo:function dlo(d,e){this.a=d
 this.b=e},
@@ -1335,7 +1335,7 @@ _.c=d
 _.d=e
 _.e=f
 _.a=g},
-blj:function blj(){this.d=$
+blk:function blk(){this.d=$
 this.c=this.a=null},
 dyt:function dyt(d,e){this.a=d
 this.b=e},
@@ -1359,17 +1359,17 @@ dyq:function dyq(d,e){this.a=d
 this.b=e},
 dyz:function dyz(d){this.a=d},
 dyp:function dyp(d){this.a=d},
-a3s(d,e){return B.iio(d,e)},
+a3t(d,e){return B.iio(d,e)},
 iio(d,e){var w=0,v=A.j(x.H),u=1,t=[],s,r,q,p,o
-var $async$a3s=A.e(function(f,g){if(f===1){t.push(g)
+var $async$a3t=A.e(function(f,g){if(f===1){t.push(g)
 w=u}for(;;)switch(w){case 0:u=3
 w=6
-return A.b(A.aB(),$async$a3s)
+return A.b(A.aB(),$async$a3t)
 case 6:s=g
 q=J.b9(e,new B.fBs(),x.P)
 q=A.A(q,q.$ti.k("ak.E"))
 w=7
-return A.b(s.aE("String",d,C.S.au(q,null)),$async$a3s)
+return A.b(s.aE("String",d,C.S.au(q,null)),$async$a3t)
 case 7:u=1
 w=5
 break
@@ -1383,7 +1383,7 @@ case 2:w=1
 break
 case 5:return A.h(null,v)
 case 1:return A.f(t.at(-1),v)}})
-return A.i($async$a3s,v)},
+return A.i($async$a3t,v)},
 aSs(d){return B.iry(d)},
 iry(d){var w=0,v=A.j(x.Y),u,t=2,s=[],r,q,p,o,n,m,l
 var $async$aSs=A.e(function(e,f){if(e===1){s.push(f)
@@ -1472,7 +1472,7 @@ w=r.length!==0?11:12
 break
 case 11:p.bq(s,new B.fQA(e))
 w=13
-return A.b(B.a3s("ngmy_app_builder_published_local",s),$async$Sx)
+return A.b(B.a3t("ngmy_app_builder_published_local",s),$async$Sx)
 case 13:p=r.length,u=0
 case 14:if(!(u<r.length)){w=16
 break}t=C.a.i(r[u].Q)
@@ -1521,7 +1521,7 @@ s=J.cL(u)
 s.bq(u,new B.fY_(t))
 s.cf(u,0,t)
 w=3
-return A.b(B.a3s("ngmy_app_builder_review_queue_local",u),$async$aSR)
+return A.b(B.a3t("ngmy_app_builder_review_queue_local",u),$async$aSR)
 case 3:w=4
 return A.b(B.xw(e,t),$async$aSR)
 case 4:return A.h(null,v)}})
@@ -1544,22 +1544,22 @@ p=J.cL(s)
 p.bq(s,new B.fVL(t))
 p.cf(s,0,t)
 w=5
-return A.b(B.a3s("ngmy_app_builder_published_local",s),$async$HI)
+return A.b(B.a3t("ngmy_app_builder_published_local",s),$async$HI)
 case 5:w=6
 return A.b(A.LJ("ngmy_app_builder_review_queue_local"),$async$HI)
 case 6:r=h
 J.mS(r,new B.fVM(t))
 w=7
-return A.b(B.a3s("ngmy_app_builder_review_queue_local",r),$async$HI)
+return A.b(B.a3t("ngmy_app_builder_review_queue_local",r),$async$HI)
 case 7:w=8
 return A.b(B.xw(e,t),$async$HI)
 case 8:w=9
-return A.b(A.a3Y(t),$async$HI)
+return A.b(A.a3Z(t),$async$HI)
 case 9:w=10
 return A.b(B.Oj(t),$async$HI)
 case 10:q=h
 if(q!=null)$.am.$1("[app builder] cloud publish "+t.Q+": "+q)
-u=new A.bru(q,t)
+u=new A.brv(q,t)
 w=1
 break
 case 1:return A.h(u,v)}})
@@ -1576,7 +1576,7 @@ fY_:function fY_(d){this.a=d},
 fVK:function fVK(d){this.a=d},
 fVL:function fVL(d){this.a=d},
 fVM:function fVM(d){this.a=d},
-n7(d,e,f,g,h,i,j){return new B.a7V(h,i,e)},
+n7(d,e,f,g,h,i,j){return new B.a7W(h,i,e)},
 nz(d,e,f,g,h,i,j){var w=new A.Y(Date.now(),0,!1).ac().al(),v=Date.now(),u=C.a.i(d.toLowerCase()),t=i.length!==0?i:"\u2728"
 return A.Fq(t,w,"",C.vs,"app_"+v,e,u,"",null,null,h,"",j,"",C.tD,f,g,w)},
 di(d,e,f,g,h){var w=A.S(x.N,x.z)
@@ -1586,7 +1586,7 @@ w.n(0,"layout",f)
 return new A.ib(d,e,C.io,w)},
 nB(d){var w=x.N
 return A.J(["type","column","children",A.a([A.J(["type","text","text","Settings","style","title"],w,w),A.J(["type","switch","setting","dark_mode","label","Dark mode","subtitle","Light when off","default",!1],w,x.K),A.J(["type","button","label","Back home","target",d],w,w)],x.J)],w,x.z)},
-a7V:function a7V(d,e,f){this.a=d
+a7W:function a7W(d,e,f){this.a=d
 this.b=e
 this.r=f},
 fKk:function fKk(){},
@@ -1679,7 +1679,7 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$h6K,v)},
-Y4:function Y4(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t){var _=this
+Y5:function Y5(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -1720,7 +1720,7 @@ this.b=e},
 eV1:function eV1(d,e){this.a=d
 this.b=e},
 eV2:function eV2(d){this.a=d},
-bnU:function bnU(d){this.a=d},
+bnV:function bnV(d){this.a=d},
 h6L:function h6L(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s){var _=this
 _.a=d
 _.b=e
@@ -1738,7 +1738,7 @@ _.as=p
 _.at=q
 _.ax=r
 _.ay=s},
-aq2:function aq2(d,e,f,g,h,i,j,k,l,m,n,o){var _=this
+aq3:function aq3(d,e,f,g,h,i,j,k,l,m,n,o){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -1783,11 +1783,11 @@ _.d=g
 _.e=h},
 yk:function yk(d,e){this.a=d
 this.b=e},
-b4c:function b4c(d,e){this.a=d
-this.b=e},
 b4d:function b4d(d,e){this.a=d
 this.b=e},
-aq4:function aq4(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,a0,a1,a2,a3,a4,a5,a6){var _=this
+b4e:function b4e(d,e){this.a=d
+this.b=e},
+aq5:function aq5(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,a0,a1,a2,a3,a4,a5,a6){var _=this
 _.c=d
 _.d=e
 _.f=f
@@ -1954,8 +1954,8 @@ this.b=e},
 dLT:function dLT(d,e){this.a=d
 this.b=e},
 dLS:function dLS(d){this.a=d},
-biA:function biA(d){this.a=d},
-c5y(d){var w=d.ee
+biB:function biB(d){this.a=d},
+c5z(d){var w=d.ee
 if(w>=0)return w
 return 3},
 haU(d){var w=d.eT
@@ -1965,12 +1965,12 @@ hro(d){var w=d.eI
 if(w>=0)return C.n.M(w)
 return 1},
 hrn(d){var w=d.es,v=x.N
-v=w.j5(w,new B.c5x(),v,v)
+v=w.j5(w,new B.c5y(),v,v)
 return v},
 hrp(d,e){var w,v,u=C.a.i(e.toLowerCase())
-if(u.length===0)return B.c5y(d)<=0
+if(u.length===0)return B.c5z(d)<=0
 w=B.hrn(d).h(0,u)
-if(w==null||w.length===0)return B.c5y(d)<=0
+if(w==null||w.length===0)return B.c5z(d)<=0
 v=A.bm(w)
 return v!=null&&v.ca(new A.Y(Date.now(),0,!1))},
 hWq(d,e){var w,v,u,t,s=C.a.i(e.toLowerCase())
@@ -1982,9 +1982,9 @@ u=A.bm(w==null?"":w)
 t=u!=null&&u.ca(new A.Y(Date.now(),0,!1))?u:new A.Y(Date.now(),0,!1)
 v.n(0,s,t.bO(A.dF(30,0,0,0,0,0).a).ac().al())
 d.es=v},
-aq5(d,e,f,g,h,i){var w=0,v=A.j(x.y),u,t,s,r,q,p,o,n,m
-var $async$aq5=A.e(function(j,k){if(j===1)return A.f(k,v)
-for(;;)switch(w){case 0:m=B.c5y(d)
+aq6(d,e,f,g,h,i){var w=0,v=A.j(x.y),u,t,s,r,q,p,o,n,m
+var $async$aq6=A.e(function(j,k){if(j===1)return A.f(k,v)
+for(;;)switch(w){case 0:m=B.c5z(d)
 if(!(m<=0)){t=i.gd4()
 t=B.hrp(d,t)}else t=!0
 if(t){u=!0
@@ -1998,37 +1998,37 @@ o=q===1
 n=o?"":"s"
 o=o?"":"s"
 w=3
-return A.b(A.asX(m,d,e,"Unlock unlimited Bolt AI for 30 days ($"+t+"/month). Build any app with AI \u2014 no prompt cap, create more than "+p+" AI app"+n+". Free tier: "+r+" prompts and "+p+" AI-built app"+o+".",f,"Bolt AI \u2014 monthly",i),$async$aq5)
+return A.b(A.asX(m,d,e,"Unlock unlimited Bolt AI for 30 days ($"+t+"/month). Build any app with AI \u2014 no prompt cap, create more than "+p+" AI app"+n+". Free tier: "+r+" prompts and "+p+" AI-built app"+o+".",f,"Bolt AI \u2014 monthly",i),$async$aq6)
 case 3:if(!k){u=!1
 w=1
 break}B.hWq(d,s)
 w=4
-return A.b(B.b00(s),$async$aq5)
+return A.b(B.b00(s),$async$aq6)
 case 4:g.$0()
 w=5
-return A.b(h.$0(),$async$aq5)
+return A.b(h.$0(),$async$aq6)
 case 5:u=!0
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$aq5,v)},
-c5x:function c5x(){},
+return A.i($async$aq6,v)},
+c5y:function c5y(){},
 b09:function b09(d,e,f){this.c=d
 this.d=e
 this.a=f},
-hp0(d,e,f,g,h){return new A.Uy(e,h,null,d,f,g,!1,C.hNe,null,null)},
+hp0(d,e,f,g,h){return new A.Uy(e,h,null,d,f,g,!1,C.hNf,null,null)},
 hra(d,e){var w,v=C.a.i(d.toLowerCase())
 if(C.a.i(e==null?"new":e).length===0)w="new"
 else{e.toString
 w=C.a.i(e)}return"ngmy_bolt_chat_"+v+"_"+w},
-c5h(d,e){return B.hWe(d,e)},
+c5i(d,e){return B.hWe(d,e)},
 hWe(d,a0){var w=0,v=A.j(x.x),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e
-var $async$c5h=A.e(function(a1,a2){if(a1===1){s.push(a2)
+var $async$c5i=A.e(function(a1,a2){if(a1===1){s.push(a2)
 w=t}for(;;)switch(w){case 0:if(C.a.i(d).length===0||C.a.i(a0).length===0){u=A.a([],x.m)
 w=1
 break}t=4
 w=7
-return A.b(A.aB(),$async$c5h)
+return A.b(A.aB(),$async$c5i)
 case 7:r=a2
 j=C.a.i(d.toLowerCase())
 q=A.b_(J.t(r.a,"ngmy_bolt_chat_"+j+"_"+a0))
@@ -2069,7 +2069,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$c5h,v)},
+return A.i($async$c5i,v)},
 b03(d,e,f){return B.hWg(d,e,f)},
 hWg(d,e,f){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n
 var $async$b03=A.e(function(g,h){if(g===1){s.push(h)
@@ -2118,14 +2118,14 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$b01,v)},
-c5g(d,e){return B.hWd(d,e)},
+c5h(d,e){return B.hWd(d,e)},
 hWd(d,a0){var w=0,v=A.j(x.x),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e
-var $async$c5g=A.e(function(a1,a2){if(a1===1){s.push(a2)
+var $async$c5h=A.e(function(a1,a2){if(a1===1){s.push(a2)
 w=t}for(;;)switch(w){case 0:if(C.a.i(d).length===0){u=A.a([],x.m)
 w=1
 break}t=4
 w=7
-return A.b(A.aB(),$async$c5g)
+return A.b(A.aB(),$async$c5h)
 case 7:r=a2
 j=B.hra(d,a0)
 q=A.b_(J.t(r.a,j))
@@ -2166,7 +2166,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$c5g,v)},
+return A.i($async$c5h,v)},
 b02(d,e,f){return B.hWf(d,e,f)},
 hWf(d,e,f){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n
 var $async$b02=A.e(function(g,h){if(g===1){s.push(h)
@@ -2193,11 +2193,11 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$b02,v)},
-c5k(d){var w=0,v=A.j(x.P),u,t,s,r,q,p
-var $async$c5k=A.e(function(e,f){if(e===1)return A.f(f,v)
+c5l(d){var w=0,v=A.j(x.P),u,t,s,r,q,p
+var $async$c5l=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:p=A.b04(d)
 w=3
-return A.b(p.qm(),$async$c5k)
+return A.b(p.qm(),$async$c5l)
 case 3:t=x.a5
 s=t.a(p.b.h(0,"collections"))
 if(s==null){s=x.z
@@ -2209,7 +2209,7 @@ u=A.J(["collections",s,"settings",A.a4(t==null?A.S(q,q):t,r,q)],r,q)
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$c5k,v)},
+return A.i($async$c5l,v)},
 hii(d,e){var w=0,v=A.j(x.N),u,t,s,r,q
 var $async$hii=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:s=A.af("[^\\w\\-.]+",!0,!1,!1,!1)
@@ -2248,7 +2248,7 @@ case 4:w="Custom API"
 break
 default:w=null}return w},
 hrf(d){var w=new A.Y(Date.now(),0,!1).ac().al(),v=x.N,u=x.m,t=x.z
-return A.Fq("",w,"",C.vs,"app_"+Date.now(),"My New App",C.a.i(d.toLowerCase()),"",null,null,A.a([A.b06("menu","home","Welcome"),new A.ib("menu","Main Menu",C.aLH,A.J(["items",A.a([A.J(["label","About","targetScreenId","about","icon","info"],v,v),A.J(["label","Contact","targetScreenId","contact","icon","mail"],v,v)],u)],v,t)),D.dQI,new A.ib("contact","Contact",C.aLI,A.J(["fields",A.a([A.J(["id","name","label","Your name","type","text"],v,v),A.J(["id","message","label","Message","type","text"],v,v)],u),"submitLabel","Send","successMessage","Thanks! We received your message."],v,t))],x.X),"",C.cz,"",C.tD,"Built with NGMY App Builder",4284704497,w)},
+return A.Fq("",w,"",C.vs,"app_"+Date.now(),"My New App",C.a.i(d.toLowerCase()),"",null,null,A.a([A.b06("menu","home","Welcome"),new A.ib("menu","Main Menu",C.aLH,A.J(["items",A.a([A.J(["label","About","targetScreenId","about","icon","info"],v,v),A.J(["label","Contact","targetScreenId","contact","icon","mail"],v,v)],u)],v,t)),D.dQJ,new A.ib("contact","Contact",C.aLI,A.J(["fields",A.a([A.J(["id","name","label","Your name","type","text"],v,v),A.J(["id","message","label","Message","type","text"],v,v)],u),"submitLabel","Send","successMessage","Thanks! We received your message."],v,t))],x.X),"",C.cz,"",C.tD,"Built with NGMY App Builder",4284704497,w)},
 hjN(d,e){var w=0,v=A.j(x.y),u,t,s
 var $async$hjN=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:s=C.a.i(d)
@@ -2261,17 +2261,17 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$hjN,v)},
-aq6(){var w=0,v=A.j(x.h),u,t=2,s=[],r,q,p,o
-var $async$aq6=A.e(function(d,e){if(d===1){s.push(e)
+aq7(){var w=0,v=A.j(x.h),u,t=2,s=[],r,q,p,o
+var $async$aq7=A.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:w=3
-return A.b(A.cg(),$async$aq6)
+return A.b(A.cg(),$async$aq7)
 case 3:if(!e){u=null
 w=1
 break}w=4
-return A.b(A.m3(C.bP),$async$aq6)
+return A.b(A.m3(C.bP),$async$aq7)
 case 4:t=6
 w=9
-return A.b(A.fr("ngmy_app_studio_published_registry",null,!1,C.bP),$async$aq6)
+return A.b(A.fr("ngmy_app_studio_published_registry",null,!1,C.bP),$async$aq7)
 case 9:q=e
 u=q
 w=1
@@ -2283,7 +2283,7 @@ case 6:t=5
 o=s.pop()
 r=A.ac(o)
 $.am.$1("[published registry] supabase fetch: "+A.v(r))
-q=A.aq7()
+q=A.aq8()
 u=q
 w=1
 break
@@ -2293,7 +2293,7 @@ case 5:w=2
 break
 case 8:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$aq6,v)},
+return A.i($async$aq7,v)},
 Oj(d){return B.hWr(d)},
 hWr(d){var w=0,v=A.j(x.T),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f
 var $async$Oj=A.e(function(e,a0){if(e===1){s.push(a0)
@@ -2324,7 +2324,7 @@ break
 case 11:t=10
 g=s.pop()
 w=15
-return A.b(A.aq7(),$async$Oj)
+return A.b(A.aq8(),$async$Oj)
 case 15:j=a0
 o=j
 if(o!=null)q=o
@@ -2332,7 +2332,7 @@ w=13
 break
 case 10:w=6
 break
-case 13:n=A.c5z(q)
+case 13:n=A.c5A(q)
 J.aN(n,h,A.J(["project",r.a.fz(),"runtimeData",r.b,"publishedAt",new A.Y(Date.now(),0,!1).ac().al(),"projectId",r.a.a,"ownerEmail",C.a.i(r.a.d.toLowerCase())],l,x.K))
 J.aN(q,"apps",n)
 J.aN(q,"savedAt",new A.Y(Date.now(),0,!1).ac().al())
@@ -2370,10 +2370,10 @@ break}w=4
 return A.b(A.m3(C.bP),$async$VW)
 case 4:t=6
 w=9
-return A.b(B.aq6(),$async$VW)
+return A.b(B.aq7(),$async$VW)
 case 9:r=f
 if(r==null){w=1
-break}q=A.c5z(r)
+break}q=A.c5A(r)
 if(!J.m5(q,n)){w=1
 break}J.fI(q,n)
 J.aN(r,"apps",q)
@@ -2394,24 +2394,24 @@ break
 case 8:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$VW,v)},
-Xf(d,e,f,g){return B.i_D(d,e,f,g)},
+Xg(d,e,f,g){return B.i_D(d,e,f,g)},
 i_D(d,e,a0,a1){var w=0,v=A.j(x.T),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f
-var $async$Xf=A.e(function(a2,a3){if(a2===1){s.push(a3)
+var $async$Xg=A.e(function(a2,a3){if(a2===1){s.push(a3)
 w=t}for(;;)switch(w){case 0:h=C.a.i(a1).toLowerCase()
 if(J.aa(h)===0){u="Invoice needs a link slug before publishing."
 w=1
 break}w=3
-return A.b(A.cg(),$async$Xf)
+return A.b(A.cg(),$async$Xg)
 case 3:if(!a3){u="No internet \u2014 publish again when online so the link works for customers."
 w=1
 break}w=4
-return A.b(A.m3(C.bP),$async$Xf)
+return A.b(A.m3(C.bP),$async$Xg)
 case 4:t=6
 m=x.N
 r=A.S(m,x.z)
 t=10
 w=13
-return A.b(A.fr("ngmy_invoice_publish_registry",null,!1,C.bP),$async$Xf)
+return A.b(A.fr("ngmy_invoice_publish_registry",null,!1,C.bP),$async$Xg)
 case 13:q=a3
 if(q!=null)r=q
 t=6
@@ -2420,7 +2420,7 @@ break
 case 10:t=9
 g=s.pop()
 w=14
-return A.b(A.asE(),$async$Xf)
+return A.b(A.asE(),$async$Xg)
 case 14:k=a3
 p=k
 if(p!=null)r=p
@@ -2435,7 +2435,7 @@ J.aN(o,h,A.J(["data",e,"publishedAt",j,"expiresAt",i,"createdByEmail",C.a.i(d.to
 J.aN(r,"invoices",o)
 J.aN(r,"savedAt",new A.Y(Date.now(),0,!1).ac().al())
 w=15
-return A.b(A.iQ("ngmy_invoice_publish_registry",r,!1,!1,C.d3,null),$async$Xf)
+return A.b(A.iQ("ngmy_invoice_publish_registry",r,!1,!1,C.d3,null),$async$Xg)
 case 15:u=null
 w=1
 break
@@ -2455,20 +2455,20 @@ case 5:w=2
 break
 case 8:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$Xf,v)},
-a9j(d){return B.i_E(d)},
+return A.i($async$Xg,v)},
+a9k(d){return B.i_E(d)},
 i_E(d){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n,m
-var $async$a9j=A.e(function(e,f){if(e===1){s.push(f)
+var $async$a9k=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:n=C.a.i(d).toLowerCase()
 if(J.aa(n)===0){w=1
 break}w=3
-return A.b(A.cg(),$async$a9j)
+return A.b(A.cg(),$async$a9k)
 case 3:if(!f){w=1
 break}w=4
-return A.b(A.m3(C.bP),$async$a9j)
+return A.b(A.m3(C.bP),$async$a9k)
 case 4:t=6
 w=9
-return A.b(A.a9i(),$async$a9j)
+return A.b(A.a9j(),$async$a9k)
 case 9:r=f
 if(r==null){w=1
 break}q=A.cis(r)
@@ -2477,7 +2477,7 @@ break}J.fI(q,n)
 J.aN(r,"invoices",q)
 J.aN(r,"savedAt",new A.Y(Date.now(),0,!1).ac().al())
 w=10
-return A.b(A.iQ("ngmy_invoice_publish_registry",r,!1,!1,C.d3,null),$async$a9j)
+return A.b(A.iQ("ngmy_invoice_publish_registry",r,!1,!1,C.d3,null),$async$a9k)
 case 10:t=2
 w=8
 break
@@ -2491,7 +2491,7 @@ case 5:w=2
 break
 case 8:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$a9j,v)}},D,N,A_,A0
+return A.i($async$a9k,v)}},D,N,A_,A0
 J=c[1]
 A=c[0]
 C=c[2]
@@ -2520,7 +2520,7 @@ D=c[71]
 N=c[84]
 A_=c[51]
 A0=c[82]
-B.apK.prototype={
+B.apL.prototype={
 S(){var w=$.aA()
 return new B.aEU(new A.aw(C.az,w),new A.aw(C.az,w),new A.aw(C.az,w),new A.aw(C.az,w),new A.aw(C.az,w),new A.aw(C.az,w),new A.cA(null,x.B),C.a0Y,A.a([],x.t))}}
 B.aEU.prototype={
@@ -2560,7 +2560,7 @@ var $async$EV=A.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:q.l(new B.dHn(q))
 t=4
 w=7
-return A.b(A.bP(C.jW,null,x.z),$async$EV)
+return A.b(A.bO(C.jW,null,x.z),$async$EV)
 case 7:w=8
 return A.b($.aU.glU(),$async$EV)
 case 8:j=$.aU.aB$.x.h(0,q.z)
@@ -2608,7 +2608,7 @@ case 2:return A.f(s.at(-1),v)}})
 return A.i($async$EV,v)},
 JS(){var w=0,v=A.j(x.H),u,t=this,s,r,q,p,o,n,m,l
 var $async$JS=A.e(function(d,e){if(d===1)return A.f(e,v)
-for(;;)switch(w){case 0:if(C.a.i(t.e.a.a).length===0||C.a.i(t.r.a.a).length===0){t.c.L(x.q).f.T(D.fDL)
+for(;;)switch(w){case 0:if(C.a.i(t.e.a.a).length===0||C.a.i(t.r.a.a).length===0){t.c.L(x.q).f.T(D.fDM)
 w=1
 break}t.l(new B.dHv(t))
 s=t.b6b()
@@ -2616,7 +2616,7 @@ t.l(new B.dHw(t,s))
 r="inv-"+C.n.fP(Date.now(),36)+C.n.fP(C.n.F(1000*Date.now(),8191),36)
 q=t.Q==null?null:new A.Y(Date.now(),0,!1).bO(t.Q.a)
 w=3
-return A.b(B.Xf(t.a.c,s,q,r),$async$JS)
+return A.b(B.Xg(t.a.c,s,q,r),$async$JS)
 case 3:p=e
 if(t.c==null){w=1
 break}t.l(new B.dHx(t))
@@ -2649,7 +2649,7 @@ r=J.l(s==null?"":s)
 w=r.length!==0?2:3
 break
 case 2:w=4
-return A.b(B.a9j(r),$async$Tv)
+return A.b(B.a9k(r),$async$Tv)
 case 4:case 3:t=t.h(d,"id")
 w=5
 return A.b(M.aRB(J.l(t==null?"":t)),$async$Tv)
@@ -2676,7 +2676,7 @@ o=g.y
 n=g.af4(o,"Text shown under the QR (optional \u2014 link itself stays hidden)")
 m=g.Q
 l=x.e
-l=A.A(new A.O(D.dkT,new B.dHG(),l),l.k("ak.E"))
+l=A.A(new A.O(D.dkU,new B.dHG(),l),l.k("ak.E"))
 m=A.E(A.oi(D.c6x,C.cq,m,!1,l,f,new B.dHH(g),C.dp,f,x.W),1)
 l=g.as?f:g.gc8P()
 g.a.toString
@@ -2693,7 +2693,7 @@ l=A.B(A.a([l,C.b6,A.eh(i,f,A.c(m?"Downloading\u2026":"Download",f,f,f,f,f,f,f,f,
 j=g.d
 g.a.toString
 o=C.a.i(o.a.a)
-w=A.a([D.h9N,C.at,w,C.bI,v,C.Q,new A.a6(f,88,u,f),C.ay,t,s,r,q,p,n,C.aO,k,C.ee,l,C.Y,new A.dS(A.hiR(!1,o.length===0?f:o,e,!1,j,C.bm),g.z),C.abE,A.c("Published invoices on this device",f,f,f,f,f,f,A.n(f,f,C.c.j(0.7),f,f,f,f,f,f,f,f,12,f,f,C.P,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),C.Q],h)
+w=A.a([D.h9O,C.at,w,C.bI,v,C.Q,new A.a6(f,88,u,f),C.ay,t,s,r,q,p,n,C.aO,k,C.ee,l,C.Y,new A.dS(A.hiR(!1,o.length===0?f:o,e,!1,j,C.bm),g.z),C.abE,A.c("Published invoices on this device",f,f,f,f,f,f,A.n(f,f,C.c.j(0.7),f,f,f,f,f,f,f,f,12,f,f,C.P,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),C.Q],h)
 if(g.ay.length===0)w.push(A.c("None yet.",f,f,f,f,f,f,A.n(f,f,C.c.j(0.4),f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),f,f,f))
 v=g.ay
 C.d.u(w,new A.O(v,new B.dHI(g,d),A.U(v).k("O<1,w>")))
@@ -2703,7 +2703,7 @@ return new A.C(C.d7,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aR(),d,w,w,w,w,w,2,A.bC(w,new A.b
 af4(d,e){return this.ayV(d,e,null,1)},
 c8O(d,e,f){return this.ayV(d,e,null,f)},
 c8N(d,e,f){return this.ayV(d,e,f,1)}}
-B.apX.prototype={
+B.apY.prototype={
 S(){var w=x.o
 return new B.aF2(A.a([],w),A.a([],w),A.aS(x.N))}}
 B.aF2.prototype={
@@ -2719,7 +2719,7 @@ w=2
 return A.b(B.b08(u.gnn()),$async$pV)
 case 2:u.w=e
 w=3
-return A.b(B.a7U(u.gnn()),$async$pV)
+return A.b(B.a7V(u.gnn()),$async$pV)
 case 3:t=e
 w=4
 return A.b(B.aSs(u.gnn()),$async$pV)
@@ -2793,7 +2793,7 @@ r=A.SZ(s.b)
 w=7
 return A.b(B.xw(t.gnn(),r),$async$zD)
 case 7:w=8
-return A.b(A.a3Y(r),$async$zD)
+return A.b(A.a3Z(r),$async$zD)
 case 8:w=9
 return A.b(t.YX(r),$async$zD)
 case 9:p=t.c
@@ -2809,7 +2809,7 @@ case 5:w=11
 return A.b(B.aSR(p,t.gnn(),d),$async$zD)
 case 11:p=t.c
 if(p==null){w=1
-break}p.L(x.q).f.T(D.fAs)
+break}p.L(x.q).f.T(D.fAt)
 case 4:w=12
 return A.b(t.pV(),$async$zD)
 case 12:case 1:return A.h(u,v)}})
@@ -2843,7 +2843,7 @@ return A.i($async$YX,v)},
 Zy(){var w=0,v=A.j(x.H),u,t=this,s,r,q
 var $async$Zy=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.aj1(t.gnn()),$async$Zy)
+return A.b(B.aj2(t.gnn()),$async$Zy)
 case 3:r=e
 q=t.c
 if(q==null){w=1
@@ -2876,7 +2876,7 @@ l=m.d
 k=m.c
 j=x.F
 w=3
-return A.b(A.iy(s,new B.aq1(q,r,p,e,o,n,l,k,k.w,d.a,m.r,m.e,m.f,null),!1,"NgmyAppScreenEditorPage",j),$async$RN)
+return A.b(A.iy(s,new B.aq2(q,r,p,e,o,n,l,k,k.w,d.a,m.r,m.e,m.f,null),!1,"NgmyAppScreenEditorPage",j),$async$RN)
 case 3:i=g
 if(i==null||t.c==null){w=1
 break}s=A.A(r,j)
@@ -2892,7 +2892,7 @@ return A.i($async$RN,v)},
 ahk(){var w=0,v=A.j(x.H),u,t=this,s
 var $async$ahk=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:s=t.x
-if(s==null){t.c.L(x.q).f.T(D.fCY)
+if(s==null){t.c.L(x.q).f.T(D.fCZ)
 w=1
 break}w=3
 return A.b(t.a3N(s),$async$ahk)
@@ -2904,10 +2904,10 @@ var $async$a3N=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:s={}
 r=d.ax
 q=$.aA()
-p=new A.aw(new A.bh(r.b,C.b7,C.aN),q)
-o=new A.aw(new A.bh(r.c,C.b7,C.aN),q)
-n=new A.aw(new A.bh(r.d,C.b7,C.aN),q)
-m=new A.aw(new A.bh(r.e,C.b7,C.aN),q)
+p=new A.aw(new A.bi(r.b,C.b7,C.aN),q)
+o=new A.aw(new A.bi(r.c,C.b7,C.aN),q)
+n=new A.aw(new A.bi(r.d,C.b7,C.aN),q)
+m=new A.aw(new A.bi(r.e,C.b7,C.aN),q)
 s.a=r.a
 s.b=d
 t=u.c
@@ -2925,7 +2925,7 @@ m.V$=0
 w=3
 return A.b(B.xw(u.gnn(),s.b),$async$a3N)
 case 3:if(u.c!=null){u.l(new B.dJq(s,u))
-u.c.L(x.q).f.T(D.fzS)}return A.h(null,v)}})
+u.c.L(x.q).f.T(D.fzT)}return A.h(null,v)}})
 return A.i($async$a3N,v)},
 C(d){var w,v,u,t,s,r,q,p,o,n=this
 A.Q(d)
@@ -2939,7 +2939,7 @@ r=n.x
 q=n.a.c.w
 p=n.gatg()
 o=n.a
-return new B.aq4(w,u,t,s,r,q,p,o.d,o.c,new B.dJt(d),new B.dJu(n),n.gbN0(),n.gcJe(),n.gc2n(),new B.dJv(n,d),new B.dJw(),new B.dJx(n),new B.dJy(n),new B.dJz(n),n.gch4(),n.gcw2(),n.gbT0(),n.gbPk(),o.r,o.e,o.f,null)}}
+return new B.aq5(w,u,t,s,r,q,p,o.d,o.c,new B.dJt(d),new B.dJu(n),n.gbN0(),n.gcJe(),n.gc2n(),new B.dJv(n,d),new B.dJw(),new B.dJx(n),new B.dJy(n),new B.dJz(n),n.gch4(),n.gcw2(),n.gbT0(),n.gbPk(),o.r,o.e,o.f,null)}}
 B.t0.prototype={}
 B.Oi.prototype={}
 B.Fp.prototype={
@@ -2955,14 +2955,14 @@ t=A.a([new A.ad(0,C.I,A.b1(r.e).j(0.28),C.eI,10)],x.V)
 r=o?A.hb(q,C.A,s,s,C.cp,C.c1,!1,p,!1,s,p):A.c(r.gcRF(),s,s,s,s,s,s,A.n(s,s,s,s,s,s,s,s,s,s,s,this.e,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)
 return A.r(C.A,r,C.ap,s,s,new A.q(v,s,s,u,t,w,C.o),s,p,s,s,s,s,s,p)},
 ga_(d){return this.d}}
-B.aq1.prototype={
+B.aq2.prototype={
 S(){return new B.aF5()},
 gd4(){return this.w}}
 B.aF5.prototype={
 a1(){var w,v=this
 v.a3()
 w=v.e=B.hke(v.a.c)
-v.d=new A.aw(new A.bh(w.b,C.b7,C.aN),$.aA())
+v.d=new A.aw(new A.bi(w.b,C.b7,C.aN),$.aA())
 v.f=B.aSp(w)},
 t(){var w=this.d
 w===$&&A.d()
@@ -2977,7 +2977,7 @@ w=C.a.i(w.a.a)
 v=u.aGF(w.length===0?"Screen":w)
 u=this.f
 u===$&&A.d()
-return B.aja(v,u)},
+return B.ajb(v,u)},
 cw6(){var w,v=this.c
 v.toString
 w=this.XI()
@@ -3106,14 +3106,14 @@ r=C.av.j(h?0.15:0.1)
 q=A.p(14)
 o=m.gbG1()
 n=A.p(14)
-a0=A.a([new B.Lk(a0,h,l),C.Y,new B.byO(i,h,s,l),C.Y,new B.Lk(p,h,l),C.Y,A.aI(!1,C.a4,!0,q,A.aM(!1,n,!0,new A.C(C.bH,A.B(A.a([D.QV,C.bc,A.E(A.x(A.a([A.c("Ask AI about this screen",l,l,l,l,l,l,A.n(l,l,h?C.c:C.bq,l,l,l,l,l,l,l,l,l,l,l,C.F,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),A.c("Tell Bolt how buttons should work or how text should read",l,l,l,l,l,l,A.n(l,l,f,l,l,l,l,l,l,l,l,12,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)],t),C.B,l,C.e,C.j,0,C.p),1),A.W(C.eT,f,l,l,l,l)],t),C.m,l,C.e,C.j,0,l,l),l),l,!0,l,l,l,l,l,l,l,l,l,l,l,o,l,l,l,l,l,l,l),C.f,r,0,l,l,l,l,l,C.aj),C.ad,A.B(A.a([A.c("Widgets on this screen",l,l,l,l,l,l,A.n(l,l,e,l,l,l,l,l,l,l,l,14,l,l,C.F,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),C.b6,A.c(""+m.f.length,l,l,l,l,l,l,A.n(l,l,i,l,l,l,l,l,l,l,l,13,l,l,C.P,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)],t),C.m,l,C.e,C.j,0,l,l),C.Q],t)
+a0=A.a([new B.Lk(a0,h,l),C.Y,new B.byP(i,h,s,l),C.Y,new B.Lk(p,h,l),C.Y,A.aI(!1,C.a4,!0,q,A.aM(!1,n,!0,new A.C(C.bH,A.B(A.a([D.QV,C.bc,A.E(A.x(A.a([A.c("Ask AI about this screen",l,l,l,l,l,l,A.n(l,l,h?C.c:C.bq,l,l,l,l,l,l,l,l,l,l,l,C.F,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),A.c("Tell Bolt how buttons should work or how text should read",l,l,l,l,l,l,A.n(l,l,f,l,l,l,l,l,l,l,l,12,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)],t),C.B,l,C.e,C.j,0,C.p),1),A.W(C.eT,f,l,l,l,l)],t),C.m,l,C.e,C.j,0,l,l),l),l,!0,l,l,l,l,l,l,l,l,l,l,l,o,l,l,l,l,l,l,l),C.f,r,0,l,l,l,l,l,C.aj),C.ad,A.B(A.a([A.c("Widgets on this screen",l,l,l,l,l,l,A.n(l,l,e,l,l,l,l,l,l,l,l,14,l,l,C.F,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),C.b6,A.c(""+m.f.length,l,l,l,l,l,l,A.n(l,l,i,l,l,l,l,l,l,l,l,13,l,l,C.P,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)],t),C.m,l,C.e,C.j,0,l,l),C.Q],t)
 if(m.f.length===0)a0.push(K.aWD(new B.dKv(h,i,f),l,new B.dKw(m),l,l,l,w))
 else a0.push(K.aWD(new B.dKx(m,i,h),l,new B.dKy(m),l,l,l,w))
 a0.push(C.ad)
-a0.push(new B.bqW(i,s,l))
-a0=A.bo(!0,A.x(A.a([new B.bgR(i,"Drag & drop editor",a2,new B.dKz(a3),m.gcw5(),l),A.E(new B.b09(A.cj(a0,l,l,new A.R(12,12,12,u),l,l,C.ah,!1),h,l),1)],t),C.m,l,C.e,C.j,0,C.p),!0,!1,C.af,!0,!0)
+a0.push(new B.bqX(i,s,l))
+a0=A.bo(!0,A.x(A.a([new B.bgS(i,"Drag & drop editor",a2,new B.dKz(a3),m.gcw5(),l),A.E(new B.b09(A.cj(a0,l,l,new A.R(12,12,12,u),l,l,C.ah,!1),h,l),1)],t),C.m,l,C.e,C.j,0,C.p),!0,!1,C.af,!0,!0)
 a2=m.gcit()
-return A.cc(l,g,a0,l,!1,!1,a1?A.x(A.a([B.hp0(C.av,C.DB,k,o,"Ask AI"),C.Y,B.hp0(i,D.QS,j,a2,"Add widget")],t),C.dA,l,C.e,C.O,0,C.p):A.x(A.a([A.aXp(C.av,l,k,C.DB,D.hdC,o),C.Y,A.aXp(i,l,j,D.QS,D.h2F,a2)],t),C.dA,l,C.e,C.O,0,C.p),l)},
+return A.cc(l,g,a0,l,!1,!1,a1?A.x(A.a([B.hp0(C.av,C.DB,k,o,"Ask AI"),C.Y,B.hp0(i,D.QS,j,a2,"Add widget")],t),C.dA,l,C.e,C.O,0,C.p):A.x(A.a([A.aXp(C.av,l,k,C.DB,D.hdD,o),C.Y,A.aXp(i,l,j,D.QS,D.h2G,a2)],t),C.dA,l,C.e,C.O,0,C.p),l)},
 cK7(d){var w,v,u,t,s,r,q="collection",p=J.a2(d),o=p.h(d,"type"),n=J.l(o==null?"":o)
 switch(n){case"button":case"outlined_button":o=p.h(d,"label")
 w=J.l(o==null?"Button":o)
@@ -3145,13 +3145,13 @@ return J.l(p==null?"Text":p)
 case"stat":p=p.h(d,q)
 return"Stat \xb7 "+A.v(p==null?"":p)
 default:return B.Mo(n)}}}
-B.bgR.prototype={
+B.bgS.prototype={
 C(d){var w=this,v=null,u=w.c,t=A.a([u,u.j(0.85)],x.O),s=A.a([new A.ad(0,C.I,u.j(0.25),C.cZ,12)],x.V),r=x.p
 return A.r(v,A.B(A.a([A.aK(v,v,v,v,D.bZs,v,v,v,w.f,v,v,v,v,v,v),A.E(A.x(A.a([A.c(w.d,v,v,v,v,v,v,C.Wp,v,v,v),A.c(w.e,v,v,v,v,v,v,A.n(v,v,C.c.j(0.9),v,v,v,v,v,v,v,v,12,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],r),C.B,v,C.e,C.j,0,C.p),1),A.bS(T.Ff,v,w.r,A.br(C.c,v,v,v,u,v,G.anR,v,v,v,v,v))],r),C.m,v,C.e,C.j,0,v,v),C.f,v,v,new A.q(v,v,v,Y.af5,s,new A.ab(C.a5,C.a9,C.x,t,v,v),C.o),v,v,v,v,D.bKn,v,v,v)}}
 B.Lk.prototype={
 C(d){var w=null,v=this.d,u=v?C.bu:C.c,t=A.p(16)
 return A.r(w,this.c,C.f,w,w,new A.q(u,w,A.M(v?C.dq:C.qx,C.r,1),t,w,w,C.o),w,w,w,w,C.bR,w,w,1/0)}}
-B.ah5.prototype={
+B.ah6.prototype={
 gc8Z(){switch(this.d){case"button":case"outlined_button":return D.aqL
 case"form":return D.asN
 case"dataList":return D.aqf
@@ -3173,28 +3173,28 @@ m=A.c(B.Mo(v.d),u,u,u,u,u,u,A.n(u,u,m,u,u,u,u,u,u,u,u,11,u,u,C.P,u,u,!0,u,u,u,u,
 l=x.p
 w=new A.C(C.cw,A.aI(!1,C.a4,!0,r,A.aM(!1,q,!0,A.r(u,A.B(A.a([new A.awF(n,v.c,!0,u),C.aa,k,C.ar,A.E(A.x(A.a([m,A.c(v.e,u,2,C.a2,u,u,u,A.n(u,u,t?C.ae:C.mN,u,u,u,u,u,u,u,u,13,u,u,u,u,u,!0,u,u,u,u,u,u,u,u),u,u,u)],l),C.B,u,C.e,C.j,0,C.p),1),A.aK(C.av,u,u,u,D.c_J,u,u,u,v.x,u,u,u,u,"Ask AI to update this widget",u),A.aK(u,u,u,u,A.W(C.wZ,C.GS,u,u,u,20),u,u,u,v.y,u,u,u,u,u,u)],l),C.m,u,C.e,C.j,0,u,u),C.f,u,u,new A.q(u,u,o,p,u,u,C.o),u,u,u,u,C.ek,u,u,u),u,!0,u,u,u,u,u,u,u,u,u,u,u,v.w,u,u,u,u,u,u,u),C.f,s,0,u,u,u,u,u,C.aj),u)
 return K.aWD(new B.fma(v,w),u,new B.fmb(v),u,u,u,x.N)}}
-B.bqW.prototype={
+B.bqX.prototype={
 C(d){var w,v,u,t,s=null,r=A.a([],x.p)
 for(w=this.c,v=0;v<11;++v){u={}
-t=D.daK[v]
+t=D.daL[v]
 u.a=null
 u.a=t.a
 t=A.c(t.b,s,s,s,s,s,s,C.nf,s,s,s)
 r.push(A.mB(A.W(C.zn,w,s,s,s,16),s,s,t,s,new B.f1T(u,this),s,s,s,s))}return A.bY(C.bE,r,C.bp,s,8,8)}}
-B.byO.prototype={
+B.byP.prototype={
 C(d){var w=null,v=this.d,u=v?C.aR:C.i1
-return new B.Lk(A.x(A.a([A.c("Widget tools",w,w,w,w,w,w,A.n(w,w,u,w,w,w,w,w,w,w,w,12,w,w,C.P,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),C.at,A.c("Tap to add \xb7 long-press and drag onto the list",w,w,w,w,w,w,A.n(w,w,u,w,w,w,w,w,w,w,w,11,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),C.Y,A.jh(!0,w,w,C.y,D.fyE,new B.fmd(this),B.hJ1(35),w,C.eg,C.ah,!0)],x.p),C.B,w,C.e,C.j,0,C.p),v,w)},
+return new B.Lk(A.x(A.a([A.c("Widget tools",w,w,w,w,w,w,A.n(w,w,u,w,w,w,w,w,w,w,w,12,w,w,C.P,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),C.at,A.c("Tap to add \xb7 long-press and drag onto the list",w,w,w,w,w,w,A.n(w,w,u,w,w,w,w,w,w,w,w,11,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),C.Y,A.jh(!0,w,w,C.y,D.fyF,new B.fmd(this),B.hJ1(35),w,C.eg,C.ah,!0)],x.p),C.B,w,C.e,C.j,0,C.p),v,w)},
 bbr(d,e,f,g){var w=null,v=this.d,u=v?C.aD:C.hv,t=A.p(14),s=A.p(14),r=A.p(14),q=A.M(v?C.bC:C.m4,C.r,1),p=A.W(e,this.c,w,w,w,20)
 return A.fG(A.aI(!1,C.a4,!0,t,A.aM(!1,s,!0,A.r(w,A.x(A.a([p,C.at,A.c(f,w,1,C.a2,w,w,w,A.n(w,w,v?C.ae:C.kK,w,w,w,w,w,w,w,w,8,w,w,C.P,w,w,!0,w,w,w,w,w,w,w,w),C.K,w,w)],x.p),C.m,w,C.bb,C.j,0,C.p),C.f,w,w,new A.q(w,w,q,r,w,w,C.o),w,w,w,w,new A.R(4,6,4,6),w,w,1/0),w,!0,w,w,w,w,w,w,w,w,w,w,w,new B.fmc(this,d),w,w,w,w,w,w,w),C.f,u,0,w,w,w,w,w,C.aj),w,f,w,w,w)}}
-B.adf.prototype={
+B.adg.prototype={
 C(d){var w,v,u,t,s=null,r=A.aH(d,C.c3,x.l).w,q=A.r(s,s,C.f,s,s,new A.q(C.m4,s,s,A.p(2),s,s,C.o),s,4,s,s,s,s,s,40),p=x.p,o=A.B(A.a([A.c("Add widget",s,s,s,s,s,s,A.n(s,s,C.Nh,s,s,s,s,s,s,s,s,18,s,s,C.F,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),C.b6,A.aK(s,s,s,s,C.QU,s,s,s,new B.cIk(d),s,s,s,s,s,s)],p),C.m,s,C.e,C.j,0,s,s),n=A.a([],p)
 for(w=D.aKv.gdT(D.aKv),w=w.gad(w),v=this.c;w.A();){u=w.gN(w)
 t=u.a
-C.d.u(n,A.a([A.c(t,s,s,s,s,s,s,new A.I(!0,v,s,s,s,s,12,C.F,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s),s,s,s),C.Q,A.jh(!0,s,s,C.y,D.fyS,new B.cIl(this,u),B.hJ1(J.aa(u.b)),s,C.eg,C.ah,!0),C.aO],p))}return A.r(s,A.x(A.a([C.Y,q,new A.C(C.ag,o,s),new A.cZ(1,C.cc,A.cj(n,s,s,I.CJ,s,s,C.ah,!1),s)],p),C.m,s,C.e,C.O,0,C.p),C.f,s,new A.aZ(0,1/0,0,r.a.b*0.75),D.baz,s,s,s,s,s,s,s,s)}}
-B.boA.prototype={
+C.d.u(n,A.a([A.c(t,s,s,s,s,s,s,new A.I(!0,v,s,s,s,s,12,C.F,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s),s,s,s),C.Q,A.jh(!0,s,s,C.y,D.fyT,new B.cIl(this,u),B.hJ1(J.aa(u.b)),s,C.eg,C.ah,!0),C.aO],p))}return A.r(s,A.x(A.a([C.Y,q,new A.C(C.ag,o,s),new A.cZ(1,C.cc,A.cj(n,s,s,I.CJ,s,s,C.ah,!1),s)],p),C.m,s,C.e,C.O,0,C.p),C.f,s,new A.aZ(0,1/0,0,r.a.b*0.75),D.baz,s,s,s,s,s,s,s,s)}}
+B.boB.prototype={
 C(d){var w=this,v=null,u=w.f,t=u.j(0.08)
 return A.aI(!1,C.a4,!0,A.p(12),A.aM(!1,A.p(12),!0,new A.C(C.z8,A.x(A.a([A.W(w.e,u,v,v,v,22),C.ak,A.c(w.d,v,2,C.a2,v,v,v,A.n(v,v,C.mN,v,v,v,v,v,v,v,v,10,v,v,C.a7,v,v,!0,v,v,v,v,v,v,v,v),C.K,v,v)],x.p),C.m,v,C.bb,C.j,0,C.p),v),v,!0,v,v,v,v,v,v,v,v,v,v,v,w.r,v,v,v,v,v,v,v),C.f,t,0,v,v,v,v,v,C.aj)}}
-B.a2S.prototype={
+B.a2T.prototype={
 S(){return new B.aLW()},
 gd4(){return this.y}}
 B.aLW.prototype={
@@ -3231,7 +3231,7 @@ n=s.d
 m=t.d
 m===$&&A.d()
 w=5
-return A.b(B.bFj(s.e,q,C.DZ,o,p,n,m),$async$IK)
+return A.b(B.bFk(s.e,q,C.DZ,o,p,n,m),$async$IK)
 case 5:k=e
 if(t.c==null){w=1
 break}s=t.a
@@ -3240,7 +3240,7 @@ break
 case 6:w=8
 return A.b(B.VS(s.y),$async$IK)
 case 8:case 7:s=k.b
-j=E.aj9(s==null?t.a.x:s)
+j=E.aja(s==null?t.a.x:s)
 i=j==null?null:j.h(0,"children")
 if(x.j.b(i)){s=t.a.d
 s=s>=0&&s<J.aa(i)}else s=!1
@@ -3279,14 +3279,14 @@ u=n.d.h(0,j)
 if(J.z(u==null?i:u,"snack")){u=n.d.h(0,"message")
 w.push(n.eY("Snack message",J.l(u==null?"":u),new B.fl6(n)))}u=n.d.h(0,j)
 if(J.z(u==null?i:u,"clear")){u=n.d.h(0,h)
-w.push(n.eY("Collection to clear",J.l(u==null?"":u),new B.flh(n)))}w.push(A.j7(l,l,l,l,l,new B.fls(n),l,l,l,D.h77,J.z(n.d.h(0,"large"),!0)))
+w.push(n.eY("Collection to clear",J.l(u==null?"":u),new B.flh(n)))}w.push(A.j7(l,l,l,l,l,new B.fls(n),l,l,l,D.h78,J.z(n.d.h(0,"large"),!0)))
 C.d.u(v,w)}return v
 case"text":w=n.d
 w===$&&A.d()
 w=w.h(0,"text")
 w=n.akH("Text",J.l(w==null?"":w),new B.flD(n),3)
 v=n.d.h(0,"style")
-return A.a([w,n.Jk(g,J.l(v==null?f:v),D.dD7,new B.flO(n))],x.p)
+return A.a([w,n.Jk(g,J.l(v==null?f:v),D.dD8,new B.flO(n))],x.p)
 case"hero":w=n.d
 w===$&&A.d()
 w=w.h(0,"emoji")
@@ -3318,13 +3318,13 @@ t=n.eY("Empty message",J.l(t==null?"":t),new B.fl4(n))
 s=n.d.h(0,"addLabel")
 s=n.eY("Add button label",J.l(s==null?"Add":s),new B.fl5(n))
 r=n.d.h(0,"addTarget")
-return A.a([w,v,u,t,s,n.aCm("Add button opens",J.l(r==null?"":r),new B.fl7(n),!0),A.j7(l,l,l,l,l,new B.fl8(n),l,l,l,D.hdQ,J.z(n.d.h(0,"allowDelete"),!0))],x.p)
+return A.a([w,v,u,t,s,n.aCm("Add button opens",J.l(r==null?"":r),new B.fl7(n),!0),A.j7(l,l,l,l,l,new B.fl8(n),l,l,l,D.hdR,J.z(n.d.h(0,"allowDelete"),!0))],x.p)
 case"menuGrid":w=n.d
 w===$&&A.d()
 w=w.h(0,"style")
-w=n.Jk(g,J.l(w==null?a6:w),D.dq7,new B.fl9(n))
+w=n.Jk(g,J.l(w==null?a6:w),D.dq8,new B.fl9(n))
 v=n.d.h(0,"columns")
-return A.a([w,n.Jk("Columns",J.l(v==null?2:v),D.d87,new B.fla(n)),C.Q,A.c("Menu items",l,l,l,l,l,l,A.n(l,l,C.kK,l,l,l,l,l,l,l,l,13,l,l,C.P,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),new B.aEi(n.d.h(0,"items"),n.a.e,new B.flb(n),l)],x.p)
+return A.a([w,n.Jk("Columns",J.l(v==null?2:v),D.d88,new B.fla(n)),C.Q,A.c("Menu items",l,l,l,l,l,l,A.n(l,l,C.kK,l,l,l,l,l,l,l,l,13,l,l,C.P,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),new B.aEi(n.d.h(0,"items"),n.a.e,new B.flb(n),l)],x.p)
 case"switch":w=n.d
 w===$&&A.d()
 w=w.h(0,"setting")
@@ -3332,7 +3332,7 @@ w=n.eY("Setting key",J.l(w==null?"setting":w),new B.flc(n))
 v=n.d.h(0,k)
 v=n.eY(m,J.l(v==null?"":v),new B.fld(n))
 u=n.d.h(0,f)
-return A.a([w,v,n.eY(d,J.l(u==null?"":u),new B.fle(n)),A.j7(l,l,l,l,l,new B.flf(n),l,l,l,D.h0a,!J.z(n.d.h(0,"default"),!1))],x.p)
+return A.a([w,v,n.eY(d,J.l(u==null?"":u),new B.fle(n)),A.j7(l,l,l,l,l,new B.flf(n),l,l,l,D.h0b,!J.z(n.d.h(0,"default"),!1))],x.p)
 case"stat":w=n.d
 w===$&&A.d()
 w=w.h(0,h)
@@ -3365,7 +3365,7 @@ w=n.eY("Places collection",J.l(w==null?"places":w),new B.flp(n))
 v=n.d.h(0,a4)
 v=n.eY(a3,J.l(v==null?a5:v),new B.flq(n))
 u=n.d.h(0,a7)
-return A.a([w,v,n.eY("Map height (px)",J.l(u==null?240:u),new B.flr(n)),A.j7(l,l,l,l,l,new B.flt(n),l,D.h3s,l,D.h1g,!J.z(n.d.h(0,"inApp"),!1))],x.p)
+return A.a([w,v,n.eY("Map height (px)",J.l(u==null?240:u),new B.flr(n)),A.j7(l,l,l,l,l,new B.flt(n),l,D.h3t,l,D.h1h,!J.z(n.d.h(0,"inApp"),!1))],x.p)
 case"reelFeed":w=n.d
 w===$&&A.d()
 w=w.h(0,h)
@@ -3387,7 +3387,7 @@ w===$&&A.d()
 w=w.h(0,h)
 w=n.eY("Save to collection",J.l(w==null?a8:w),new B.flz(n))
 v=n.d.h(0,"mode")
-v=n.Jk("Mode",J.l(v==null?"reel":v),D.dBK,new B.flA(n))
+v=n.Jk("Mode",J.l(v==null?"reel":v),D.dBL,new B.flA(n))
 u=n.d.h(0,a1)
 return A.a([w,v,n.eY("After post go to screen ID",J.l(u==null?"":u),new B.flB(n))],x.p)
 case"profile":w=n.d
@@ -3441,7 +3441,7 @@ w===$&&A.d()
 w=w.h(0,"text")
 w=n.akH("Banner text",J.l(w==null?"":w),new B.flR(n),3)
 v=n.d.h(0,"variant")
-return A.a([w,n.Jk(g,J.l(v==null?"info":v),D.duI,new B.flS(n))],x.p)
+return A.a([w,n.Jk(g,J.l(v==null?"info":v),D.duJ,new B.flS(n))],x.p)
 case"progress":w=n.d
 w===$&&A.d()
 w=w.h(0,k)
@@ -3474,7 +3474,7 @@ v===$&&A.d()
 w=v.h(0,"items")
 if(!x.j.b(w))return""
 return J.b9(w,new B.fkQ(),x.N).aJ(0,"\n")},
-akH(d,e,f,g){var w=null,v=new A.aw(new A.bh(e,C.b7,C.aN),$.aA())
+akH(d,e,f,g){var w=null,v=new A.aw(new A.bi(e,C.b7,C.aN),$.aA())
 v.suk(A.hx(C.bz,e.length))
 return new A.C(C.ed,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aR(),v,w,w,w,w,w,2,A.bC(w,new A.b7(4,A.p(12),C.dB),w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,d,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,g,w,w,!1,"\u2022",w,f,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),w)},
 eY(d,e,f){return this.akH(d,e,f,1)},
@@ -3498,9 +3498,9 @@ o=p?"":q
 u.push(new A.f0(o,A.c(p||q.length===0?"(none)":C.d.dw(this.a.e,new B.fm5(q),new B.fm6(q)).b,n,n,n,n,n,n,n,n,n,n),C.fJ,n,s))}return new A.C(C.ed,A.oi(w,n,n,!1,u,n,new B.fm7(f),n,v,x.N),n)},
 cxa(d,e,f){return this.aCm(d,e,f,!1)}}
 B.aCF.prototype={
-S(){return new B.bi4()},
+S(){return new B.bi5()},
 nK(d){return this.d.$1(d)}}
-B.bi4.prototype={
+B.bi5.prototype={
 a1(){var w,v,u,t,s,r,q=this
 q.a3()
 w=x.t
@@ -3519,14 +3519,14 @@ w===$&&A.d()
 if(!(p<w.length))break
 w=J.t(w[p],"label")
 w=J.l(w==null?"":w)
-w=A.aQ(t,C.M,!1,t,!0,C.t,t,A.aR(),new A.aw(new A.bh(w,C.b7,C.aN),$.aA()),t,t,t,t,t,2,D.aup,C.y,!0,t,!0,t,!1,t,C.am,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,new B.dlo(u,p),t,t,t,!1,t,t,!1,t,!0,t,C.ag,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.a8,t,C.as,t,t,t,t)
+w=A.aQ(t,C.M,!1,t,!0,C.t,t,A.aR(),new A.aw(new A.bi(w,C.b7,C.aN),$.aA()),t,t,t,t,t,2,D.aup,C.y,!0,t,!0,t,!1,t,C.am,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,new B.dlo(u,p),t,t,t,!1,t,t,!1,t,!0,t,C.ag,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.a8,t,C.as,t,t,t,t)
 v=J.t(u.d[p],"type")
-r.push(new A.C(C.cw,new A.c1(C.aK,C.e,C.j,C.m,t,C.p,t,0,A.a([new A.bz(1,C.b8,w,t),C.aa,A.a6b(t,t,t,t,!1,!1,D.dtr,new B.dlp(u,p),t,t,J.l(v==null?"text":v),q),A.aK(t,t,t,t,D.c3p,t,t,t,new B.dlq(u,p),t,t,t,t,t,t)],s),t),t));++p}r.push(A.iA(D.QS,D.fX0,new B.dlr(u),t))
+r.push(new A.C(C.cw,new A.c1(C.aK,C.e,C.j,C.m,t,C.p,t,0,A.a([new A.bz(1,C.b8,w,t),C.aa,A.a6c(t,t,t,t,!1,!1,D.dts,new B.dlp(u,p),t,t,J.l(v==null?"text":v),q),A.aK(t,t,t,t,D.c3p,t,t,t,new B.dlq(u,p),t,t,t,t,t,t)],s),t),t));++p}r.push(A.iA(D.QS,D.fX1,new B.dlr(u),t))
 return A.x(r,C.m,t,C.e,C.j,0,C.p)}}
 B.aEi.prototype={
-S(){return new B.blj()},
+S(){return new B.blk()},
 nK(d){return this.e.$1(d)}}
-B.blj.prototype={
+B.blk.prototype={
 a1(){var w,v,u,t,s,r=this
 r.a3()
 r.d=A.a([],x.t)
@@ -3548,10 +3548,10 @@ if(!(g<w.length))break
 w=J.t(w[g],"label")
 w=J.l(w==null?"":w)
 v=$.aA()
-w=A.aQ(m,C.M,!1,m,!0,C.t,m,A.aR(),new A.aw(new A.bh(w,C.b7,C.aN),v),m,m,m,m,m,2,D.aup,C.y,!0,m,!0,m,!1,m,C.am,m,m,m,m,m,m,m,m,m,1,m,m,!1,"\u2022",m,new B.dyt(n,g),m,m,m,!1,m,m,!1,m,!0,m,C.ag,m,m,m,m,m,m,m,m,m,m,m,m,!0,C.a8,m,C.as,m,m,m,m)
+w=A.aQ(m,C.M,!1,m,!0,C.t,m,A.aR(),new A.aw(new A.bi(w,C.b7,C.aN),v),m,m,m,m,m,2,D.aup,C.y,!0,m,!0,m,!1,m,C.am,m,m,m,m,m,m,m,m,m,1,m,m,!1,"\u2022",m,new B.dyt(n,g),m,m,m,!1,m,m,!1,m,!0,m,C.ag,m,m,m,m,m,m,m,m,m,m,m,m,!0,C.a8,m,C.as,m,m,m,m)
 u=J.t(n.d[g],"emoji")
 u=J.l(u==null?"":u)
-v=A.aQ(m,C.M,!1,m,!0,C.t,m,A.aR(),new A.aw(new A.bh(u,C.b7,C.aN),v),m,m,m,m,m,2,D.c6O,C.y,!0,m,!0,m,!1,m,C.am,m,m,m,m,m,m,m,m,m,1,m,m,!1,"\u2022",m,new B.dyu(n,g),m,m,m,!1,m,m,!1,m,!0,m,C.ag,m,m,m,m,m,m,m,m,m,m,m,m,!0,C.a8,m,C.as,m,m,m,m)
+v=A.aQ(m,C.M,!1,m,!0,C.t,m,A.aR(),new A.aw(new A.bi(u,C.b7,C.aN),v),m,m,m,m,m,2,D.c6O,C.y,!0,m,!0,m,!1,m,C.am,m,m,m,m,m,m,m,m,m,1,m,m,!1,"\u2022",m,new B.dyu(n,g),m,m,m,!1,m,m,!1,m,!0,m,C.ag,m,m,m,m,m,m,m,m,m,m,m,m,!0,C.a8,m,C.as,m,m,m,m)
 u=J.t(n.d[g],"icon")
 t=J.l(u==null?"menu":u).toLowerCase()
 u=C.d.q(D.aFm,t)?t:"menu"
@@ -3565,10 +3565,10 @@ u=q==null?s.h(u,"targetScreenId"):q
 u=J.l(u==null?"":u)}else{u=A.nM(n.a.d)
 u=u==null?m:u.a}s=A.a([],h)
 for(q=n.a.d,p=q.length,r=0;r<q.length;q.length===p||(0,A.H)(q),++r){o=q[r]
-s.push(new A.f0(o.a,A.c(o.b,m,m,m,m,m,m,m,m,m,m),C.fJ,m,i))}k.push(new A.tG(m,m,m,C.cw,new A.C(C.bg,A.x(A.a([w,C.Q,new A.c1(C.aK,C.e,C.j,C.m,m,C.p,m,0,v,m),C.Q,A.oi(D.c6y,m,m,!1,s,m,new B.dyx(n,g),m,u,j),new A.bJ(C.a9,m,m,A.bM(!1,D.fZY,m,m,!0,m,m,m,new B.dyy(n,g),m,m),m)],l),C.m,m,C.e,C.j,0,C.p),m),m));++g}k.push(A.iA(D.QS,D.fYl,new B.dyz(n),m))
+s.push(new A.f0(o.a,A.c(o.b,m,m,m,m,m,m,m,m,m,m),C.fJ,m,i))}k.push(new A.tG(m,m,m,C.cw,new A.C(C.bg,A.x(A.a([w,C.Q,new A.c1(C.aK,C.e,C.j,C.m,m,C.p,m,0,v,m),C.Q,A.oi(D.c6y,m,m,!1,s,m,new B.dyx(n,g),m,u,j),new A.bJ(C.a9,m,m,A.bM(!1,D.fZZ,m,m,!0,m,m,m,new B.dyy(n,g),m,m),m)],l),C.m,m,C.e,C.j,0,C.p),m),m));++g}k.push(A.iA(D.QS,D.fYm,new B.dyz(n),m))
 return A.x(k,C.m,m,C.e,C.j,0,C.p)}}
-B.a7V.prototype={}
-B.Y4.prototype={
+B.a7W.prototype={}
+B.Y5.prototype={
 S(){return new B.aH9(new A.aw(C.az,$.aA()),A.lV(0,null,null),A.a([],x.m))},
 gd4(){return this.y}}
 B.aH9.prototype={
@@ -3583,7 +3583,7 @@ w.aeb()},
 aeb(){var w=0,v=A.j(x.H),u,t=this,s
 var $async$aeb=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.c5h(t.a.y,t.gayY()),$async$aeb)
+return A.b(B.c5i(t.a.y,t.gayY()),$async$aeb)
 case 3:s=e
 if(t.c==null){w=1
 break}t.l(new B.eUT(t,s))
@@ -3629,7 +3629,7 @@ o=t.f
 n=A.U(o).k("X<1>")
 o=A.A(new A.X(o,new B.eUX(),n),n.k("K.E"))
 w=5
-return A.b(B.bFj(r,s,o,k,j,q,p),$async$BB)
+return A.b(B.bFk(r,s,o,k,j,q,p),$async$BB)
 case 5:m=e
 if(t.c==null){w=1
 break}k=t.a
@@ -3672,8 +3672,8 @@ q=A.E(A.aQ(n,C.M,!1,n,!0,C.t,n,A.aR(),o.d,n,n,n,n,n,2,A.bC(n,new A.b7(4,A.p(14),
 p=o.r?n:o.gc9_()
 s.push(new A.C(new A.R(12,4,12,12+m.f.d),A.B(A.a([q,C.aa,A.bS(C.zV,n,p,A.br(C.av,n,n,n,n,n,C.bH,n,C.cA,n,n,n))],r),C.m,n,C.e,C.j,0,n,n),n))
 return A.r(n,A.x(s,C.m,n,C.e,C.j,0,C.p),C.f,n,n,new A.q(v,n,n,C.lx,n,n,C.o),n,t.a.b*0.72,n,n,n,n,n,n)}}
-B.bnU.prototype={}
-B.aq2.prototype={
+B.bnV.prototype={}
+B.aq3.prototype={
 S(){return new B.aF6(new A.aw(C.az,$.aA()),A.lV(0,null,null),A.a([],x.m))},
 apf(d){return this.x.$1(d)},
 gd4(){return this.e}}
@@ -3693,7 +3693,7 @@ a2Q(){var w=0,v=A.j(x.H),u=this,t,s
 var $async$a2Q=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:t=u.a
 w=2
-return A.b(B.c5f(t.f,t.e,t.w),$async$a2Q)
+return A.b(B.c5g(t.f,t.e,t.w),$async$a2Q)
 case 2:s=e
 if(u.c!=null)u.l(new B.dKC(u,s))
 return A.h(null,v)}})
@@ -3703,7 +3703,7 @@ var $async$a_2=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:s=t.a.e
 r=t.r
 w=3
-return A.b(B.c5g(s,r==null?null:r.a),$async$a_2)
+return A.b(B.c5h(s,r==null?null:r.a),$async$a_2)
 case 3:q=e
 if(t.c==null){w=1
 break}if(J.cM(q)){t.l(new B.dKA(t,q))
@@ -3767,7 +3767,7 @@ return A.b(B.xw(k,q),$async$te)
 case 8:w=s==null?9:10
 break
 case 9:w=11
-return A.b(B.apW(t.a.e,t.r.a),$async$te)
+return A.b(B.apX(t.a.e,t.r.a),$async$te)
 case 11:case 10:k=t.a
 k.toString
 s=t.r
@@ -3786,7 +3786,7 @@ return A.b(t.a2Q(),$async$te)
 case 15:w=16
 return A.b(t.RS(),$async$te)
 case 16:w=17
-return A.b(A.bP(C.nD,null,x.H),$async$te)
+return A.b(A.bO(C.nD,null,x.H),$async$te)
 case 17:k=t.e
 s=k.f
 if(s.length!==0){s=C.d.gcZ(s).Q
@@ -3807,17 +3807,17 @@ t=t==null?q:t.b
 if(t==null)t="New app from prompt"
 s=x.p
 t=A.a([v,C.ar,A.E(A.x(A.a([u,A.c(t,q,1,C.a2,q,q,q,A.n(q,q,C.c.j(0.55),q,q,q,q,q,q,q,q,11,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q)],s),C.B,q,C.e,C.j,0,C.p),1)],s)
-if(r.r!=null)t.push(A.bM(!1,D.h3G,q,q,!0,q,q,q,r.gbFQ(),q,q))
+if(r.r!=null)t.push(A.bM(!1,D.h3H,q,q,!0,q,q,q,r.gbFQ(),q,q))
 p=A.a([A.r(q,A.B(t,C.m,q,C.e,C.j,0,q,q),C.f,q,q,new A.q(q,q,new A.bD(C.a1,C.a1,new A.az(w,1,C.r,-1),C.a1),q,q,q,C.o),q,q,q,q,new A.R(o,12,p,8),q,q,q)],s)
 o=r.x
 if(o>=0)p.push(new A.C(C.nH,A.c(""+o+" free AI prompts left",q,q,q,q,q,q,A.n(q,q,C.c.j(0.55),q,q,q,q,q,q,q,q,11,q,q,C.P,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),q))
 o=r.r
-if(o!=null)p.push(new A.C(O.a1C,A.c(""+o.f.length+" screens \xb7 "+o.b,q,q,q,q,q,q,D.fMM,q,q,q),q))
+if(o!=null)p.push(new A.C(O.a1C,A.c(""+o.f.length+" screens \xb7 "+o.b,q,q,q,q,q,q,D.fMN,q,q,q),q))
 o=r.a.as?12:16
 p.push(A.E(A.kn(!0,q,r.e,new B.dKG(r),r.f.length,q,new A.R(o,o,o,o),q,q,!1,!1),1))
 if(r.w)p.push(D.ccr)
 o=x.G
-o=A.A(new A.O(D.dux,new B.dKH(r),o),o.k("ak.E"))
+o=A.A(new A.O(D.duy,new B.dKH(r),o),o.k("ak.E"))
 p.push(new A.a6(q,40,A.cj(o,q,q,C.ew,q,q,C.aK,!1),q))
 o=r.a.as?10:14
 w=A.p(16)
@@ -3829,11 +3829,11 @@ return A.r(q,A.x(p,C.al,q,C.e,C.j,0,C.p),C.f,C.aD,q,q,q,q,q,q,q,q,q,q)}}
 B.JU.prototype={}
 B.yk.prototype={
 a8(){return"NgmyStudioNav."+this.b}}
-B.b4c.prototype={
-a8(){return"NgmyStudioBuildMode."+this.b}}
 B.b4d.prototype={
+a8(){return"NgmyStudioBuildMode."+this.b}}
+B.b4e.prototype={
 a8(){return"NgmyStudioCanvasMode."+this.b}}
-B.aq4.prototype={
+B.aq5.prototype={
 S(){return new B.aF7(D.EA,D.UW,A.a([D.ls],x.L))},
 cYc(d){return this.at.$0()},
 aKa(d){return this.ax.$1(d)},
@@ -3862,11 +3862,11 @@ if(v.ax.length>1){v.l(new B.dL2(v))
 return}w=v.d
 w===$&&A.d()
 if(w!==D.EB){v.l(new B.dL3(v))
-return}v.c.L(x.q).f.T(D.fzg)},
+return}v.c.L(x.q).f.T(D.fzh)},
 bd1(d){if(B.hkb(d)){this.a.cy.$1(d)
 return}this.a.aK4(d)},
 aAB(){var w,v=this,u=v.a.x
-if(u==null){v.c.L(x.q).f.T(D.fBD)
+if(u==null){v.c.L(x.q).f.T(D.fBE)
 return}v.l(new B.dLp(v))
 w=v.a
 w.toString
@@ -3874,7 +3874,7 @@ w.aJZ(u,C.n.D(v.y,0,u.f.length-1))},
 Pb(){var w=0,v=A.j(x.H),u,t=this,s
 var $async$Pb=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:s=t.a.x
-if(s==null){t.c.L(x.q).f.T(D.fAB)
+if(s==null){t.c.L(x.q).f.T(D.fAC)
 w=1
 break}w=3
 return A.b(t.Y4(s),$async$Pb)
@@ -3930,7 +3930,7 @@ return A.b(u.a.cXY(d),$async$a_C)
 case 5:case 3:return A.h(null,v)}})
 return A.i($async$a_C,v)},
 cAN(){var w,v=this,u=v.a.x
-if(u==null||u.f.length===0){v.c.L(x.q).f.T(D.fDT)
+if(u==null||u.f.length===0){v.c.L(x.q).f.T(D.fDU)
 return}w=v.c
 w.toString
 A.bW(C.cq,null,new B.dLJ(v,u),w,!0,!0,!1,null,!1,!1,x.H)},
@@ -3991,7 +3991,7 @@ b_K(d,e,f,g,h){var w=null,v=f?C.cS:C.L,u=A.p(8),t=A.p(8),s=h?8:12,r=h?6:8,q=h?14
 q=A.a([A.W(e,f?C.c:C.aF,w,w,w,q)],p)
 if(!h)C.d.u(q,A.a([C.b9,A.c(d,w,w,w,w,w,w,A.n(w,w,f?C.c:C.aF,w,w,w,w,w,w,w,w,12,w,w,C.P,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],p))
 return A.aI(!1,C.a4,!0,u,A.aM(!1,t,!0,new A.C(new A.R(s,r,s,r),A.B(q,C.m,w,C.e,C.O,0,w,w),w),w,!0,w,w,w,w,w,w,w,w,w,w,w,g,w,w,w,w,w,w,w),C.f,v,0,w,w,w,w,w,C.aj)},
-aZM(d){var w,v,u,t,s=this,r=null,q=A.a([C.de,C.m6.j(0.92)],x.O),p=x.p,o=A.a([D.h29,C.b6],p)
+aZM(d){var w,v,u,t,s=this,r=null,q=A.a([C.de,C.m6.j(0.92)],x.O),p=x.p,o=A.a([D.h2a,C.b6],p)
 if(d)o.push(A.aK(r,r,r,r,C.lL,r,r,r,new B.dL6(s),r,r,r,r,r,r))
 o=A.B(o,C.m,r,C.e,C.j,0,r,r)
 w=s.a.c
@@ -4037,9 +4037,9 @@ return A.aI(!1,C.a4,!0,v,A.aM(!1,u,!0,new A.C(C.tf,A.B(A.a([t,C.bc,A.E(A.c(d,s,s
 bJH(d){var w=this,v=w.d
 v===$&&A.d()
 if(v===D.EB)return w.c82(d)
-if(v===D.aN7&&w.a.y)return new B.apK(w.a.d,null)
+if(v===D.aN7&&w.a.y)return new B.apL(w.a.d,null)
 if(v===D.xB){v=w.a
-return new B.aq2(v.x,v.z,v.d,v.Q,v.as,v.y,new B.dKW(w),v.id,v.k1,v.k2,d,null)}if(w.f===D.a9l)return w.bLf(d)
+return new B.aq3(v.x,v.z,v.d,v.Q,v.as,v.y,new B.dKW(w),v.id,v.k1,v.k2,d,null)}if(w.f===D.a9l)return w.bLf(d)
 return A.ch(new B.dKX(w,d))},
 co3(a1,a2,a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=g.a.x,d=a1?a3*0.88:300,a0=Math.min(d,a3-24)
 d=a1?72:88
@@ -4048,7 +4048,7 @@ if(e==null){d=A.p(a1?28:36)
 v=A.a([new A.ad(0,C.I,C.w.j(0.35),C.fP,24)],x.V)
 u=A.W(C.zI,C.cV,f,f,f,a1?36:48)
 t=x.p
-return A.r(f,A.x(A.a([u,C.ad,A.c("App screen",f,f,f,f,f,f,A.n(f,f,C.cS,f,f,f,f,f,f,f,f,a1?14:16,f,f,C.F,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),C.Q,new A.C(C.hl,A.c("Open a project from My Projects or Templates",f,f,f,f,f,f,A.n(f,f,C.i1,f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),C.K,f,f),f),C.aO,A.bY(C.hb,A.a([A.bS(D.hgL,f,new B.dLs(g),f),A.ec(D.h3A,new B.dLt(g),f)],t),C.bp,f,0,8)],t),C.m,f,C.bb,C.j,0,C.p),C.f,f,f,new A.q(C.c,f,f,d,v,f,C.o),f,w,f,f,f,f,f,a0)}s=g.aPv()
+return A.r(f,A.x(A.a([u,C.ad,A.c("App screen",f,f,f,f,f,f,A.n(f,f,C.cS,f,f,f,f,f,f,f,f,a1?14:16,f,f,C.F,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),C.Q,new A.C(C.hl,A.c("Open a project from My Projects or Templates",f,f,f,f,f,f,A.n(f,f,C.i1,f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),C.K,f,f),f),C.aO,A.bY(C.hb,A.a([A.bS(D.hgM,f,new B.dLs(g),f),A.ec(D.h3B,new B.dLt(g),f)],t),C.bp,f,0,8)],t),C.m,f,C.bb,C.j,0,C.p),C.f,f,f,new A.q(C.c,f,f,d,v,f,C.o),f,w,f,f,f,f,f,a0)}s=g.aPv()
 d=e.f
 r=d[C.n.D(g.y,0,d.length-1)]
 d=A.p(a1?28:36)
@@ -4068,7 +4068,7 @@ n=k==null?l.h(n,"title"):k
 i=J.l(n==null?"":n)
 n=new A.aL(10,10)
 h=new A.az(m===o?C.bm:C.L,2,C.r,-1)
-l=A.a([A.c(j,f,f,f,f,f,f,D.fIh,f,f,f)],t)
+l=A.a([A.c(j,f,f,f,f,f,f,D.fIi,f,f,f)],t)
 if(i.length!==0)C.d.u(l,A.a([C.at,A.c(i,f,2,C.a2,f,f,f,C.aXw,f,f,f)],t))
 p.push(new A.C(C.d7,A.ay(f,A.r(f,A.x(l,C.B,f,C.e,C.j,0,C.p),C.f,f,f,new A.q(C.bN,f,new A.bD(h,h,h,h),new A.bb(n,n,n,n),f,f,C.o),f,f,f,f,C.bg,f,f,f),C.y,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,new B.dLu(g,o),f,f,f,f,f,f,!1,C.a3),f))}if(n===0){n=A.p(12)
 p.push(A.r(C.A,A.c("Tap to edit screen",f,f,f,f,f,f,A.n(f,f,C.i1,f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),C.f,f,f,new A.q(C.j_,f,f,n,f,f,C.o),f,80,f,f,f,f,f,f))}return A.ay(f,A.r(f,A.x(A.a([q,A.E(A.cj(p,f,f,C.bH,f,f,C.ah,!1),1)],t),C.al,f,C.e,C.j,0,C.p),C.ap,f,f,new A.q(C.c,f,v,d,u,f,C.o),f,w,f,f,f,f,f,a0),C.y,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,new B.dLv(g,e),f,f,f,f,f,f,!1,C.a3)},
@@ -4093,15 +4093,15 @@ t=A.a([A.B(A.a([v,C.b6,A.dp(S.a4E,r,A.c(d?"New":"New app",r,r,r,r,r,r,r,r,r,r),u
 if(J.ca(s.a.r))t.push(A.at(new A.C(C.Hv,A.c("No projects yet \u2014 create one or pick a template.",r,r,r,r,r,r,A.n(r,r,C.c.j(0.6),r,r,r,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r),r),r,r,r))
 else C.d.u(t,J.b9(s.a.r,new B.dLn(s),x.c7))
 w=A.cj(t,r,r,new A.R(w,w,w,w),r,r,C.ah,!1)}return A.r(r,w,C.f,C.aD,r,r,r,r,r,r,r,r,r,r)},
-bLf(d){var w=null,v=this.a.x,u=v==null,t=u?"// Open a project to view generated Flutter layout JSON":A.aeH(v.fz(),w,"  "),s=d?10:16,r=A.c("Generated code",w,w,w,w,w,w,A.n(w,w,C.c,w,w,w,w,w,w,w,w,d?14:16,w,w,C.F,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),q=A.iA(D.c52,D.fWC,u?w:new B.dKY(this,t),w),p=x.p
-q=A.B(A.a([r,C.b6,q,A.iA(D.c2m,D.fVZ,u?w:new B.dKZ(this,v),w)],p),C.m,w,C.e,C.j,0,w,w)
+bLf(d){var w=null,v=this.a.x,u=v==null,t=u?"// Open a project to view generated Flutter layout JSON":A.aeI(v.fz(),w,"  "),s=d?10:16,r=A.c("Generated code",w,w,w,w,w,w,A.n(w,w,C.c,w,w,w,w,w,w,w,w,d?14:16,w,w,C.F,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),q=A.iA(D.c52,D.fWD,u?w:new B.dKY(this,t),w),p=x.p
+q=A.B(A.a([r,C.b6,q,A.iA(D.c2m,D.fW_,u?w:new B.dKZ(this,v),w)],p),C.m,w,C.e,C.j,0,w,w)
 return A.r(w,A.x(A.a([q,A.E(A.cf(A.yA(t,A.n(w,w,C.cI,w,w,w,w,w,"monospace",w,w,d?10:11,w,w,w,w,1.4,!0,w,w,w,w,w,w,w,w),w),C.t,w,C.y,w,w,w,w,w,C.ah),1)],p),C.al,w,C.e,C.j,0,C.p),C.f,C.a_,w,w,w,w,w,w,new A.R(s,s,s,s),w,w,w)},
 cvq(){var w,v,u,t,s,r,q,p=this,o=null,n=p.aPv(),m=new A.ij(n,A.U(n).k("ij<1>")),l=m.gdT(m).d1(0)
 if(C.a.i(p.Q).length===0)w=l
 else{m=A.U(l).k("X<1>")
 w=A.A(new A.X(l,new B.dLB(p),m),m.k("K.E"))}m=C.w.j(0.06)
 v=x.p
-u=A.B(A.a([D.h2M,C.b6,A.aK(o,o,o,o,D.bWY,o,o,o,new B.dLC(p),o,o,o,o,o,o)],v),C.m,o,C.e,C.j,0,o,o)
+u=A.B(A.a([D.h2N,C.b6,A.aK(o,o,o,o,D.bWY,o,o,o,new B.dLC(p),o,o,o,o,o,o)],v),C.m,o,C.e,C.j,0,o,o)
 t=A.aQ(o,C.M,!1,o,!0,C.t,o,A.aR(),o,o,o,o,o,o,2,A.bC(o,new A.b7(4,A.p(12),C.a1),o,C.af,o,o,o,o,!0,o,o,o,o,o,o,C.j_,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,"Search",o,o,o,o,o,o,o,o,o,!0,!0,!1,o,C.atY,o,o,o,o,o,o,o,o,o,o,o,o),C.y,!0,o,!0,o,!1,o,C.am,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,new B.dLD(p),o,o,o,!1,o,o,!1,o,!0,o,C.ag,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.a8,o,C.as,o,o,o,o)
 s=A.a([p.cHk("Ennox",!0,0),p.a4v("Componentrd",1),p.a4v("Drag-and-Drop",2)],v)
 for(r=0;r<w.length;++r){q=J.t(w[r].b,"type")
@@ -4141,7 +4141,7 @@ r=A.c(d.a,w,1,C.a2,w,w,w,A.n(w,w,C.c,w,w,w,w,w,w,w,w,e?12:13,w,w,C.F,w,w,!0,w,w,
 q=C.c.j(0.55)
 p=x.p
 return A.aI(!1,C.a4,!0,v,A.aM(!1,u,!0,new A.C(new A.R(t,t,t,t),A.B(A.a([s,C.ar,A.E(A.x(A.a([r,C.cT,A.c(d.b,w,2,C.a2,w,w,w,A.n(w,w,q,w,w,w,w,w,w,w,w,e?10:11,w,w,w,w,1.25,!0,w,w,w,w,w,w,w,w),w,w,w)],p),C.B,w,C.bb,C.j,0,C.p),1)],p),C.B,w,C.e,C.j,0,w,w),w),w,!0,w,w,w,w,w,w,w,w,w,w,w,new B.dLT(this,d),w,w,w,w,w,w,w),C.f,C.cS,0,w,w,w,w,w,C.aj)}}
-B.biA.prototype={
+B.biB.prototype={
 a2(d,e){var w,v,u,t,s
 $.T()
 w=A.L()
@@ -4153,7 +4153,7 @@ aH(d){return!1}}
 B.b09.prototype={
 C(d){var w=null,v=A.p(22),u=this.d,t=u?C.aD:C.c,s=A.M((u?C.c:C.w).j(0.08),C.r,1)
 return A.r(w,this.c,C.ap,w,w,new A.q(t,w,s,v,A.a([new A.ad(0,C.I,C.w.j(u?0.2:0.05),C.cZ,12)],x.V),w,C.o),w,w,w,C.CC,w,w,w,w)}}
-var z=a.updateTypes(["~()","ax<~>()","ax<~>(iX)","~(qV<m>)","ax<~>(a7V)","~(iX)","m(tY)","ib()","~(m)","adf(a_)","a2S(a_)","Lk(a_,ag<m?>,ag<@>)","ah5(a_,G)","Y4(a_)"])
+var z=a.updateTypes(["~()","ax<~>()","ax<~>(iX)","~(qV<m>)","ax<~>(a7W)","~(iX)","m(tY)","ib()","~(m)","adg(a_)","a2T(a_)","Lk(a_,ag<m?>,ag<@>)","ah6(a_,G)","Y5(a_)"])
 B.dHs.prototype={
 $0(){var w=J.dM(this.b,new B.dHr())
 w=A.A(w,w.$ti.k("K.E"))
@@ -4180,7 +4180,7 @@ $S:0}
 B.dHy.prototype={
 $1(d){var w=this,v=null,u=A.c("Share this link \u2014 anyone who opens it can view the invoice and pay, no login needed.",v,v,v,v,v,v,A.n(v,v,C.c.j(0.85),v,v,v,v,v,v,v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),t=w.b,s=A.yA(t,C.jM,v),r=w.c==null?"This link never expires.":"Expires "+B.hAu(w.a.Q)+" from now.",q=x.p
 r=A.x(A.a([u,C.ad,s,C.Q,A.c(r,v,v,v,v,v,v,A.n(v,v,C.c.j(0.5),v,v,v,v,v,v,v,v,12,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],q),C.B,v,C.e,C.O,0,C.p)
-return A.es(A.a([A.bM(!1,D.heT,v,v,!0,v,v,v,new B.dHt(w.a,t,d),v,v),A.bS(C.Bc,v,new B.dHu(d),v)],q),v,v,C.cq,r,v,v,v,v,D.hi1,v)},
+return A.es(A.a([A.bM(!1,D.heU,v,v,!0,v,v,v,new B.dHt(w.a,t,d),v,v),A.bS(C.Bc,v,new B.dHu(d),v)],q),v,v,C.cq,r,v,v,v,v,D.hi2,v)},
 $S:18}
 B.dHt.prototype={
 $0(){A.h0(new A.fS(this.b))
@@ -4249,15 +4249,15 @@ B.dHp.prototype={
 $0(){},
 $S:0}
 B.fxi.prototype={
-$1(d){var w=this,v=null,u=w.a,t=w.b,s=x.p,r=A.a([A.c('"'+u.b+'" is hosted on ngmy.org as its own app. Share this link \u2014 it opens outside NGMY, no login required:',v,v,v,v,v,v,A.n(v,v,C.kK,v,v,v,v,v,v,v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),C.ad,A.yA(t,D.fVd,v),C.Y,A.c("App ID: "+u.Q,v,v,v,v,v,v,C.aY9,v,v,v)],s)
+$1(d){var w=this,v=null,u=w.a,t=w.b,s=x.p,r=A.a([A.c('"'+u.b+'" is hosted on ngmy.org as its own app. Share this link \u2014 it opens outside NGMY, no login required:',v,v,v,v,v,v,A.n(v,v,C.kK,v,v,v,v,v,v,v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),C.ad,A.yA(t,D.fVe,v),C.Y,A.c("App ID: "+u.Q,v,v,v,v,v,v,C.aY9,v,v,v)],s)
 u=u.at
 if(u.length!==0)C.d.u(r,A.a([C.Y,A.c("Google description: "+u,v,v,v,v,v,v,C.nf,v,v,v)],s))
 u=A.x(r,C.B,v,C.e,C.O,0,C.p)
-return A.es(A.a([A.bM(!1,I.WZ,v,v,!0,v,v,v,new B.fxg(t,w.c),v,v),A.bS(D.h4p,v,new B.fxh(d,w.d),v)],s),v,v,v,u,v,v,v,v,D.fWQ,v)},
+return A.es(A.a([A.bM(!1,I.WZ,v,v,!0,v,v,v,new B.fxg(t,w.c),v,v),A.bS(D.h4q,v,new B.fxh(d,w.d),v)],s),v,v,v,u,v,v,v,v,D.fWR,v)},
 $S:18}
 B.fxg.prototype={
 $0(){A.h0(new A.fS(this.a))
-this.b.L(x.q).f.T(D.fA4)},
+this.b.L(x.q).f.T(D.fA5)},
 $S:0}
 B.fxh.prototype={
 $0(){A.a8(this.a,!1).P(null)
@@ -4306,7 +4306,7 @@ u=r.d
 t=r.e
 s=x.p
 o=A.cf(A.x(A.a([A.oi(D.c6R,C.cS,q,!1,n,q,new B.dJl(p,e),C.dp,o,x.a),C.Q,A.aQ(q,C.M,!1,q,!0,C.t,q,A.aR(),w,q,q,q,q,q,2,D.c6P,C.y,!0,q,!0,q,!1,q,C.am,q,q,q,q,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.ag,q,q,q,q,q,q,q,q,q,q,q,C.dp,!0,C.a8,q,C.as,q,q,q,q),A.aQ(q,C.M,!1,q,!0,C.t,q,A.aR(),v,q,q,q,q,q,2,D.c6J,C.y,!0,q,!0,q,!1,q,C.am,q,q,q,q,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.ag,q,q,q,q,q,q,q,q,q,q,q,C.dp,!0,C.a8,q,C.as,q,q,q,q),A.aQ(q,C.M,!1,q,!0,C.t,q,A.aR(),u,q,q,q,q,q,2,D.c70,C.y,!0,q,!0,q,!1,q,C.am,q,q,q,q,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.ag,q,q,q,q,q,q,q,q,q,q,q,C.dp,!0,C.a8,q,C.as,q,q,q,q),A.aQ(q,C.M,!1,q,!0,C.t,q,A.aR(),t,q,q,q,q,q,2,D.c6C,C.y,!0,q,!0,q,!1,q,C.am,q,q,q,q,q,q,q,q,q,2,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.ag,q,q,q,q,q,q,q,q,q,q,q,C.dp,!0,C.a8,q,C.as,q,q,q,q)],s),C.m,q,C.e,C.O,0,C.p),C.t,q,C.y,q,q,q,q,q,C.ah)
-return A.es(A.a([A.bM(!1,C.dF,q,q,!0,q,q,q,new B.dJm(d),q,q),A.bS(C.u1,q,new B.dJn(p,r.f,w,v,u,t,d),q)],s),q,q,C.cq,o,q,q,q,q,D.h4v,q)},
+return A.es(A.a([A.bM(!1,C.dF,q,q,!0,q,q,q,new B.dJm(d),q,q),A.bS(C.u1,q,new B.dJn(p,r.f,w,v,u,t,d),q)],s),q,q,C.cq,o,q,q,q,q,D.h4w,q)},
 $S:219}
 B.dJk.prototype={
 $1(d){var w=null
@@ -4326,7 +4326,7 @@ return null},
 $S:0}
 B.dJn.prototype={
 $0(){var w=this,v=w.a
-v.b=w.b.cO1(new A.apZ(v.a,C.a.i(w.c.a.a),C.a.i(w.d.a.a),C.a.i(w.e.a.a),C.a.i(w.f.a.a)))
+v.b=w.b.cO1(new A.aq_(v.a,C.a.i(w.c.a.a),C.a.i(w.d.a.a),C.a.i(w.e.a.a),C.a.i(w.f.a.a)))
 A.a8(w.r,!1).P(null)},
 $S:0}
 B.dJq.prototype={
@@ -4360,25 +4360,25 @@ B.dJz.prototype={
 $2(d,e){this.a.RN(d,e)
 return null},
 $S:1894}
-B.c59.prototype={
+B.c5a.prototype={
 $1(d){return J.l(d)},
 $S:14}
-B.c5a.prototype={
+B.c5b.prototype={
 $1(d){return d.length!==0},
 $S:3}
-B.c5d.prototype={
+B.c5e.prototype={
 $1(d){var w=null,v=A.c(this.a+"\n\nSubscribe to continue?",w,w,w,w,w,w,w,w,w,w)
-return A.es(A.a([A.bM(!1,C.dF,w,w,!0,w,w,w,new B.c5b(d),w,w),A.bS(D.h9L,w,new B.c5c(d),w)],x.p),w,w,w,v,w,w,w,w,D.fZ0,w)},
+return A.es(A.a([A.bM(!1,C.dF,w,w,!0,w,w,w,new B.c5c(d),w,w),A.bS(D.h9M,w,new B.c5d(d),w)],x.p),w,w,w,v,w,w,w,w,D.fZ1,w)},
 $S:18}
-B.c5b.prototype={
+B.c5c.prototype={
 $0(){A.a8(this.a,!1).P(!1)
 return null},
 $S:0}
-B.c5c.prototype={
+B.c5d.prototype={
 $0(){A.a8(this.a,!1).P(!0)
 return null},
 $S:0}
-B.c5w.prototype={
+B.c5x.prototype={
 $2(d,e){var w=J.l(d),v=x.N,u=x.z
 v=x.f.b(e)?A.a4(e,v,u):A.S(v,u)
 return new A.bt(w,v,x.E)},
@@ -4401,7 +4401,7 @@ C.d.K(v,u)}},
 $S:0}
 B.dKh.prototype={
 $1(d){var w=this.a
-return new B.adf(w.a.e,new B.dKg(w,d),null)},
+return new B.adg(w.a.e,new B.dKg(w,d),null)},
 $S:z+9}
 B.dKg.prototype={
 $1(d){A.a8(this.b,!1).P(null)
@@ -4417,7 +4417,7 @@ u=v.d
 v=v.r
 t=s.XI()
 s=s.a
-return new B.a2S(r,w,u,this.c,v,t,s.w,s.x,s.y,s.z,s.as,s.at,s.ax,null)},
+return new B.a2T(r,w,u,this.c,v,t,s.w,s.x,s.y,s.z,s.as,s.at,s.ax,null)},
 $S:z+10}
 B.dKe.prototype={
 $0(){var w,v=this.a.f
@@ -4429,7 +4429,7 @@ $S:0}
 B.dKa.prototype={
 $1(d){var w=null,v=A.aH(d,C.f2,x.l).w,u=this.b,t=u?C.bu:C.c,s=A.c("Ask Bolt AI",w,w,w,w,w,w,A.n(w,w,u?C.c:C.bq,w,w,w,w,w,w,w,w,18,w,w,C.u,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),r=A.c("Describe how buttons should work, what text should say, or how this screen should look.",w,w,w,w,w,w,A.n(w,w,u?C.aR:C.ba,w,w,w,w,w,w,w,w,13,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),q=this.c
 u=u?C.aD:C.hv
-return new A.C(new A.R(0,0,0,v.f.d),A.r(w,A.x(A.a([s,C.ak,r,C.ay,A.aQ(w,C.M,!0,w,!0,C.t,w,A.aR(),q,w,w,w,w,w,2,A.bC(w,new A.b7(4,A.p(12),C.dB),w,w,w,w,w,w,!0,w,w,w,w,w,w,u,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,"e.g. Add a big Checkout button that goes to cart and make the title say Welcome",w,w,w,w,w,w,w,w,w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,4,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.ay,A.dp(C.DB,w,D.h1D,new B.dK9(d,q),A.br(this.a.a.e,w,w,w,w,C.iV,w,w,w,w,w,w))],x.p),C.al,w,C.e,C.O,0,C.p),C.f,w,w,new A.q(t,w,w,C.lx,w,w,C.o),w,w,w,w,C.a1M,w,w,w),w)},
+return new A.C(new A.R(0,0,0,v.f.d),A.r(w,A.x(A.a([s,C.ak,r,C.ay,A.aQ(w,C.M,!0,w,!0,C.t,w,A.aR(),q,w,w,w,w,w,2,A.bC(w,new A.b7(4,A.p(12),C.dB),w,w,w,w,w,w,!0,w,w,w,w,w,w,u,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,"e.g. Add a big Checkout button that goes to cart and make the title say Welcome",w,w,w,w,w,w,w,w,w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,4,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.ay,A.dp(C.DB,w,D.h1E,new B.dK9(d,q),A.br(this.a.a.e,w,w,w,w,C.iV,w,w,w,w,w,w))],x.p),C.al,w,C.e,C.O,0,C.p),C.f,w,w,new A.q(t,w,w,C.lx,w,w,C.o),w,w,w,w,C.a1M,w,w,w),w)},
 $S:68}
 B.dK9.prototype={
 $0(){var w=C.a.i(this.b.a.a)
@@ -4515,7 +4515,7 @@ w=t[e]
 t=J.t(w,"type")
 v=J.l(t==null?"text":t)
 t=u.f.length
-return new B.ah5(e,v,u.cK7(w),this.b,this.c,new B.dKn(u,e),new B.dKo(u,e),new B.dKp(u,e),new B.dKq(u,e),new A.b8("w_"+e+"_"+v+"_"+t,x.aw))},
+return new B.ah6(e,v,u.cK7(w),this.b,this.c,new B.dKn(u,e),new B.dKo(u,e),new B.dKp(u,e),new B.dKq(u,e),new A.b8("w_"+e+"_"+v+"_"+t,x.aw))},
 $S:z+12}
 B.dKn.prototype={
 $0(){return this.a.ac6(this.b)},
@@ -4562,7 +4562,7 @@ $S:0}
 B.fmd.prototype={
 $2(d,e){var w,v,u,t,s,r,q,p=null
 if(e>=35)return C.bL
-w=D.dj2[e]
+w=D.dj3[e]
 v=w.a
 u=w.b
 t=w.c
@@ -4585,7 +4585,7 @@ v.a=null
 w=t.h(u,e)
 v.a=w.a
 u=this.a
-return new B.boA(w.b,w.c,u.c,new B.cIj(v,u),null)},
+return new B.boB(w.b,w.c,u.c,new B.cIj(v,u),null)},
 $S:42}
 B.cIj.prototype={
 $0(){return this.b.d.$1(this.a.a)},
@@ -4999,7 +4999,7 @@ B.fBs.prototype={
 $1(d){return d.fz()},
 $S:750}
 B.fTC.prototype={
-$1(d){return x.f.b(d)?A.a7T(A.a4(d,x.N,x.z)):null},
+$1(d){return x.f.b(d)?A.a7U(A.a4(d,x.N,x.z)):null},
 $S:611}
 B.fWP.prototype={
 $1(d){return d.a===this.a.a},
@@ -5033,15 +5033,15 @@ $1(d){return d.a===this.a.a},
 $S:159}
 B.fKk.prototype={
 $1(d){var w=x.N,v=x.z,u=x.K,t=x.J
-return B.nz(d,"Travel Explorer","Maps, trips & reservations",4279150057,A.a([B.di("home","Map",A.J(["type","mapView","collection","places","titleField","name","subtitleField","address","latField","lat","lngField","lng","height",440,"placeholder","Search cities, hotels, airports\u2026","centerLat",48.8566,"centerLng",2.3522],w,v),!0,!0),B.di("add_place","Add destination",A.J(["type","column","children",A.a([A.J(["type","text","text","Save a place","style","title"],w,w),A.J(["type","form","collection","places","submitLabel","Save on map","successMessage","Place saved!","navigateAfter","home","fields",A.a([A.J(["id","name","label","Place name","type","text"],w,w),A.J(["id","address","label","Address","type","text"],w,w),A.J(["id","lat","label","Latitude","type","text"],w,w),A.J(["id","lng","label","Longitude","type","text"],w,w)],x.m)],w,u)],t)],w,v),!1,!1),B.di("trips","My trips",A.J(["type","column","children",A.a([A.J(["type","text","text","Saved trips","style","title"],w,w),A.J(["type","dataList","collection","places","titleField","name","subtitleField","address","emptyText","No trips yet \u2014 add a destination on the map.","addTarget","add_place","addLabel","Add trip","allowDelete",!0],w,u)],t)],w,v),!1,!1),B.di("settings","Settings",B.nB("home"),!1,!1)],x.X),"\u2708\ufe0f",A.J(["bottomNav",D.dkA],w,v))},
+return B.nz(d,"Travel Explorer","Maps, trips & reservations",4279150057,A.a([B.di("home","Map",A.J(["type","mapView","collection","places","titleField","name","subtitleField","address","latField","lat","lngField","lng","height",440,"placeholder","Search cities, hotels, airports\u2026","centerLat",48.8566,"centerLng",2.3522],w,v),!0,!0),B.di("add_place","Add destination",A.J(["type","column","children",A.a([A.J(["type","text","text","Save a place","style","title"],w,w),A.J(["type","form","collection","places","submitLabel","Save on map","successMessage","Place saved!","navigateAfter","home","fields",A.a([A.J(["id","name","label","Place name","type","text"],w,w),A.J(["id","address","label","Address","type","text"],w,w),A.J(["id","lat","label","Latitude","type","text"],w,w),A.J(["id","lng","label","Longitude","type","text"],w,w)],x.m)],w,u)],t)],w,v),!1,!1),B.di("trips","My trips",A.J(["type","column","children",A.a([A.J(["type","text","text","Saved trips","style","title"],w,w),A.J(["type","dataList","collection","places","titleField","name","subtitleField","address","emptyText","No trips yet \u2014 add a destination on the map.","addTarget","add_place","addLabel","Add trip","allowDelete",!0],w,u)],t)],w,v),!1,!1),B.di("settings","Settings",B.nB("home"),!1,!1)],x.X),"\u2708\ufe0f",A.J(["bottomNav",D.dkB],w,v))},
 $S:59}
 B.fKl.prototype={
 $1(d){var w=x.N,v=x.m,u=x.K,t=x.J,s=x.z
-return B.nz(d,"Luxe Store","Curated shop with cart & checkout",4293675161,A.a([B.di("home","Shop",A.J(["type","column","children",A.a([A.J(["type","text","text","Discover","style","title"],w,w),A.J(["type","wrap","children",A.a([A.J(["type","chip","label","New arrivals"],w,w),A.J(["type","chip","label","Best sellers"],w,w),A.J(["type","chip","label","Sale"],w,w)],v)],w,u),A.J(["type","stat","collection","products","label","Products live"],w,w),A.J(["type","dataList","collection","products","titleField","name","subtitleField","price","emptyText","Your catalog is empty.","addTarget","add_product","addLabel","Add product","allowDelete",!0],w,u)],t)],w,s),!1,!1),B.di("add_product","Add Product",A.J(["type","column","children",A.a([A.J(["type","form","collection","products","submitLabel","List product","successMessage","Listed!","navigateAfter","home","fields",A.a([A.J(["id","name","label","Product name","type","text"],w,w),A.J(["id","price","label","Price","type","text"],w,w),A.J(["id","desc","label","Description","type","text"],w,w)],v)],w,u)],t)],w,s),!1,!1),B.di("cart","Cart",A.J(["type","column","children",A.a([A.J(["type","text","text","Your cart","style","title"],w,w),A.J(["type","dataList","collection","cart","titleField","name","subtitleField","price","emptyText","Cart is empty."],w,w),A.J(["type","button","label","Checkout","target","checkout","large",!0],w,u)],t)],w,s),!1,!1),B.di("checkout","Checkout",A.J(["type","column","children",A.a([A.J(["type","form","collection","orders","submitLabel","Place order","successMessage","Order placed!","navigateAfter","home","fields",A.a([A.J(["id","name","label","Name","type","text"],w,w),A.J(["id","address","label","Shipping address","type","text"],w,w)],v)],w,u)],t)],w,s),!1,!1),B.di("profile","Profile",A.J(["type","column","children",A.a([A.J(["type","profile","collection","orders","handle","Shopper"],w,w),A.J(["type","button","label","Settings","target","settings"],w,w)],v)],w,s),!1,!1),B.di("settings","Settings",B.nB("home"),!1,!1)],x.X),"\ud83d\udecd\ufe0f",A.J(["bottomNav",D.dBm],w,s))},
+return B.nz(d,"Luxe Store","Curated shop with cart & checkout",4293675161,A.a([B.di("home","Shop",A.J(["type","column","children",A.a([A.J(["type","text","text","Discover","style","title"],w,w),A.J(["type","wrap","children",A.a([A.J(["type","chip","label","New arrivals"],w,w),A.J(["type","chip","label","Best sellers"],w,w),A.J(["type","chip","label","Sale"],w,w)],v)],w,u),A.J(["type","stat","collection","products","label","Products live"],w,w),A.J(["type","dataList","collection","products","titleField","name","subtitleField","price","emptyText","Your catalog is empty.","addTarget","add_product","addLabel","Add product","allowDelete",!0],w,u)],t)],w,s),!1,!1),B.di("add_product","Add Product",A.J(["type","column","children",A.a([A.J(["type","form","collection","products","submitLabel","List product","successMessage","Listed!","navigateAfter","home","fields",A.a([A.J(["id","name","label","Product name","type","text"],w,w),A.J(["id","price","label","Price","type","text"],w,w),A.J(["id","desc","label","Description","type","text"],w,w)],v)],w,u)],t)],w,s),!1,!1),B.di("cart","Cart",A.J(["type","column","children",A.a([A.J(["type","text","text","Your cart","style","title"],w,w),A.J(["type","dataList","collection","cart","titleField","name","subtitleField","price","emptyText","Cart is empty."],w,w),A.J(["type","button","label","Checkout","target","checkout","large",!0],w,u)],t)],w,s),!1,!1),B.di("checkout","Checkout",A.J(["type","column","children",A.a([A.J(["type","form","collection","orders","submitLabel","Place order","successMessage","Order placed!","navigateAfter","home","fields",A.a([A.J(["id","name","label","Name","type","text"],w,w),A.J(["id","address","label","Shipping address","type","text"],w,w)],v)],w,u)],t)],w,s),!1,!1),B.di("profile","Profile",A.J(["type","column","children",A.a([A.J(["type","profile","collection","orders","handle","Shopper"],w,w),A.J(["type","button","label","Settings","target","settings"],w,w)],v)],w,s),!1,!1),B.di("settings","Settings",B.nB("home"),!1,!1)],x.X),"\ud83d\udecd\ufe0f",A.J(["bottomNav",D.dBn],w,s))},
 $S:59}
 B.fKm.prototype={
 $1(d){var w=x.N,v=x.z
-return B.nz(d,"Social Pulse","Share posts and connect",4287323382,A.a([B.di("feed","Feed",A.J(["type","socialFeed","collection","posts"],w,v),!0,!0),B.di("create","Create",A.J(["type","postComposer","mode","post","collection","posts","captionField","body","videoField","imageUrl","navigateAfter","feed","submitLabel","Share post"],w,v),!1,!1),B.di("profile","Profile",A.J(["type","profile","collection","posts","handle","@you"],w,v),!1,!1),B.di("settings","Settings",B.nB("feed"),!1,!1)],x.X),"\ud83d\udcac",A.J(["bottomNav",D.dso],w,v))},
+return B.nz(d,"Social Pulse","Share posts and connect",4287323382,A.a([B.di("feed","Feed",A.J(["type","socialFeed","collection","posts"],w,v),!0,!0),B.di("create","Create",A.J(["type","postComposer","mode","post","collection","posts","captionField","body","videoField","imageUrl","navigateAfter","feed","submitLabel","Share post"],w,v),!1,!1),B.di("profile","Profile",A.J(["type","profile","collection","posts","handle","@you"],w,v),!1,!1),B.di("settings","Settings",B.nB("feed"),!1,!1)],x.X),"\ud83d\udcac",A.J(["bottomNav",D.dsp],w,v))},
 $S:59}
 B.fKx.prototype={
 $1(d){var w=x.N,v=x.m,u=x.K,t=x.J,s=x.z
@@ -5196,7 +5196,7 @@ $S:0}
 B.eV0.prototype={
 $0(){var w=this.a.w
 w===$&&A.d()
-A.a8(this.b,!1).P(new B.bnU(w))
+A.a8(this.b,!1).P(new B.bnV(w))
 return null},
 $S:0}
 B.eV1.prototype={
@@ -5213,7 +5213,7 @@ $1(d){return this.a.BB()},
 $S:2}
 B.h6L.prototype={
 $1(d){var w=this
-return new B.Y4(w.a,w.b,w.c,w.d,w.e,w.f,w.r,w.w,w.x,w.y,w.z,w.Q,w.as,w.at,w.ax,w.ay,null)},
+return new B.Y5(w.a,w.b,w.c,w.d,w.e,w.f,w.r,w.w,w.x,w.y,w.z,w.Q,w.as,w.at,w.ax,w.ay,null)},
 $S:z+13}
 B.dKC.prototype={
 $0(){return this.a.x=this.b},
@@ -5361,16 +5361,16 @@ $S:0}
 B.dLG.prototype={
 $1(d){var w=null,v=x.b
 v=A.A(new A.O(A.a(["text","button","hero","menuGrid","dataList","switch","form","qrGenerator"],x.s),new B.dLF(),v),v.k("ak.E"))
-return new A.C(C.ag,A.x(A.a([D.hfa,C.ad,A.bY(C.bE,v,C.bp,w,8,8),C.Q,A.c("Add widgets inside the screen editor when a project is open.",w,w,w,w,w,w,A.n(w,w,C.c.j(0.6),w,w,w,w,w,w,w,w,12,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],x.p),C.al,w,C.e,C.O,0,C.p),w)},
+return new A.C(C.ag,A.x(A.a([D.hfb,C.ad,A.bY(C.bE,v,C.bp,w,8,8),C.Q,A.c("Add widgets inside the screen editor when a project is open.",w,w,w,w,w,w,A.n(w,w,C.c.j(0.6),w,w,w,w,w,w,w,w,12,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],x.p),C.al,w,C.e,C.O,0,C.p),w)},
 $S:68}
 B.dLF.prototype={
 $1(d){var w=null
 return A.Es(w,C.cS,w,A.c(B.Mo(d),w,w,w,w,w,w,w,w,w,w),C.dp,w,w)},
 $S:292}
 B.dLR.prototype={
-$1(d){var w=null,v=this.a,u=A.a([D.hgE,A.j7(w,C.bm,w,w,w,new B.dLN(v,d),w,w,w,D.h3c,v.x),A.j7(w,C.bm,w,w,w,new B.dLO(v,d),w,w,w,D.h3t,v.at)],x.p)
-if(v.a.x!=null)u.push(A.dO(!1,w,w,w,!0,w,w,w,!0,w,w,D.bVW,w,w,w,w,new B.dLP(v,d),!1,w,w,w,w,w,w,w,D.h0W,w,w,w))
-u.push(A.dO(!1,w,w,w,!0,w,w,w,!0,w,w,D.bYk,w,w,w,w,new B.dLQ(v,d),!1,w,w,w,w,w,w,w,D.hdq,w,w,w))
+$1(d){var w=null,v=this.a,u=A.a([D.hgF,A.j7(w,C.bm,w,w,w,new B.dLN(v,d),w,w,w,D.h3d,v.x),A.j7(w,C.bm,w,w,w,new B.dLO(v,d),w,w,w,D.h3u,v.at)],x.p)
+if(v.a.x!=null)u.push(A.dO(!1,w,w,w,!0,w,w,w,!0,w,w,D.bVW,w,w,w,w,new B.dLP(v,d),!1,w,w,w,w,w,w,w,D.h0X,w,w,w))
+u.push(A.dO(!1,w,w,w,!0,w,w,w,!0,w,w,D.bYk,w,w,w,w,new B.dLQ(v,d),!1,w,w,w,w,w,w,w,D.hdr,w,w,w))
 return A.bo(!0,new A.C(C.CK,A.x(u,C.al,w,C.e,C.O,0,C.p),w),!0,!1,C.af,!0,!0)},
 $S:27}
 B.dLN.prototype={
@@ -5402,7 +5402,7 @@ $0(){A.a8(this.b,!1).P(null)
 this.a.aB3(D.EB)},
 $S:0}
 B.dLJ.prototype={
-$1(d){var w,v,u,t,s,r,q,p,o=null,n=A.a([D.eFL],x.p)
+$1(d){var w,v,u,t,s,r,q,p,o=null,n=A.a([D.eFM],x.p)
 for(w=this.b.f,v=this.a,u=0;u<w.length;u=r){t=v.y===u
 s=t?C.bm:C.cS
 r=u+1
@@ -5469,7 +5469,7 @@ $0(){var w=this.a
 return w.at=!w.at},
 $S:0}
 B.dM3.prototype={
-$1(d){return A.a([D.eLN,D.eLL,D.eLP,D.eLF],x.Q)},
+$1(d){return A.a([D.eLO,D.eLM,D.eLQ,D.eLG],x.Q)},
 $S:147}
 B.dLg.prototype={
 $0(){var w=this.a
@@ -5496,7 +5496,7 @@ B.dL8.prototype={
 $1(d){if(d==="import")this.a.a.cYr()},
 $S:2}
 B.dL7.prototype={
-$1(d){return A.a([D.eLG],x.Q)},
+$1(d){return A.a([D.eLH],x.Q)},
 $S:147}
 B.dL9.prototype={
 $0(){if(this.b){var w=this.a
@@ -5556,7 +5556,7 @@ w.y=0},
 $S:0}
 B.dKX.prototype={
 $2(d,e){var w,v,u=null,t=A.a([],x.p),s=this.a
-if(s.x)t.push(A.b4(u,u,u,new B.biA(u),C.fY))
+if(s.x)t.push(A.b4(u,u,u,new B.biB(u),C.fY))
 t.push(A.at(s.a.f?C.FU:s.co3(this.b,e.d,e.b),u,u,u))
 w=this.b
 v=w?8:16
@@ -5642,7 +5642,7 @@ $0(){return this.a.d=D.ls},
 $S:0}
 B.dLl.prototype={
 $1(d){var w=null,v=x.N,u=A.PB(A.c(B.hkb(this.b)?"Open live app":"Preview in builder",w,w,w,w,w,w,w,w,w,w),!0,48,w,"view",v)
-return A.a([D.eLK,D.eLD,u,A.PB(A.c(this.a.a.y?"Publish app":"Submit for review",w,w,w,w,w,w,w,w,w,w),!0,48,w,"publish",v),D.eLO],x.Q)},
+return A.a([D.eLL,D.eLE,u,A.PB(A.c(this.a.a.y?"Publish app":"Submit for review",w,w,w,w,w,w,w,w,w,w),!0,48,w,"publish",v),D.eLP],x.Q)},
 $S:147}
 B.dLk.prototype={
 $0(){var w=this.a
@@ -5657,7 +5657,7 @@ w.z=null},
 $S:0}
 B.dKY.prototype={
 $0(){A.h0(new A.fS(this.b))
-this.a.c.L(x.q).f.T(D.fzl)},
+this.a.c.L(x.q).f.T(D.fzm)},
 $S:0}
 B.dKZ.prototype={
 $0(){return this.a.a.aJS(this.b)},
@@ -5699,7 +5699,7 @@ w===$&&A.d()
 if(w===D.K6)v.d=D.ls},
 $S:0}
 B.dLW.prototype={
-$2(d,e){return this.a.cEV(D.d2o[e],this.b)},
+$2(d,e){return this.a.cEV(D.d2p[e],this.b)},
 $S:42}
 B.dLT.prototype={
 $0(){var w=this.a,v=w.cEU(this.b.d)
@@ -5711,7 +5711,7 @@ $0(){var w=this.a
 w.w=!1
 w.d=D.ls},
 $S:0}
-B.c5x.prototype={
+B.c5y.prototype={
 $2(d,e){return new A.bt(J.l(d),J.l(e),x.M)},
 $S:94};(function installTearOffs(){var w=a._instance_0u,v=a._instance_1u
 var u
@@ -5737,19 +5737,19 @@ w(u,"gciV","aAB",0)
 w(u,"gcAQ","aCV",0)
 w(u,"gcAM","cAN",0)
 w(u,"gcuv","cuw",0)})();(function inheritance(){var w=a.inheritMany,v=a.inherit
-w(A.ah,[B.apK,B.apX,B.aq1,B.a2S,B.aCF,B.aEi,B.Y4,B.aq2,B.aq4])
-w(A.ai,[B.aEU,B.aF2,B.aF5,B.aLW,B.bi4,B.blj,B.aH9,B.aF6,B.aF7])
-w(A.iI,[B.dHs,B.dHn,B.dHo,B.dHv,B.dHw,B.dHx,B.dHt,B.dHu,B.dHD,B.dHz,B.dHC,B.dHA,B.dHB,B.dHp,B.fxg,B.fxh,B.dJf,B.dJh,B.dJa,B.dJr,B.dJi,B.dJb,B.dJd,B.dJc,B.dJe,B.dJj,B.dJm,B.dJn,B.dJq,B.dJt,B.dJs,B.dJy,B.c5b,B.c5c,B.dKf,B.dKe,B.dK9,B.dKc,B.dK8,B.dKz,B.dKm,B.dKn,B.dKo,B.dKp,B.dKl,B.dKk,B.f1T,B.fmc,B.cIk,B.cIj,B.fm8,B.fkM,B.fkN,B.fkP,B.fm9,B.fm6,B.dln,B.dlq,B.dlm,B.dlr,B.dll,B.dys,B.dyr,B.dyy,B.dyq,B.dyz,B.dyp,B.eUT,B.eUV,B.eUW,B.eUY,B.eV_,B.eUZ,B.eV0,B.dKC,B.dKA,B.dKB,B.dKD,B.dKE,B.dKF,B.dKJ,B.dM8,B.dL2,B.dL3,B.dLp,B.dL_,B.dL0,B.dLw,B.dM7,B.dLM,B.dLL,B.dLP,B.dLK,B.dLQ,B.dLI,B.dLH,B.dLx,B.dM6,B.dM5,B.dLZ,B.dLY,B.dM_,B.dM0,B.dM1,B.dM2,B.dLX,B.dLg,B.dLf,B.dLh,B.dLe,B.dL6,B.dL5,B.dL9,B.dL4,B.dLo,B.dLc,B.dLb,B.dLd,B.dLa,B.dKM,B.dKL,B.dKN,B.dKK,B.dKV,B.dLs,B.dLt,B.dLr,B.dLv,B.dLu,B.dLq,B.dKS,B.dKQ,B.dKT,B.dKP,B.dKU,B.dKO,B.dLi,B.dLk,B.dLj,B.dKY,B.dKZ,B.dLC,B.dLA,B.dLz,B.dLE,B.dLy,B.dLV,B.dLU,B.dLT,B.dLS])
-w(A.hi,[B.dHr,B.dHy,B.dHG,B.dHH,B.dHI,B.dHq,B.fxi,B.dJg,B.dJp,B.dJk,B.dJl,B.dJu,B.dJv,B.dJw,B.dJx,B.c59,B.c5a,B.c5d,B.fNE,B.fTe,B.dKh,B.dKg,B.dKd,B.dKa,B.dKb,B.dKt,B.dKu,B.dKw,B.dKv,B.dKy,B.dKx,B.dKq,B.dKi,B.dKj,B.fmb,B.fma,B.fkO,B.fkU,B.fkV,B.fkW,B.fl6,B.flh,B.fls,B.flD,B.flO,B.flZ,B.fm2,B.fm3,B.fkX,B.fkY,B.fkZ,B.fl_,B.fl0,B.fl1,B.fl2,B.fl3,B.fl4,B.fl5,B.fl7,B.fl8,B.fl9,B.fla,B.flb,B.flc,B.fld,B.fle,B.flf,B.flg,B.fli,B.flj,B.flk,B.fll,B.flm,B.fkS,B.fkT,B.fln,B.flo,B.flp,B.flq,B.flr,B.flt,B.flu,B.flv,B.flw,B.flx,B.fly,B.flz,B.flA,B.flB,B.flC,B.flE,B.flF,B.flG,B.flH,B.flI,B.flJ,B.flK,B.flL,B.flM,B.flN,B.flP,B.flQ,B.flR,B.flS,B.flT,B.flU,B.flV,B.flW,B.flX,B.flY,B.fm_,B.fm0,B.fm1,B.fkQ,B.fkR,B.fm4,B.fm5,B.fm7,B.dlo,B.dlp,B.dyt,B.dyu,B.dyv,B.dyw,B.dyx,B.fBs,B.fTC,B.fWP,B.fQx,B.fQy,B.fQz,B.fQA,B.fz_,B.fY_,B.fVK,B.fVL,B.fVM,B.fKk,B.fKl,B.fKm,B.fKx,B.fKD,B.fKE,B.fKF,B.fKG,B.fKH,B.fKI,B.fKJ,B.fKn,B.fKo,B.fKp,B.fKq,B.fKr,B.fKs,B.fKt,B.fKu,B.fKv,B.fKw,B.fKy,B.fKz,B.fKA,B.fKB,B.fKC,B.fOQ,B.fNw,B.fNx,B.eUX,B.eUU,B.eV2,B.h6L,B.dKH,B.dKI,B.dM9,B.dL1,B.dLG,B.dLF,B.dLR,B.dLN,B.dLO,B.dLJ,B.dM4,B.dM3,B.dL8,B.dL7,B.dKW,B.dKR,B.dLn,B.dLm,B.dLl,B.dLB,B.dLD])
-w(A.jf,[B.dHF,B.dHE,B.dJo,B.dJz,B.c5w,B.dKs,B.dKr,B.fmd,B.cIl,B.eV1,B.dKG,B.dKX,B.dLW,B.c5x])
-w(A.aF,[B.t0,B.Oi,B.Fp,B.a7V,B.bnU,B.JU])
-w(A.av,[B.b05,B.bgR,B.Lk,B.ah5,B.bqW,B.byO,B.adf,B.boA,B.b09])
-w(A.lY,[B.yk,B.b4c,B.b4d])
-v(B.biA,A.mY)})()
-A.j9(b.typeUniverse,JSON.parse('{"apK":{"ah":[],"w":[]},"aEU":{"ai":["apK"]},"apX":{"ah":[],"w":[]},"aF2":{"ai":["apX"]},"b05":{"av":[],"w":[]},"aq1":{"ah":[],"w":[]},"Lk":{"av":[],"w":[]},"ah5":{"av":[],"w":[]},"adf":{"av":[],"w":[]},"a2S":{"ah":[],"w":[]},"aCF":{"ah":[],"w":[]},"aEi":{"ah":[],"w":[]},"aF5":{"ai":["aq1"]},"bgR":{"av":[],"w":[]},"bqW":{"av":[],"w":[]},"byO":{"av":[],"w":[]},"boA":{"av":[],"w":[]},"aLW":{"ai":["a2S"]},"bi4":{"ai":["aCF"]},"blj":{"ai":["aEi"]},"Y4":{"ah":[],"w":[]},"aH9":{"ai":["Y4"]},"aq2":{"ah":[],"w":[]},"aF6":{"ai":["aq2"]},"aq4":{"ah":[],"w":[]},"aF7":{"ai":["aq4"]},"biA":{"aC":[]},"b09":{"av":[],"w":[]}}'))
+w(A.ah,[B.apL,B.apY,B.aq2,B.a2T,B.aCF,B.aEi,B.Y5,B.aq3,B.aq5])
+w(A.ai,[B.aEU,B.aF2,B.aF5,B.aLW,B.bi5,B.blk,B.aH9,B.aF6,B.aF7])
+w(A.iI,[B.dHs,B.dHn,B.dHo,B.dHv,B.dHw,B.dHx,B.dHt,B.dHu,B.dHD,B.dHz,B.dHC,B.dHA,B.dHB,B.dHp,B.fxg,B.fxh,B.dJf,B.dJh,B.dJa,B.dJr,B.dJi,B.dJb,B.dJd,B.dJc,B.dJe,B.dJj,B.dJm,B.dJn,B.dJq,B.dJt,B.dJs,B.dJy,B.c5c,B.c5d,B.dKf,B.dKe,B.dK9,B.dKc,B.dK8,B.dKz,B.dKm,B.dKn,B.dKo,B.dKp,B.dKl,B.dKk,B.f1T,B.fmc,B.cIk,B.cIj,B.fm8,B.fkM,B.fkN,B.fkP,B.fm9,B.fm6,B.dln,B.dlq,B.dlm,B.dlr,B.dll,B.dys,B.dyr,B.dyy,B.dyq,B.dyz,B.dyp,B.eUT,B.eUV,B.eUW,B.eUY,B.eV_,B.eUZ,B.eV0,B.dKC,B.dKA,B.dKB,B.dKD,B.dKE,B.dKF,B.dKJ,B.dM8,B.dL2,B.dL3,B.dLp,B.dL_,B.dL0,B.dLw,B.dM7,B.dLM,B.dLL,B.dLP,B.dLK,B.dLQ,B.dLI,B.dLH,B.dLx,B.dM6,B.dM5,B.dLZ,B.dLY,B.dM_,B.dM0,B.dM1,B.dM2,B.dLX,B.dLg,B.dLf,B.dLh,B.dLe,B.dL6,B.dL5,B.dL9,B.dL4,B.dLo,B.dLc,B.dLb,B.dLd,B.dLa,B.dKM,B.dKL,B.dKN,B.dKK,B.dKV,B.dLs,B.dLt,B.dLr,B.dLv,B.dLu,B.dLq,B.dKS,B.dKQ,B.dKT,B.dKP,B.dKU,B.dKO,B.dLi,B.dLk,B.dLj,B.dKY,B.dKZ,B.dLC,B.dLA,B.dLz,B.dLE,B.dLy,B.dLV,B.dLU,B.dLT,B.dLS])
+w(A.hi,[B.dHr,B.dHy,B.dHG,B.dHH,B.dHI,B.dHq,B.fxi,B.dJg,B.dJp,B.dJk,B.dJl,B.dJu,B.dJv,B.dJw,B.dJx,B.c5a,B.c5b,B.c5e,B.fNE,B.fTe,B.dKh,B.dKg,B.dKd,B.dKa,B.dKb,B.dKt,B.dKu,B.dKw,B.dKv,B.dKy,B.dKx,B.dKq,B.dKi,B.dKj,B.fmb,B.fma,B.fkO,B.fkU,B.fkV,B.fkW,B.fl6,B.flh,B.fls,B.flD,B.flO,B.flZ,B.fm2,B.fm3,B.fkX,B.fkY,B.fkZ,B.fl_,B.fl0,B.fl1,B.fl2,B.fl3,B.fl4,B.fl5,B.fl7,B.fl8,B.fl9,B.fla,B.flb,B.flc,B.fld,B.fle,B.flf,B.flg,B.fli,B.flj,B.flk,B.fll,B.flm,B.fkS,B.fkT,B.fln,B.flo,B.flp,B.flq,B.flr,B.flt,B.flu,B.flv,B.flw,B.flx,B.fly,B.flz,B.flA,B.flB,B.flC,B.flE,B.flF,B.flG,B.flH,B.flI,B.flJ,B.flK,B.flL,B.flM,B.flN,B.flP,B.flQ,B.flR,B.flS,B.flT,B.flU,B.flV,B.flW,B.flX,B.flY,B.fm_,B.fm0,B.fm1,B.fkQ,B.fkR,B.fm4,B.fm5,B.fm7,B.dlo,B.dlp,B.dyt,B.dyu,B.dyv,B.dyw,B.dyx,B.fBs,B.fTC,B.fWP,B.fQx,B.fQy,B.fQz,B.fQA,B.fz_,B.fY_,B.fVK,B.fVL,B.fVM,B.fKk,B.fKl,B.fKm,B.fKx,B.fKD,B.fKE,B.fKF,B.fKG,B.fKH,B.fKI,B.fKJ,B.fKn,B.fKo,B.fKp,B.fKq,B.fKr,B.fKs,B.fKt,B.fKu,B.fKv,B.fKw,B.fKy,B.fKz,B.fKA,B.fKB,B.fKC,B.fOQ,B.fNw,B.fNx,B.eUX,B.eUU,B.eV2,B.h6L,B.dKH,B.dKI,B.dM9,B.dL1,B.dLG,B.dLF,B.dLR,B.dLN,B.dLO,B.dLJ,B.dM4,B.dM3,B.dL8,B.dL7,B.dKW,B.dKR,B.dLn,B.dLm,B.dLl,B.dLB,B.dLD])
+w(A.jf,[B.dHF,B.dHE,B.dJo,B.dJz,B.c5x,B.dKs,B.dKr,B.fmd,B.cIl,B.eV1,B.dKG,B.dKX,B.dLW,B.c5y])
+w(A.aF,[B.t0,B.Oi,B.Fp,B.a7W,B.bnV,B.JU])
+w(A.av,[B.b05,B.bgS,B.Lk,B.ah6,B.bqX,B.byP,B.adg,B.boB,B.b09])
+w(A.lY,[B.yk,B.b4d,B.b4e])
+v(B.biB,A.mY)})()
+A.j9(b.typeUniverse,JSON.parse('{"apL":{"ah":[],"w":[]},"aEU":{"ai":["apL"]},"apY":{"ah":[],"w":[]},"aF2":{"ai":["apY"]},"b05":{"av":[],"w":[]},"aq2":{"ah":[],"w":[]},"Lk":{"av":[],"w":[]},"ah6":{"av":[],"w":[]},"adg":{"av":[],"w":[]},"a2T":{"ah":[],"w":[]},"aCF":{"ah":[],"w":[]},"aEi":{"ah":[],"w":[]},"aF5":{"ai":["aq2"]},"bgS":{"av":[],"w":[]},"bqX":{"av":[],"w":[]},"byP":{"av":[],"w":[]},"boB":{"av":[],"w":[]},"aLW":{"ai":["a2T"]},"bi5":{"ai":["aCF"]},"blk":{"ai":["aEi"]},"Y5":{"ah":[],"w":[]},"aH9":{"ai":["Y5"]},"aq3":{"ah":[],"w":[]},"aF6":{"ai":["aq3"]},"aq5":{"ah":[],"w":[]},"aF7":{"ai":["aq5"]},"biB":{"aC":[]},"b09":{"av":[],"w":[]}}'))
 var y={h:"Could not apply that change \u2014 try being more specific.",g:"Could not publish link to cloud. Check connection and try again."}
 var x=(function rtii(){var w=A.as
-return{w:w("bl<m,m>"),r:w("f0<m>"),V:w("N<ad>"),O:w("N<u>"),I:w("N<f0<m>>"),J:w("N<a7<m,aF>>"),m:w("N<a7<m,m>>"),t:w("N<a7<m,@>>"),o:w("N<iX>"),X:w("N<ib>"),L:w("N<yk>"),Q:w("N<qx<m>>"),c:w("N<+(m,m,Z)>"),s:w("N<m>"),p:w("N<w>"),d:w("N<G>"),u:w("N<m?>"),B:w("cA<ai<ah>>"),x:w("ag<a7<m,m>>"),Y:w("ag<iX>"),i:w("ag<m>"),j:w("ag<@>"),M:w("bt<m,m>"),E:w("bt<m,@>"),P:w("a7<m,@>"),f:w("a7<@,@>"),n:w("cR<m,a7<m,m>>"),k:w("O<tY,m>"),b:w("O<m,xM>"),G:w("O<m,C>"),v:w("O<p0,f0<p0>>"),e:w("O<bi?,f0<bi?>>"),l:w("iK"),g:w("Oi"),b2:w("Fp"),a:w("p0"),A:w("iX"),F:w("ib"),U:w("t0"),K:w("aF"),_:w("jQ<m>"),bH:w("+cloudWarning,project(m?,iX)"),C:w("e4<m>"),N:w("m"),aw:w("b8<m>"),bw:w("X<m>"),aU:w("ei<iX>"),c7:w("w"),a_:w("bnU"),q:w("lj"),y:w("P"),z:w("@"),S:w("G"),W:w("bi?"),h:w("a7<m,@>?"),a5:w("a7<@,@>?"),cj:w("Oi?"),Z:w("iX?"),R:w("aF?"),D:w("oz?"),T:w("m?"),H:w("~")}})();(function constants(){var w=a.makeConstList
+return{w:w("bl<m,m>"),r:w("f0<m>"),V:w("N<ad>"),O:w("N<u>"),I:w("N<f0<m>>"),J:w("N<a7<m,aF>>"),m:w("N<a7<m,m>>"),t:w("N<a7<m,@>>"),o:w("N<iX>"),X:w("N<ib>"),L:w("N<yk>"),Q:w("N<qx<m>>"),c:w("N<+(m,m,Z)>"),s:w("N<m>"),p:w("N<w>"),d:w("N<G>"),u:w("N<m?>"),B:w("cA<ai<ah>>"),x:w("ag<a7<m,m>>"),Y:w("ag<iX>"),i:w("ag<m>"),j:w("ag<@>"),M:w("bt<m,m>"),E:w("bt<m,@>"),P:w("a7<m,@>"),f:w("a7<@,@>"),n:w("cR<m,a7<m,m>>"),k:w("O<tY,m>"),b:w("O<m,xM>"),G:w("O<m,C>"),v:w("O<p0,f0<p0>>"),e:w("O<bh?,f0<bh?>>"),l:w("iK"),g:w("Oi"),b2:w("Fp"),a:w("p0"),A:w("iX"),F:w("ib"),U:w("t0"),K:w("aF"),_:w("jQ<m>"),bH:w("+cloudWarning,project(m?,iX)"),C:w("e4<m>"),N:w("m"),aw:w("b8<m>"),bw:w("X<m>"),aU:w("ei<iX>"),c7:w("w"),a_:w("bnV"),q:w("lj"),y:w("P"),z:w("@"),S:w("G"),W:w("bh?"),h:w("a7<m,@>?"),a5:w("a7<@,@>?"),cj:w("Oi?"),Z:w("iX?"),R:w("aF?"),D:w("oz?"),T:w("m?"),H:w("~")}})();(function constants(){var w=a.makeConstList
 D.baz=new A.q(C.c,null,null,C.lx,null,null,C.o)
 D.bj7=new A.u(1,0.9098039215686274,0.9294117647058824,0.9607843137254902,C.q)
 D.bFB=new A.R(14,12,8,0)
@@ -5804,185 +5804,185 @@ D.c6V=new A.ej(null,null,null,"Icon",null,null,null,null,null,null,null,null,nul
 D.aup=new A.ej(null,null,null,"Label",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.vF,!0,null,null,null,null)
 D.c70=new A.ej(null,null,null,"Collection / table path",C.hV,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 D.ccr=new A.J3(2,null,null,null,C.bm,null,null,null,null)
-D.esS=new B.JU("E-Commerce App","Product grid, cart & checkout flow",C.aqK,"luxe_store",C.dv)
+D.esT=new B.JU("E-Commerce App","Product grid, cart & checkout flow",C.aqK,"luxe_store",C.dv)
 D.bRS=new A.Z(61616,"MaterialIcons",!1)
-D.esW=new B.JU("Social Media Feed","Posts, profiles & engagement",D.bRS,"creator_hub",C.b2)
+D.esX=new B.JU("Social Media Feed","Posts, profiles & engagement",D.bRS,"creator_hub",C.b2)
 D.bVE=new A.Z(984629,"MaterialIcons",!1)
-D.esU=new B.JU("Health & Fitness Tracker","Workouts, progress & goals",D.bVE,"pulse_fitness",C.b3)
+D.esV=new B.JU("Health & Fitness Tracker","Workouts, progress & goals",D.bVE,"pulse_fitness",C.b3)
 D.bRD=new A.Z(61310,"MaterialIcons",!1)
-D.esT=new B.JU("CRM Dashboard","Clients, charts & pipeline",D.bRD,"invoice_pro",C.ck)
+D.esU=new B.JU("CRM Dashboard","Clients, charts & pipeline",D.bRD,"invoice_pro",C.ck)
 D.bSn=new A.Z(62657,"MaterialIcons",!1)
-D.esX=new B.JU("Portfolio Web App","Showcase work & contact",D.bSn,"video_hub",C.cD)
+D.esY=new B.JU("Portfolio Web App","Showcase work & contact",D.bSn,"video_hub",C.cD)
 D.bRP=new A.Z(61573,"MaterialIcons",!1)
-D.esV=new B.JU("Travel Booking App","Trips, maps & reservations",D.bRP,"qr_studio",C.av)
-D.d2o=w([D.esS,D.esW,D.esU,D.esT,D.esX,D.esV],A.as("N<JU>"))
-D.d87=w(["2","3","4"],x.s)
-D.f3v=new A.y("button","Button")
-D.f5j=new A.y("form","Form")
-D.f4c=new A.y("dataList","List")
-D.f8H=new A.y("mapView","Map")
-D.f8L=new A.y("menuGrid","Menu")
-D.f5Z=new A.y("hero","Hero")
-D.fbK=new A.y("switch","Switch")
-D.faM=new A.y("reelFeed","Reels")
-D.fbp=new A.y("socialFeed","Feed")
-D.faw=new A.y("qrGenerator","QR")
-D.fbD=new A.y("stat","Stat")
-D.daK=w([D.f3v,D.f5j,D.f4c,D.f8H,D.f8L,D.f5Z,D.fbK,D.faM,D.fbp,D.faw,D.fbD],A.as("N<+(m,m)>"))
-D.ffA=new A.aY("button",D.aqL,"Button")
+D.esW=new B.JU("Travel Booking App","Trips, maps & reservations",D.bRP,"qr_studio",C.av)
+D.d2p=w([D.esT,D.esX,D.esV,D.esU,D.esY,D.esW],A.as("N<JU>"))
+D.d88=w(["2","3","4"],x.s)
+D.f3w=new A.y("button","Button")
+D.f5k=new A.y("form","Form")
+D.f4d=new A.y("dataList","List")
+D.f8I=new A.y("mapView","Map")
+D.f8M=new A.y("menuGrid","Menu")
+D.f6_=new A.y("hero","Hero")
+D.fbL=new A.y("switch","Switch")
+D.faN=new A.y("reelFeed","Reels")
+D.fbq=new A.y("socialFeed","Feed")
+D.fax=new A.y("qrGenerator","QR")
+D.fbE=new A.y("stat","Stat")
+D.daL=w([D.f3w,D.f5k,D.f4d,D.f8I,D.f8M,D.f6_,D.fbL,D.faN,D.fbq,D.fax,D.fbE],A.as("N<+(m,m)>"))
+D.ffB=new A.aY("button",D.aqL,"Button")
 D.bRE=new A.Z(61341,"MaterialIcons",!1)
-D.ffG=new A.aY("outlined_button",D.bRE,"Outline")
-D.fgr=new A.aY("title",C.a3b,"Title")
-D.fhx=new A.aY("text",D.a3a,"Text")
-D.fh0=new A.aY("hero",G.PY,"Hero")
-D.fhT=new A.aY("form",D.asN,"Form")
-D.ffC=new A.aY("dataList",D.aqf,"List")
-D.fet=new A.aY("menuGrid",C.tm,"Menu")
-D.fgh=new A.aY("stat",G.a3e,"Stat")
+D.ffH=new A.aY("outlined_button",D.bRE,"Outline")
+D.fgs=new A.aY("title",C.a3b,"Title")
+D.fhy=new A.aY("text",D.a3a,"Text")
+D.fh1=new A.aY("hero",G.PY,"Hero")
+D.fhU=new A.aY("form",D.asN,"Form")
+D.ffD=new A.aY("dataList",D.aqf,"List")
+D.feu=new A.aY("menuGrid",C.tm,"Menu")
+D.fgi=new A.aY("stat",G.a3e,"Stat")
 D.aq4=new A.Z(57691,"MaterialIcons",!1)
-D.fht=new A.aY("checklist",D.aq4,"Tasks")
-D.fib=new A.aY("switch",D.aqO,"Toggle")
+D.fhu=new A.aY("checklist",D.aq4,"Tasks")
+D.fic=new A.aY("switch",D.aqO,"Toggle")
 D.aq5=new A.Z(57759,"MaterialIcons",!1)
-D.fi9=new A.aY("card",D.aq5,"Card")
-D.fgQ=new A.aY("image",C.pG,"Image")
-D.fiA=new A.aY("divider",C.PL,"Divider")
+D.fia=new A.aY("card",D.aq5,"Card")
+D.fgR=new A.aY("image",C.pG,"Image")
+D.fiB=new A.aY("divider",C.PL,"Divider")
 D.aqn=new A.Z(58841,"MaterialIcons",!1)
-D.fgd=new A.aY("spacer",D.aqn,"Spacer")
-D.fj0=new A.aY("mapView",R.a3k,"Map")
-D.fhz=new A.aY("searchHub",C.PP,"Search")
-D.feU=new A.aY("socialFeed",D.aqA,"Feed")
-D.fgH=new A.aY("reelFeed",L.a3s,"Reels")
+D.fge=new A.aY("spacer",D.aqn,"Spacer")
+D.fj1=new A.aY("mapView",R.a3k,"Map")
+D.fhA=new A.aY("searchHub",C.PP,"Search")
+D.feV=new A.aY("socialFeed",D.aqA,"Feed")
+D.fgI=new A.aY("reelFeed",L.a3s,"Reels")
 D.bSj=new A.Z(62596,"MaterialIcons",!1)
-D.fgp=new A.aY("postComposer",D.bSj,"Post")
-D.fhf=new A.aY("profile",C.HM,"Profile")
+D.fgq=new A.aY("postComposer",D.bSj,"Post")
+D.fhg=new A.aY("profile",C.HM,"Profile")
 D.aqk=new A.Z(58613,"MaterialIcons",!1)
-D.fg8=new A.aY("qrCode",D.aqk,"QR")
-D.fhQ=new A.aY("qrGenerator",D.a37,"QR gen")
-D.fi7=new A.aY("invoiceBuilder",F.PN,"Invoice")
+D.fg9=new A.aY("qrCode",D.aqk,"QR")
+D.fhR=new A.aY("qrGenerator",D.a37,"QR gen")
+D.fi8=new A.aY("invoiceBuilder",F.PN,"Invoice")
 D.aq8=new A.Z(57997,"MaterialIcons",!1)
-D.fi5=new A.aY("workout",D.aq8,"Workout")
+D.fi6=new A.aY("workout",D.aq8,"Workout")
 D.bSg=new A.Z(62491,"MaterialIcons",!1)
-D.fg3=new A.aY("tabs",D.bSg,"Tabs")
+D.fg4=new A.aY("tabs",D.bSg,"Tabs")
 D.bR6=new A.Z(58212,"MaterialIcons",!0)
-D.fhI=new A.aY("chip",D.bR6,"Chip")
-D.fgV=new A.aY("list",C.PK,"Links")
+D.fhJ=new A.aY("chip",D.bR6,"Chip")
+D.fgW=new A.aY("list",C.PK,"Links")
 D.bRF=new A.Z(61343,"MaterialIcons",!1)
-D.feB=new A.aY("dark_mode",D.bRF,"Dark")
-D.feA=new A.aY("link",C.HL,"Link")
+D.feC=new A.aY("dark_mode",D.bRF,"Dark")
+D.feB=new A.aY("link",C.HL,"Link")
 D.bRB=new A.Z(61223,"MaterialIcons",!1)
-D.fgO=new A.aY("banner",D.bRB,"Banner")
+D.fgP=new A.aY("banner",D.bRB,"Banner")
 D.aqe=new A.Z(58239,"MaterialIcons",!1)
-D.fhi=new A.aY("progress",D.aqe,"Progress")
+D.fhj=new A.aY("progress",D.aqe,"Progress")
 D.bRk=new A.Z(58877,"MaterialIcons",!1)
-D.fj6=new A.aY("rating",D.bRk,"Rating")
-D.ffM=new A.aY("contact",C.a3h,"Contact")
-D.fgG=new A.aY("video",C.a3v,"Video")
-D.dj2=w([D.ffA,D.ffG,D.fgr,D.fhx,D.fh0,D.fhT,D.ffC,D.fet,D.fgh,D.fht,D.fib,D.fi9,D.fgQ,D.fiA,D.fgd,D.fj0,D.fhz,D.feU,D.fgH,D.fgp,D.fhf,D.fg8,D.fhQ,D.fi7,D.fi5,D.fg3,D.fhI,D.fgV,D.feB,D.feA,D.fgO,D.fhi,D.fj6,D.ffM,D.fgG],A.as("N<+(m,Z,m)>"))
+D.fj7=new A.aY("rating",D.bRk,"Rating")
+D.ffN=new A.aY("contact",C.a3h,"Contact")
+D.fgH=new A.aY("video",C.a3v,"Video")
+D.dj3=w([D.ffB,D.ffH,D.fgs,D.fhy,D.fh1,D.fhU,D.ffD,D.feu,D.fgi,D.fhu,D.fic,D.fia,D.fgR,D.fiB,D.fge,D.fj1,D.fhA,D.feV,D.fgI,D.fgq,D.fhg,D.fg9,D.fhR,D.fi8,D.fi6,D.fg4,D.fhJ,D.fgW,D.feC,D.feB,D.fgP,D.fhj,D.fj7,D.ffN,D.fgH],A.as("N<+(m,Z,m)>"))
 D.tI={icon:0,label:1,target:2}
-D.dLG=new A.bl(D.tI,["map","Map","home"],x.w)
-D.dLH=new A.bl(D.tI,["list","Trips","trips"],x.w)
-D.dLF=new A.bl(D.tI,["add","Add","add_place"],x.w)
-D.dLC=new A.bl(D.tI,["settings","Settings","settings"],x.w)
-D.dkA=w([D.dLG,D.dLH,D.dLF,D.dLC],x.m)
-D.dkT=w([C.H6,C.yX,C.oz,C.a0Y,C.a12,null],A.as("N<bi?>"))
-D.dq7=w(["classic","neon","hologram","pulse"],x.s)
-D.hZQ=w([],x.X)
-D.dLI=new A.bl(D.tI,["feed","Feed","feed"],x.w)
-D.dLE=new A.bl(D.tI,["create","Post","create"],x.w)
+D.dLH=new A.bl(D.tI,["map","Map","home"],x.w)
+D.dLI=new A.bl(D.tI,["list","Trips","trips"],x.w)
+D.dLG=new A.bl(D.tI,["add","Add","add_place"],x.w)
+D.dLD=new A.bl(D.tI,["settings","Settings","settings"],x.w)
+D.dkB=w([D.dLH,D.dLI,D.dLG,D.dLD],x.m)
+D.dkU=w([C.H6,C.yX,C.oz,C.a0Y,C.a12,null],A.as("N<bh?>"))
+D.dq8=w(["classic","neon","hologram","pulse"],x.s)
+D.hZR=w([],x.X)
+D.dLJ=new A.bl(D.tI,["feed","Feed","feed"],x.w)
+D.dLF=new A.bl(D.tI,["create","Post","create"],x.w)
 D.aKJ=new A.bl(D.tI,["profile","Profile","profile"],x.w)
-D.dso=w([D.dLI,D.dLE,D.aKJ],x.m)
-D.hbZ=new A.D("Text",null,null,null,null,null,null,null,null,null,null,null)
-D.bCy=new A.f0("text",D.hbZ,C.fJ,null,x.r)
-D.fXp=new A.D("Number",null,null,null,null,null,null,null,null,null,null,null)
-D.bCC=new A.f0("number",D.fXp,C.fJ,null,x.r)
-D.fZW=new A.D("Email",null,null,null,null,null,null,null,null,null,null,null)
-D.bCu=new A.f0("email",D.fZW,C.fJ,null,x.r)
-D.h9w=new A.D("Long text",null,null,null,null,null,null,null,null,null,null,null)
-D.bCB=new A.f0("multiline",D.h9w,C.fJ,null,x.r)
-D.dtr=w([D.bCy,D.bCC,D.bCu,D.bCB],x.I)
-D.dux=w(["Build a map app with saved places and directions","Create a store with product feed and cart","Make a TikTok-style video feed with posting","Design a fitness app with workouts and check-ins","Build a booking app with calendar and payments","Create a game score tracker with leaderboards"],x.s)
-D.duI=w(["info","warning","success"],x.s)
-D.dvC=w(["json"],x.s)
+D.dsp=w([D.dLJ,D.dLF,D.aKJ],x.m)
+D.hc_=new A.D("Text",null,null,null,null,null,null,null,null,null,null,null)
+D.bCy=new A.f0("text",D.hc_,C.fJ,null,x.r)
+D.fXq=new A.D("Number",null,null,null,null,null,null,null,null,null,null,null)
+D.bCC=new A.f0("number",D.fXq,C.fJ,null,x.r)
+D.fZX=new A.D("Email",null,null,null,null,null,null,null,null,null,null,null)
+D.bCu=new A.f0("email",D.fZX,C.fJ,null,x.r)
+D.h9x=new A.D("Long text",null,null,null,null,null,null,null,null,null,null,null)
+D.bCB=new A.f0("multiline",D.h9x,C.fJ,null,x.r)
+D.dts=w([D.bCy,D.bCC,D.bCu,D.bCB],x.I)
+D.duy=w(["Build a map app with saved places and directions","Create a store with product feed and cart","Make a TikTok-style video feed with posting","Design a fitness app with workouts and check-ins","Build a booking app with calendar and payments","Create a game score tracker with leaderboards"],x.s)
+D.duJ=w(["info","warning","success"],x.s)
+D.dvD=w(["json"],x.s)
 D.dyM=w(["navigate","snack","clear"],x.s)
-D.dLD=new A.bl(D.tI,["shop","Shop","home"],x.w)
-D.dLB=new A.bl(D.tI,["cart","Cart","cart"],x.w)
-D.dLA=new A.bl(D.tI,["add","Sell","add_product"],x.w)
-D.dBm=w([D.dLD,D.dLB,D.dLA,D.aKJ],x.m)
-D.dBK=w(["reel","post"],x.s)
-D.dD7=w(["title","subtitle","body"],x.s)
+D.dLE=new A.bl(D.tI,["shop","Shop","home"],x.w)
+D.dLC=new A.bl(D.tI,["cart","Cart","cart"],x.w)
+D.dLB=new A.bl(D.tI,["add","Sell","add_product"],x.w)
+D.dBn=w([D.dLE,D.dLC,D.dLB,D.aKJ],x.m)
+D.dBL=w(["reel","post"],x.s)
+D.dD8=w(["title","subtitle","body"],x.s)
 D.aFm=w(["add","calendar","cart","chat","earnings","fitness","food","history","home","info","list","mail","menu","music","person","phone","referral","sales","settings","share","shop","star","venue","video","wallet","withdraw"],x.s)
-D.exS={Actions:0,Content:1,"Data & forms":2,Navigation:3,Interactive:4,"QR & Invoices":5,"Social & Video":6,Layout:7,"More widgets":8}
+D.exT={Actions:0,Content:1,"Data & forms":2,Navigation:3,Interactive:4,"QR & Invoices":5,"Social & Video":6,Layout:7,"More widgets":8}
 D.bRj=new A.Z(58818,"MaterialIcons",!1)
-D.fiO=new A.aY("button","Button",D.bRj)
+D.fiP=new A.aY("button","Button",D.bRj)
 D.bQT=new A.Z(57774,"MaterialIcons",!1)
-D.ffy=new A.aY("outlined_button","Outlined button",D.bQT)
-D.dp9=w([D.fiO,D.ffy],x.c)
-D.feI=new A.aY("title","Title text",C.a3b)
-D.fhX=new A.aY("text","Body text",D.a3a)
+D.ffz=new A.aY("outlined_button","Outlined button",D.bQT)
+D.dpa=w([D.fiP,D.ffz],x.c)
+D.feJ=new A.aY("title","Title text",C.a3b)
+D.fhY=new A.aY("text","Body text",D.a3a)
 D.bRr=new A.Z(59054,"MaterialIcons",!1)
-D.fg9=new A.aY("hero","Hero banner",D.bRr)
+D.fga=new A.aY("hero","Hero banner",D.bRr)
 D.bR3=new A.Z(58162,"MaterialIcons",!1)
-D.ffx=new A.aY("image","Image",D.bR3)
-D.fgx=new A.aY("card","Card",D.aq5)
-D.cE6=w([D.feI,D.fhX,D.fg9,D.ffx,D.fgx],x.c)
+D.ffy=new A.aY("image","Image",D.bR3)
+D.fgy=new A.aY("card","Card",D.aq5)
+D.cE6=w([D.feJ,D.fhY,D.fga,D.ffy,D.fgy],x.c)
 D.bVz=new A.Z(984310,"MaterialIcons",!1)
-D.ffq=new A.aY("form","Form (save data)",D.bVz)
+D.ffr=new A.aY("form","Form (save data)",D.bVz)
 D.bR8=new A.Z(58244,"MaterialIcons",!0)
-D.ffm=new A.aY("dataList","Data list",D.bR8)
+D.ffn=new A.aY("dataList","Data list",D.bR8)
 D.bQx=new A.Z(57475,"MaterialIcons",!1)
-D.fiD=new A.aY("stat","Stat counter",D.bQx)
-D.dhq=w([D.ffq,D.ffm,D.fiD],x.c)
+D.fiE=new A.aY("stat","Stat counter",D.bQx)
+D.dhr=w([D.ffr,D.ffn,D.fiE],x.c)
 D.bR2=new A.Z(58090,"MaterialIcons",!1)
-D.fge=new A.aY("menuGrid","Menu grid",D.bR2)
-D.fiT=new A.aY("list","Link list",C.PK)
+D.fgf=new A.aY("menuGrid","Menu grid",D.bR2)
+D.fiU=new A.aY("list","Link list",C.PK)
 D.bRm=new A.Z(58936,"MaterialIcons",!1)
-D.ffE=new A.aY("tabs","Tabs",D.bRm)
-D.cEj=w([D.fge,D.fiT,D.ffE],x.c)
+D.ffF=new A.aY("tabs","Tabs",D.bRm)
+D.cEj=w([D.fgf,D.fiU,D.ffF],x.c)
 D.bRo=new A.Z(58988,"MaterialIcons",!1)
-D.fhS=new A.aY("switch","Toggle",D.bRo)
-D.fhK=new A.aY("dark_mode","Dark mode",C.aq6)
-D.fiZ=new A.aY("checklist","Checklist",D.aq4)
-D.ffY=new A.aY("workout","Workout plan",D.aq8)
+D.fhT=new A.aY("switch","Toggle",D.bRo)
+D.fhL=new A.aY("dark_mode","Dark mode",C.aq6)
+D.fj_=new A.aY("checklist","Checklist",D.aq4)
+D.ffZ=new A.aY("workout","Workout plan",D.aq8)
 D.bR5=new A.Z(58208,"MaterialIcons",!0)
-D.ffl=new A.aY("chip","Chip tag",D.bR5)
-D.duk=w([D.fhS,D.fhK,D.fiZ,D.ffY,D.ffl],x.c)
-D.fg6=new A.aY("qrGenerator","QR generator",D.a37)
-D.fgj=new A.aY("qrCode","Static QR",D.aqk)
-D.fgZ=new A.aY("invoiceBuilder","Invoice",F.PN)
-D.de5=w([D.fg6,D.fgj,D.fgZ],x.c)
-D.fiL=new A.aY("reelFeed","TikTok feed",L.asd)
-D.ffZ=new A.aY("socialFeed","Social feed",F.arj)
-D.ffn=new A.aY("postComposer","Post / reel",C.asr)
-D.ffv=new A.aY("searchHub","Search hub",C.eH)
-D.ffQ=new A.aY("mapView","Map view",C.lk)
-D.feP=new A.aY("profile","Profile",C.f8)
-D.cZS=w([D.fiL,D.ffZ,D.ffn,D.ffv,D.ffQ,D.feP],x.c)
-D.fgX=new A.aY("spacer","Spacer",D.aqn)
-D.fiP=new A.aY("divider","Divider",C.PL)
-D.ds3=w([D.fgX,D.fiP],x.c)
-D.fiw=new A.aY("link","Link button",C.HL)
+D.ffm=new A.aY("chip","Chip tag",D.bR5)
+D.dul=w([D.fhT,D.fhL,D.fj_,D.ffZ,D.ffm],x.c)
+D.fg7=new A.aY("qrGenerator","QR generator",D.a37)
+D.fgk=new A.aY("qrCode","Static QR",D.aqk)
+D.fh_=new A.aY("invoiceBuilder","Invoice",F.PN)
+D.de6=w([D.fg7,D.fgk,D.fh_],x.c)
+D.fiM=new A.aY("reelFeed","TikTok feed",L.asd)
+D.fg_=new A.aY("socialFeed","Social feed",F.arj)
+D.ffo=new A.aY("postComposer","Post / reel",C.asr)
+D.ffw=new A.aY("searchHub","Search hub",C.eH)
+D.ffR=new A.aY("mapView","Map view",C.lk)
+D.feQ=new A.aY("profile","Profile",C.f8)
+D.cZT=w([D.fiM,D.fg_,D.ffo,D.ffw,D.ffR,D.feQ],x.c)
+D.fgY=new A.aY("spacer","Spacer",D.aqn)
+D.fiQ=new A.aY("divider","Divider",C.PL)
+D.ds4=w([D.fgY,D.fiQ],x.c)
+D.fix=new A.aY("link","Link button",C.HL)
 D.bQJ=new A.Z(57656,"MaterialIcons",!1)
-D.fgb=new A.aY("banner","Banner alert",D.bQJ)
-D.fiW=new A.aY("progress","Progress bar",D.aqe)
-D.feR=new A.aY("rating","Star rating",C.aqo)
+D.fgc=new A.aY("banner","Banner alert",D.bQJ)
+D.fiX=new A.aY("progress","Progress bar",D.aqe)
+D.feS=new A.aY("rating","Star rating",C.aqo)
 D.bQR=new A.Z(57740,"MaterialIcons",!1)
-D.fhp=new A.aY("contact","Contact card",D.bQR)
+D.fhq=new A.aY("contact","Contact card",D.bQR)
 D.bRq=new A.Z(59048,"MaterialIcons",!1)
-D.fhA=new A.aY("video","Video",D.bRq)
-D.dzq=w([D.fiw,D.fgb,D.fiW,D.feR,D.fhp,D.fhA],x.c)
-D.aKv=new A.bl(D.exS,[D.dp9,D.cE6,D.dhq,D.cEj,D.duk,D.de5,D.cZS,D.ds3,D.dzq],A.as("bl<m,ag<+(m,m,Z)>>"))
-D.dQz=new B.Fp(null,"Invalid backup format. Export again from App Studio \u2192 menu \u2192 Download backup.")
-D.dQA=new B.Fp(null,"Invalid backup \u2014 choose a .ngmy.json file exported from App Studio.")
-D.dQB=new B.Fp(null,"No file selected.")
-D.dQC=new B.Fp(null,"Could not open file picker. Try again or use Chrome/Safari private tab after updating the app.")
+D.fhB=new A.aY("video","Video",D.bRq)
+D.dzq=w([D.fix,D.fgc,D.fiX,D.feS,D.fhq,D.fhB],x.c)
+D.aKv=new A.bl(D.exT,[D.dpa,D.cE6,D.dhr,D.cEj,D.dul,D.de6,D.cZT,D.ds4,D.dzq],A.as("bl<m,ag<+(m,m,Z)>>"))
+D.dQA=new B.Fp(null,"Invalid backup format. Export again from App Studio \u2192 menu \u2192 Download backup.")
+D.dQB=new B.Fp(null,"Invalid backup \u2014 choose a .ngmy.json file exported from App Studio.")
+D.dQC=new B.Fp(null,"No file selected.")
+D.dQD=new B.Fp(null,"Could not open file picker. Try again or use Chrome/Safari private tab after updating the app.")
 D.aLG=new B.t0("AI is not available right now. Please try again later.",null)
-D.exM={body:0}
-D.dM2=new A.bl(D.exM,["Tell your story here."],A.as("bl<m,@>"))
-D.dQI=new A.ib("about","About",C.a8h,D.dM2)
-D.EA=new B.b4c(0,"dragDrop")
-D.K4=new B.b4c(1,"aiLayout")
-D.UW=new B.b4d(0,"design")
-D.a9l=new B.b4d(1,"code")
+D.exN={body:0}
+D.dM3=new A.bl(D.exN,["Tell your story here."],A.as("bl<m,@>"))
+D.dQJ=new A.ib("about","About",C.a8h,D.dM3)
+D.EA=new B.b4d(0,"dragDrop")
+D.K4=new B.b4d(1,"aiLayout")
+D.UW=new B.b4e(0,"design")
+D.a9l=new B.b4e(1,"code")
 D.EB=new B.yk(0,"myProjects")
 D.ls=new B.yk(1,"buildDesign")
 D.xB=new B.yk(2,"aiAssistant")
@@ -5993,86 +5993,86 @@ D.a9o=new B.yk(6,"previewTest")
 D.a9p=new B.yk(7,"publishApp")
 D.aN7=new B.yk(8,"invoiceLinks")
 D.a9q=new B.yk(9,"settings")
-D.hfZ=new A.D("Screens",null,C.dm,null,null,null,null,null,null,null,null,null)
-D.eFL=new A.C(C.bR,D.hfZ,null)
-D.h4w=new A.D("Edit screen",null,null,null,null,null,null,null,null,null,null,null)
-D.eLD=new A.jQ("edit",!0,48,null,D.h4w,null,x._)
-D.fWA=new A.D("Toggle components",null,null,null,null,null,null,null,null,null,null,null)
-D.eLF=new A.jQ("inspector",!0,48,null,D.fWA,null,x._)
-D.h_m=new A.D("Import backup",null,null,null,null,null,null,null,null,null,null,null)
-D.eLG=new A.jQ("import",!0,48,null,D.h_m,null,x._)
-D.heP=new A.D("Open in canvas",null,null,null,null,null,null,null,null,null,null,null)
-D.eLK=new A.jQ("canvas",!0,48,null,D.heP,null,x._)
-D.h8w=new A.D("Download code",null,null,null,null,null,null,null,null,null,null,null)
-D.eLL=new A.jQ("download",!0,48,null,D.h8w,null,x._)
-D.h76=new A.D("Save project",null,null,null,null,null,null,null,null,null,null,null)
-D.eLN=new A.jQ("save",!0,48,null,D.h76,null,x._)
-D.fKg=new A.I(!0,C.bA,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.h1j=new A.D("Delete",null,D.fKg,null,null,null,null,null,null,null,null,null)
-D.eLO=new A.jQ("delete",!0,48,null,D.h1j,null,x._)
-D.h4i=new A.D("Publish app",null,null,null,null,null,null,null,null,null,null,null)
-D.eLP=new A.jQ("publish",!0,48,null,D.h4i,null,x._)
-D.fyE=new A.iq(5,8,8,0.82,null)
-D.fyS=new A.iq(5,8,8,0.85,null)
-D.h63=new A.D("Use Exit in the menu to leave App Builder.",null,null,null,null,null,null,null,null,null,null,null)
-D.fzg=new A.b3(D.h63,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h2b=new A.D("Copied JSON",null,null,null,null,null,null,null,null,null,null,null)
-D.fzl=new A.b3(D.h2b,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hc7=new A.D("Link copied.",null,null,null,null,null,null,null,null,null,null,null)
-D.aWk=new A.b3(D.hc7,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h7j=new A.D("Integrations saved.",null,null,null,null,null,null,null,null,null,null,null)
-D.fzS=new A.b3(D.h7j,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hee=new A.D("Link copied!",null,null,null,null,null,null,null,null,null,null,null)
-D.fA4=new A.b3(D.hee,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hhK=new A.D("Saved on this device. Admin can review on this device.",null,null,null,null,null,null,null,null,null,null,null)
-D.fAs=new A.b3(D.hhK,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.fXg=new A.D("Open a project to publish.",null,null,null,null,null,null,null,null,null,null,null)
-D.fAB=new A.b3(D.fXg,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h2e=new A.D("Open or create a project first (My Projects or Templates).",null,null,null,null,null,null,null,null,null,null,null)
-D.fBD=new A.b3(D.h2e,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h7H=new A.D("Open a project first \u2014 then connect Supabase or other backends.",null,null,null,null,null,null,null,null,null,null,null)
-D.fCY=new A.b3(D.h7H,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h2W=new A.D("Client name and amount are required.",null,null,null,null,null,null,null,null,null,null,null)
-D.fDL=new A.b3(D.h2W,C.aA,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h6l=new A.D("Open a project with screens first.",null,null,null,null,null,null,null,null,null,null,null)
-D.fDT=new A.b3(D.h6l,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.fIh=new A.I(!0,C.bm,null,null,null,null,10,C.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fMM=new A.I(!0,C.bs,null,null,null,null,12,C.P,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fVd=new A.I(!0,C.bm,null,null,null,null,13,C.P,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fLN=new A.I(!0,C.cu,null,null,null,null,null,C.P,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fVZ=new A.D("Download",null,D.fLN,null,null,null,null,null,null,null,null,null)
-D.fWC=new A.D("Copy",null,C.hV,null,null,null,null,null,null,null,null,null)
-D.fWQ=new A.D("Your app is live",null,null,null,null,null,null,null,null,null,null,null)
-D.fX0=new A.D("Add field",null,null,null,null,null,null,null,null,null,null,null)
-D.fYl=new A.D("Add menu item",null,null,null,null,null,null,null,null,null,null,null)
-D.fZ0=new A.D("Bolt AI subscription",null,null,null,null,null,null,null,null,null,null,null)
-D.fZY=new A.D("Remove",null,C.act,null,null,null,null,null,null,null,null,null)
-D.h0a=new A.D("Default on",null,null,null,null,null,null,null,null,null,null,null)
-D.h0W=new A.D("Open AI Assistant",null,C.dp,null,null,null,null,null,null,null,null,null)
-D.h1g=new A.D("Stay in app (recommended)",null,null,null,null,null,null,null,null,null,null,null)
-D.h1D=new A.D("Update screen with AI",null,null,null,null,null,null,null,null,null,null,null)
-D.h29=new A.D("Menu",null,C.q8,null,null,null,null,null,null,null,null,null)
-D.h2F=new A.D("Add widget",null,null,null,null,null,null,null,null,null,null,null)
-D.h2M=new A.D("Components",null,C.mx,null,null,null,null,null,null,null,null,null)
-D.h3c=new A.D("Show alignment grid",null,C.dp,null,null,null,null,null,null,null,null,null)
-D.h3s=new A.D("Pins open inside app, not Google Maps",null,null,null,null,null,null,null,null,null,null,null)
-D.h3t=new A.D("Show components panel",null,C.dp,null,null,null,null,null,null,null,null,null)
-D.h3A=new A.D("Templates",null,null,null,null,null,null,null,null,null,null,null)
-D.fG0=new A.I(!0,C.cu,null,null,null,null,null,C.F,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.h3G=new A.D("Use on canvas",null,D.fG0,null,null,null,null,null,null,null,null,null)
-D.h4p=new A.D("Open live app",null,null,null,null,null,null,null,null,null,null,null)
-D.h4v=new A.D("Integrations",null,C.kd,null,null,null,null,null,null,null,null,null)
-D.h77=new A.D("Large button",null,null,null,null,null,null,null,null,null,null,null)
-D.h9L=new A.D("Subscribe",null,null,null,null,null,null,null,null,null,null,null)
-D.h9N=new A.D("Invoices",null,C.q8,null,null,null,null,null,null,null,null,null)
-D.hdq=new A.D("My Projects",null,C.dp,null,null,null,null,null,null,null,null,null)
-D.hdC=new A.D("Ask AI",null,null,null,null,null,null,null,null,null,null,null)
-D.hdQ=new A.D("Allow delete",null,null,null,null,null,null,null,null,null,null,null)
-D.heT=new A.D("Copy Link",null,null,null,null,null,null,null,null,null,null,null)
-D.hfa=new A.D("Component Library",null,C.dm,null,null,null,null,null,null,null,null,null)
-D.hgE=new A.D("Canvas settings",null,C.dm,null,null,null,null,null,null,null,null,null)
-D.hgL=new A.D("My Projects",null,null,null,null,null,null,null,null,null,null,null)
-D.hi1=new A.D("Invoice published",null,C.kd,null,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var w=a.lazyFinal
+D.hg_=new A.D("Screens",null,C.dm,null,null,null,null,null,null,null,null,null)
+D.eFM=new A.C(C.bR,D.hg_,null)
+D.h4x=new A.D("Edit screen",null,null,null,null,null,null,null,null,null,null,null)
+D.eLE=new A.jQ("edit",!0,48,null,D.h4x,null,x._)
+D.fWB=new A.D("Toggle components",null,null,null,null,null,null,null,null,null,null,null)
+D.eLG=new A.jQ("inspector",!0,48,null,D.fWB,null,x._)
+D.h_n=new A.D("Import backup",null,null,null,null,null,null,null,null,null,null,null)
+D.eLH=new A.jQ("import",!0,48,null,D.h_n,null,x._)
+D.heQ=new A.D("Open in canvas",null,null,null,null,null,null,null,null,null,null,null)
+D.eLL=new A.jQ("canvas",!0,48,null,D.heQ,null,x._)
+D.h8x=new A.D("Download code",null,null,null,null,null,null,null,null,null,null,null)
+D.eLM=new A.jQ("download",!0,48,null,D.h8x,null,x._)
+D.h77=new A.D("Save project",null,null,null,null,null,null,null,null,null,null,null)
+D.eLO=new A.jQ("save",!0,48,null,D.h77,null,x._)
+D.fKh=new A.I(!0,C.bA,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.h1k=new A.D("Delete",null,D.fKh,null,null,null,null,null,null,null,null,null)
+D.eLP=new A.jQ("delete",!0,48,null,D.h1k,null,x._)
+D.h4j=new A.D("Publish app",null,null,null,null,null,null,null,null,null,null,null)
+D.eLQ=new A.jQ("publish",!0,48,null,D.h4j,null,x._)
+D.fyF=new A.iq(5,8,8,0.82,null)
+D.fyT=new A.iq(5,8,8,0.85,null)
+D.h64=new A.D("Use Exit in the menu to leave App Builder.",null,null,null,null,null,null,null,null,null,null,null)
+D.fzh=new A.b3(D.h64,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h2c=new A.D("Copied JSON",null,null,null,null,null,null,null,null,null,null,null)
+D.fzm=new A.b3(D.h2c,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hc8=new A.D("Link copied.",null,null,null,null,null,null,null,null,null,null,null)
+D.aWk=new A.b3(D.hc8,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h7k=new A.D("Integrations saved.",null,null,null,null,null,null,null,null,null,null,null)
+D.fzT=new A.b3(D.h7k,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hef=new A.D("Link copied!",null,null,null,null,null,null,null,null,null,null,null)
+D.fA5=new A.b3(D.hef,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hhL=new A.D("Saved on this device. Admin can review on this device.",null,null,null,null,null,null,null,null,null,null,null)
+D.fAt=new A.b3(D.hhL,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.fXh=new A.D("Open a project to publish.",null,null,null,null,null,null,null,null,null,null,null)
+D.fAC=new A.b3(D.fXh,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h2f=new A.D("Open or create a project first (My Projects or Templates).",null,null,null,null,null,null,null,null,null,null,null)
+D.fBE=new A.b3(D.h2f,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h7I=new A.D("Open a project first \u2014 then connect Supabase or other backends.",null,null,null,null,null,null,null,null,null,null,null)
+D.fCZ=new A.b3(D.h7I,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h2X=new A.D("Client name and amount are required.",null,null,null,null,null,null,null,null,null,null,null)
+D.fDM=new A.b3(D.h2X,C.aA,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h6m=new A.D("Open a project with screens first.",null,null,null,null,null,null,null,null,null,null,null)
+D.fDU=new A.b3(D.h6m,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.fIi=new A.I(!0,C.bm,null,null,null,null,10,C.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fMN=new A.I(!0,C.bs,null,null,null,null,12,C.P,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fVe=new A.I(!0,C.bm,null,null,null,null,13,C.P,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fLO=new A.I(!0,C.cu,null,null,null,null,null,C.P,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fW_=new A.D("Download",null,D.fLO,null,null,null,null,null,null,null,null,null)
+D.fWD=new A.D("Copy",null,C.hV,null,null,null,null,null,null,null,null,null)
+D.fWR=new A.D("Your app is live",null,null,null,null,null,null,null,null,null,null,null)
+D.fX1=new A.D("Add field",null,null,null,null,null,null,null,null,null,null,null)
+D.fYm=new A.D("Add menu item",null,null,null,null,null,null,null,null,null,null,null)
+D.fZ1=new A.D("Bolt AI subscription",null,null,null,null,null,null,null,null,null,null,null)
+D.fZZ=new A.D("Remove",null,C.act,null,null,null,null,null,null,null,null,null)
+D.h0b=new A.D("Default on",null,null,null,null,null,null,null,null,null,null,null)
+D.h0X=new A.D("Open AI Assistant",null,C.dp,null,null,null,null,null,null,null,null,null)
+D.h1h=new A.D("Stay in app (recommended)",null,null,null,null,null,null,null,null,null,null,null)
+D.h1E=new A.D("Update screen with AI",null,null,null,null,null,null,null,null,null,null,null)
+D.h2a=new A.D("Menu",null,C.q8,null,null,null,null,null,null,null,null,null)
+D.h2G=new A.D("Add widget",null,null,null,null,null,null,null,null,null,null,null)
+D.h2N=new A.D("Components",null,C.mx,null,null,null,null,null,null,null,null,null)
+D.h3d=new A.D("Show alignment grid",null,C.dp,null,null,null,null,null,null,null,null,null)
+D.h3t=new A.D("Pins open inside app, not Google Maps",null,null,null,null,null,null,null,null,null,null,null)
+D.h3u=new A.D("Show components panel",null,C.dp,null,null,null,null,null,null,null,null,null)
+D.h3B=new A.D("Templates",null,null,null,null,null,null,null,null,null,null,null)
+D.fG1=new A.I(!0,C.cu,null,null,null,null,null,C.F,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.h3H=new A.D("Use on canvas",null,D.fG1,null,null,null,null,null,null,null,null,null)
+D.h4q=new A.D("Open live app",null,null,null,null,null,null,null,null,null,null,null)
+D.h4w=new A.D("Integrations",null,C.kd,null,null,null,null,null,null,null,null,null)
+D.h78=new A.D("Large button",null,null,null,null,null,null,null,null,null,null,null)
+D.h9M=new A.D("Subscribe",null,null,null,null,null,null,null,null,null,null,null)
+D.h9O=new A.D("Invoices",null,C.q8,null,null,null,null,null,null,null,null,null)
+D.hdr=new A.D("My Projects",null,C.dp,null,null,null,null,null,null,null,null,null)
+D.hdD=new A.D("Ask AI",null,null,null,null,null,null,null,null,null,null,null)
+D.hdR=new A.D("Allow delete",null,null,null,null,null,null,null,null,null,null,null)
+D.heU=new A.D("Copy Link",null,null,null,null,null,null,null,null,null,null,null)
+D.hfb=new A.D("Component Library",null,C.dm,null,null,null,null,null,null,null,null,null)
+D.hgF=new A.D("Canvas settings",null,C.dm,null,null,null,null,null,null,null,null,null)
+D.hgM=new A.D("My Projects",null,null,null,null,null,null,null,null,null,null,null)
+D.hi2=new A.D("Invoice published",null,C.kd,null,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"iIb","hON",()=>{var v=4279150057,u=4284704497
-return A.a([B.n7("Featured",new B.fKk(),"Map, saved trips & destinations.","\u2708\ufe0f","qr_studio","Travel Explorer",v),B.n7("",new B.fKl(),"Product feed, cart & checkout.","\ud83d\udecd\ufe0f","luxe_store","Luxe Store",4293675161),B.n7("",new B.fKm(),"Posts, profiles & engagement.","\ud83d\udcac","creator_hub","Social Pulse",4287323382),B.n7("",new B.fKx(),"Workouts, check-ins & nutrition.","\ud83d\udcaa","pulse_fitness","Pulse Fitness",4279286145),B.n7("",new B.fKD(),"Clients, invoices & pipeline.","\ud83d\udcca","invoice_pro","CRM Dashboard",u),B.n7("",new B.fKE(),"Showcase work & contact.","\ud83c\udf10","video_hub","Portfolio Hub",v),B.n7("",new B.fKF(),"Live QR for websites & text.","\ud83d\udcf1","qr_code_studio","QR Code Studio",4278630100),B.n7("New",new B.fKG(),"Sell, track sales & get paid.","\ud83d\udcb5","side_hustle","Side Hustle Marketplace",4279673674),B.n7("",new B.fKH(),"Services, bookings & client earnings.","\ud83d\udcc5","booking_pro","Booking & Services",4286331629),B.n7("",new B.fKI(),"Daily checklist, streaks & progress.","\ud83d\udd25","habit_tracker","Habit Tracker",4279548070),B.n7("",new B.fKJ(),"Income, spending & budget at a glance.","\ud83d\udcb0","finance_dash","Money Tracker",4282090230),B.n7("",new B.fKn(),"Post roles, track applicants.","\ud83d\udcbc","job_board","Job Board",4281549141),B.n7("",new B.fKo(),"Discussion feed, posts & replies.","\ud83d\udde3\ufe0f","community_forum","Community Forum",4288814255),B.n7("",new B.fKp(),"Episodes, categories & playback links.","\ud83c\udf99\ufe0f","podcast_hub","Podcast Hub",4280232247),B.n7("",new B.fKq(),"Events, RSVPs & shareable QR codes.","\ud83c\udfab","event_tickets","Event Ticketing",4294286859),B.n7("New",new B.fKr(),"Raise funds, track donors, share a link.","\u2764\ufe0f","donate_nonprofit","Giving Campaign",4292943176),B.n7("",new B.fKs(),"Sessions, bookings & client roster.","\ud83e\uddd8","coaching_booking","Coaching Studio",4286456526),B.n7("",new B.fKt(),"Showcase galleries & booking requests.","\ud83d\udcf7","photo_portfolio","Photo Portfolio",4279310375),B.n7("",new B.fKu(),"Save recipes, ingredients & steps.","\ud83c\udf73","recipe_box","Recipe Box",4293548044),B.n7("",new B.fKv(),"Daily care, vet visits & reminders.","\ud83d\udc3e","pet_care","Pet Care Tracker",4284850957),B.n7("",new B.fKw(),"Create invoices, track clients & income.","\ud83e\uddfe","freelance_invoicing","Freelancer Invoicing",4280171146),B.n7("",new B.fKy(),"Log rounds, track scores & leaderboard.","\ud83c\udfc6","trivia_game","Trivia Night Scorekeeper",4292552567),B.n7("New",new B.fKz(),"Map of properties, inquiries & saves.","\ud83c\udfe0","real_estate","Real Estate Listings",4278995566),B.n7("",new B.fKA(),"Menu by category, tap to add to order.","\ud83c\udf7d\ufe0f","restaurant_menu","Restaurant Menu & Orders",4290321436),B.n7("",new B.fKB(),"Members, renewals & revenue.","\ud83e\udeaa","membership_manager","Membership Manager",4278483031),B.n7("",new B.fKC(),"Start fresh \u2014 describe any app to NGMY AI.","\ud83d\ude80","blank","Blank Canvas",u)],A.as("N<a7V>"))})})()};
-(a=>{a["O6TuamkNLivgxkpW2lRBdvNRBHs="]=a.current})($__dart_deferred_initializers__);
+return A.a([B.n7("Featured",new B.fKk(),"Map, saved trips & destinations.","\u2708\ufe0f","qr_studio","Travel Explorer",v),B.n7("",new B.fKl(),"Product feed, cart & checkout.","\ud83d\udecd\ufe0f","luxe_store","Luxe Store",4293675161),B.n7("",new B.fKm(),"Posts, profiles & engagement.","\ud83d\udcac","creator_hub","Social Pulse",4287323382),B.n7("",new B.fKx(),"Workouts, check-ins & nutrition.","\ud83d\udcaa","pulse_fitness","Pulse Fitness",4279286145),B.n7("",new B.fKD(),"Clients, invoices & pipeline.","\ud83d\udcca","invoice_pro","CRM Dashboard",u),B.n7("",new B.fKE(),"Showcase work & contact.","\ud83c\udf10","video_hub","Portfolio Hub",v),B.n7("",new B.fKF(),"Live QR for websites & text.","\ud83d\udcf1","qr_code_studio","QR Code Studio",4278630100),B.n7("New",new B.fKG(),"Sell, track sales & get paid.","\ud83d\udcb5","side_hustle","Side Hustle Marketplace",4279673674),B.n7("",new B.fKH(),"Services, bookings & client earnings.","\ud83d\udcc5","booking_pro","Booking & Services",4286331629),B.n7("",new B.fKI(),"Daily checklist, streaks & progress.","\ud83d\udd25","habit_tracker","Habit Tracker",4279548070),B.n7("",new B.fKJ(),"Income, spending & budget at a glance.","\ud83d\udcb0","finance_dash","Money Tracker",4282090230),B.n7("",new B.fKn(),"Post roles, track applicants.","\ud83d\udcbc","job_board","Job Board",4281549141),B.n7("",new B.fKo(),"Discussion feed, posts & replies.","\ud83d\udde3\ufe0f","community_forum","Community Forum",4288814255),B.n7("",new B.fKp(),"Episodes, categories & playback links.","\ud83c\udf99\ufe0f","podcast_hub","Podcast Hub",4280232247),B.n7("",new B.fKq(),"Events, RSVPs & shareable QR codes.","\ud83c\udfab","event_tickets","Event Ticketing",4294286859),B.n7("New",new B.fKr(),"Raise funds, track donors, share a link.","\u2764\ufe0f","donate_nonprofit","Giving Campaign",4292943176),B.n7("",new B.fKs(),"Sessions, bookings & client roster.","\ud83e\uddd8","coaching_booking","Coaching Studio",4286456526),B.n7("",new B.fKt(),"Showcase galleries & booking requests.","\ud83d\udcf7","photo_portfolio","Photo Portfolio",4279310375),B.n7("",new B.fKu(),"Save recipes, ingredients & steps.","\ud83c\udf73","recipe_box","Recipe Box",4293548044),B.n7("",new B.fKv(),"Daily care, vet visits & reminders.","\ud83d\udc3e","pet_care","Pet Care Tracker",4284850957),B.n7("",new B.fKw(),"Create invoices, track clients & income.","\ud83e\uddfe","freelance_invoicing","Freelancer Invoicing",4280171146),B.n7("",new B.fKy(),"Log rounds, track scores & leaderboard.","\ud83c\udfc6","trivia_game","Trivia Night Scorekeeper",4292552567),B.n7("New",new B.fKz(),"Map of properties, inquiries & saves.","\ud83c\udfe0","real_estate","Real Estate Listings",4278995566),B.n7("",new B.fKA(),"Menu by category, tap to add to order.","\ud83c\udf7d\ufe0f","restaurant_menu","Restaurant Menu & Orders",4290321436),B.n7("",new B.fKB(),"Members, renewals & revenue.","\ud83e\udeaa","membership_manager","Membership Manager",4278483031),B.n7("",new B.fKC(),"Start fresh \u2014 describe any app to NGMY AI.","\ud83d\ude80","blank","Blank Canvas",u)],A.as("N<a7W>"))})})()};
+(a=>{a["vPSmW5oNTzFo393AA0zGdFL075Q="]=a.current})($__dart_deferred_initializers__);
