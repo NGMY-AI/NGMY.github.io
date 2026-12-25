@@ -1,7 +1,66 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,A,C
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A={
+ijv(d){var x,w,v=B.a([],y.h)
+for(x=d.length,w=0;w<x;++w)v.push(d[w].v(0))
+return v},
+Dd(d){var x=0,w=B.j(y.f),v
+var $async$Dd=B.e(function(e,f){if(e===1)return B.f(f,w)
+for(;;)switch(x){case 0:v=y.f
+x=d!==D.fED?2:4
+break
+case 2:x=5
+return B.b(C.kC.hm("SystemChrome.setEnabledSystemUIMode",d.a8(),v),$async$Dd)
+case 5:x=3
+break
+case 4:null.toString
+x=6
+return B.b(C.kC.hm("SystemChrome.setEnabledSystemUIOverlays",A.ijv(null),v),$async$Dd)
+case 6:case 3:return B.h(null,w)}})
+return B.i($async$Dd,w)},
+ayd:function ayd(d,e){this.a=d
+this.b=e},
+hjo(d){var x,w,v,u
+try{v=document
+if(v.fullscreenElement==null){x=v.documentElement
+if(x!=null){w=x.requestFullscreen()
+if(d&&w!=null)B.ee(w,y.a).bD(new A.fQQ(),y.f).eQ(new A.fQR())}}else if(d)A.hC2()}catch(u){}},
+hC2(){var x,w,v
+try{x=window.screen.orientation
+if(x==null)return
+w=x.lock("landscape")
+if(w!=null)B.ee(w,y.a).eQ(new A.fvg())}catch(v){}},
+bFM(){var x,w,v
+try{x=window.screen.orientation
+if(x!=null)x.unlock()}catch(w){}try{v=document
+if(v.fullscreenElement!=null)v.webkitExitFullscreen()}catch(w){}},
+fQQ:function fQQ(){},
+fQR:function fQR(){},
+fvg:function fvg(){}},D
 B=c[0]
-A=c[2]
-C=c[198]
-var z=a.updateTypes([]);(function constants(){C.yh=new B.ay(A.aY,1,A.r,-1)})()};
-(a=>{a["82sIFxbNe5kM9UonzllMLHs+Gec="]=a.current})($__dart_deferred_initializers__);
+C=c[2]
+A=a.updateHolder(c[46],A)
+D=c[184]
+A.ayd.prototype={
+a8(){return"SystemUiMode."+this.b}}
+var z=a.updateTypes([])
+A.fQQ.prototype={
+$1(d){return A.hC2()},
+$S:46}
+A.fQR.prototype={
+$1(d){return null},
+$S:33}
+A.fvg.prototype={
+$1(d){return null},
+$S:33};(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(A.ayd,B.lY)
+w(B.hi,[A.fQQ,A.fQR,A.fvg])})()
+var y={h:B.as("N<m>"),a:B.as("aF?"),f:B.as("~")};(function constants(){var x=a.makeConstList
+D.GK=new B.u(1,0.8313725490196079,0.6274509803921569,0.09019607843137255,C.q)
+D.amP=new B.R(10,6,10,0)
+D.aCl=x([0.62,1],B.as("N<F>"))
+D.dv_=x([C.aQ,C.bQ,C.bo,C.ao,C.aQ],B.as("N<u>"))
+D.aWL=new B.he(C.A,0,6.283185307179586,C.x,D.dv_,null,null)
+D.abP=new A.ayd(2,"immersiveSticky")
+D.L5=new A.ayd(3,"edgeToEdge")
+D.fED=new A.ayd(4,"manual")})()};
+(a=>{a["zGnaSaPeZDN130Es0eO6JTn3edU="]=a.current})($__dart_deferred_initializers__);

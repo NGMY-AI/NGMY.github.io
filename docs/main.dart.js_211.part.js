@@ -1,81 +1,55 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-huq(d){var x=C.a.i(d.toLowerCase())
-return x.length===0?"device":x},
-b4B(d,e){var x=0,w=A.j(y.e),v,u
-var $async$b4B=A.e(function(f,g){if(f===1)return A.f(g,w)
-for(;;)switch(x){case 0:if(e){v=!0
-x=1
-break}u=C.a.i(d)
-if(u.length===0){v=!1
-x=1
-break}v=A.lU(u,C.UU)
-x=1
-break
-case 1:return A.h(v,w)}})
-return A.i($async$b4B,w)},
-b4A(d){var x=0,w=A.j(y.l),v,u,t
-var $async$b4A=A.e(function(e,f){if(e===1)return A.f(f,w)
-for(;;)switch(x){case 0:x=3
-return A.b(A.aB(),$async$b4A)
-case 3:u=f
-t=B.huq(d)
-t=A.eu(J.t(u.a,"ngmy_device_transfer_used_"+t))
-v=t==null?0:t
-x=1
-break
-case 1:return A.h(v,w)}})
-return A.i($async$b4A,w)},
-b4C(d){var x=0,w=A.j(y.f),v,u,t
-var $async$b4C=A.e(function(e,f){if(e===1)return A.f(f,w)
-for(;;)switch(x){case 0:x=2
-return A.b(A.aB(),$async$b4C)
-case 2:v=f
-u="ngmy_device_transfer_used_"+B.huq(d)
-t=A.eu(J.t(v.a,u))
-x=3
-return A.b(v.aE("Int",u,(t==null?0:t)+1),$async$b4C)
-case 3:return A.h(null,w)}})
-return A.i($async$b4C,w)},
-r7(d,e){var x=0,w=A.j(y.f),v
-var $async$r7=A.e(function(f,g){if(f===1)return A.f(g,w)
-for(;;)switch(x){case 0:if(e){x=1
-break}x=3
-return A.b(B.b4B(d,!1),$async$r7)
-case 3:if(g){x=1
-break}x=4
-return A.b(B.b4C(d),$async$r7)
-case 4:case 1:return A.h(v,w)}})
-return A.i($async$r7,w)},
-r8(d,e,f){var x=0,w=A.j(y.e),v,u
-var $async$r8=A.e(function(g,h){if(g===1)return A.f(h,w)
-for(;;)switch(x){case 0:if(f){v=!0
-x=1
-break}u=C.a.i(e)
-if(u.length===0){if(d.e!=null)d.L(y.a).f.T(D.fAf)
-v=!1
-x=1
-break}x=3
-return A.b(B.b4B(u,!1),$async$r8)
-case 3:if(h){v=!0
-x=1
-break}x=4
-return A.b(B.b4A(u),$async$r8)
-case 4:if(h<2){v=!0
-x=1
-break}if(d.e==null){v=!1
-x=1
-break}v=A.lu(!1,d,u,!1,null,C.UU,null)
-x=1
-break
-case 1:return A.h(v,w)}})
-return A.i($async$r8,w)}},D
-J=c[1]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={dmD:function dmD(){},dmE:function dmE(){},
+ilU(d){if(B.a.Z(d,"blob:")||B.a.Z(d,"http://")||B.a.Z(d,"https://")||B.a.Z(d,"data:"))return A.ZZ(A.cI(d,0,null),new A.QA(!0))
+return null}},D
 A=c[0]
-C=c[2]
-B=a.updateHolder(c[68],B)
-D=c[326]
-var z=a.updateTypes([])
-var y={a:A.as("lj"),e:A.as("P"),l:A.as("G"),f:A.as("~")};(function constants(){D.h9s=new A.D("Sign in to transfer files between devices.",null,null,null,null,null,null,null,null,null,null,null)
-D.fAf=new A.b3(D.h9s,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)})()};
-(a=>{a["FFkz6ipQpq6bNqxscz2Hw/VEeD0="]=a.current})($__dart_deferred_initializers__);
+B=c[2]
+C=a.updateHolder(c[53],C)
+D=c[309]
+C.dmD.prototype={
+bgs(d,e){var y=A.aad(B.iu,32768)
+this.a5N(A.rV(d,B.iu,null,null),y,!1,!1)
+return y.I8()},
+a5N(d,e,f,g){var y,x
+for(;;){y=d.c
+x=d.d
+x===$&&A.d()
+if(!(y<x))break
+if(!this.bD8(d)){d.c=y
+return B.qo.a5N(d,e,!1,!1)}new A.aYS(d,e).aYT()
+d.aU()
+d.aU()}return!0},
+bD8(d){var y
+if(d.b6()!==35615)return!1
+if(d.cv()!==8)return!1
+y=d.cv()
+d.aU()
+d.cv()
+d.cv()
+if((y&4)!==0)d.hD(d.b6())
+if((y&8)!==0)d.HG()
+if((y&16)!==0)d.HG()
+if((y&2)!==0)d.b6()
+return!0}}
+C.dmE.prototype={
+a66(d,e){var y=A.aad(B.iu,32768)
+this.ans(A.rV(d,B.iu,null,null),y,e,!1,null)
+return y.I8()},
+ans(d,e,f,g,h){var y,x=d.gI(0)
+if(e.a===B.ue){e.bJ(139)
+e.bJ(31)}else{e.bJ(31)
+e.bJ(139)}e.bJ(8)
+y=B.n.aq(Date.now(),1000)
+e.bJ(0)
+e.is(y)
+e.bJ(0)
+e.bJ(255)
+e.is(A.hoh(d,6,e,15).d)
+e.is(x)}}
+var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
+y(C.dmD,A.bbp)
+y(C.dmE,A.bbr)})();(function constants(){D.agq=new C.dmD()
+D.agr=new C.dmE()
+D.at6=new A.ae(B.v7,null,null,null,null,null)
+D.a4A=new A.ae(B.a3H,null,null,null,null,null)})()};
+(a=>{a["CKXBZqBN7n5CctHbe9by1su9nMQ="]=a.current})($__dart_deferred_initializers__);
