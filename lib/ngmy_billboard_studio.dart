@@ -311,15 +311,16 @@ void _paintDoor(Canvas c, Size s, double t) {
 }
 
 /// A place the billboards can stand in. [file] names its pictures in assets/images/billboard_places/: a 360 degree
-/// photo of the place and the lower half of it (both drawn all round, as far away as the sky, so the camera sees the
-/// real place and its own ground at every angle, with no edge anywhere) and a small picture for the list.
+/// photo of the place and the lower half of it (both drawn all round, as far away as the sky), a top-down picture of its
+/// ground (laid on the ground of the scene, so the boards stand still on the real ground of the place, melting into the
+/// photo far away with no edge) and a small picture for the list.
 /// [light] is laid over the boards (dim and blue at night, warm at sunset).
 ///
 /// The photos are from Poly Haven (polyhaven.com), CC0, free for any use: Shanghai Bund, Derelict Overpass, Goegap,
 /// Kiara 1 Dawn, Moonless Golf, Noon Grass and Potsdamer Platz by Greg Zaal; The Sky Is On Fire by Greg Zaal and Rico
 /// Cilliers; Canary Wharf, Spiaggia di Mondello and Snowy Field by Andreas Mischok; Wide Street 01 by Sergej Majboroda.
 class BbSetting {
-  const BbSetting(this.id, this.emoji, this.name, this.blurb, {this.file, this.light = const Color(0xFFFFFFFF), this.road = true, this.lamps = true, this.trees = false, this.extras = const {}});
+  const BbSetting(this.id, this.emoji, this.name, this.blurb, {this.file, this.light = const Color(0xFFFFFFFF), this.road = true, this.lamps = true, this.trees = false, this.groundTile = 144, this.extras = const {}});
   final String id, emoji, name, blurb;
   final String? file;
   final Color light;
@@ -328,7 +329,10 @@ class BbSetting {
   final Set<BbExtra> extras;
   final bool road, lamps, trees;
 
+  /// How big the picture of the ground is (scene units square; about 24 to a metre).
+  final double groundTile;
   bool get photo => file != null;
+  String get groundAsset => 'assets/images/billboard_places/${file}_ground.jpg';
   String get skyAsset => 'assets/images/billboard_places/$file.jpg';
   String get floorAsset => 'assets/images/billboard_places/${file}_floor.jpg';
   String get thumbAsset => 'assets/images/billboard_places/${file}_thumb.jpg';
@@ -339,12 +343,12 @@ const List<BbSetting> kBbSettings = [
   BbSetting('citynight', '🌃', 'City lights', 'A big city at night by the river, with its towers all lit up', file: 'shanghai_bund', light: Color(0xFFB8B4C8), extras: _kCity),
   BbSetting('towers', '🏙️', 'Skyscrapers', 'Tall glass towers in the middle of a big city', file: 'canary_wharf', light: Color(0xFFEEF0F4), extras: _kCity),
   BbSetting('street', '🚦', 'City street', 'A wide sunny street with trees and flats', file: 'wide_street_01', extras: _kCity),
-  BbSetting('crossroads', '🚥', 'City crossroads', 'A busy crossroads in Berlin with tall glass towers', file: 'potsdamer_platz', light: Color(0xFFEEF0F4), extras: _kCity),
+  BbSetting('crossroads', '🚥', 'City crossroads', 'A busy crossroads in Berlin with tall glass towers', file: 'potsdamer_platz', light: Color(0xFFEEF0F4), groundTile: 48, extras: _kCity),
   BbSetting('hills', '⛰️', 'Country road', 'A road through green hills under a blue sky', file: 'derelict_overpass', extras: _kCountry),
   BbSetting('beach', '🏖️', 'Beach', 'Soft sand, the blue sea and mountains', file: 'spiaggia_di_mondello', extras: {BbExtra.people, BbExtra.flowers, BbExtra.benches}),
-  BbSetting('sunset', '🌅', 'Sunset by the sea', 'A fiery orange sky over the waves', file: 'the_sky_is_on_fire', light: Color(0xFFF2C6B6), extras: {BbExtra.people, BbExtra.flowers, BbExtra.benches}),
+  BbSetting('sunset', '🌅', 'Sunset by the sea', 'A fiery orange sky over the waves', file: 'the_sky_is_on_fire', light: Color(0xFFF2C6B6), groundTile: 120, extras: {BbExtra.people, BbExtra.flowers, BbExtra.benches}),
   BbSetting('desert', '🏜️', 'Desert', 'Red sand and rocky hills under a hot sun', file: 'goegap', light: Color(0xFFFFF6EA), extras: _kCountry),
-  BbSetting('mountains', '🏔️', 'Mountains', 'A mountain valley in the pink light of dawn', file: 'kiara_1_dawn', light: Color(0xFFD6C8DE), extras: {BbExtra.flowers}),
+  BbSetting('mountains', '🏔️', 'Mountains', 'A mountain valley in the pink light of dawn', file: 'kiara_1_dawn', light: Color(0xFFD6C8DE), groundTile: 82, extras: {BbExtra.flowers}),
   BbSetting('snow', '❄️', 'Snow', 'A snowy park on a bright winter day', file: 'snowy_field', extras: {BbExtra.people, BbExtra.flowers, BbExtra.benches}),
   BbSetting('stars', '✨', 'Starry night', 'The Milky Way over a quiet field at night', file: 'moonless_golf', light: Color(0xFF8088A8), extras: _kCountry),
 ];
@@ -355,6 +359,18 @@ const Set<BbExtra> _kCity = {BbExtra.road, BbExtra.traffic, BbExtra.lights, BbEx
 
 /// The country: a road with its traffic, and flower beds under the boards.
 const Set<BbExtra> _kCountry = {BbExtra.road, BbExtra.traffic, BbExtra.flowers};
+
+/// How far the fixed ground under the boards reaches from the middle of the layout: past every board, so no board ever
+/// stands on the far ground that turns with the camera (it would look as if the board drives over the ground).
+/// The ground is fully there out to 60 percent of the radius, and fades away from there.
+double bbGroundPatchRadius(BbTemplate tp) {
+  final boards = tp.places.isEmpty ? [(0.0, 0.0, tp.w / 2)] : [for (final p in tp.places) (p.x, p.z, tp.w * p.scale / 2)];
+  var far = 0.0;
+  for (final (x, z, half) in boards) {
+    far = math.max(far, math.sqrt((x - tp.cx) * (x - tp.cx) + (z - tp.cz) * (z - tp.cz)) + half + 260);
+  }
+  return math.max(1100.0, far / 0.6);
+}
 
 BbSetting bbSettingById(String id) => kBbSettings.firstWhere((s) => s.id == id, orElse: () => kBbSettings.first);
 
@@ -372,8 +388,64 @@ Future<ui.Image> bbOpenAssetImage(String asset) async {
 /// Opens a place's photo and ground picture (null for a place without a photo).
 Future<NgmyPanorama?> loadBillboardPlace(BbSetting s) async {
   if (!s.photo) return null;
-  final pics = await Future.wait([bbOpenAssetImage(s.skyAsset), bbOpenAssetImage(s.floorAsset)]);
-  return NgmyPanorama(image: pics[0], floor: pics[1], light: s.light);
+  final pics = await Future.wait([bbOpenAssetImage(s.skyAsset), bbOpenAssetImage(s.floorAsset), bbOpenAssetImage(s.groundAsset)]);
+  return NgmyPanorama(image: pics[0], floor: pics[1], ground: pics[2], groundTile: s.groundTile, tint: await bbGroundTint(pics[1], pics[2]), light: s.light);
+}
+
+/// How the ground picture must be coloured in each direction (64 of them) to match the photo's own ground there: the
+/// photo's colour 13 to 17 degrees below the horizon (where its clean ground begins, made from the same picture) over
+/// the picture's own average colour, smoothed sideways.
+Future<Float32List> bbGroundTint(ui.Image floor, ui.Image ground) async {
+  const n = 64;
+  final data = await floor.toByteData(format: ui.ImageByteFormat.rawRgba);
+  final gd = await ground.toByteData(format: ui.ImageByteFormat.rawRgba);
+  if (data == null || gd == null) return Float32List(0);
+  var mr = 0.0, mg = 0.0, mb = 0.0;
+  final gn = ground.width * ground.height;
+  for (var i = 0; i < gn * 4; i += 4) {
+    mr += gd.getUint8(i);
+    mg += gd.getUint8(i + 1);
+    mb += gd.getUint8(i + 2);
+  }
+  mr /= gn;
+  mg /= gn;
+  mb /= gn;
+  final w = floor.width, h = floor.height;
+  final y0 = (13.0 / 90 * h).round(), y1 = (17.0 / 90 * h).round();
+  final raw = List<List<double>>.generate(n, (_) => [0, 0, 0]);
+  for (var g = 0; g < n; g++) {
+    final x0 = g * w ~/ n, x1 = (g + 1) * w ~/ n;
+    var r = 0.0, gr = 0.0, b = 0.0, cnt = 0;
+    for (var y = y0; y <= y1; y += 2) {
+      for (var x = x0; x < x1; x += 2) {
+        final i = (y * w + x) * 4;
+        r += data.getUint8(i);
+        gr += data.getUint8(i + 1);
+        b += data.getUint8(i + 2);
+        cnt++;
+      }
+    }
+    raw[g] = [r / cnt, gr / cnt, b / cnt];
+  }
+  final out = Float32List(n * 3);
+  for (var g = 0; g < n; g++) {
+    // Smoothed over about 50 degrees each side, so a shadow or a patch of grass in one direction is no stripe.
+    var r = 0.0, gr = 0.0, b = 0.0, wsum = 0.0;
+    for (var k = -9; k <= 9; k++) {
+      final c = raw[(g + k + n) % n];
+      final wk = 1 - k.abs() / 10;
+      r += c[0] * wk;
+      gr += c[1] * wk;
+      b += c[2] * wk;
+      wsum += wk;
+    }
+    // At most twice as bright, at least half.
+    double f(double v, double mean) => (v / wsum / math.max(1, mean)).clamp(0.5, 2.0).toDouble();
+    out[g * 3] = f(r, mr);
+    out[g * 3 + 1] = f(gr, mg);
+    out[g * 3 + 2] = f(b, mb);
+  }
+  return out;
 }
 
 /// The scene: the ground, a road, trees and lamps, and the billboard layout of the chosen kind, with the signs on both sides of every board.
@@ -1240,6 +1312,13 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
   Scene3D _buildScene() {
     final ex = extrasFor(_shown.id);
     _look.light = _shown.light;
+    // The patch of ground under the boards (round the whole layout), and the strip along the road.
+    _pano
+      ?..plateX = tpl.cx
+      ..plateZ = tpl.cz
+      ..plateRadius = bbGroundPatchRadius(tpl)
+      ..stripZ0 = ex.contains(BbExtra.road) ? BbStreet.near - BbStreet.walk : 0
+      ..stripZ1 = ex.contains(BbExtra.road) ? BbStreet.far + BbStreet.walk : 0;
     final real = _shown.photo;
     final crossX = BbStreet.crossingX(tpl.cx + tpl.tw / 2);
     _life = real && (ex.contains(BbExtra.traffic) || ex.contains(BbExtra.lights) || ex.contains(BbExtra.people)) ? BbStreetLife(ex, crossX: crossX, night: _look.night) : null;

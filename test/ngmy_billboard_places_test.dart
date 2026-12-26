@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' as math;
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
@@ -38,7 +39,7 @@ void main() {
     for (final s in kBbSettings) {
       expect(ids.add(s.id), isTrue, reason: 'two places are called ${s.id}');
       if (!s.photo) continue;
-      for (final a in [s.skyAsset, s.floorAsset, s.thumbAsset]) {
+      for (final a in [s.skyAsset, s.floorAsset, s.groundAsset, s.thumbAsset]) {
         final f = File(a);
         expect(f.existsSync(), isTrue, reason: 'missing $a');
         // Kept small: a phone downloads a place only when it is picked.
@@ -50,6 +51,18 @@ void main() {
     expect(kBbSettings.length, greaterThanOrEqualTo(12));
     expect(kBbSettings.length.isEven, isTrue, reason: 'two places in every row');
     expect(kBbSettings.first.id, 'field');
+  });
+
+  test('every board stands on the fixed ground (it never drives over the ground when the camera flies)', () {
+    for (final tp in kBbTemplates) {
+      final r = bbGroundPatchRadius(tp);
+      final boards = tp.places.isEmpty ? [(0.0, 0.0, tp.w / 2)] : [for (final p in tp.places) (p.x, p.z, tp.w * p.scale / 2)];
+      for (final (x, z, half) in boards) {
+        final far = math.sqrt((x - tp.cx) * (x - tp.cx) + (z - tp.cz) * (z - tp.cz)) + half + 120;
+        // The ground is fully there out to 60 percent of the radius.
+        expect(far, lessThan(r * 0.6), reason: '${tp.id}: a board reaches past the fixed ground');
+      }
+    }
   });
 
   test('in a real place the scene has no green grass (the place has its own ground), and keeps its boards', () {

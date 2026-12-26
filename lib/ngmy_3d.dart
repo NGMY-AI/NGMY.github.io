@@ -791,11 +791,17 @@ class Scene3DPainter extends CustomPainter {
   }
 
   // The grids the place is drawn with (kept and used again every frame).
-  static const int _skyCols = 16, _skyRows = 12;
+  static const int _skyCols = 16, _skyRows = 12, _floorCols = 24, _floorRowsMax = 64;
   static final Float32List _skyPos = Float32List((_skyCols + 1) * (_skyRows + 1) * 2), _skyTex = Float32List((_skyCols + 1) * (_skyRows + 1) * 2);
   static final Uint16List _skyIdx = _gridIndices(_skyCols, _skyRows);
   static final Float32List _farPos = Float32List((_skyCols + 1) * (_skyRows + 1) * 2), _farTex = Float32List((_skyCols + 1) * (_skyRows + 1) * 2);
-  static final Paint _skyPaint = Paint();
+  static final Paint _skyPaint = Paint(), _platePaint = Paint();
+  // The corners of the grid of the ground: where each is on the screen and on the ground, and its colour and strength.
+  static final Float32List _gPos = Float32List((_floorCols + 1) * (_floorRowsMax + 1) * 2), _gTex = Float32List((_floorCols + 1) * (_floorRowsMax + 1) * 2);
+  static final Int32List _gCol = Int32List((_floorCols + 1) * (_floorRowsMax + 1)), _gCol2 = Int32List((_floorCols + 1) * (_floorRowsMax + 1));
+  static final Int32List _gAdd = Int32List((_floorCols + 1) * (_floorRowsMax + 1)), _gAdd2 = Int32List((_floorCols + 1) * (_floorRowsMax + 1));
+  static final Paint _plateAddPaint = Paint()..blendMode = BlendMode.plus;
+  static final Uint16List _gIdx = _gridIndices(_floorCols, _floorRowsMax);
 
   static Uint16List _gridIndices(int cols, int rows) {
     final out = Uint16List(cols * rows * 6);
@@ -896,6 +902,119 @@ class Scene3DPainter extends CustomPainter {
     v2.dispose();
   }
 
+  /// The ground the scene stands on: the real grain of the place's ground (a picture cut from its photo, repeated twice
+  /// over at two sizes and turned, so no pattern shows), in the colour the photo's ground has in each direction. It lies
+  /// under the boards (a wide round patch), along the road (a strip on each side of it, out to the horizon) and wherever
+  /// the camera looks steeply down (more of it the higher the camera flies), and it stays where it is when the camera
+  /// flies, so the boards and the road stand still. Round its edges it melts into the
+  /// photo's own ground (drawn with the sky), which has the same grain and colour there, so no edge is seen.
+  /// The screen below the horizon is cut into rows that each lie at one distance from the camera (closer together far
+  /// away) and into columns, and each corner works out its point of the ground.
+  void _paintPanoramaGround(Canvas canvas, Size size, NgmyPanorama pl) {
+    final plate = pl.plateShader, plateOver = pl.plateOverShader;
+    if (plate == null) return;
+    final w = size.width, h = size.height;
+    final f = math.min(w, h) * 1.15 * cam.lens;
+    final cx = w / 2, cy = h / 2;
+    final cyw = math.cos(cam.yaw), syw = math.sin(cam.yaw), cp = math.cos(cam.pitch), sp = math.sin(cam.pitch);
+    final ex = cam.target.x - cam.dist * cp * syw, ey = cam.target.y + cam.dist * sp, ez = cam.target.z + cam.dist * cp * cyw;
+    if (ey <= 0.5) return;
+    double ramp(double v, double a, double b) {
+      final t = ((v - a) / (b - a)).clamp(0.0, 1.0);
+      return t * t * (3 - 2 * t);
+    }
+
+    // How near (one over the distance) the ground is at a row of the screen; 0 or less is the sky.
+    double invZ(double sy) => ((sy - cy) * cp + f * sp) / (f * ey);
+    final nearInv = invZ(h + 4);
+    if (nearInv <= 0) return;
+    final zNear = math.max(1.0, 1 / nearInv);
+    final topInv = invZ(-4);
+    // Out to where the ground is seen half a degree below the horizon (the strip along the road goes that far).
+    final zFar = math.min(topInv > 0 ? 1 / topInv : double.infinity, ey / math.tan(0.5 * math.pi / 180) * 1.2);
+    if (zFar <= zNear) return;
+    final rows = (math.log(zFar / zNear) / math.log(1.12)).ceil().clamp(2, _floorRowsMax);
+    final q = math.pow(zFar / zNear, 1 / rows).toDouble();
+    final cpRow = math.max(cp, 0.02);
+    final tint = pl.tint;
+    final r0 = pl.plateRadius * 0.6, r1 = pl.plateRadius * 1.2;
+    // From high up the photo's own ground (taken at a person's height) would look far too big, so the higher the
+    // camera, the more of the ground below it is the real ground too: from near the ground only straight below, from
+    // high up everything but the last few degrees before the horizon.
+    final steep = 40 - 34 * ramp(ey, 120, 900);
+    final hasStrip = pl.stripZ1 > pl.stripZ0;
+    const cols = _floorCols;
+    final pos = _gPos, tex = _gTex, col = _gCol, col2 = _gCol2, add = _gAdd, add2 = _gAdd2;
+    var brighter = false;
+    var k = 0, n = 0;
+    for (var j = 0; j <= rows; j++) {
+      final z = zNear * math.pow(q, j);
+      // The row of the screen where the ground is this far away.
+      final rowY = cy + (f * ey / z - f * sp) / cpRow;
+      final yc = -(rowY - cy) / f * z;
+      for (var i = 0; i <= cols; i++) {
+        final sx = -4 + (w + 8) * i / cols;
+        final xc = (sx - cx) / f * z;
+        final z1 = -yc * sp - z * cp;
+        final wx = ex + xc * cyw - z1 * syw, wz = ez + xc * syw + z1 * cyw;
+        final dx = wx - pl.plateX, dz = wz - pl.plateZ;
+        // Under the boards, along the road, and wherever the camera looks steeply down.
+        final down = math.atan2(ey, math.sqrt((wx - ex) * (wx - ex) + (wz - ez) * (wz - ez))) * 180 / math.pi;
+        var a = math.max(1 - ramp(math.sqrt(dx * dx + dz * dz), r0, r1), ramp(down, steep * 0.7, steep));
+        if (hasStrip) {
+          final out = wz < pl.stripZ0 ? pl.stripZ0 - wz : (wz > pl.stripZ1 ? wz - pl.stripZ1 : 0.0);
+          a = math.max(a, 1 - ramp(out, 120, 420));
+        }
+        // How much brighter or darker the photo's ground is in this direction (as seen from where the photo was taken)
+        // than the picture: up to 1 by darkening the picture, above 1 by adding more of it on top.
+        var fr = 1.0, fg = 1.0, fb = 1.0;
+        // Under the boards the ground keeps its own colour; towards the edges of the patch it takes the photo's.
+        final dc = math.sqrt(dx * dx + dz * dz);
+        final tw = ramp(dc, r0 * 0.5, r0 * 1.4);
+        if (tint != null && tint.length >= 3 && tw > 0) {
+          final m = tint.length ~/ 3;
+          final u = (math.atan2(dx, -dz) / (2 * math.pi) + 0.5) * m;
+          final i0 = u.floor() % m, i1 = (i0 + 1) % m;
+          final t = u - u.floorToDouble();
+          fr = tint[i0 * 3] + (tint[i1 * 3] - tint[i0 * 3]) * t;
+          fg = tint[i0 * 3 + 1] + (tint[i1 * 3 + 1] - tint[i0 * 3 + 1]) * t;
+          fb = tint[i0 * 3 + 2] + (tint[i1 * 3 + 2] - tint[i0 * 3 + 2]) * t;
+          fr = 1 + (fr - 1) * tw;
+          fg = 1 + (fg - 1) * tw;
+          fb = 1 + (fb - 1) * tw;
+        }
+        int rgbOf(double r, double g, double b) => ((r.clamp(0.0, 1.0) * 255).round() << 16) | ((g.clamp(0.0, 1.0) * 255).round() << 8) | (b.clamp(0.0, 1.0) * 255).round();
+        final rgb = rgbOf(fr, fg, fb), more = rgbOf(fr - 1, fg - 1, fb - 1);
+        if (more != 0) brighter = true;
+        pos[k] = sx;
+        pos[k + 1] = rowY;
+        tex[k] = wx;
+        tex[k + 1] = wz;
+        col[n] = ((a * 255).round() << 24) | rgb;
+        col2[n] = ((a * 120).round() << 24) | rgb;
+        add[n] = ((a * 255).round() << 24) | more;
+        add2[n] = ((a * 120).round() << 24) | more;
+        k += 2;
+        n++;
+      }
+    }
+    final idx = Uint16List.sublistView(_gIdx, 0, rows * cols * 6);
+    final p = Float32List.sublistView(pos, 0, k), t = Float32List.sublistView(tex, 0, k);
+    void layer(ui.Shader sh, Int32List c, Int32List extra) {
+      final v = ui.Vertices.raw(ui.VertexMode.triangles, p, textureCoordinates: t, colors: Int32List.sublistView(c, 0, n), indices: idx);
+      canvas.drawVertices(v, BlendMode.modulate, _platePaint..shader = sh);
+      v.dispose();
+      if (!brighter) return;
+      // Where the photo's ground is brighter than the picture: more of the picture added on top.
+      final v2 = ui.Vertices.raw(ui.VertexMode.triangles, p, textureCoordinates: t, colors: Int32List.sublistView(extra, 0, n), indices: idx);
+      canvas.drawVertices(v2, BlendMode.modulate, _plateAddPaint..shader = sh);
+      v2.dispose();
+    }
+
+    layer(plate, col, add);
+    if (plateOver != null) layer(plateOver, col2, add2);
+  }
+
   @override
   void paint(Canvas canvas, Size size) {
     hits._beginFrame();
@@ -904,6 +1023,7 @@ class Scene3DPainter extends CustomPainter {
     final place = panorama != null && !panorama!._disposed ? panorama : null;
     if (place != null) {
       _paintPanorama(canvas, size, place);
+      _paintPanoramaGround(canvas, size, place);
     } else if (sky) {
       _paintSky(canvas, size);
     } else {
@@ -1816,22 +1936,41 @@ extension SinkBuilder on MeshBuilder {
 
 /// A real place round a scene. [image] is a 360 degree photo of it, cut from [topEl] above the horizon to [bottomEl]
 /// below it (radians), with its middle looking down the minus z axis, and [floor] is the lower half of the same photo
-/// (from the horizon straight down, turned the same way; where it looks steeply down it has the clean ground of the
-/// place, with no post or railing in it). Both are drawn as far away as the sky: they turn with the camera, so at every
-/// angle the camera sees the real place and its own ground (its roads, pavements, sand or grass), with no edge anywhere.
+/// (from the horizon straight down, turned the same way, with clean ground where it looks steeply down). Both are drawn
+/// as far away as the sky, like the land and the sky far away. [ground] is a top-down picture of the place's ground,
+/// [groundTile] scene units square: it is laid on the ground under the boards (a round patch of [plateRadius] round
+/// [plateX], [plateZ]) and along the road ([stripZ0] to [stripZ1] across), and it stays where it is when the camera
+/// flies, so the boards and the road stand still. [tint] are the colours it takes in each direction round the patch (so
+/// it matches the photo's own ground round it, which has the same grain): its edge is not seen.
 class NgmyPanorama {
-  NgmyPanorama({required this.image, this.floor, this.light = const Color(0xFFFFFFFF), this.topEl = 75 * math.pi / 180, this.bottomEl = -10 * math.pi / 180})
+  NgmyPanorama({required this.image, this.floor, this.ground, this.groundTile = 144, this.tint, this.plateX = 0, this.plateZ = 0, this.plateRadius = 900, this.stripZ0 = 0, this.stripZ1 = 0, this.light = const Color(0xFFFFFFFF), this.topEl = 75 * math.pi / 180, this.bottomEl = -10 * math.pi / 180})
       : sky = ui.ImageShader(image, TileMode.repeated, TileMode.clamp, _kIdentity4, filterQuality: FilterQuality.medium),
-        floorShader = floor == null ? null : ui.ImageShader(floor, TileMode.repeated, TileMode.clamp, _kIdentity4, filterQuality: FilterQuality.medium);
+        floorShader = floor == null ? null : ui.ImageShader(floor, TileMode.repeated, TileMode.clamp, _kIdentity4, filterQuality: FilterQuality.medium),
+        plateShader = ground == null ? null : ui.ImageShader(ground, TileMode.repeated, TileMode.repeated, _plateMatrix(groundTile / ground.width, 0), filterQuality: FilterQuality.medium),
+        // The same grain again, bigger and turned, at half strength: the two never line up, so no pattern repeats.
+        plateOverShader = ground == null ? null : ui.ImageShader(ground, TileMode.repeated, TileMode.repeated, _plateMatrix(groundTile * 2.7 / ground.width, 0.7), filterQuality: FilterQuality.medium);
+
+  static Float64List _plateMatrix(double s, double turn) {
+    final c = math.cos(turn) * s, n = math.sin(turn) * s;
+    return Float64List.fromList([c, n, 0, 0, -n, c, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
+  }
 
   final ui.Image image;
   final ui.Image? floor;
+  final ui.Image? ground;
+  final double groundTile;
+  /// For each of a number of directions round the patch: how much brighter (above 1) or darker the picture must be, in
+  /// red, green and blue, one after the other.
+  final Float32List? tint;
+
+  /// The patch under the boards and the strip along the road; set again when the boards or the road change.
+  double plateX, plateZ, plateRadius, stripZ0, stripZ1;
 
   /// The light of the place, laid over every shape of the scene: white by day, dim and blue at night, warm at sunset.
   final Color light;
   final double topEl, bottomEl;
   final ui.ImageShader sky;
-  final ui.ImageShader? floorShader;
+  final ui.ImageShader? floorShader, plateShader, plateOverShader;
   bool _disposed = false;
 
   void dispose() {
@@ -1839,7 +1978,10 @@ class NgmyPanorama {
     _disposed = true;
     sky.dispose();
     floorShader?.dispose();
+    plateShader?.dispose();
+    plateOverShader?.dispose();
     image.dispose();
     floor?.dispose();
+    ground?.dispose();
   }
 }
