@@ -10218,6 +10218,102 @@ function helperGiftItems(value: Record<string, unknown>): Record<string, unknown
     : [];
 }
 
+/**
+ * The signed-in member's own approved Civic Registry contributions, so the contribution pop-up on their phone knows
+ * that an authorized registrar marked them as contributed. The phone cannot find this out by itself: the database
+ * lets a member read only money records written under their own login, and the registrar's member list (where the
+ * registrar also writes "gave this much to this campaign" on the member's record) is never sent to a member's phone.
+ * So a member whose registry record is under another email, or who was recorded by registry number, kept getting the
+ * "please contribute" pop-up although the registrar's list showed them as contributed.
+ *
+ * Only the caller's own records are looked up: their login, and the registry records that belong to it (the same
+ * email, or the app login the registrar linked to the record). Only id, amount, date, campaign and state go back,
+ * plus the registrar's marks (campaign id -> amount) from those registry records.
+ */
+async function handleCivicMyContributions(
+  admin: NonNullable<ReturnType<typeof adminClient>>,
+  email: string,
+): Promise<Response> {
+  const me = emailKey(email);
+  if (!me) return jsonOk({ error: "Authentication required" }, 401);
+  const emails = new Set<string>([me]);
+  const rids = new Set<string>();
+  const marks: Record<string, number> = {};
+
+  const roster = await loadCivicPayload(admin);
+  for (const m of asMemberList(roster.members)) {
+    const recordEmail = emailKey(String(m.email ?? ""));
+    const linked = emailKey(String(m.linkedAppEmail ?? ""));
+    const isMine = (!!recordEmail && recordEmail === me) || (!!linked && linked === me);
+    if (!isMine) continue;
+    if (recordEmail && !isRedactedCivicValue(recordEmail)) emails.add(recordEmail);
+    const rid = String(m.registryId ?? "").trim().toUpperCase();
+    if (rid) rids.add(rid);
+    const stamped = m.contribCampaigns;
+    if (stamped && typeof stamped === "object" && !Array.isArray(stamped)) {
+      for (const [rawId, rawAmount] of Object.entries(stamped as Record<string, unknown>)) {
+        const campaignId = rawId.trim();
+        const amount = Number(rawAmount);
+        if (campaignId && Number.isFinite(amount) && amount > 0) {
+          marks[campaignId] = Math.max(marks[campaignId] ?? 0, amount);
+        }
+      }
+    }
+  }
+
+  // The same ways the registrar's own list recognises a member's money record.
+  const belongsToMe = (row: Record<string, unknown>, meta: Record<string, unknown>): boolean => {
+    if (emails.has(emailKey(String(row.userEmail ?? "")))) return true;
+    const memberEmail = emailKey(String(meta.memberEmail ?? ""));
+    if (memberEmail && emails.has(memberEmail)) return true;
+    if (emailKey(String(meta.appEmail ?? "")) === me) return true;
+    const metaRid = String(meta.registryId ?? "").trim().toUpperCase();
+    if (metaRid && rids.has(metaRid)) return true;
+    const id = String(row.id ?? "");
+    const upper = id.toUpperCase();
+    for (const rid of rids) {
+      if (upper.startsWith(`CONTRIB_${rid}_`) || upper.startsWith(`CIVIC_SCAN_${rid}_`)) return true;
+    }
+    const lower = id.toLowerCase();
+    for (const e of emails) {
+      if (lower.startsWith(`contrib_${e}_`)) return true;
+    }
+    return false;
+  };
+
+  const items: Record<string, unknown>[] = [];
+  const pageSize = 1000;
+  for (let from = 0; from < 50000; from += pageSize) {
+    const { data, error } = await admin
+      .from("transactions")
+      .select("id,userEmail,amount,timestamp,sourceDetails")
+      .eq("type", 5)
+      .eq("status", 1)
+      .order("timestamp", { ascending: false })
+      .range(from, from + pageSize - 1);
+    if (error) return jsonOk({ error: error.message }, 500);
+    const page = (data ?? []) as Record<string, unknown>[];
+    for (const row of page) {
+      let meta: Record<string, unknown> = {};
+      try {
+        const decoded = JSON.parse(String(row.sourceDetails ?? "{}"));
+        if (decoded && typeof decoded === "object" && !Array.isArray(decoded)) meta = decoded as Record<string, unknown>;
+      } catch (_) { /* not JSON: matched by email or id only */ }
+      if (!belongsToMe(row, meta)) continue;
+      items.push({
+        id: String(row.id ?? ""),
+        amount: Number(row.amount ?? 0) || 0,
+        timestamp: String(row.timestamp ?? ""),
+        campaignId: String(meta.campaignId ?? "").trim(),
+        state: String(meta.state ?? meta.civicState ?? "").trim(),
+      });
+      if (items.length >= 200) break;
+    }
+    if (page.length < pageSize || items.length >= 200) break;
+  }
+  return jsonOk({ ok: true, items, marks });
+}
+
 async function handleCivicHelperGifts(
   req: Request,
   body: Record<string, unknown>,
@@ -10227,6 +10323,15 @@ async function handleCivicHelperGifts(
   const admin = adminClient();
   if (!admin) return jsonOk({ error: "Server misconfigured" }, 500);
   const op = String(body.op ?? "fetch").trim().toLowerCase();
+  // "mine": the member's own contributions for the contribution pop-up. It rides on this action on purpose: a phone
+  // that asks before this server version is deployed gets a harmless "Invalid helper gift token" here (a new action
+  // name would be read by an older server as an AI chat message).
+  if (op === "mine") {
+    // A phone asks at most once every eight minutes; this only stops a flood (it reads the whole contribution list).
+    const limited = relayRateLimit(req, "civic_my_contributions", 12, "civicHelperGifts mine");
+    if (limited) return limited;
+    return await handleCivicMyContributions(admin, email);
+  }
   const role = await resolveCivicRole(admin, email);
 
   if (op === "fetch") {

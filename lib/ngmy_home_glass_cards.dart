@@ -1551,10 +1551,13 @@ class NgmyFrostedCard extends StatelessWidget {
     this.welcomeName,
     this.fillBleed = false,
     this.expandFace = false,
+    this.today,
   });
 
   final Widget child;
   final String dateLabel;
+  /// The day shown in the date chip at the top right of the front card (today when not given; tests pass a fixed day).
+  final DateTime? today;
   final List<Color> accent;
   final VoidCallback? onDelete;
   final VoidCallback? onAdd;
@@ -1578,7 +1581,7 @@ class NgmyFrostedCard extends StatelessWidget {
     final blurSigma = isLight ? (isFront ? 8.0 : 4.0) : (isFront ? 28.0 : 16.0);
     final rawName = welcomeName?.trim() ?? '';
     final showWelcome = isFront && rawName.isNotEmpty;
-    final todayLabel = ngmyHomeDateTabLabel(DateTime.now());
+    final chipDay = today ?? DateTime.now();
     final handle = rawName.startsWith('@') ? rawName : '@$rawName';
     final face = Stack(
       children: [
@@ -1645,7 +1648,7 @@ class NgmyFrostedCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [
                 if (showWelcome) ...[
-                  _GlassChip(label: todayLabel),
+                  _GlassChip(day: chipDay),
                   const SizedBox(height: 6),
                 ],
                 if (onDelete != null) _GlassIconButton(icon: Icons.close_rounded, onTap: onDelete!),
@@ -1747,21 +1750,62 @@ class NgmyFrostedCard extends StatelessWidget {
   }
 }
 
-class _GlassChip extends StatelessWidget {
-  const _GlassChip({required this.label});
+/// The widest the date chip may be (as before), and the room left for the date inside it.
+const double _kDateChipMaxWidth = 108;
+const double _kDateChipTextRoom = _kDateChipMaxWidth - 7 * 2 - 1 * 2; // less the padding and the border
 
-  final String label;
+/// The date in the chip: "Saturday, 26 December" when it fits on one line, else the weekday is shortened
+/// ("Sat, 26 December"). The day and the month are always there in full.
+String ngmyHomeDateChipLabel(DateTime day, {required bool Function(String text) fits}) {
+  final full = ngmyHomeDateTabLabel(day);
+  if (fits(full)) return full;
+  return '${_weekdayLong(day.weekday).substring(0, 3)}, ${day.day} ${_monthLong(day.month)}';
+}
+
+/// Today's date in the top-right corner of the front card. The whole date always shows. It used to end in "..."
+/// when it did not fit, so "Saturday, 26 December" showed as "Saturday, 26 Decem..." (on the House Care card it
+/// sits right above PAYMENT DUE). Now a long date shortens the weekday ("Sat, 26 December"), so the chip keeps its
+/// size and place; on a very small screen with very big text the date shrinks a little instead of being cut.
+class _GlassChip extends StatelessWidget {
+  const _GlassChip({required this.day});
+
+  final DateTime day;
+
+  /// The label picked for a day at a text size, so a card being dragged does not measure the date again every frame.
+  static final Map<String, String> _labels = {};
 
   @override
   Widget build(BuildContext context) {
     final isLight = Theme.of(context).brightness == Brightness.light;
+    final style = TextStyle(
+      fontSize: 8.5,
+      fontWeight: FontWeight.w800,
+      color: isLight ? const Color(0xFF0F172A) : Colors.white.withValues(alpha: 0.95),
+    );
+    final effective = DefaultTextStyle.of(context).style.merge(style);
+    final scaler = MediaQuery.textScalerOf(context);
+    final direction = Directionality.of(context);
+    final cacheKey = '${day.year}-${day.month}-${day.day}|${scaler.scale(100)}|${effective.fontFamily}|${direction.name}';
+    final label = _labels[cacheKey] ??= ngmyHomeDateChipLabel(day, fits: (text) {
+      final painter = TextPainter(
+        text: TextSpan(text: text, style: effective),
+        textDirection: direction,
+        textScaler: scaler,
+        maxLines: 1,
+      )..layout();
+      final width = painter.width;
+      painter.dispose();
+      return width <= _kDateChipTextRoom;
+    });
+    if (_labels.length > 32) _labels.clear();
     return ClipRRect(
       borderRadius: BorderRadius.circular(10),
       child: ngmyClipBackdrop(
         borderRadius: BorderRadius.circular(10),
         sigma: isLight ? 2 : 8,
         child: Container(
-          constraints: const BoxConstraints(maxWidth: 108),
+          key: const Key('home-card-date-chip'),
+          constraints: const BoxConstraints(maxWidth: _kDateChipMaxWidth),
           padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 4),
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(10),
@@ -1780,15 +1824,10 @@ class _GlassChip extends StatelessWidget {
             ),
             border: Border.all(color: isLight ? const Color(0xFF94A3B8) : Colors.white.withValues(alpha: 0.45)),
           ),
-          child: Text(
-            label,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(
-              fontSize: 8.5,
-              fontWeight: FontWeight.w800,
-              color: isLight ? const Color(0xFF0F172A) : Colors.white.withValues(alpha: 0.95),
-            ),
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: Alignment.centerLeft,
+            child: Text(label, maxLines: 1, softWrap: false, style: style),
           ),
         ),
       ),

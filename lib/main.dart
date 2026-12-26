@@ -17231,6 +17231,8 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
     return user.isNotEmpty && user != 'User' ? user : '';
   }
 
+  /// The contribution pop-up when the app opens: the ask for a member who has not contributed to the campaign going now, or,
+  /// once an authorized registrar has marked them as contributed, ONE thank-you for the campaign and then nothing more.
   Future<void> _maybeShowContributionPopup() async {
     if (_contributionPopupOpen) return;
     final last = _contributionPopupAt;
@@ -17256,10 +17258,8 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
       all.addAll(await ngmyHydrateCivicContributionsLocal(deletedIds: config.civicDeletedContributionIds));
     } catch (_) {}
     if (!mounted) return;
-    // What this phone remembers: once somebody was seen as contributed to THIS campaign, they are never asked again for it, even if a list is slow to arrive.
-    final campaignKey = config.helpCampaignIdFor(state).trim().isNotEmpty
-        ? config.helpCampaignIdFor(state).trim()
-        : '${config.helpPurposeFor(state)}|${config.helpScopeTypeFor(state)}|${config.helpScopeValueFor(state)}|$state';
+    // What this phone remembers (see ngmyDecideContributionPopup): once somebody was seen as contributed to THIS campaign they are
+    // never asked again for it, and the one thank-you is never shown twice.
     final memberKey = NgmyCivicRegistryMembers.emailKey(u.email);
     final doneKey = 'ngmy_contrib_done_$memberKey';
     final thanksKey = 'ngmy_contrib_thanks_$memberKey';
@@ -17267,42 +17267,39 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
     try {
       prefs = await SharedPreferences.getInstance();
     } catch (_) {}
-    var total = ngmyMemberCampaignTotal(config, u, all, state);
-    var contributed = total > 0 || ngmyMemberContributedToCampaign(config, u, all, state);
-    // The registrar's mark on the member's own registry record ("gave this much to this campaign") counts too, even when the money
-    // records have not reached this phone yet.
-    for (final rec in ngmyRegistryRecordsForAccount(config, u)) {
-      final stamped = ngmyRecordStampedContribution(rec, campaignKey);
-      if (stamped > 0) {
-        contributed = true;
-        if (stamped > total) total = stamped;
+    final rememberedDone = prefs?.getString(doneKey) ?? '';
+    final rememberedThanks = prefs?.getString(thanksKey) ?? '';
+    var decision = ngmyDecideContributionPopup(config, u, all, state, rememberedDone: rememberedDone, rememberedThanks: rememberedThanks);
+    if (decision.popup == NgmyContributionPopup.ask) {
+      // Before asking: the server looks for what the registrar recorded for this member that this phone is not allowed to
+      // read itself (a money record under the email on their registry record, by registry number, or the registrar's mark
+      // on their registry record). Without an answer (no connection, older server) the phone goes on with what it sees.
+      final fromServer = await ngmyFetchMyContributions(u.email);
+      if (!mounted) return;
+      if (fromServer != null) {
+        decision = ngmyDecideContributionPopup(config, u, all, state,
+            fromServer: fromServer, rememberedDone: rememberedDone, rememberedThanks: rememberedThanks);
       }
     }
-    final remembered = prefs?.getString(doneKey) ?? '';
-    final rememberedParts = remembered.split('\u0001');
-    if (rememberedParts.length >= 2 && rememberedParts[0] == campaignKey) {
-      contributed = true;
-      final before = double.tryParse(rememberedParts[1]) ?? 0;
-      if (before > total) total = before;
-    }
-    if (contributed) {
-      // Never the ask again. Instead a thank-you with the amount: once before noon and once after noon, while the campaign goes on.
+    final campaignKey = decision.campaignKey;
+    if (decision.popup != NgmyContributionPopup.ask) {
+      // Contributed: never the ask again. One thank-you with the amount for this campaign, then no contribution pop-up at all.
       try {
-        await prefs?.setString(doneKey, '$campaignKey\u0001$total');
+        await prefs?.setString(doneKey, '$campaignKey\u0001${decision.total}');
       } catch (_) {}
+      if (decision.popup != NgmyContributionPopup.thanks) return;
       if (!mounted || !ngmyShouldAllowGlobalInterrupt() || _contributionPopupOpen) return;
-      final today = ngmyHalfDayKey();
-      if ((prefs?.getString(thanksKey) ?? '') == '$campaignKey\u0001$today') return;
       _contributionPopupOpen = true;
       try {
-        await prefs?.setString(thanksKey, '$campaignKey\u0001$today');
-      } catch (_) {}
-      try {
+        try {
+          await prefs?.setString(thanksKey, campaignKey);
+        } catch (_) {}
+        if (!mounted) return;
         await showNgmyContributionThanksPopup(
           context,
           state: state,
           purpose: config.helpPurposeFor(state),
-          amount: total,
+          amount: decision.total,
           name: _contributorDisplayName(config, u),
         );
       } finally {
@@ -17310,7 +17307,7 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
       }
       return;
     }
-    if (!ngmyShouldAllowGlobalInterrupt() || _contributionPopupOpen) return;
+    if (!mounted || !ngmyShouldAllowGlobalInterrupt() || _contributionPopupOpen) return;
     _contributionPopupOpen = true;
     final scopeType = config.helpScopeTypeFor(state);
     final scopeLabel = scopeType == 'city' ? 'Jiji: ${config.helpScopeValueFor(state)}' : (scopeType == 'room' ? 'Chumba: ${config.helpScopeValueFor(state)}' : 'Wanachama wote');

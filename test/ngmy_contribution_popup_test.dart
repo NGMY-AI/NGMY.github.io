@@ -137,16 +137,101 @@ void main() {
     expect(opened, 1);
   });
 
-  test('the thank-you can show twice a day: once before noon, once after noon', () {
-    final morning = ngmyHalfDayKey(DateTime(2026, 11, 16, 9, 30));
-    final lateMorning = ngmyHalfDayKey(DateTime(2026, 11, 16, 11, 59));
-    final afternoon = ngmyHalfDayKey(DateTime(2026, 11, 16, 12, 0));
-    final night = ngmyHalfDayKey(DateTime(2026, 11, 16, 23, 0));
-    final nextMorning = ngmyHalfDayKey(DateTime(2026, 11, 17, 8, 0));
-    expect(morning, lateMorning, reason: 'only once before noon');
-    expect(afternoon, night, reason: 'only once after noon');
-    expect(morning, isNot(afternoon));
-    expect(nextMorning, isNot(morning));
+  test('the thank-you shows once for the campaign, then no contribution pop-up at all', () {
+    final config = campaign();
+    final id = config.helpCampaignIdFor('Georgia');
+    final u = UserData(email: 'mary@x.com')..state = 'Georgia';
+    final gave = [_gift('mary@x.com', id)];
+    final first = ngmyDecideContributionPopup(config, u, gave, 'Georgia');
+    expect(first.popup, NgmyContributionPopup.thanks);
+    expect(first.total, 20);
+    expect(first.campaignKey, id);
+    // The phone saves the campaign number when the thank-you is shown; next time there is nothing (not the ask either).
+    final later = ngmyDecideContributionPopup(config, u, gave, 'Georgia', rememberedDone: '$id\u000120.0', rememberedThanks: id);
+    expect(later.popup, NgmyContributionPopup.none);
+    // Even when the money record is not on the phone any more, the phone remembers: still nothing.
+    expect(ngmyDecideContributionPopup(config, u, const [], 'Georgia', rememberedDone: '$id\u000120.0', rememberedThanks: id).popup, NgmyContributionPopup.none);
+    // Somebody who already had a thank-you from the older twice-a-day version is not thanked again.
+    expect(ngmyContributionThanksAlreadyShown('$id\u00012026-12-26-am', id), isTrue);
+    expect(ngmyDecideContributionPopup(config, u, gave, 'Georgia', rememberedThanks: '$id\u00012026-12-26-pm').popup, NgmyContributionPopup.none);
+    // A thank-you for an earlier campaign does not count for this one; nobody who has not given is thanked.
+    expect(ngmyContributionThanksAlreadyShown('help_old', id), isFalse);
+    expect(ngmyDecideContributionPopup(config, u, const [], 'Georgia', rememberedThanks: id).popup, NgmyContributionPopup.ask);
+    // What was remembered for an earlier campaign does not stop the ask for a new one.
+    expect(ngmyDecideContributionPopup(config, u, const [], 'Georgia', rememberedDone: 'help_old\u000120.0').popup, NgmyContributionPopup.ask);
+  });
+
+  group('the registrar marked the member as contributed, but the phone cannot see it by itself', () {
+    // The member's phone: logged in as asende@login.com, no registry list (it is never sent to a member's phone), and the
+    // database gives it only money records written under asende@login.com. The registrar wrote the money record under the
+    // email on the registry record (or by registry number) and marked the registry record. So the phone saw nothing and
+    // kept asking. The server now finds the member's own records and tells the phone.
+    final member = UserData(email: 'asende@login.com')..state = 'Georgia';
+
+    test('without the server the phone sees nothing: that was the bug (the ask kept coming)', () {
+      final config = campaign();
+      expect(ngmyRegistryRecordsForAccount(config, member), isEmpty, reason: 'no registry list on a member phone');
+      expect(ngmyDecideContributionPopup(config, member, const [], 'Georgia').popup, NgmyContributionPopup.ask);
+    });
+
+    test('the money record the server found: one thank-you with the amount, then nothing', () {
+      final config = campaign();
+      final id = config.helpCampaignIdFor('Georgia');
+      final server = ngmyMyContributionsFromServer({
+        'ok': true,
+        'items': [
+          {'id': 'contrib_asende.family@x.com_$id', 'amount': 25, 'timestamp': DateTime.now().toIso8601String(), 'campaignId': id, 'state': 'Georgia'},
+          {'id': 'civic_scan_GA77_1', 'amount': 10, 'timestamp': DateTime.now().toIso8601String(), 'campaignId': id, 'state': 'GA'},
+          // Given to an earlier campaign: does not count now.
+          {'id': 'contrib_asende.family@x.com_help_old', 'amount': 40, 'timestamp': DateTime(2025, 1, 5).toIso8601String(), 'campaignId': 'help_old', 'state': 'Georgia'},
+        ],
+        'marks': <String, dynamic>{},
+      }, 'Asende@Login.com');
+      expect(server, isNotNull);
+      expect(server!.records, hasLength(3));
+      expect(server.records.every((t) => t.userEmail == 'asende@login.com'), isTrue, reason: 'the server already checked they are this member\'s');
+      final first = ngmyDecideContributionPopup(config, member, const [], 'Georgia', fromServer: server);
+      expect(first.popup, NgmyContributionPopup.thanks);
+      expect(first.total, 35, reason: '25 + 10 for this campaign; the earlier campaign is left out');
+      final next = ngmyDecideContributionPopup(config, member, const [], 'Georgia',
+          fromServer: server, rememberedDone: '${first.campaignKey}\u0001${first.total}', rememberedThanks: first.campaignKey);
+      expect(next.popup, NgmyContributionPopup.none);
+      // The same record arriving from the phone's own list and from the server is counted once.
+      final mine = AppTransaction(
+        id: 'contrib_asende.family@x.com_$id',
+        userEmail: 'asende@login.com',
+        amount: 25,
+        type: TransactionType.contribution,
+        method: PaymentMethod.system,
+        status: TransactionStatus.approved,
+        timestamp: DateTime.now(),
+        sourceDetails: jsonEncode({'campaignId': id, 'state': 'Georgia'}),
+      );
+      expect(ngmyDecideContributionPopup(config, member, [mine], 'Georgia', fromServer: server).total, 35);
+    });
+
+    test('only the registrar\'s mark on the registry record (the money record never reached the database): still thanked', () {
+      final config = campaign();
+      final id = config.helpCampaignIdFor('Georgia');
+      final server = ngmyMyContributionsFromServer({'ok': true, 'items': const [], 'marks': {id: 30, 'help_old': 99}}, 'asende@login.com');
+      final d = ngmyDecideContributionPopup(config, member, const [], 'Georgia', fromServer: server);
+      expect(d.popup, NgmyContributionPopup.thanks);
+      expect(d.total, 30);
+      // A mark for another campaign only: the ask.
+      final other = ngmyMyContributionsFromServer({'ok': true, 'items': const [], 'marks': {'help_old': 99}}, 'asende@login.com');
+      expect(ngmyDecideContributionPopup(config, member, const [], 'Georgia', fromServer: other).popup, NgmyContributionPopup.ask);
+    });
+
+    test('the server found nothing, or did not answer (no connection, older server): the ask as before', () {
+      final config = campaign();
+      final nothing = ngmyMyContributionsFromServer({'ok': true, 'items': const [], 'marks': const {}}, 'asende@login.com');
+      expect(nothing, isNotNull);
+      expect(ngmyDecideContributionPopup(config, member, const [], 'Georgia', fromServer: nothing).popup, NgmyContributionPopup.ask);
+      expect(ngmyMyContributionsFromServer({'error': 'Invalid helper gift token'}, 'asende@login.com'), isNull);
+      expect(ngmyMyContributionsFromServer(null, 'asende@login.com'), isNull);
+      expect(ngmyMyContributionsFromServer({'ok': true, 'pending': const [], 'inbox': const []}, 'asende@login.com'), isNull,
+          reason: 'an answer about something else is not taken as "nothing given"');
+    });
   });
 
   group('a member marked as contributed never gets the ask, however their app account is linked to the registry', () {

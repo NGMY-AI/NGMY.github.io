@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'main.dart';
+import 'ngmy_civic_registry_cloud.dart';
 import 'ngmy_civic_registry_members.dart';
 import 'ngmy_civic_registry_stats.dart';
 
@@ -76,9 +77,137 @@ bool ngmyMemberInHelpScope(AppConfig config, UserData u, String state) {
 }
 
 String _campaignIdFor(AppConfig config, String state) {
-  final stored = config.helpCampaignIdFor(state);
+  final stored = config.helpCampaignIdFor(state).trim();
   if (stored.isNotEmpty) return stored;
   return '${config.helpPurposeFor(state)}|${config.helpScopeTypeFor(state)}|${config.helpScopeValueFor(state)}|$state';
+}
+
+/// The number of the contribution campaign going now in [state] (the same one the registrar writes on each contribution).
+String ngmyContributionCampaignKey(AppConfig config, String state) => _campaignIdFor(config, state);
+
+/// What the server knows about the signed-in member's own contributions: the money records the registrar wrote for them
+/// (each one turned into a record under the member's own login, since the server already checked it is theirs) and the
+/// registrar's marks on their registry record (campaign number -> amount).
+///
+/// The member's phone cannot read these by itself: the database lets a member read only money records written under
+/// their own login, and the registrar's member list (where the mark is written) is never sent to a member's phone.
+/// That is why a member the registrar marked as contributed kept getting the "please contribute" pop-up.
+class NgmyMyContributions {
+  const NgmyMyContributions({this.records = const [], this.marks = const {}});
+  final List<AppTransaction> records;
+  final Map<String, double> marks;
+}
+
+/// Reads the server's answer (civicHelperGifts, op "mine"). Null when it is not an answer to that question (no
+/// connection, or a server that does not know it yet): then the phone goes on with what it can see itself.
+NgmyMyContributions? ngmyMyContributionsFromServer(Map<String, dynamic>? data, String loginEmail) {
+  if (data == null || data['ok'] != true || data['items'] is! List) return null;
+  final login = NgmyCivicRegistryMembers.emailKey(loginEmail);
+  if (login.isEmpty) return null;
+  final records = <AppTransaction>[];
+  for (final raw in data['items'] as List) {
+    if (raw is! Map) continue;
+    final id = (raw['id'] ?? '').toString().trim();
+    final amount = raw['amount'] is num ? (raw['amount'] as num).toDouble() : (double.tryParse('${raw['amount'] ?? ''}') ?? 0);
+    if (id.isEmpty || amount <= 0) continue;
+    final campaignId = (raw['campaignId'] ?? '').toString().trim();
+    final state = (raw['state'] ?? '').toString().trim();
+    records.add(AppTransaction(
+      id: id,
+      userEmail: login,
+      amount: amount,
+      type: TransactionType.contribution,
+      method: PaymentMethod.system,
+      status: TransactionStatus.approved,
+      // No readable date: only the campaign number can tie it to the campaign going now.
+      timestamp: DateTime.tryParse((raw['timestamp'] ?? '').toString()) ?? DateTime.fromMillisecondsSinceEpoch(0),
+      sourceDetails: jsonEncode({
+        if (campaignId.isNotEmpty) 'campaignId': campaignId,
+        if (state.isNotEmpty) 'state': state,
+      }),
+    ));
+  }
+  final marks = <String, double>{};
+  final rawMarks = data['marks'];
+  if (rawMarks is Map) {
+    rawMarks.forEach((k, v) {
+      final key = k.toString().trim();
+      final amount = v is num ? v.toDouble() : (double.tryParse('$v') ?? 0);
+      if (key.isNotEmpty && amount > 0) marks[key] = amount;
+    });
+  }
+  return NgmyMyContributions(records: records, marks: marks);
+}
+
+/// Asks the server for the signed-in member's own contributions (see [NgmyMyContributions]).
+Future<NgmyMyContributions?> ngmyFetchMyContributions(String loginEmail) async {
+  try {
+    final data = await ngmyCivicInvoke({'action': 'civicHelperGifts', 'op': 'mine'});
+    return ngmyMyContributionsFromServer(data, loginEmail);
+  } catch (_) {
+    return null;
+  }
+}
+
+/// What a member gets when the app opens while a contribution is going.
+enum NgmyContributionPopup {
+  /// Nothing: they have contributed and already had their thank-you for this campaign.
+  none,
+
+  /// The "please contribute" pop-up.
+  ask,
+
+  /// The one thank-you ("Hongera!") for this campaign.
+  thanks,
+}
+
+/// The thank-you for this campaign was already shown on this phone. ([saved] is the campaign number; older versions saved
+/// "campaign number + half day", from when the thank-you came twice a day.)
+bool ngmyContributionThanksAlreadyShown(String saved, String campaignKey) {
+  final s = saved.trim(), key = campaignKey.trim();
+  if (s.isEmpty || key.isEmpty) return false;
+  return s == key || s.startsWith('$key\u0001');
+}
+
+/// Decides the pop-up. A member has contributed to the campaign going now when any of these says so: a money record the
+/// registrar wrote for them ([all], including what the server found in [fromServer]), the registrar's mark on their
+/// registry record (on this phone's copy, or from the server), or this phone already knew it ([rememberedDone] is
+/// "campaign number + amount"). Then they get ONE thank-you for this campaign and after that no contribution pop-up at
+/// all ([rememberedThanks]). Somebody who has not contributed gets the ask.
+({NgmyContributionPopup popup, double total, String campaignKey}) ngmyDecideContributionPopup(
+  AppConfig config,
+  UserData u,
+  Iterable<AppTransaction> all,
+  String state, {
+  NgmyMyContributions? fromServer,
+  String rememberedDone = '',
+  String rememberedThanks = '',
+}) {
+  final campaignKey = ngmyContributionCampaignKey(config, state).trim();
+  final records = <AppTransaction>[...all, ...?fromServer?.records];
+  var total = ngmyMemberCampaignTotal(config, u, records, state);
+  var contributed = total > 0 || ngmyMemberContributedToCampaign(config, u, records, state);
+  void mark(double amount) {
+    if (amount <= 0) return;
+    contributed = true;
+    if (amount > total) total = amount;
+  }
+
+  for (final rec in ngmyRegistryRecordsForAccount(config, u)) {
+    mark(ngmyRecordStampedContribution(rec, campaignKey));
+  }
+  mark(fromServer?.marks[campaignKey] ?? 0);
+  final remembered = rememberedDone.split('\u0001');
+  if (remembered.length >= 2 && campaignKey.isNotEmpty && remembered[0] == campaignKey) {
+    contributed = true;
+    final before = double.tryParse(remembered[1]) ?? 0;
+    if (before > total) total = before;
+  }
+  if (!contributed) return (popup: NgmyContributionPopup.ask, total: 0, campaignKey: campaignKey);
+  if (ngmyContributionThanksAlreadyShown(rememberedThanks, campaignKey)) {
+    return (popup: NgmyContributionPopup.none, total: total, campaignKey: campaignKey);
+  }
+  return (popup: NgmyContributionPopup.thanks, total: total, campaignKey: campaignKey);
 }
 
 /// Has [u] an approved contribution to the campaign that is going now in [state] (a contribution to an earlier campaign does not count)?
@@ -146,11 +275,4 @@ List<AppTransaction> ngmyMemberCampaignContributions(AppConfig config, UserData 
 String ngmyTodayKey([DateTime? now]) {
   final d = (now ?? DateTime.now()).toLocal();
   return '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
-}
-
-/// Half of today as a key, for the thank-you pop-up: it may show once before noon and once after noon (twice a day),
-/// for as long as the campaign is going.
-String ngmyHalfDayKey([DateTime? now]) {
-  final d = (now ?? DateTime.now()).toLocal();
-  return '${ngmyTodayKey(d)}-${d.hour < 12 ? 'am' : 'pm'}';
 }

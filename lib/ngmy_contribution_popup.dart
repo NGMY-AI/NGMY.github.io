@@ -52,7 +52,8 @@ Future<void> showNgmyContributionPopup(
   );
 }
 
-/// The thank-you for someone who has contributed to the campaign going now: once a day, with the amount they gave. Never the ask again.
+/// The thank-you for someone who has contributed to the campaign going now: once for the campaign, with the amount they gave.
+/// After it, no contribution pop-up at all for that campaign (never the ask again).
 Future<void> showNgmyContributionThanksPopup(
   BuildContext context, {
   required String state,
