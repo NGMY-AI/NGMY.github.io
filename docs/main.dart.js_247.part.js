@@ -1,9 +1,51 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
+hHu(){var x,w=$.bDY
+$.fzg=$.bDX=$.bDY=null
+if(w!=null&&B.a.Z(w,"blob:"))try{(self.URL||self.webkitURL).revokeObjectURL(w)}catch(x){}},
+hC1(){var x=window.navigator.userAgent.toLowerCase(),w=!0
+if(!B.a.q(x,"iphone"))if(!B.a.q(x,"ipad"))if(!B.a.q(x,"ipod"))w=B.a.q(x,"macintosh")&&B.a.q(x,"mobile")
+return w},
+hEo(d){var x=A.af("[^\\w\\-.]+",!0,!1,!1,!1),w=A.aE(d,x,"_")
+return B.a.c9(w,".pdf")?w:w+".pdf"},
+h_Z(d,e){var x=0,w=A.j(y.g),v,u,t,s,r
+var $async$h_Z=A.e(function(f,g){if(f===1)return A.f(g,w)
+for(;;)switch(x){case 0:r=C.hEo(e)
+if(C.hC1()){C.hHu()
+r=C.hEo(r)
+$.fzg=d
+$.bDX=r
+u=(self.URL||self.webkitURL).createObjectURL(A.i_([d],"application/pdf"))
+u.toString
+$.bDY=u
+v="__ngmy_slides_pdf_staged__"
+x=1
+break}u=(self.URL||self.webkitURL).createObjectURL(A.i_([d],"application/pdf"))
+u.toString
+t=A.ni(u)
+t.download=r
+s=t.style
+s.display="none"
+s=document.body
+if(s!=null)s.appendChild(t).toString
+t.click()
+x=3
+return A.b(A.bO(B.jX,null,y.f),$async$h_Z)
+case 3:B.BA.fv(t);(self.URL||self.webkitURL).revokeObjectURL(u)
+v="Downloaded "+r
+x=1
+break
+case 1:return A.h(v,w)}})
+return A.i($async$h_Z,w)}},D
 A=c[0]
-C=c[2]
-B=c[91]
-var z=a.updateTypes([]);(function constants(){B.afL=new A.aZ(20,1/0,0,1/0)
-B.Lf=new A.I(!0,C.bV,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.acJ=new A.D("OK",null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["JXUrQTl5x6wjvurmlKN63zShsdA="]=a.current})($__dart_deferred_initializers__);
+B=c[2]
+C=a.updateHolder(c[36],C)
+D=c[233]
+var z=a.updateTypes([])
+var y={g:A.as("m"),f:A.as("~")};(function constants(){D.aiV=new A.u(1,0.0392156862745098,0.06274509803921569,0.12549019607843137,B.q)
+D.GI=new A.u(1,0.10196078431372549,0.07058823529411765,0.03137254901960784,B.q)
+D.amH=new A.iJ(0,0,0,0)
+D.acF=new A.I(!0,B.c,null,null,null,null,14.5,B.F,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})();(function staticFields(){$.bDY=null
+$.bDX=null
+$.fzg=null})()};
+(a=>{a["57zRCWYyiftIu4jGcmssZfEJPoA="]=a.current})($__dart_deferred_initializers__);

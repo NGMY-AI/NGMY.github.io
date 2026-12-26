@@ -1,12 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var C,A,B
-C=c[0]
-A=c[2]
-B=c[254]
-var z=a.updateTypes([]);(function constants(){var y=a.makeConstList
-B.dog=y([A.b2,A.bG],C.as("N<u>"))
-B.xn=new C.ab(A.a5,A.a9,A.x,B.dog,null,null)
-B.afX=new C.q(null,null,null,null,null,B.xn,A.a6)
-B.hM=new C.u(1,0.9490196078431372,0.7568627450980392,0.3058823529411765,A.q)
-B.a1d=new C.R(0,5,0,0)})()};
-(a=>{a["Rwb9XDjs4XkL1rZ7A8O5G//wQIM="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A
+A=c[0]
+var z=a.updateTypes([]);(function lazyInitializers(){var y=a.lazyFinal
+y($,"iJ8","hn3",()=>A.ez(["habari","mambo","poa","asante","karibu","pole","sawa","rafiki","mama","baba","kwa","nini","sana","tafadhali","nataka","naomba","ninaomba","nipe","nifanye","mimi","wewe","yako","yangu","yetu","wetu","zetu","hapana","ndiyo","ndio","pia","lakini","kwamba","hii","hiyo","huyu","mtoto","watoto","familia","nyumba","kazi","pesa","leo","kesho","jana","sasa","bado","tena","vizuri","nzuri","mzuri","siku","usiku","asubuhi","jioni","mungu","upendo","mpenzi","nakupenda","kiswahili","kitabu","hadithi","shule","kanisa","jamii","biashara","ndugu","dada","kaka","bibi","babu","mjomba","shangazi","sema","sikia","angalia","nisaidie","nisaidieni","tusaidie","saidia","andika","tengeneza","eleza","nieleze","unaweza","naweza","tunaweza","nina","una","ana","tuna","hakuna","kuna","vipi","namna","gani","wapi","lini","nani","kwanini","mbona","basi","kidogo","kubwa","ndogo","mpya","zamani","mwanangu","mwanamke","mwanaume","mume","mke","harusi","salamu","shikamoo","marahaba","hongera","pongezi","safari","chakula","maji","jina","kwaheri","tutaonana","samahani","ahsante","wiki","mwezi","mwaka","saa"],A.as("m")))})()};
+(a=>{a["LT5V7LLpBiTSigebjZzTGbF2hlY="]=a.current})($__dart_deferred_initializers__);

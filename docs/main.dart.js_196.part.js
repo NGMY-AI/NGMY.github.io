@@ -1,352 +1,77 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-fVA(d){var x=A.aE(d,"\r\n","\n"),w=A.af("^[ \\t]*#{1,6}[ \\t]*",!0,!1,!0,!1)
-x=A.aE(x,w,"")
-w=A.af("^[ \\t]*([-*+\u2022])[ \\t]+",!0,!1,!0,!1)
-x=A.aE(x,w,"\u2022 ")
-w=A.af("^[ \\t]*(-{3,}|\\*{3,}|_{3,})[ \\t]*$",!0,!1,!0,!1)
-x=A.o8(A.aE(x,w,""),A.af("\\[([^\\]]+)\\]\\([^)]+\\)",!0,!1,!1,!1),new B.fVB(),null)
-w=A.af("\\*\\*|__|`",!0,!1,!1,!1)
-x=A.o8(A.aE(x,w,""),A.af("(^|[\\s(])\\*([^*\\n]+)\\*(?=[\\s).,!?:;]|$)",!0,!1,!0,!1),new B.fVC(),null)
-w=A.af("\\n{3,}",!0,!1,!1,!1)
-return C.a.i(A.aE(x,w,"\n\n"))},
-vj(){var x=0,w=A.j(y.H)
-var $async$vj=A.e(function(d,e){if(d===1)return A.f(e,w)
-for(;;)switch(x){case 0:$.CA=null
-$.a4H().sp(0,null)
-x=2
-return A.b($.hlB().bN(0),$async$vj)
-case 2:return A.h(null,w)}})
-return A.i($async$vj,w)},
-hZG(d){var x,w,v,u,t,s,r,q,p=A.a([],y.s),o=C.a.i(d)
-for(;;){x=o.length
-w=p.length===0
-if(!(x>(w?200:450)))break
-v=w?200:450
-x=["\n",". ","! ","? ","; ",", "," "]
-w=x.length
-t=v/3|0
-s=0
-for(;;){if(!(s<w)){u=-1
-break}r=x[s]
-q=C.a.Dl(o,r,v)
-if(q>t){u=q+r.length
-break}++s}if(u<=0)u=v
-p.push(C.a.i(C.a.aw(o,0,u)))
-o=C.a.i(C.a.aX(o,u))}if(x!==0)p.push(o)
-x=y.U
-x=A.A(new A.X(p,new B.cgj(),x),x.k("K.E"))
-return x},
-WL(d,e,f){var x=0,w=A.j(y.l),v,u,t,s,r,q,p,o,n
-var $async$WL=A.e(function(g,h){if(g===1)return A.f(h,w)
-for(;;)switch(x){case 0:x=3
-return A.b(B.b1X(d),$async$WL)
-case 3:n=h
-u=y.H,t=0
-case 4:if(!(t<2)){x=6
-break}s=D.cOu[t]
-if(n.a==null){r=A.af("busy|too fast|wait a little|try again in a minute",!1,!1,!1,!1)
-q=n.b
-if(q==null)q=""
-p=r.b.test(q)}else p=!1
-if(!p){x=6
-break}x=7
-return A.b(A.bO(new A.bh(1e6*s),null,u),$async$WL)
-case 7:x=8
-return A.b(B.b1X(d),$async$WL)
-case 8:n=h
-case 5:++t
-x=4
-break
-case 6:u=n.a
-if(u!=null&&!C.aG.gar(u)){v=new A.a1W(u,null,"audio/wav")
-x=1
-break}u=n.b
-if(u!=null){v=new A.a1W(null,u,"")
-x=1
-break}x=9
-return A.b(B.cgh(e,f,d),$async$WL)
-case 9:o=h
-u=o.a
-if(u!=null&&!C.aG.gar(u)){v=new A.a1W(u,null,"audio/mpeg")
-x=1
-break}u=o.b
-v=new A.a1W(null,u==null?"Could not load the voice. Please try again.":u,"")
-x=1
-break
-case 1:return A.h(v,w)}})
-return A.i($async$WL,w)},
-a8V(d,e,f){var x=0,w=A.j(y.t),v,u,t,s,r,q
-var $async$a8V=A.e(function(g,h){if(g===1)return A.f(h,w)
-for(;;)switch(x){case 0:s=B.fVA(f)
-r=A.af("[ \\t]+",!0,!1,!1,!1)
-q=C.a.i(A.aE(s,r," "))
-if(q.length===0){v=new A.o0("Nothing to read aloud.",!1)
-x=1
-break}x=$.CA===d?3:4
-break
-case 3:x=5
-return A.b(B.vj(),$async$a8V)
-case 5:v=new A.o0(null,!0)
-x=1
-break
-case 4:x=6
-return A.b(B.vj(),$async$a8V)
-case 6:s=$.hsV
-if(!s)$.hsV=!0
-$.CA=d
-$.a4H().sp(0,d)
-s=C.a.i("")
-r=A.af("[\\r\\n\\t]",!0,!1,!1,!1)
-u=A.aE(s,r,"")
-t=B.hZG(q)
-s=new A.bn($.bF,y.h)
-new B.cgm(t,u,e,d,new A.c5(s,y.V)).$0()
-v=s.hW(0,C.H8,new B.cgn(d))
-x=1
-break
-case 1:return A.h(v,w)}})
-return A.i($async$a8V,w)},
-cgh(d,e,f){var x=0,w=A.j(y.O),v,u,t,s,r,q
-var $async$cgh=A.e(function(g,h){if(g===1)return A.f(h,w)
-for(;;)switch(x){case 0:u=null,t=0
-case 3:if(!(t<3)){x=5
-break}x=6
-return A.b(B.cgi(d,e,D.dly[t],f),$async$cgh)
-case 6:s=h
-if(s.a!=null){v=s
-x=1
-break}r=s.b
-u=r==null?u:r
-case 4:++t
-x=3
-break
-case 5:q=u==null||C.a.q(u,"404")
-v=new A.kd(null,B.hZF(q?"Voice proxy needs updating. Admin: redeploy Supabase function bright-handler (see supabase/functions/ngmy-ai-chat).":u))
-x=1
-break
-case 1:return A.h(v,w)}})
-return A.i($async$cgh,w)},
-hZF(d){var x
-if(d==null||C.a.i(d).length===0)return null
-x=d.toLowerCase()
-if(C.a.q(x,"invalid_api_key")||C.a.q(x,"invalid api key"))return"ElevenLabs rejected this API key. Copy it again from elevenlabs.io \u2192 Profile \u2192 API Keys, then Save AI Settings."
-if(C.a.q(x,"quota_exceeded")||C.a.q(x,"insufficient"))return"ElevenLabs character quota used up. Add credits in your ElevenLabs account."
-if(C.a.q(x,"prompt are required")||C.a.q(x,"voice proxy not deployed"))return"Voice server needs updating. Supabase Dashboard \u2192 Edge Functions \u2192 redeploy bright-handler, then try again."
-if(C.a.q(x,"401"))return"ElevenLabs auth failed (401). Check the API key and that Text-to-Speech is enabled for that key."
-if(d.length>180)return C.a.aw(d,0,177)+"\u2026"
-return d},
-cgi(d,e,f,g){return B.hZE(d,e,f,g)},
-hZE(d,e,f,g){var x=0,w=A.j(y.O),v,u=2,t=[],s,r,q,p,o,n,m
-var $async$cgi=A.e(function(h,i){if(h===1){t.push(i)
-x=u}for(;;)switch(x){case 0:u=4
-o=y.N
-s=A.J(["action","elevenlabsTts","text",g,"langCode",e,"voiceId","21m00Tcm4TlvDq8ikWAM","modelId",f],o,o)
-x=7
-return A.b(A.fC(s,!1,!1,!1,!1,C.lf),$async$cgi)
-case 7:r=i
-if(r!=null){o=!J.z(J.t(r,"ok"),!1)?200:400
-q=B.hsU(o,r)
-if(q.a!=null){v=q
-x=1
-break}if(q.b!=null){o=q.b
-o.toString
-o=!C.a.q(o,"404")}else o=!1
-if(o){v=q
-x=1
-break}}v=D.eVD
-x=1
-break
-u=2
-x=6
-break
-case 4:u=3
-m=t.pop()
-p=A.ac(m)
-$.am.$1("[elevenlabs] fetch: "+A.v(p))
-o=J.l(p)
-v=new A.kd(null,o)
-x=1
-break
-x=6
-break
-case 3:x=2
-break
-case 6:case 1:return A.h(v,w)
-case 2:return A.f(t.at(-1),w)}})
-return A.i($async$cgi,w)},
-hZH(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=new B.cgk(d),i=d.length
-if(i<44||!J.z(j.$1(0),"RIFF")||!J.z(j.$1(8),"WAVE"))return d
-x=A.Id(d)
-for(w=0,v=0,u=12;t=u+8,t<=i;){s=j.$1(u)
-r=u+4
-q=x.getUint32(r,!0)
-if(s==="fmt "&&u+24<=i){if(x.getUint16(t,!0)!==1)return d
-w=x.getUint32(u+12,!0)
-v=x.getUint16(u+20,!0)}else if(s==="data"){if(w<=0||v<=0)return d
-p=C.n.aq(w*e,1000)*v
-o=Math.min(q,i-t)
-n=t+p
-m=n+o
-l=new Uint8Array(m)
-C.aG.fU(l,0,t,d)
-C.aG.eu(l,n,m,d,t)
-k=A.Id(l)
-k.$flags&2&&A.aj(k,11)
-k.setUint32(4,m-8,!0)
-k.setUint32(r,p+o,!0)
-return l}t=(q&1)===1?1:0
-u+=8+q+t}return d},
-b1X(d){return B.hZD(d)},
-hZD(d){var x=0,w=A.j(y.O),v,u=2,t=[],s,r,q,p,o,n
-var $async$b1X=A.e(function(e,f){if(e===1){t.push(f)
-x=u}for(;;)switch(x){case 0:u=4
-x=7
-return A.b(A.fC(A.J(["action","geminiTts","text",d,"voice","Kore"],y.N,y.z),!1,!1,!1,!1,D.bD8),$async$b1X)
-case 7:s=f
-if(s==null){v=D.aav
-x=1
-break}r=B.hsU(200,s)
-if(r.a==null){p=r.b
-if(p==null)p=""
-p=C.a.q(p.toLowerCase(),"unknown")}else p=!1
-if(p){v=D.aav
-x=1
-break}v=r
-x=1
-break
-u=2
-x=6
-break
-case 4:u=3
-n=t.pop()
-q=A.ac(n)
-$.am.$1("[gemini voice] fetch: "+A.v(q))
-v=D.aav
-x=1
-break
-x=6
-break
-case 3:x=2
-break
-case 6:case 1:return A.h(v,w)
-case 2:return A.f(t.at(-1),w)}})
-return A.i($async$b1X,w)},
-hsU(d,e){var x,w,v,u,t,s,r=null
-if(d===200){v=J.a2(e)
-u=v.h(e,"audioBase64")
-x=u==null?r:J.l(u)
-if(x!=null&&x.length!==0)try{v=C.cN.aM(x)
-return new A.kd(v,r)}catch(t){w=A.ac(t)
-v=A.v(w)
-return new A.kd(r,"Bad audio from voice proxy: "+v)}v=v.h(e,"error")
-s=v==null?r:J.l(v)
-if(s!=null&&s.length!==0)return new A.kd(r,s)}if(d===404)return D.eV2
-return new A.kd(r,d>0?"Voice proxy HTTP "+d:r)},
-fVB:function fVB(){},
-fVC:function fVC(){},
-cgj:function cgj(){},
-cgm:function cgm(d,e,f,g,h){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g
-_.e=h},
-cgl:function cgl(){},
-cgn:function cgn(d){this.a=d},
-cgk:function cgk(d){this.a=d}},D
-J=c[1]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,E,B={Am:function Am(d,e,f,g,h,i,j,k){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.f=g
+_.r=h
+_.w=i
+_.x=j
+_.a=k},aH_:function aH_(){this.d=!1
+this.c=this.a=null},eKy:function eKy(d){this.a=d},eKz:function eKz(d){this.a=d},eKA:function eKA(d){this.a=d}},D,F
 A=c[0]
 C=c[2]
-B=a.updateHolder(c[65],B)
-D=c[328]
-var z=a.updateTypes([])
-B.fVB.prototype={
-$1(d){var x=d.h(0,1)
-x.toString
-return x},
-$S:58}
-B.fVC.prototype={
-$1(d){return A.v(d.h(0,1))+A.v(d.h(0,2))},
-$S:58}
-B.cgj.prototype={
-$1(d){return d.length!==0},
-$S:3}
-B.cgm.prototype={
-$0(){var x=0,w=A.j(y.P),v=1,u=[],t=this,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
-var $async$$0=A.e(function(a1,a2){if(a1===1){u.push(a2)
-x=v}for(;;)switch(x){case 0:g=t.a
-f=t.b
-e=t.c
-d=B.WL(C.d.gH(g),f,e)
-s=0,n=t.e,m=n.a,l=t.d
-case 2:if(!(s<g.length)){x=4
-break}x=5
-return A.b(d,$async$$0)
-case 5:r=a2
-if($.CA!==l){x=4
-break}if(r.a==null){if((m.a&30)===0){g=r.b
-m.o0(new A.o0(g,!1))}x=4
-break}if(s+1<g.length)d=B.WL(g[s+1],f,e)
-v=7
-if(r.c==="audio/wav"){k=r.a
-k.toString
-j=B.hZH(k,J.z(s,0)?500:120)}else{k=r.a
-k.toString
-j=k}q=j
-k=$.hlB()
-i=k.CW
-p=new A.fw(i,A.a0(i).k("fw<1>")).f9(0,new B.cgl())
-x=10
-return A.b(k.u2(0,new A.a5g(q,r.c)),$async$$0)
-case 10:if((m.a&30)===0)m.o0(new A.o0(null,!0))
-x=11
-return A.b(p,$async$$0)
-case 11:v=1
-x=9
+E=c[189]
+B=a.updateHolder(c[56],B)
+D=c[65]
+F=c[130]
+B.Am.prototype={
+S(){return new B.aH_()},
+ga_(d){return this.r}}
+B.aH_.prototype={
+a4k(){var x=0,w=A.j(y.f),v,u=this,t,s,r,q
+var $async$a4k=A.e(function(d,e){if(d===1)return A.f(e,w)
+for(;;)switch(x){case 0:if(u.d){x=1
+break}t=u.a.d
+x=$.CB===t?3:4
 break
-case 7:v=6
-a0=u.pop()
-o=A.ac(a0)
-$.am.$1("[voice] play failed: "+A.v(o))
-if((m.a&30)===0)m.o0(new A.o0("Could not play audio on this device.",!1))
-x=4
+case 3:x=5
+return A.b(D.vk(),$async$a4k)
+case 5:x=1
 break
-x=9
-break
-case 6:x=1
-break
-case 9:case 3:++s
-x=2
-break
-case 4:if($.CA===l){$.CA=null
-$.a4H().sp(0,null)}if((m.a&30)===0)n.dc(0,new A.o0(null,!0))
-return A.h(null,w)
-case 1:return A.f(u.at(-1),w)}})
-return A.i($async$$0,w)},
-$S:39}
-B.cgl.prototype={
-$1(d){return d===C.aSc||d===C.ES},
-$S:2042}
-B.cgn.prototype={
-$0(){if($.CA===this.a)B.vj()
-return new A.o0("The voice took too long. Please try again.",!1)},
-$S:2043}
-B.cgk.prototype={
-$1(d){var x=d+4,w=this.a
-return x<=w.length?A.jT(C.aG.dj(w,d,x),0,null):""},
-$S:79};(function inheritance(){var x=a.inheritMany
-x(A.hi,[B.fVB,B.fVC,B.cgj,B.cgl,B.cgk])
-x(A.iI,[B.cgm,B.cgn])})()
-var y=(function rtii(){var x=A.as
-return{s:x("N<m>"),P:x("cu"),t:x("+error,ok(m?,P)"),O:x("+bytes,error(dE?,m?)"),l:x("+bytes,error,mime(dE?,m?,m)"),N:x("m"),U:x("X<m>"),V:x("c5<+error,ok(m?,P)>"),h:x("bn<+error,ok(m?,P)>"),z:x("@"),H:x("~")}})();(function constants(){var x=a.makeConstList
-D.bD8=new A.bh(75e6)
-D.cOu=x([5,12],A.as("N<G>"))
-D.dly=x(["eleven_turbo_v2_5","eleven_flash_v2_5","eleven_multilingual_v2"],y.s)
-D.eV2=new A.kd(null,"Voice proxy not deployed (404).")
-D.eVD=new A.kd(null,"Voice proxy unavailable.")
-D.aav=new A.kd(null,null)})();(function staticFields(){$.CA=null
-$.hsV=!1})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"iCl","hlB",()=>A.a50())
-x($,"iCm","a4H",()=>A.acZ(null))})()};
-(a=>{a["ehOWZKAvTKgIxaclCLwj/bFFSU8="]=a.current})($__dart_deferred_initializers__);
+case 4:u.l(new B.eKy(u))
+t=u.a
+s=t.c
+r=t.e
+x=6
+return A.b(D.a91(t.d,r,s),$async$a4k)
+case 6:q=e
+if(u.c==null){x=1
+break}u.l(new B.eKz(u))
+t=q.a
+if(t!=null){s=u.c
+s.toString
+s=A.Gf(s)
+if(s!=null)s.T(A.b6(null,null,null,C.bA,null,C.t,null,A.c(t,null,null,null,null,null,null,null,null,null,null),null,C.Z,null,null,null,null,null,null,null,null,null,null))}case 1:return A.h(v,w)}})
+return A.i($async$a4k,w)},
+C(d){return new A.jk($.a4M(),new B.eKA(this),null,null,y.g)}}
+var z=a.updateTypes(["ax<~>()"])
+B.eKy.prototype={
+$0(){return this.a.d=!0},
+$S:0}
+B.eKz.prototype={
+$0(){return this.a.d=!1},
+$S:0}
+B.eKA.prototype={
+$3(d,e,f){var x,w,v,u,t,s,r,q=null,p=this.a,o=p.a,n=e===o.d&&!p.d
+if(p.d){x=o.r
+w=new A.a6(x,x,new A.C(C.h4,A.of(q,o.f,q,q,q,q,q,2,q,q),q),q)}else{x=n?F.a3z:E.mm
+w=A.W(x,o.f,q,q,q,o.r)}x=n?"Stop reading":"Read aloud"
+v=A.p(20)
+u=C.a.i(o.c).length===0?q:p.gcEM()
+o=o.x
+t=y.e
+s=A.a([w],t)
+p=p.a
+r=p.w
+if(r!=null){if(n)r="Stop"
+C.d.u(s,A.a([C.dw,A.c(r,q,q,q,q,q,q,A.n(q,q,p.f,q,q,q,q,q,q,q,q,12,q,q,C.F,q,q,!0,q,q,q,q,q,q,q,q),q,q,q)],t))}return A.dw(q,!0,q,A.aM(!1,v,!0,new A.C(o,A.B(s,C.m,q,C.e,C.O,0,q,q),q),q,!0,q,q,q,q,q,q,q,q,q,q,q,u,q,q,q,q,q,q,q),!1,q,q,q,q,!1,q,!1,q,q,q,q,q,q,q,q,q,q,x,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,C.c8,q)},
+$S:2068};(function installTearOffs(){var x=a._instance_0u
+x(B.aH_.prototype,"gcEM","a4k",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.Am,A.ah)
+x(B.aH_,A.ai)
+w(A.iI,[B.eKy,B.eKz])
+x(B.eKA,A.hi)})()
+A.j9(b.typeUniverse,JSON.parse('{"Am":{"ah":[],"w":[]},"aH_":{"ai":["Am"]}}'))
+var y={e:A.as("N<w>"),g:A.as("jk<m?>"),f:A.as("~")}};
+(a=>{a["4mWi/i/zpr64Boww3sC3Mjw2gBk="]=a.current})($__dart_deferred_initializers__);
