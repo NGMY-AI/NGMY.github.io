@@ -98,6 +98,7 @@ flutter:
     - assets/images/
     - assets/images/swahili/
     - assets/images/advisors/
+    - assets/images/billboard_places/
     - assets/twemoji/
     - assets/bio_link_icons/
     - assets/data/

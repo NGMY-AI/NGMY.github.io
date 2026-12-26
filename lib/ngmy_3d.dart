@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 import 'package:shared_preferences/shared_preferences.dart';
+import 'dart:typed_data' show Uint16List;
 import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart';
@@ -128,6 +129,8 @@ class ScreenQuad {
   /// The drawing never changes with time (a sign, a poster): it is recorded every 2 seconds, not a few times a second.
   final bool still;
 }
+
+final Float64List _kIdentity4 = Float64List.fromList(const [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
 
 // ─── Building shapes ─────────────────────────────────────────────────────────
 
@@ -683,7 +686,10 @@ class HitCache {
 }
 
 class Scene3DPainter extends CustomPainter {
-  Scene3DPainter({required this.scene, required this.cam, required this.hits, this.highlight = 0, this.layerOn, this.clock, this.dynamicPolys, this.dynamicScreens, Listenable? repaint, this.background = const Color(0xFF0E1218), this.sky = false}) : super(repaint: repaint);
+  Scene3DPainter({required this.scene, required this.cam, required this.hits, this.highlight = 0, this.layerOn, this.clock, this.dynamicPolys, this.dynamicScreens, Listenable? repaint, this.background = const Color(0xFF0E1218), this.sky = false, this.panorama}) : super(repaint: repaint);
+
+  /// A real place round the scene (a 360 degree photo and its ground), drawn instead of [sky] or [background].
+  final NgmyPanorama? panorama;
   final Scene3D scene;
   final Cam3 cam;
   final HitCache hits;
@@ -763,12 +769,191 @@ class Scene3DPainter extends CustomPainter {
     canvas.drawCircle(m + Offset(-rad * 0.1, -rad * 0.09), rad * 0.05, Paint()..color = const Color(0xFFAEB1BC));
   }
 
+  // The grids the place is drawn with (kept and used again every frame).
+  static const int _skyCols = 16, _skyRows = 12, _floorCols = 12, _floorRowsMax = 64;
+  static final Float32List _skyPos = Float32List((_skyCols + 1) * (_skyRows + 1) * 2), _skyTex = Float32List((_skyCols + 1) * (_skyRows + 1) * 2);
+  static final Uint16List _skyIdx = _gridIndices(_skyCols, _skyRows);
+  static final Float32List _floorPos = Float32List((_floorCols + 1) * (_floorRowsMax + 1) * 2), _floorTex = Float32List((_floorCols + 1) * (_floorRowsMax + 1) * 2);
+  static final Int32List _floorCol = Int32List((_floorCols + 1) * (_floorRowsMax + 1)), _floorCol2 = Int32List((_floorCols + 1) * (_floorRowsMax + 1));
+  static final Uint16List _floorIdx = _gridIndices(_floorCols, _floorRowsMax);
+  static final Int32List _seaCol = Int32List((_floorCols + 1) * (_floorRowsMax + 1));
+  static final Paint _seaPaint = Paint();
+  static final Paint _skyPaint = Paint(), _floorPaint = Paint();
+
+  static Uint16List _gridIndices(int cols, int rows) {
+    final out = Uint16List(cols * rows * 6);
+    var k = 0;
+    for (var j = 0; j < rows; j++) {
+      for (var i = 0; i < cols; i++) {
+        final a = j * (cols + 1) + i, b = a + 1, c = a + cols + 1, d = c + 1;
+        out[k++] = a;
+        out[k++] = b;
+        out[k++] = c;
+        out[k++] = b;
+        out[k++] = d;
+        out[k++] = c;
+      }
+    }
+    return out;
+  }
+
+  /// The 360 degree photo of the place, as far away as the sky. A grid is laid over the screen; each of its corners
+  /// looks up where its ray meets the photo (the way it points round, and how far up or down), and the picture is
+  /// stretched between them, so the photo turns and tilts with the camera like the real world round you.
+  void _paintPanorama(Canvas canvas, Size size, NgmyPanorama pl) {
+    final w = size.width, h = size.height;
+    final f = math.min(w, h) * 1.15 * cam.lens;
+    final cx = w / 2, cy = h / 2;
+    final cyw = math.cos(cam.yaw), syw = math.sin(cam.yaw), cp = math.cos(cam.pitch), sp = math.sin(cam.pitch);
+    final iw = pl.image.width.toDouble(), ih = pl.image.height.toDouble();
+    final span = pl.topEl - pl.bottomEl;
+    final az0 = math.atan2(cp * syw, cp * cyw);
+    final pos = _skyPos, tex = _skyTex;
+    var k = 0;
+    for (var j = 0; j <= _skyRows; j++) {
+      final sy = -2 + (h + 4) * j / _skyRows;
+      final yv = -(sy - cy) / f;
+      for (var i = 0; i <= _skyCols; i++) {
+        final sx = -2 + (w + 4) * i / _skyCols;
+        final xv = (sx - cx) / f;
+        // The ray through this point of the screen, turned from the camera into the world.
+        final b = yv * cp - sp;
+        final z1 = -yv * sp - cp;
+        final a = xv * cyw - z1 * syw;
+        final c = xv * syw + z1 * cyw;
+        var d = math.atan2(a, -c) - az0;
+        while (d > math.pi) {
+          d -= 2 * math.pi;
+        }
+        while (d < -math.pi) {
+          d += 2 * math.pi;
+        }
+        final el = math.atan2(b, math.sqrt(a * a + c * c));
+        pos[k] = sx;
+        pos[k + 1] = sy;
+        tex[k] = (0.5 + (az0 + d) / (2 * math.pi)) * iw;
+        tex[k + 1] = ((pl.topEl - el) / span * ih).clamp(-ih, ih * 2).toDouble();
+        k += 2;
+      }
+    }
+    final v = ui.Vertices.raw(ui.VertexMode.triangles, pos, textureCoordinates: tex, indices: _skyIdx);
+    canvas.drawVertices(v, BlendMode.srcOver, _skyPaint..shader = pl.sky);
+    v.dispose();
+  }
+
+  /// The ground of the place, flat under the whole scene. The screen below the horizon is cut into rows that each lie
+  /// at one distance from the camera (closer together far away), so the picture of the ground keeps its true size
+  /// everywhere. Far away it fades into the photo, and behind a shore it gives way to the photo's own sea.
+  void _paintPanoramaGround(Canvas canvas, Size size, NgmyPanorama pl) {
+    final floor = pl.floor;
+    if (floor == null) return;
+    final w = size.width, h = size.height;
+    final f = math.min(w, h) * 1.15 * cam.lens;
+    final cx = w / 2, cy = h / 2;
+    final cyw = math.cos(cam.yaw), syw = math.sin(cam.yaw), cp = math.cos(cam.pitch), sp = math.sin(cam.pitch);
+    final ex = cam.target.x - cam.dist * cp * syw, ey = cam.target.y + cam.dist * sp, ez = cam.target.z + cam.dist * cp * cyw;
+    if (ey <= 0.5) return;
+    // How near (one over the distance) the ground is at a row of the screen; 0 or less is the sky.
+    double invZ(double sy) => ((sy - cy) * cp + f * sp) / (f * ey);
+    final nearInv = invZ(h + 4);
+    if (nearInv <= 0) return;
+    const fadeFrom = 9000.0, fadeTo = 22000.0;
+    final zNear = math.max(1.0, 1 / nearInv);
+    final topInv = invZ(-4);
+    // Far enough that from high up the ground still reaches past where the photo stops (7 degrees down).
+    final zFar = math.min(topInv > 0 ? 1 / topInv : double.infinity, math.max(fadeTo + 8000, ey / math.tan(7 * math.pi / 180) * 1.3));
+    if (zFar <= zNear) return;
+    final rows = (math.log(zFar / zNear) / math.log(1.1)).ceil().clamp(2, _floorRowsMax);
+    final q = math.pow(zFar / zNear, 1 / rows).toDouble();
+    final lc = pl.light;
+    final rgb = ((lc.r * 255).round() << 16) | ((lc.g * 255).round() << 8) | (lc.b * 255).round();
+    final shore = pl.shore;
+    final pos = _floorPos, tex = _floorTex, col = _floorCol, col2 = _floorCol2, seaCol = _seaCol;
+    final photoDown = -pl.bottomEl * 180 / math.pi;
+    int tint(Color c, double a) => ((a * 255).round().clamp(0, 255) << 24) | ((c.r * lc.r * 255).round() << 16) | ((c.g * lc.g * 255).round() << 8) | (c.b * lc.b * 255).round();
+    double ramp(double v, double a, double b) {
+      final t = ((v - a) / (b - a)).clamp(0.0, 1.0);
+      return t * t * (3 - 2 * t);
+    }
+    final cpRow = math.max(cp, 0.02);
+    var k = 0, n = 0;
+    for (var j = 0; j <= rows; j++) {
+      final z = zNear * math.pow(q, j);
+      // The row of the screen where the ground is this far away.
+      final rowY = cy + (f * ey / z - f * sp) / cpRow;
+      final yc = -(rowY - cy) / f * z;
+      for (var i = 0; i <= _floorCols; i++) {
+        final sx = -4 + (w + 8) * i / _floorCols;
+        final xc = (sx - cx) / f * z;
+        // The point of the ground under this corner of the grid, in the world.
+        final z1 = -yc * sp - z * cp;
+        final px = ex + xc * cyw - z1 * syw;
+        final pz = ez + xc * syw + z1 * cyw;
+        final far = math.sqrt(px * px + pz * pz);
+        // How far below the horizon this point is seen, in degrees. The photo only reaches [photoDown] below it, so
+        // where it is seen steeper than that the ground (or the water) must cover it.
+        final down = math.atan2(ey, math.sqrt((px - ex) * (px - ex) + (pz - ez) * (pz - ez))) * 180 / math.pi;
+        var alpha = far <= fadeFrom ? 1.0 : (far >= fadeTo ? 0.0 : 1 - (far - fadeFrom) / (fadeTo - fadeFrom));
+        alpha = math.max(alpha, ramp(down, photoDown - 3, photoDown - 1.5));
+        if (shore > 0) {
+          final land = ((pz + shore + 160) / 320).clamp(0.0, 1.0);
+          alpha *= land;
+          // Beyond the shore the photo's own water shows. Only where it is seen steeper than the photo reaches (from
+          // high up) is it covered: [shallow] by the shore, then [sea] further out.
+          final deep = ((-shore - pz) / 2600).clamp(0.0, 1.0);
+          seaCol[n] = tint(Color.lerp(pl.shallow, pl.sea, deep)!, (1 - land) * ramp(down, photoDown - 3, photoDown - 1.5));
+        }
+        pos[k] = sx;
+        pos[k + 1] = rowY;
+        tex[k] = px;
+        tex[k + 1] = pz;
+        col2[n] = ((alpha * 128).round() << 24) | rgb;
+        col[n++] = ((alpha * 255).round() << 24) | rgb;
+        k += 2;
+      }
+    }
+    if (shore > 0) {
+      final w0 = ui.Vertices.raw(
+        ui.VertexMode.triangles,
+        Float32List.sublistView(pos, 0, k),
+        colors: Int32List.sublistView(seaCol, 0, n),
+        indices: Uint16List.sublistView(_floorIdx, 0, rows * _floorCols * 6),
+      );
+      canvas.drawVertices(w0, BlendMode.dst, _seaPaint);
+      w0.dispose();
+    }
+    final v = ui.Vertices.raw(
+      ui.VertexMode.triangles,
+      Float32List.sublistView(pos, 0, k),
+      textureCoordinates: Float32List.sublistView(tex, 0, k),
+      colors: Int32List.sublistView(col, 0, n),
+      indices: Uint16List.sublistView(_floorIdx, 0, rows * _floorCols * 6),
+    );
+    canvas.drawVertices(v, BlendMode.modulate, _floorPaint..shader = floor);
+    v.dispose();
+    final over = pl.floorOver;
+    if (over == null) return;
+    final v2 = ui.Vertices.raw(
+      ui.VertexMode.triangles,
+      Float32List.sublistView(pos, 0, k),
+      textureCoordinates: Float32List.sublistView(tex, 0, k),
+      colors: Int32List.sublistView(col2, 0, n),
+      indices: Uint16List.sublistView(_floorIdx, 0, rows * _floorCols * 6),
+    );
+    canvas.drawVertices(v2, BlendMode.modulate, _floorPaint..shader = over);
+    v2.dispose();
+  }
+
   @override
   void paint(Canvas canvas, Size size) {
     hits._beginFrame();
     _blank = 0;
     _releaseRetiredPics();
-    if (sky) {
+    final place = panorama != null && !panorama!._disposed ? panorama : null;
+    if (place != null) {
+      _paintPanorama(canvas, size, place);
+      _paintPanoramaGround(canvas, size, place);
+    } else if (sky) {
       _paintSky(canvas, size);
     } else {
       canvas.drawRect(Offset.zero & size, Paint()..shader = LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color.lerp(background, Colors.white, 0.06)!, background]).createShader(Offset.zero & size));
@@ -824,6 +1009,8 @@ class Scene3DPainter extends CustomPainter {
     // The camera turned into plain numbers once, so the thousands of faces below cost no objects to work out.
     final tgx = cam.target.x, tgy = cam.target.y, tgz = cam.target.z, camDist = cam.dist;
     final lx = toLight.x, ly = toLight.y, lz = toLight.z, hx = half.x, hy = half.y, hz = half.z;
+    // The light of the place the scene stands in (white when there is none).
+    final lr = place == null ? 1.0 : place.light.r, lg = place == null ? 1.0 : place.light.g, lb = place == null ? 1.0 : place.light.b;
     var cxs = Float64List(24), cys = Float64List(24), czs = Float64List(24), sxs = Float64List(24), sys = Float64List(24);
     void facePoly(Poly p, int seqNo) {
       if (layerOn != null && !layerOn!(p.layer)) return;
@@ -923,9 +1110,9 @@ class Scene3DPainter extends CustomPainter {
         col = Color.lerp(col, const Color(0xFF67E8F9), 0.28 + 0.14 * math.sin(time * 6))!;
         shade += 0.12;
       }
-      final r = (col.r * 255 * shade + 255 * spec * 0.55).clamp(0.0, 255.0).round();
-      final g = (col.g * 255 * shade + 255 * spec * 0.55).clamp(0.0, 255.0).round();
-      final b = (col.b * 255 * shade + 255 * spec * 0.55).clamp(0.0, 255.0).round();
+      final r = ((col.r * 255 * shade + 255 * spec * 0.55) * lr).clamp(0.0, 255.0).round();
+      final g = ((col.g * 255 * shade + 255 * spec * 0.55) * lg).clamp(0.0, 255.0).round();
+      final b = ((col.b * 255 * shade + 255 * spec * 0.55) * lb).clamp(0.0, 255.0).round();
       // The corners go into one shared list of numbers (no shape object per face).
       final start = hits._reserve(cnt);
       final xy = hits._xy;
@@ -1415,7 +1602,7 @@ class _Face {
 // ─── The view: turn with a finger, pinch or scroll to zoom, tap to pick ───────
 
 class Scene3DView extends StatefulWidget {
-  const Scene3DView({super.key, required this.scene, required this.cam, this.highlight = 0, this.onPick, this.layerOn, this.dynamicPolys, this.dynamicScreens, this.background = const Color(0xFF0E1218), this.overlay, this.onDoubleTap, this.sky = false});
+  const Scene3DView({super.key, required this.scene, required this.cam, this.highlight = 0, this.onPick, this.layerOn, this.dynamicPolys, this.dynamicScreens, this.background = const Color(0xFF0E1218), this.overlay, this.onDoubleTap, this.sky = false, this.panorama});
   final Scene3D scene;
   final Cam3 cam;
   final int highlight;
@@ -1426,6 +1613,9 @@ class Scene3DView extends StatefulWidget {
   final Color background;
   final Widget? overlay;
   final bool sky;
+
+  /// A real place round the scene (see [NgmyPanorama]).
+  final NgmyPanorama? panorama;
 
   /// A double tap: where on the view (and how big the view is), for "go to where I tapped".
   final void Function(Offset local, Size size)? onDoubleTap;
@@ -1530,7 +1720,7 @@ class _Scene3DViewState extends State<Scene3DView> with SingleTickerProviderStat
               },
               child: RepaintBoundary(
               child: CustomPaint(
-                painter: Scene3DPainter(scene: widget.scene, cam: widget.cam, hits: _hits, highlight: widget.highlight, layerOn: widget.layerOn, clock: _time, dynamicPolys: widget.dynamicPolys, dynamicScreens: widget.dynamicScreens, repaint: Listenable.merge([widget.cam, _time]), background: widget.background, sky: widget.sky),
+                painter: Scene3DPainter(scene: widget.scene, cam: widget.cam, hits: _hits, highlight: widget.highlight, layerOn: widget.layerOn, clock: _time, dynamicPolys: widget.dynamicPolys, dynamicScreens: widget.dynamicScreens, repaint: Listenable.merge([widget.cam, _time]), background: widget.background, sky: widget.sky, panorama: widget.panorama),
                 size: Size.infinite,
               ),
             ),
@@ -1652,5 +1842,51 @@ extension SinkBuilder on MeshBuilder {
       cyl(V3(x + sx * k * 0.3, top + k * 0.2, fz), V3(x + sx * k * 0.3, top + k * 0.24, fz), k * 0.075, chrome, shine: 0.9, sides: 10);
     }
     bias = 0;
+  }
+}
+
+/// A real place round a scene. [image] is a 360 degree photo of it, cut from [topEl] above the horizon to [bottomEl]
+/// below it (radians), with its middle looking down the minus z axis. It is drawn as far away as the sky: it turns with
+/// the camera but never moves when the camera flies, like the land and the sky far away. [ground] is a top-down picture
+/// of that place's ground, [groundTile] scene units square, laid flat under the whole scene (repeated), so
+/// the scene stands on the real ground of the place. It fades out far away, where the photo's own ground takes over.
+class NgmyPanorama {
+  NgmyPanorama({required this.image, this.ground, this.groundTile = 120, this.light = const Color(0xFFFFFFFF), this.shore = 0, this.shallow = const Color(0xFF6FA7B0), this.sea = const Color(0xFF4F7F95), this.topEl = 75 * math.pi / 180, this.bottomEl = -10 * math.pi / 180})
+      : sky = ui.ImageShader(image, TileMode.repeated, TileMode.clamp, _kIdentity4, filterQuality: FilterQuality.medium),
+        floor = ground == null ? null : ui.ImageShader(ground, TileMode.repeated, TileMode.repeated, _floorMatrix(groundTile / ground.width, 0), filterQuality: FilterQuality.medium),
+        // The same ground again, bigger and turned, laid over at half strength: the two never line up, so no pattern
+        // repeats in rows across the ground.
+        floorOver = ground == null ? null : ui.ImageShader(ground, TileMode.repeated, TileMode.repeated, _floorMatrix(groundTile * 2.7 / ground.width, 0.7), filterQuality: FilterQuality.medium);
+
+  static Float64List _floorMatrix(double s, double turn) {
+    final c = math.cos(turn) * s, n = math.sin(turn) * s;
+    return Float64List.fromList([c, n, 0, 0, -n, c, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
+  }
+
+  final ui.Image image;
+  final ui.Image? ground;
+  final double groundTile;
+
+  /// The light of the place, laid over every shape of the scene: white by day, dim and blue at night, warm at sunset.
+  final Color light;
+
+  /// When above 0 the land stops this far behind the scene (minus z), at a shore, and the photo's own water shows
+  /// beyond. Seen from high up, steeper than the photo reaches, the water there is [shallow] by the shore and [sea]
+  /// further out (the colours at the bottom of the photo).
+  final double shore;
+  final Color shallow, sea;
+  final double topEl, bottomEl;
+  final ui.ImageShader sky;
+  final ui.ImageShader? floor, floorOver;
+  bool _disposed = false;
+
+  void dispose() {
+    if (_disposed) return;
+    _disposed = true;
+    sky.dispose();
+    floor?.dispose();
+    floorOver?.dispose();
+    image.dispose();
+    ground?.dispose();
   }
 }
