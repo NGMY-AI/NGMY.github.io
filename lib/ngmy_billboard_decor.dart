@@ -13,7 +13,8 @@ const Color _steel = Color(0xFF4B5563), _conc = Color(0xFF9CA3AF), _dark = Color
 
 /// Adds the surroundings of one board to [out]. [place] puts a point of the board's own space into the scene (the board's turn and position).
 /// With [extras] off (a real place, whose street and people are its own) the hut, the cones, the shrub planters, the parked
-/// pickup, the diner and the strip of road with its two still cars are left out; [flowers] puts flower beds at the foot.
+/// pickup, the diner and the strip of road with its two still cars are left out; [flowers] puts flower beds at the foot,
+/// and [benches] a bench, a litter bin and a row of bollards in front.
 void billboardDecor(
   MeshBuilder out,
   String kind,
@@ -27,6 +28,7 @@ void billboardDecor(
   required Color frame,
   bool extras = true,
   bool flowers = false,
+  bool benches = false,
 }) {
   final d = MeshBuilder()..order = 2;
   void box(double x, double y, double z, double sx, double sy, double sz, Color c, {double shine = 0.1}) => d.box(place(V3(x, y, z)), V3(sx, sy, sz), c, shine: shine, yaw: yaw);
@@ -117,6 +119,29 @@ void billboardDecor(
     if (extras) bbPlanter(d, place, yaw, V3(x * bw * 0.3, 0, 64), pw, x > 0 ? 3 : 1);
     if (flowers) bbFlowerBed(d, place, yaw, V3(x * bw * 0.3, 0, 66), pw + 24, x > 0 ? 4 : 2);
     bbFloodlight(d, place, yaw, V3(x * bw * 0.13, 0, 86), V3(x * bw * 0.2, (yBottom + yTop) / 2, 2));
+  }
+  // In a real place: the electrical cabinet that feeds the board's lights, on a concrete pad beside the left pole.
+  if (!extras && standsOnTwoPoles) {
+    final ex = -bw * 0.3 - 46 * s, ez = 16.0;
+    box(ex, 2, ez, 44 * s, 4, 30 * s, _conc, shine: 0.05);
+    box(ex, 30 * s, ez, 36 * s, 52 * s, 20 * s, const Color(0xFF8A9098), shine: 0.35);
+    box(ex, 57 * s, ez, 40 * s, 3, 24 * s, const Color(0xFF6B7178), shine: 0.3);
+    // Its two doors, a vent and a little yellow warning sign on the front.
+    box(ex - 8.5 * s, 30 * s, ez + 10.2 * s, 0.8 * s, 46 * s, 0.6, const Color(0xFF5B6168));
+    box(ex, 30 * s, ez + 10.2 * s, 0.8, 46 * s, 0.6, const Color(0xFF5B6168));
+    box(ex + 9 * s, 46 * s, ez + 10.3 * s, 12 * s, 4 * s, 0.6, const Color(0xFF4B5056));
+    box(ex - 9 * s, 40 * s, ez + 10.4 * s, 8 * s, 7 * s, 0.6, const Color(0xFFF2C230), shine: 0.3);
+    // A thick cable from the cabinet to the pole.
+    cyl(ex + 18 * s, 6, ez, -bw * 0.3, 6, zp, 1.6, _dark, sides: 5);
+  }
+  // A bench and a litter bin in front of the board, and a row of bollards along the front of its plot.
+  if (benches) {
+    bbBench(d, place, yaw, const V3(0, 0, 128));
+    bbBin(d, place, const V3(56, 0, 126));
+    final n = math.max(4, (bw / 70).round());
+    for (var i = 0; i < n; i++) {
+      bbBollard(d, place, V3(-bw * 0.45 + i * bw * 0.9 / (n - 1), 0, 178));
+    }
   }
   // A parked pickup.
   final tx = -bw * 0.72 - 40;

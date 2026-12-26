@@ -309,6 +309,42 @@ void bbFlowerBed(MeshBuilder d, V3 Function(V3) place, double yaw, V3 c, double 
   }
 }
 
+/// A park bench at [c] (in the board's own space), facing +z: wooden slats on two cast iron frames.
+void bbBench(MeshBuilder d, V3 Function(V3) place, double yaw, V3 c) {
+  const wood = Color(0xFF8B5E3C), woodDark = Color(0xFF6E4A2F), iron = Color(0xFF26292E);
+  void box(V3 p, V3 s, Color col, {double shine = 0.1}) => d.box(place(c + p), s, col, shine: shine, yaw: yaw);
+  // The two iron frames: a leg at the front and one at the back, joined under the seat, the back one going up.
+  for (final x in const [-30.0, 30.0]) {
+    box(V3(x, 5.5, 4), const V3(2.4, 11, 2.4), iron, shine: 0.3);
+    box(V3(x, 5.5, -5), const V3(2.4, 11, 2.4), iron, shine: 0.3);
+    box(V3(x, 10.5, 0), const V3(2.4, 1.6, 12), iron, shine: 0.3);
+    box(V3(x, 16.5, -6.2), const V3(2.4, 12, 1.6), iron, shine: 0.3);
+  }
+  // The seat (three slats) and the back (two slats).
+  for (var i = 0; i < 3; i++) {
+    box(V3(0, 11.8, 4.0 - i * 3.9), const V3(74, 1.4, 3.2), i.isEven ? wood : woodDark, shine: 0.15);
+  }
+  for (var i = 0; i < 2; i++) {
+    box(V3(0, 15.5 + i * 4.6, -6.8), const V3(74, 3.4, 1.2), i.isEven ? woodDark : wood, shine: 0.15);
+  }
+}
+
+/// A litter bin: a dark green steel drum on a short post, with a domed lid.
+void bbBin(MeshBuilder d, V3 Function(V3) place, V3 c) {
+  const green = Color(0xFF1F3B2E), steel = Color(0xFF3A3F45);
+  d.cyl(place(c), place(c + const V3(0, 6, 0)), 1.6, steel, sides: 6, shine: 0.3);
+  d.cyl(place(c + const V3(0, 6, 0)), place(c + const V3(0, 21, 0)), 6.2, green, sides: 10, shine: 0.25);
+  d.cyl(place(c + const V3(0, 21, 0)), place(c + const V3(0, 23.5, 0)), 6.6, steel, sides: 10, r1: 5.2, shine: 0.35);
+}
+
+/// A steel bollard with a reflective band near the top.
+void bbBollard(MeshBuilder d, V3 Function(V3) place, V3 c) {
+  const steel = Color(0xFF4B5058);
+  d.cyl(place(c), place(c + const V3(0, 15, 0)), 2.4, steel, sides: 8, shine: 0.45);
+  d.cyl(place(c + const V3(0, 15, 0)), place(c + const V3(0, 17, 0)), 2.4, const Color(0xFFE5E7EB), sides: 8, r1: 1.6, shine: 0.6);
+  d.cyl(place(c + const V3(0, 11, 0)), place(c + const V3(0, 13, 0)), 2.5, const Color(0xFFF2C230), sides: 8, shine: 0.6);
+}
+
 /// A ground floodlight in front of a board: a dark housing on a short stand, tilted up at the face, with a faint beam.
 void bbFloodlight(MeshBuilder d, V3 Function(V3) place, double yaw, V3 c, V3 aim) {
   const housing = Color(0xFF2A2F36), lamp = Color(0xFFFFF4C2);

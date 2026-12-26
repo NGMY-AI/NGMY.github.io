@@ -311,50 +311,50 @@ void _paintDoor(Canvas c, Size s, double t) {
 }
 
 /// A place the billboards can stand in. [file] names its pictures in assets/images/billboard_places/: a 360 degree
-/// photo of the place (drawn all round, as far away as the sky), a top-down picture of its ground (laid under the
-/// boards, [groundTile] scene units square) and a small picture for the list. The field with the stars has none.
-/// [light] is laid over the boards (dim and blue at night, warm at sunset). [shore]: the land stops this far behind
-/// the boards and the photo's own sea shows beyond.
+/// photo of the place and the lower half of it (both drawn all round, as far away as the sky, so the camera sees the
+/// real place and its own ground at every angle, with no edge anywhere) and a small picture for the list.
+/// [light] is laid over the boards (dim and blue at night, warm at sunset).
 ///
 /// The photos are from Poly Haven (polyhaven.com), CC0, free for any use: Shanghai Bund, Derelict Overpass, Goegap,
-/// Kiara 1 Dawn and Moonless Golf by Greg Zaal; The Sky Is On Fire by Greg Zaal and Rico Cilliers; Canary Wharf,
-/// Spiaggia di Mondello and Snowy Field by Andreas Mischok; Wide Street 01 by Sergej Majboroda.
+/// Kiara 1 Dawn, Moonless Golf, Noon Grass and Potsdamer Platz by Greg Zaal; The Sky Is On Fire by Greg Zaal and Rico
+/// Cilliers; Canary Wharf, Spiaggia di Mondello and Snowy Field by Andreas Mischok; Wide Street 01 by Sergej Majboroda.
 class BbSetting {
-  const BbSetting(this.id, this.emoji, this.name, this.blurb, {this.file, this.light = const Color(0xFFFFFFFF), this.road = true, this.lamps = true, this.trees = false, this.shore = 0, this.groundTile = 144, this.shallow = const Color(0xFF7DB6BC), this.sea = const Color(0xFF4F8098), this.extras = const {}});
+  const BbSetting(this.id, this.emoji, this.name, this.blurb, {this.file, this.light = const Color(0xFFFFFFFF), this.road = true, this.lamps = true, this.trees = false, this.extras = const {}});
   final String id, emoji, name, blurb;
-
-  /// What stands round the boards in this place until it is set up otherwise in the Place sheet (see [BbExtra]).
-  final Set<BbExtra> extras;
   final String? file;
   final Color light;
 
-  /// Beyond the [shore], seen from high up: the colour by the shore and further out (see [NgmyPanorama.shore]).
-  final Color shallow, sea;
+  /// What stands round the boards in this place until it is set up otherwise in the Place sheet (see [BbExtra]).
+  final Set<BbExtra> extras;
   final bool road, lamps, trees;
-  final double shore, groundTile;
+
   bool get photo => file != null;
   String get skyAsset => 'assets/images/billboard_places/$file.jpg';
-  String get groundAsset => 'assets/images/billboard_places/${file}_ground.jpg';
+  String get floorAsset => 'assets/images/billboard_places/${file}_floor.jpg';
   String get thumbAsset => 'assets/images/billboard_places/${file}_thumb.jpg';
 }
 
 const List<BbSetting> kBbSettings = [
-  BbSetting('field', '🌳', 'Green field', 'Fresh green grass and big trees under a blue sky', file: 'noon_grass', extras: {BbExtra.road, BbExtra.traffic}),
+  BbSetting('field', '🌳', 'Green field', 'Fresh green grass and big trees under a blue sky', file: 'noon_grass', extras: {BbExtra.road, BbExtra.traffic, BbExtra.flowers, BbExtra.benches}),
   BbSetting('citynight', '🌃', 'City lights', 'A big city at night by the river, with its towers all lit up', file: 'shanghai_bund', light: Color(0xFFB8B4C8), extras: _kCity),
   BbSetting('towers', '🏙️', 'Skyscrapers', 'Tall glass towers in the middle of a big city', file: 'canary_wharf', light: Color(0xFFEEF0F4), extras: _kCity),
   BbSetting('street', '🚦', 'City street', 'A wide sunny street with trees and flats', file: 'wide_street_01', extras: _kCity),
-  BbSetting('crossroads', '🚥', 'City crossroads', 'A busy crossroads in Berlin with tall glass towers', file: 'potsdamer_platz', light: Color(0xFFEEF0F4), groundTile: 48, extras: _kCity),
-  BbSetting('hills', '⛰️', 'Country road', 'A road through green hills under a blue sky', file: 'derelict_overpass', extras: {BbExtra.road, BbExtra.traffic}),
-  BbSetting('beach', '🏖️', 'Beach', 'Soft sand, the blue sea and mountains', file: 'spiaggia_di_mondello', shore: 1500, shallow: Color(0xFFC8B8A4), sea: Color(0xFFBFAF9C), extras: {BbExtra.people}),
-  BbSetting('sunset', '🌅', 'Sunset by the sea', 'A fiery orange sky over the waves', file: 'the_sky_is_on_fire', light: Color(0xFFF2C6B6), shore: 1300, groundTile: 120, shallow: Color(0xFF8E6660), sea: Color(0xFF9C7068), extras: {BbExtra.people}),
-  BbSetting('desert', '🏜️', 'Desert', 'Red sand and rocky hills under a hot sun', file: 'goegap', light: Color(0xFFFFF6EA), extras: {BbExtra.road, BbExtra.traffic}),
-  BbSetting('mountains', '🏔️', 'Mountains', 'A mountain valley in the pink light of dawn', file: 'kiara_1_dawn', light: Color(0xFFD6C8DE), groundTile: 82),
-  BbSetting('snow', '❄️', 'Snow', 'A snowy park on a bright winter day', file: 'snowy_field', extras: {BbExtra.people}),
-  BbSetting('stars', '✨', 'Starry night', 'The Milky Way over a quiet field at night', file: 'moonless_golf', light: Color(0xFF8088A8), extras: {BbExtra.road, BbExtra.traffic}),
+  BbSetting('crossroads', '🚥', 'City crossroads', 'A busy crossroads in Berlin with tall glass towers', file: 'potsdamer_platz', light: Color(0xFFEEF0F4), extras: _kCity),
+  BbSetting('hills', '⛰️', 'Country road', 'A road through green hills under a blue sky', file: 'derelict_overpass', extras: _kCountry),
+  BbSetting('beach', '🏖️', 'Beach', 'Soft sand, the blue sea and mountains', file: 'spiaggia_di_mondello', extras: {BbExtra.people, BbExtra.flowers, BbExtra.benches}),
+  BbSetting('sunset', '🌅', 'Sunset by the sea', 'A fiery orange sky over the waves', file: 'the_sky_is_on_fire', light: Color(0xFFF2C6B6), extras: {BbExtra.people, BbExtra.flowers, BbExtra.benches}),
+  BbSetting('desert', '🏜️', 'Desert', 'Red sand and rocky hills under a hot sun', file: 'goegap', light: Color(0xFFFFF6EA), extras: _kCountry),
+  BbSetting('mountains', '🏔️', 'Mountains', 'A mountain valley in the pink light of dawn', file: 'kiara_1_dawn', light: Color(0xFFD6C8DE), extras: {BbExtra.flowers}),
+  BbSetting('snow', '❄️', 'Snow', 'A snowy park on a bright winter day', file: 'snowy_field', extras: {BbExtra.people, BbExtra.flowers, BbExtra.benches}),
+  BbSetting('stars', '✨', 'Starry night', 'The Milky Way over a quiet field at night', file: 'moonless_golf', light: Color(0xFF8088A8), extras: _kCountry),
 ];
 
-/// A city: the road with its traffic, traffic lights, people, street lamps and a bus stop.
-const Set<BbExtra> _kCity = {BbExtra.road, BbExtra.traffic, BbExtra.lights, BbExtra.people, BbExtra.lamps, BbExtra.busStop};
+/// A city: the road with its traffic, traffic lights, people, street lamps, a bus stop, and flower beds and benches under
+/// the boards.
+const Set<BbExtra> _kCity = {BbExtra.road, BbExtra.traffic, BbExtra.lights, BbExtra.people, BbExtra.lamps, BbExtra.busStop, BbExtra.flowers, BbExtra.benches};
+
+/// The country: a road with its traffic, and flower beds under the boards.
+const Set<BbExtra> _kCountry = {BbExtra.road, BbExtra.traffic, BbExtra.flowers};
 
 BbSetting bbSettingById(String id) => kBbSettings.firstWhere((s) => s.id == id, orElse: () => kBbSettings.first);
 
@@ -372,8 +372,8 @@ Future<ui.Image> bbOpenAssetImage(String asset) async {
 /// Opens a place's photo and ground picture (null for a place without a photo).
 Future<NgmyPanorama?> loadBillboardPlace(BbSetting s) async {
   if (!s.photo) return null;
-  final pics = await Future.wait([bbOpenAssetImage(s.skyAsset), bbOpenAssetImage(s.groundAsset)]);
-  return NgmyPanorama(image: pics[0], ground: pics[1], groundTile: s.groundTile, light: s.light, shore: s.shore, shallow: s.shallow, sea: s.sea);
+  final pics = await Future.wait([bbOpenAssetImage(s.skyAsset), bbOpenAssetImage(s.floorAsset)]);
+  return NgmyPanorama(image: pics[0], floor: pics[1], light: s.light);
 }
 
 /// The scene: the ground, a road, trees and lamps, and the billboard layout of the chosen kind, with the signs on both sides of every board.
@@ -514,7 +514,7 @@ Scene3D buildBillboardScene(BbTemplate tp, BbContent content, {BbSetting place =
         }
     }
     b.polys.addAll(sb.polys);
-    if (tp.id != 'roof') billboardDecor(b, tp.id, place, yaw: pl.yaw, bw: bw, bh: bh, yBottom: yb, yTop: yt, thick: thick, frame: frame, extras: !real, flowers: real && ex.contains(BbExtra.flowers));
+    if (tp.id != 'roof') billboardDecor(b, tp.id, place, yaw: pl.yaw, bw: bw, bh: bh, yBottom: yb, yTop: yt, thick: thick, frame: frame, extras: !real, flowers: real && ex.contains(BbExtra.flowers), benches: real && ex.contains(BbExtra.benches));
     // The sign, on both sides.
     final signFront = content.signs[bi];
     screens.add(ScreenQuad([place(V3(x0, yt, 0.8)), place(V3(x1, yt, 0.8)), place(V3(x1, yb, 0.8)), place(V3(x0, yb, 0.8))], 0, (c, size, t) => paintBillboard(c, size, t, signFront, bi), width: pw, height: ph, bias: 60, order: bo));

@@ -17,7 +17,7 @@ import 'ngmy_billboard_props.dart';
 // ═════════════════════════════════════════════════════════════════════════════
 
 /// What can stand round the boards.
-enum BbExtra { road, traffic, lights, people, busStop, flowers, lamps, trees }
+enum BbExtra { road, traffic, lights, people, busStop, flowers, benches, lamps, trees }
 
 class BbExtraInfo {
   const BbExtraInfo(this.emoji, this.name, {this.needsRoad = false});
@@ -35,6 +35,7 @@ const Map<BbExtra, BbExtraInfo> kBbExtras = {
   BbExtra.busStop: BbExtraInfo('🚏', 'Bus stop', needsRoad: true),
   BbExtra.lamps: BbExtraInfo('💡', 'Street lamps', needsRoad: true),
   BbExtra.flowers: BbExtraInfo('🌷', 'Flower beds'),
+  BbExtra.benches: BbExtraInfo('🪑', 'Benches'),
   BbExtra.trees: BbExtraInfo('🌳', 'Trees'),
 };
 

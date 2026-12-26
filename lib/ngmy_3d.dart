@@ -791,15 +791,11 @@ class Scene3DPainter extends CustomPainter {
   }
 
   // The grids the place is drawn with (kept and used again every frame).
-  static const int _skyCols = 16, _skyRows = 12, _floorCols = 12, _floorRowsMax = 64;
+  static const int _skyCols = 16, _skyRows = 12;
   static final Float32List _skyPos = Float32List((_skyCols + 1) * (_skyRows + 1) * 2), _skyTex = Float32List((_skyCols + 1) * (_skyRows + 1) * 2);
   static final Uint16List _skyIdx = _gridIndices(_skyCols, _skyRows);
-  static final Float32List _floorPos = Float32List((_floorCols + 1) * (_floorRowsMax + 1) * 2), _floorTex = Float32List((_floorCols + 1) * (_floorRowsMax + 1) * 2);
-  static final Int32List _floorCol = Int32List((_floorCols + 1) * (_floorRowsMax + 1)), _floorCol2 = Int32List((_floorCols + 1) * (_floorRowsMax + 1));
-  static final Uint16List _floorIdx = _gridIndices(_floorCols, _floorRowsMax);
-  static final Int32List _seaCol = Int32List((_floorCols + 1) * (_floorRowsMax + 1));
-  static final Paint _seaPaint = Paint();
-  static final Paint _skyPaint = Paint(), _floorPaint = Paint();
+  static final Float32List _farPos = Float32List((_skyCols + 1) * (_skyRows + 1) * 2), _farTex = Float32List((_skyCols + 1) * (_skyRows + 1) * 2);
+  static final Paint _skyPaint = Paint();
 
   static Uint16List _gridIndices(int cols, int rows) {
     final out = Uint16List(cols * rows * 6);
@@ -860,110 +856,43 @@ class Scene3DPainter extends CustomPainter {
     final v = ui.Vertices.raw(ui.VertexMode.triangles, pos, textureCoordinates: tex, indices: _skyIdx);
     canvas.drawVertices(v, BlendMode.srcOver, _skyPaint..shader = pl.sky);
     v.dispose();
-  }
-
-  /// The ground of the place, flat under the whole scene. The screen below the horizon is cut into rows that each lie
-  /// at one distance from the camera (closer together far away), so the picture of the ground keeps its true size
-  /// everywhere. Far away it fades into the photo, and behind a shore it gives way to the photo's own sea.
-  void _paintPanoramaGround(Canvas canvas, Size size, NgmyPanorama pl) {
-    final floor = pl.floor;
-    if (floor == null) return;
-    final w = size.width, h = size.height;
-    final f = math.min(w, h) * 1.15 * cam.lens;
-    final cx = w / 2, cy = h / 2;
-    final cyw = math.cos(cam.yaw), syw = math.sin(cam.yaw), cp = math.cos(cam.pitch), sp = math.sin(cam.pitch);
-    final ex = cam.target.x - cam.dist * cp * syw, ey = cam.target.y + cam.dist * sp, ez = cam.target.z + cam.dist * cp * cyw;
-    if (ey <= 0.5) return;
-    // How near (one over the distance) the ground is at a row of the screen; 0 or less is the sky.
-    double invZ(double sy) => ((sy - cy) * cp + f * sp) / (f * ey);
-    final nearInv = invZ(h + 4);
-    if (nearInv <= 0) return;
-    const fadeTo = 60000.0;
-    final zNear = math.max(1.0, 1 / nearInv);
-    final topInv = invZ(-4);
-    // Far enough that from high up the ground still reaches past where the photo stops (7 degrees down).
-    final zFar = math.min(topInv > 0 ? 1 / topInv : double.infinity, math.max(fadeTo + 8000, ey / math.tan(7 * math.pi / 180) * 1.3));
-    if (zFar <= zNear) return;
-    final rows = (math.log(zFar / zNear) / math.log(1.1)).ceil().clamp(2, _floorRowsMax);
-    final q = math.pow(zFar / zNear, 1 / rows).toDouble();
-    final lc = pl.light;
-    final rgb = ((lc.r * 255).round() << 16) | ((lc.g * 255).round() << 8) | (lc.b * 255).round();
-    final shore = pl.shore;
-    final pos = _floorPos, tex = _floorTex, col = _floorCol, col2 = _floorCol2, seaCol = _seaCol;
-    final photoDown = -pl.bottomEl * 180 / math.pi;
-    int tint(Color c, double a) => ((a * 255).round().clamp(0, 255) << 24) | ((c.r * lc.r * 255).round() << 16) | ((c.g * lc.g * 255).round() << 8) | (c.b * lc.b * 255).round();
-    double ramp(double v, double a, double b) {
-      final t = ((v - a) / (b - a)).clamp(0.0, 1.0);
-      return t * t * (3 - 2 * t);
-    }
-    final cpRow = math.max(cp, 0.02);
-    var k = 0, n = 0;
-    for (var j = 0; j <= rows; j++) {
-      final z = zNear * math.pow(q, j);
-      // The row of the screen where the ground is this far away.
-      final rowY = cy + (f * ey / z - f * sp) / cpRow;
-      final yc = -(rowY - cy) / f * z;
-      for (var i = 0; i <= _floorCols; i++) {
-        final sx = -4 + (w + 8) * i / _floorCols;
-        final xc = (sx - cx) / f * z;
-        // The point of the ground under this corner of the grid, in the world.
-        final z1 = -yc * sp - z * cp;
-        final px = ex + xc * cyw - z1 * syw;
-        final pz = ez + xc * syw + z1 * cyw;
-        final far = math.sqrt(px * px + pz * pz);
-        // How far below the horizon this point is seen, in degrees. The photo only reaches [photoDown] below it, so
-        // where it is seen steeper than that the ground (or the water) must cover it.
-        final down = math.atan2(ey, math.sqrt((px - ex) * (px - ex) + (pz - ez) * (pz - ez))) * 180 / math.pi;
-        // The ground of the place covers what is seen steeply below (near the camera). Close to the horizon it fades
-        // and the photo's own ground shows: its roads, kerbs and the wheels of its parked cars are never covered.
-        var alpha = math.max(ramp(down, 2.2, 4.2), ramp(down, photoDown - 3, photoDown - 1.5));
-        if (far > fadeTo) alpha = 0;
-        if (shore > 0) {
-          final land = ((pz + shore + 160) / 320).clamp(0.0, 1.0);
-          alpha *= land;
-          // Beyond the shore the photo's own water shows. Only where it is seen steeper than the photo reaches (from
-          // high up) is it covered: [shallow] by the shore, then [sea] further out.
-          final deep = ((-shore - pz) / 2600).clamp(0.0, 1.0);
-          seaCol[n] = tint(Color.lerp(pl.shallow, pl.sea, deep)!, (1 - land) * ramp(down, photoDown - 3, photoDown - 1.5));
+    final far = pl.floorShader, farImg = pl.floor;
+    if (far == null || farImg == null) return;
+    // Below the horizon: the photo's own ground, all the way down, as far away as the sky. Where it looks steeply down
+    // (near where the photo was taken) the picture has the clean ground of the place, with no post or railing in it.
+    final horizon = cy - f * math.tan(cam.pitch.clamp(-1.5, 1.5));
+    final top = math.max(-2.0, horizon);
+    if (top >= h + 2) return;
+    final fw = farImg.width.toDouble(), fh = farImg.height.toDouble();
+    k = 0;
+    final fpos = _farPos, ftex = _farTex;
+    for (var j = 0; j <= _skyRows; j++) {
+      final sy = top + (h + 2 - top) * j / _skyRows;
+      final yv = -(sy - cy) / f;
+      for (var i = 0; i <= _skyCols; i++) {
+        final sx = -2 + (w + 4) * i / _skyCols;
+        final xv = (sx - cx) / f;
+        final b = yv * cp - sp;
+        final z1 = -yv * sp - cp;
+        final a = xv * cyw - z1 * syw;
+        final c = xv * syw + z1 * cyw;
+        var d = math.atan2(a, -c) - az0;
+        while (d > math.pi) {
+          d -= 2 * math.pi;
         }
-        pos[k] = sx;
-        pos[k + 1] = rowY;
-        tex[k] = px;
-        tex[k + 1] = pz;
-        col2[n] = ((alpha * 128).round() << 24) | rgb;
-        col[n++] = ((alpha * 255).round() << 24) | rgb;
+        while (d < -math.pi) {
+          d += 2 * math.pi;
+        }
+        final el = math.min(0.0, math.atan2(b, math.sqrt(a * a + c * c)));
+        fpos[k] = sx;
+        fpos[k + 1] = sy;
+        ftex[k] = (0.5 + (az0 + d) / (2 * math.pi)) * fw;
+        ftex[k + 1] = (-el / (math.pi / 2)) * fh;
         k += 2;
       }
     }
-    if (shore > 0) {
-      final w0 = ui.Vertices.raw(
-        ui.VertexMode.triangles,
-        Float32List.sublistView(pos, 0, k),
-        colors: Int32List.sublistView(seaCol, 0, n),
-        indices: Uint16List.sublistView(_floorIdx, 0, rows * _floorCols * 6),
-      );
-      canvas.drawVertices(w0, BlendMode.dst, _seaPaint);
-      w0.dispose();
-    }
-    final v = ui.Vertices.raw(
-      ui.VertexMode.triangles,
-      Float32List.sublistView(pos, 0, k),
-      textureCoordinates: Float32List.sublistView(tex, 0, k),
-      colors: Int32List.sublistView(col, 0, n),
-      indices: Uint16List.sublistView(_floorIdx, 0, rows * _floorCols * 6),
-    );
-    canvas.drawVertices(v, BlendMode.modulate, _floorPaint..shader = floor);
-    v.dispose();
-    final over = pl.floorOver;
-    if (over == null) return;
-    final v2 = ui.Vertices.raw(
-      ui.VertexMode.triangles,
-      Float32List.sublistView(pos, 0, k),
-      textureCoordinates: Float32List.sublistView(tex, 0, k),
-      colors: Int32List.sublistView(col2, 0, n),
-      indices: Uint16List.sublistView(_floorIdx, 0, rows * _floorCols * 6),
-    );
-    canvas.drawVertices(v2, BlendMode.modulate, _floorPaint..shader = over);
+    final v2 = ui.Vertices.raw(ui.VertexMode.triangles, fpos, textureCoordinates: ftex, indices: _skyIdx);
+    canvas.drawVertices(v2, BlendMode.srcOver, _skyPaint..shader = far);
     v2.dispose();
   }
 
@@ -975,7 +904,6 @@ class Scene3DPainter extends CustomPainter {
     final place = panorama != null && !panorama!._disposed ? panorama : null;
     if (place != null) {
       _paintPanorama(canvas, size, place);
-      _paintPanoramaGround(canvas, size, place);
     } else if (sky) {
       _paintSky(canvas, size);
     } else {
@@ -1887,47 +1815,31 @@ extension SinkBuilder on MeshBuilder {
 }
 
 /// A real place round a scene. [image] is a 360 degree photo of it, cut from [topEl] above the horizon to [bottomEl]
-/// below it (radians), with its middle looking down the minus z axis. It is drawn as far away as the sky: it turns with
-/// the camera but never moves when the camera flies, like the land and the sky far away. [ground] is a top-down picture
-/// of that place's ground, [groundTile] scene units square, laid flat under the whole scene (repeated), so
-/// the scene stands on the real ground of the place. It fades out far away, where the photo's own ground takes over.
+/// below it (radians), with its middle looking down the minus z axis, and [floor] is the lower half of the same photo
+/// (from the horizon straight down, turned the same way; where it looks steeply down it has the clean ground of the
+/// place, with no post or railing in it). Both are drawn as far away as the sky: they turn with the camera, so at every
+/// angle the camera sees the real place and its own ground (its roads, pavements, sand or grass), with no edge anywhere.
 class NgmyPanorama {
-  NgmyPanorama({required this.image, this.ground, this.groundTile = 120, this.light = const Color(0xFFFFFFFF), this.shore = 0, this.shallow = const Color(0xFF6FA7B0), this.sea = const Color(0xFF4F7F95), this.topEl = 75 * math.pi / 180, this.bottomEl = -10 * math.pi / 180})
+  NgmyPanorama({required this.image, this.floor, this.light = const Color(0xFFFFFFFF), this.topEl = 75 * math.pi / 180, this.bottomEl = -10 * math.pi / 180})
       : sky = ui.ImageShader(image, TileMode.repeated, TileMode.clamp, _kIdentity4, filterQuality: FilterQuality.medium),
-        floor = ground == null ? null : ui.ImageShader(ground, TileMode.repeated, TileMode.repeated, _floorMatrix(groundTile / ground.width, 0), filterQuality: FilterQuality.medium),
-        // The same ground again, bigger and turned, laid over at half strength: the two never line up, so no pattern
-        // repeats in rows across the ground.
-        floorOver = ground == null ? null : ui.ImageShader(ground, TileMode.repeated, TileMode.repeated, _floorMatrix(groundTile * 2.7 / ground.width, 0.7), filterQuality: FilterQuality.medium);
-
-  static Float64List _floorMatrix(double s, double turn) {
-    final c = math.cos(turn) * s, n = math.sin(turn) * s;
-    return Float64List.fromList([c, n, 0, 0, -n, c, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
-  }
+        floorShader = floor == null ? null : ui.ImageShader(floor, TileMode.repeated, TileMode.clamp, _kIdentity4, filterQuality: FilterQuality.medium);
 
   final ui.Image image;
-  final ui.Image? ground;
-  final double groundTile;
+  final ui.Image? floor;
 
   /// The light of the place, laid over every shape of the scene: white by day, dim and blue at night, warm at sunset.
   final Color light;
-
-  /// When above 0 the land stops this far behind the scene (minus z), at a shore, and the photo's own water shows
-  /// beyond. Seen from high up, steeper than the photo reaches, the water there is [shallow] by the shore and [sea]
-  /// further out (the colours at the bottom of the photo).
-  final double shore;
-  final Color shallow, sea;
   final double topEl, bottomEl;
   final ui.ImageShader sky;
-  final ui.ImageShader? floor, floorOver;
+  final ui.ImageShader? floorShader;
   bool _disposed = false;
 
   void dispose() {
     if (_disposed) return;
     _disposed = true;
     sky.dispose();
-    floor?.dispose();
-    floorOver?.dispose();
+    floorShader?.dispose();
     image.dispose();
-    ground?.dispose();
+    floor?.dispose();
   }
 }

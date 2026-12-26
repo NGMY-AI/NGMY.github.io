@@ -38,7 +38,7 @@ void main() {
     for (final s in kBbSettings) {
       expect(ids.add(s.id), isTrue, reason: 'two places are called ${s.id}');
       if (!s.photo) continue;
-      for (final a in [s.skyAsset, s.groundAsset, s.thumbAsset]) {
+      for (final a in [s.skyAsset, s.floorAsset, s.thumbAsset]) {
         final f = File(a);
         expect(f.existsSync(), isTrue, reason: 'missing $a');
         // Kept small: a phone downloads a place only when it is picked.
@@ -69,7 +69,7 @@ void main() {
     for (final s in kBbSettings.where((s) => s.photo)) {
       final pano = (await tester.runAsync(() => loadBillboardPlace(s)))!;
       expect(pano.image.width, 4096);
-      expect(pano.ground!.width, 512);
+      expect(pano.floor!.width, 2048);
       final scene = buildBillboardScene(tp, BbContent(), place: s);
       for (final (dist, yaw, pitch) in const [(800.0, 0.45, 0.22), (300.0, -0.4, -0.3), (2600.0, 2.8, 1.2), (5000.0, -3.0, 0.9), (60.0, 1.6, 0.05)]) {
         final cam = Cam3(target: target)
