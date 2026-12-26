@@ -1,9 +1,9 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,O,I,P,Q,F,K,G,R,S,E,H,T,U,V,L,M,B={ctX:function ctX(){},
-i4d(d){var x=null,w=new B.b76(d,D.eOy,new A.q4(x,x,y.c6),new A.q4(x,x,y.B))
+i4d(d){var x=null,w=new B.b75(d,D.eOy,new A.q4(x,x,y.c6),new A.q4(x,x,y.B))
 w.bCO(d)
 return w},
-b76:function b76(d,e,f,g){var _=this
+b75:function b75(d,e,f,g){var _=this
 _.w=d
 _.x=e
 _.y=f
@@ -15,10 +15,10 @@ ctU:function ctU(d){this.a=d},
 ctR:function ctR(d){this.a=d},
 ctV:function ctV(d){this.a=d},
 i4e(d,e){var x=y.N
-x=new B.b77(d,e,A.S(x,y.e),A.S(x,y.z))
+x=new B.b76(d,e,A.S(x,y.e),A.S(x,y.z))
 x.bCP(d,e)
 return x},
-b77:function b77(d,e,f,g){var _=this
+b76:function b76(d,e,f,g){var _=this
 _.as=d
 _.at=e
 _.ax=f
@@ -45,21 +45,21 @@ if(y.Q.b(d))return new Uint8Array(A.c7(A.vT(d,0,v)))
 if(y.I.b(d))return new Uint8Array(A.c7(d))
 if(typeof d=="string")try{x=C.cN.aN(d)
 return x}catch(w){return v}return v},
-SL(d,e){return B.irn(d,e)},
+SK(d,e){return B.irn(d,e)},
 irn(d,e){var x=0,w=A.j(y.y),v,u=2,t=[],s,r,q,p,o,n,m
-var $async$SL=A.e(function(f,g){if(f===1){t.push(g)
+var $async$SK=A.e(function(f,g){if(f===1){t.push(g)
 x=u}for(;;)switch(x){case 0:if(C.a.i(d).length===0||e.length===0){v=!1
 x=1
 break}u=4
-o=$.aQp
+o=$.aQo
 x=7
-return A.b(o==null?$.aQp=B.hhS():o,$async$SL)
+return A.b(o==null?$.aQo=B.hhS():o,$async$SK)
 case 7:s=g
 r=new Uint8Array(A.c7(e))
 q=J.mA(s,"blobs","readwrite")
 C.iF.ms(J.mz(q,"blobs"),r,d)
 x=8
-return A.b(J.oP(q),$async$SL)
+return A.b(J.oP(q),$async$SK)
 case 8:v=!0
 x=1
 break
@@ -79,23 +79,23 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$SL,w)},
-SK(d){return B.irm(d)},
+return A.i($async$SK,w)},
+SJ(d){return B.irm(d)},
 irm(d){var x=0,w=A.j(y.K),v,u=2,t=[],s,r,q,p,o,n,m
-var $async$SK=A.e(function(e,f){if(e===1){t.push(f)
+var $async$SJ=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:if(C.a.i(d).length===0){v=null
 x=1
 break}u=4
-o=$.aQp
+o=$.aQo
 x=7
-return A.b(o==null?$.aQp=B.hhS():o,$async$SK)
+return A.b(o==null?$.aQo=B.hhS():o,$async$SJ)
 case 7:s=f
 r=J.mA(s,"blobs","readonly")
 x=8
-return A.b(C.iF.yp(J.mz(r,"blobs"),d),$async$SK)
+return A.b(C.iF.yp(J.mz(r,"blobs"),d),$async$SJ)
 case 8:q=f
 x=9
-return A.b(J.oP(r),$async$SK)
+return A.b(J.oP(r),$async$SJ)
 case 9:o=B.iaX(q)
 v=o
 x=1
@@ -116,20 +116,20 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$SK,w)},
-aiW(d){return B.irl(d)},
+return A.i($async$SJ,w)},
+aiV(d){return B.irl(d)},
 irl(d){var x=0,w=A.j(y.H),v,u=2,t=[],s,r,q,p,o,n
-var $async$aiW=A.e(function(e,f){if(e===1){t.push(f)
+var $async$aiV=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:if(C.a.i(d).length===0){x=1
 break}u=4
-p=$.aQp
+p=$.aQo
 x=7
-return A.b(p==null?$.aQp=B.hhS():p,$async$aiW)
+return A.b(p==null?$.aQo=B.hhS():p,$async$aiV)
 case 7:s=f
 r=J.mA(s,"blobs","readwrite")
 C.iF.H1(J.mz(r,"blobs"),d)
 x=8
-return A.b(J.oP(r),$async$aiW)
+return A.b(J.oP(r),$async$aiV)
 case 8:u=2
 x=6
 break
@@ -143,7 +143,7 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$aiW,w)},
+return A.i($async$aiV,w)},
 fyz:function fyz(){},
 idE(d,e){var x,w,v,u=A.a([],y.w),t=d.files
 if(t==null)return u
@@ -152,7 +152,7 @@ v=w.name
 v.toString
 if(C.a.i(v).length===0)continue
 u.push(new A.brZ(w,v))}return u},
-hKb(d,e){var x,w={},v=A.aZg("file")
+hKb(d,e){var x,w={},v=A.aZf("file")
 v.multiple=!0
 v.accept="*/*"
 x=v.style
@@ -186,7 +186,7 @@ return A.b(B.hEF(e,d,s,!0,!1,f,g,h,!1,i),$async$Ea)
 case 5:x=1
 break
 case 4:x=6
-return A.b(B.Sn(d,s,f,g,h,i),$async$Ea)
+return A.b(B.Sm(d,s,f,g,h,i),$async$Ea)
 case 6:u=a1
 if(e.e==null){x=1
 break}case 7:switch(u.a){case 0:x=9
@@ -224,31 +224,31 @@ case 16:x=8
 break
 case 8:case 1:return A.h(v,w)}})
 return A.i($async$Ea,w)},
-Sn(d,e,f,g,h,i){var x=0,w=A.j(y.cx),v,u,t
-var $async$Sn=A.e(function(j,k){if(j===1)return A.f(k,w)
+Sm(d,e,f,g,h,i){var x=0,w=A.j(y.cx),v,u,t
+var $async$Sm=A.e(function(j,k){if(j===1)return A.f(k,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.b24(e),$async$Sn)
+return A.b(B.b23(e),$async$Sm)
 case 3:u=k
 x=4
-return A.b(B.arF(d,e,!1),$async$Sn)
+return A.b(B.arE(d,e,!1),$async$Sm)
 case 4:t=k
 x=u==="member"?5:6
 break
 case 5:x=7
-return A.b(B.JF(e,d),$async$Sn)
+return A.b(B.JF(e,d),$async$Sm)
 case 7:if(k){v=D.aeh
 x=1
 break}x=8
-return A.b(B.WJ(e),$async$Sn)
+return A.b(B.WI(e),$async$Sm)
 case 8:v=t?D.Y_:D.aei
 x=1
 break
 case 6:x=u==="org_owner"?9:10
 break
-case 9:if(B.b22(d,e)){v=D.aeh
+case 9:if(B.b21(d,e)){v=D.aeh
 x=1
 break}x=11
-return A.b(B.WJ(e),$async$Sn)
+return A.b(B.WI(e),$async$Sm)
 case 11:v=t?D.Y_:D.aei
 x=1
 break
@@ -257,7 +257,7 @@ break
 case 12:if(!t||B.hcE(d,e)){v=D.aeh
 x=1
 break}x=14
-return A.b(B.WJ(e),$async$Sn)
+return A.b(B.WI(e),$async$Sm)
 case 14:v=D.Y_
 x=1
 break
@@ -265,20 +265,20 @@ case 13:v=t?D.Y_:D.aei
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$Sn,w)},
+return A.i($async$Sm,w)},
 ftR(d,e){var x=0,w=A.j(y.y),v
 var $async$ftR=A.e(function(f,g){if(f===1)return A.f(g,w)
-for(;;)switch(x){case 0:if(!B.b22(e,d)){v=!1
+for(;;)switch(x){case 0:if(!B.b21(e,d)){v=!1
 x=1
 break}x=3
-return A.b(B.b24(d),$async$ftR)
+return A.b(B.b23(d),$async$ftR)
 case 3:v=g==="org_owner"
 x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$ftR,w)},
 hEF(d,e,f,g,h,i,j,k,l,m){return A.a8(d,!1).cg(A.ek(new B.fB8(f,m,e,g,h,l,i,j,k),!1,null,y.H))},
-hyS(d,e,f,g,h,i,j){return new B.a05(e,j,d,g,h,i,f,null)},
+hyS(d,e,f,g,h,i,j){return new B.a04(e,j,d,g,h,i,f,null)},
 fDf(d){var x=0,w=A.j(y.bk),v,u,t,s,r
 var $async$fDf=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:u=$.aA()
@@ -321,7 +321,7 @@ return A.bC(x,new A.b8(4,A.p(16),C.a1),x,x,x,x,x,x,!0,x,x,x,x,x,x,v,!0,x,x,x,x,x
 fRB(d,e){var x=0,w=A.j(y.H),v
 var $async$fRB=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.WJ(e),$async$fRB)
+return A.b(B.WI(e),$async$fRB)
 case 3:if(d.e==null){x=1
 break}A.a8(d,!1).eb()
 case 1:return A.h(v,w)}})
@@ -340,7 +340,7 @@ _.c=f
 _.d=g
 _.e=h
 _.f=i},
-aeb:function aeb(d,e){this.a=d
+aea:function aea(d,e){this.a=d
 this.b=e},
 fB8:function fB8(d,e,f,g,h,i,j,k,l){var _=this
 _.a=d
@@ -352,7 +352,7 @@ _.f=i
 _.r=j
 _.w=k
 _.x=l},
-a05:function a05(d,e,f,g,h,i,j,k){var _=this
+a04:function a04(d,e,f,g,h,i,j,k){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -361,7 +361,7 @@ _.r=h
 _.w=i
 _.x=j
 _.a=k},
-aBY:function aBY(){this.c=this.a=this.d=null},
+aBX:function aBX(){this.c=this.a=this.d=null},
 dft:function dft(d,e){this.a=d
 this.b=e},
 dfq:function dfq(d){this.a=d},
@@ -369,16 +369,16 @@ dfs:function dfs(d){this.a=d},
 dfr:function dfr(d){this.a=d},
 dfv:function dfv(){},
 dfu:function dfu(d){this.a=d},
-aeF:function aeF(d,e,f,g,h,i){var _=this
+aeE:function aeE(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.r=h
 _.a=i},
-aEw:function aEw(d,e){this.a=d
+aEv:function aEv(d,e){this.a=d
 this.b=e},
-aHD:function aHD(d,e,f){this.a=d
+aHC:function aHC(d,e,f){this.a=d
 this.b=e
 this.c=f},
 fDi:function fDi(d,e,f){this.a=d
@@ -420,20 +420,20 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$cfT,w)},
-b2_(d,e,f,g,h){return B.i_l(d,e,f,g,h)},
+b1Z(d,e,f,g,h){return B.i_l(d,e,f,g,h)},
 i_l(d,e,f,g,h){var x=0,w=A.j(y.l),v,u=2,t=[],s,r,q,p,o,n,m
-var $async$b2_=A.e(function(i,j){if(i===1){t.push(j)
+var $async$b1Z=A.e(function(i,j){if(i===1){t.push(j)
 x=u}for(;;)switch(x){case 0:u=4
-s=A.ax_("GET",d)
+s=A.awZ("GET",d)
 o=A.bHH()
 if(o==null)o=new A.Ii(A.a([],y.W))
 x=7
-return A.b(o.fl(0,s).d5(0,C.Ho),$async$b2_)
+return A.b(o.fl(0,s).d5(0,C.Ho),$async$b1Z)
 case 7:r=j
 if(r.b!==200){v=null
 x=1
 break}x=8
-return A.b(r.w.DL(),$async$b2_)
+return A.b(r.w.DL(),$async$b1Z)
 case 8:q=j
 if(J.aa(q)===0){v=null
 x=1
@@ -458,13 +458,13 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$b2_,w)},
-b1Z(d){return B.i_i(d)},
+return A.i($async$b1Z,w)},
+b1Y(d){return B.i_i(d)},
 i_i(d){var x=0,w=A.j(y.h),v,u=2,t=[],s,r,q,p,o,n
-var $async$b1Z=A.e(function(e,f){if(e===1){t.push(f)
+var $async$b1Y=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:u=4
 x=7
-return A.b(A.uE(d,null).d5(0,C.qO),$async$b1Z)
+return A.b(A.uE(d,null).d5(0,C.qO),$async$b1Y)
 case 7:s=f
 if(s.b!==200){v=null
 x=1
@@ -490,7 +490,7 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$b1Z,w)},
+return A.i($async$b1Y,w)},
 cfS(d){return B.i_j(d)},
 i_j(d){var x=0,w=A.j(y.T),v,u=2,t=[],s,r,q,p,o
 var $async$cfS=A.e(function(e,f){if(e===1){t.push(f)
@@ -552,12 +552,12 @@ return"NGMYDOCRCV|"+x},
 i_m(){var x,w=$.ob(),v=J.eF(5,y.S)
 for(x=0;x<5;++x)v[x]=w.aL(10)
 return C.d.i5(v)+"ABCDEFGHJKLMNPQRSTUVWXYZ"[w.aL(24)]},
-a8R(d){return B.i_n(d)},
+a8Q(d){return B.i_n(d)},
 i_n(d){var x=0,w=A.j(y.h),v,u=2,t=[],s,r,q,p
-var $async$a8R=A.e(function(e,f){if(e===1){t.push(f)
+var $async$a8Q=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:u=4
 x=7
-return A.b(A.fr(d,null,!1,C.bP),$async$a8R)
+return A.b(A.fr(d,null,!1,C.bP),$async$a8Q)
 case 7:r=f
 v=r
 x=1
@@ -578,13 +578,13 @@ x=1
 break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$a8R,w)},
-a8S(d,e){return B.i_o(d,e)},
+return A.i($async$a8Q,w)},
+a8R(d,e){return B.i_o(d,e)},
 i_o(d,e){var x=0,w=A.j(y.y),v,u=2,t=[],s,r,q,p
-var $async$a8S=A.e(function(f,g){if(f===1){t.push(g)
+var $async$a8R=A.e(function(f,g){if(f===1){t.push(g)
 x=u}for(;;)switch(x){case 0:u=4
 x=7
-return A.b(A.iR(d,e,!1,!1,C.d4,null),$async$a8S)
+return A.b(A.iS(d,e,!1,!1,C.d4,null),$async$a8R)
 case 7:r=g
 v=r
 x=1
@@ -605,7 +605,7 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$a8S,w)},
+return A.i($async$a8R,w)},
 CE(d){var x=0,w=A.j(y.T),v,u,t,s,r,q,p,o,n,m,l,k,j,i
 var $async$CE=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:i=C.a.i(d).toLowerCase()
@@ -620,11 +620,11 @@ r=B.JD(s==null?"":s)
 x=r!=null?4:5
 break
 case 4:x=6
-return A.b(B.a8T(r),$async$CE)
+return A.b(B.a8S(r),$async$CE)
 case 6:if(f===i){v=r
 x=1
 break}case 5:x=7
-return A.b(B.a8R("ngmy_doc_share_my_code_user_v1_"+t.toLowerCase()),$async$CE)
+return A.b(B.a8Q("ngmy_doc_share_my_code_user_v1_"+t.toLowerCase()),$async$CE)
 case 7:q=f
 s=q==null?null:J.t(q,"code")
 p=B.JD(J.m(s==null?"":s))
@@ -639,14 +639,14 @@ case 9:s=y.N,o=y.z,n=0
 case 11:if(!(n<12)){x=13
 break}m=B.i_m()
 x=14
-return A.b(B.a8T(m),$async$CE)
+return A.b(B.a8S(m),$async$CE)
 case 14:if(f!=null){x=12
 break}l=new A.Y(Date.now(),0,!1).ac().al()
 x=15
-return A.b(B.a8S("ngmy_doc_share_my_code_lookup_v1_"+C.a.i(m).toUpperCase(),A.J(["code",m,"ownerEmail",i,"createdAt",l],s,o)),$async$CE)
+return A.b(B.a8R("ngmy_doc_share_my_code_lookup_v1_"+C.a.i(m).toUpperCase(),A.J(["code",m,"ownerEmail",i,"createdAt",l],s,o)),$async$CE)
 case 15:k=f
 x=16
-return A.b(B.a8S("ngmy_doc_share_my_code_user_v1_"+t.toLowerCase(),A.J(["code",m,"ownerEmail",i,"createdAt",l],s,o)),$async$CE)
+return A.b(B.a8R("ngmy_doc_share_my_code_user_v1_"+t.toLowerCase(),A.J(["code",m,"ownerEmail",i,"createdAt",l],s,o)),$async$CE)
 case 16:j=f
 x=k&&j?17:18
 break
@@ -663,13 +663,13 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$CE,w)},
-a8T(d){var x=0,w=A.j(y.T),v,u,t,s,r
-var $async$a8T=A.e(function(e,f){if(e===1)return A.f(f,w)
+a8S(d){var x=0,w=A.j(y.T),v,u,t,s,r
+var $async$a8S=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:r=B.JD(d)
 if(r==null){v=null
 x=1
 break}x=3
-return A.b(B.a8R("ngmy_doc_share_my_code_lookup_v1_"+C.a.i(r).toUpperCase()),$async$a8T)
+return A.b(B.a8Q("ngmy_doc_share_my_code_lookup_v1_"+C.a.i(r).toUpperCase()),$async$a8S)
 case 3:u=f
 t=u==null?null:J.t(u,"ownerEmail")
 s=C.a.i(J.m(t==null?"":t)).toLowerCase()
@@ -677,10 +677,10 @@ v=s.length===0?null:s
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a8T,w)},
-a8U(d,e,f,g){return B.i_s(d,e,f,g)},
+return A.i($async$a8S,w)},
+a8T(d,e,f,g){return B.i_s(d,e,f,g)},
 i_s(d,e,f,a0){var x=0,w=A.j(y.y),v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g
-var $async$a8U=A.e(function(a2,a3){if(a2===1)return A.f(a3,w)
+var $async$a8T=A.e(function(a2,a3){if(a2===1)return A.f(a3,w)
 for(;;)switch(x){case 0:g=J.a2(d)
 if(g.gar(d)){v=!1
 x=1
@@ -688,7 +688,7 @@ break}r=B.JD(f)
 if(r==null){v=!1
 x=1
 break}x=3
-return A.b(B.a8T(r),$async$a8U)
+return A.b(B.a8S(r),$async$a8T)
 case 3:q=a3
 if(q==null){e.$1("Code not found. Check the 5 numbers and letter.")
 v=!1
@@ -701,7 +701,7 @@ break}if(g.cL(d,0,new B.cg_())>1048576||g.aS(d,new B.cg0())){v=B.FL(r,d,e,q,a0)
 x=1
 break}e.$1("Uploading to "+C.d.gH(q.split("@"))+"\u2026")
 x=4
-return A.b(B.a94("myCode",d,a0),$async$a8U)
+return A.b(B.a93("myCode",d,a0),$async$a8T)
 case 4:u=a3
 try{t=C.R.aM(0,u,null)
 if(y.f.b(t)){s=J.t(t,"files")
@@ -715,7 +715,7 @@ break}if(J.aa(u)>25165824){e.$1("Large file \u2014 switching to cloud storage\u2
 v=B.FL(r,d,e,q,a0)
 x=1
 break}x=5
-return A.b(B.b27(u,g.gI(d),a0),$async$a8U)
+return A.b(B.b26(u,g.gI(d),a0),$async$a8T)
 case 5:n=a3
 if(n==null){e.$1("Could not upload. Check connection and try again.")
 v=!1
@@ -728,7 +728,7 @@ i=y.N
 h=g.dW(d,new B.cg1(),i)
 h=A.A(h,h.$ti.k("ak.E"))
 x=6
-return A.b(B.b20(A.J(["id","mc_"+m+"_"+l,"type","stash","stashToken",k,"senderEmail",p.toLowerCase(),"fileCount",j,"fileNames",h,"createdAt",new A.Y(Date.now(),0,!1).ac().al(),"status","pending"],i,y.z),q),$async$a8U)
+return A.b(B.b2_(A.J(["id","mc_"+m+"_"+l,"type","stash","stashToken",k,"senderEmail",p.toLowerCase(),"fileCount",j,"fileNames",h,"createdAt",new A.Y(Date.now(),0,!1).ac().al(),"status","pending"],i,y.z),q),$async$a8T)
 case 6:if(!a3){e.$1("Delivery failed. Try again.")
 v=!1
 x=1
@@ -737,7 +737,7 @@ v=!0
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a8U,w)},
+return A.i($async$a8T,w)},
 FL(d,e,f,g,h){return B.i_p(d,e,f,g,h)},
 i_p(a5,a6,a7,a8,a9){var x=0,w=A.j(y.y),v,u=2,t=[],s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4
 var $async$FL=A.e(function(b0,b1){if(b0===1){t.push(b1)
@@ -786,7 +786,7 @@ a2===$&&A.d()
 a4=A.nP(null,null,e,e)
 a4.u(0,a1.b)
 x=12
-return A.b(new A.acn(a1.a,a4,"media",a1.d,a2).AO(m,n,new A.F1(!0,q.c)),$async$FL)
+return A.b(new A.acm(a1.a,a4,"media",a1.d,a2).AO(m,n,new A.F1(!0,q.c)),$async$FL)
 case 12:J.bR(r,m);++o
 x=9
 break
@@ -803,7 +803,7 @@ case 8:x=o<=0?14:15
 break
 case 14:a7.$1("Could not read "+q.b+". Re-upload the file and try again.")
 x=16
-return A.b(B.aTa(r),$async$FL)
+return A.b(B.aT9(r),$async$FL)
 case 16:v=!1
 x=1
 break
@@ -815,12 +815,12 @@ a0=l.gI(a6)
 a1=l.dW(a6,new B.cfX(),e)
 a1=A.A(a1,a1.$ti.k("ak.E"))
 x=19
-return A.b(B.b20(A.J(["id","mc_"+j+"_"+i,"type","storage","senderEmail",h.toLowerCase(),"fileCount",a0,"fileNames",a1,"files",f,"createdAt",new A.Y(Date.now(),0,!1).ac().al(),"status","pending"],e,d),a8),$async$FL)
+return A.b(B.b2_(A.J(["id","mc_"+j+"_"+i,"type","storage","senderEmail",h.toLowerCase(),"fileCount",a0,"fileNames",a1,"files",f,"createdAt",new A.Y(Date.now(),0,!1).ac().al(),"status","pending"],e,d),a8),$async$FL)
 case 19:x=!b1?17:18
 break
 case 17:a7.$1("Delivery failed. Try again.")
 x=20
-return A.b(B.aTa(r),$async$FL)
+return A.b(B.aT9(r),$async$FL)
 case 20:v=!1
 x=1
 break
@@ -831,11 +831,11 @@ break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$FL,w)},
-b20(d,e){var x=0,w=A.j(y.y),v,u,t,s,r
-var $async$b20=A.e(function(f,g){if(f===1)return A.f(g,w)
+b2_(d,e){var x=0,w=A.j(y.y),v,u,t,s,r
+var $async$b2_=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:t="ngmy_doc_share_inbox_v1_"+C.a.i(e).toLowerCase()
 x=3
-return A.b(B.a8R(t),$async$b20)
+return A.b(B.a8Q(t),$async$b2_)
 case 3:s=g
 r=y.aL.a(J.t(s==null?A.J(["deliveries",[]],y.N,y.z):s,"deliveries"))
 if(r==null)u=null
@@ -843,19 +843,19 @@ else{r=J.b9(r,new B.cfV(),y.P)
 r=A.A(r,r.$ti.k("ak.E"))
 u=r}if(u==null)u=A.a([],y.t)
 u.push(d)
-v=B.a8S(t,A.J(["deliveries",u],y.N,y.z))
+v=B.a8R(t,A.J(["deliveries",u],y.N,y.z))
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b20,w)},
-OQ(a1){var x=0,w=A.j(y.S),v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
-var $async$OQ=A.e(function(a2,a3){if(a2===1)return A.f(a3,w)
+return A.i($async$b2_,w)},
+OP(a1){var x=0,w=A.j(y.S),v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
+var $async$OP=A.e(function(a2,a3){if(a2===1)return A.f(a3,w)
 for(;;)switch(x){case 0:a0=C.a.i(a1).toLowerCase()
 if(a0.length===0){v=0
 x=1
 break}u=C.a.i(a0)
 x=3
-return A.b(B.a8R("ngmy_doc_share_inbox_v1_"+u.toLowerCase()),$async$OQ)
+return A.b(B.a8Q("ngmy_doc_share_inbox_v1_"+u.toLowerCase()),$async$OP)
 case 3:t=a3
 if(t==null){v=0
 x=1
@@ -875,7 +875,7 @@ break}j=k.h(0,"type")
 x=J.m(j==null?"stash":j)==="storage"?6:7
 break
 case 6:x=8
-return A.b(B.b21(k,a0),$async$OQ)
+return A.b(B.b20(k,a0),$async$OP)
 case 8:i=a3
 if(i>0){m+=i
 k.n(0,"status","done")
@@ -887,12 +887,12 @@ h=C.a.i(J.m(j==null?"":j))
 if(h.length===0){r.push(k)
 x=4
 break}x=9
-return A.b(B.b26(h),$async$OQ)
+return A.b(B.b25(h),$async$OP)
 case 9:g=a3
 if(g==null||g.length===0){r.push(k)
 x=4
 break}x=10
-return A.b(B.WQ(g,a0),$async$OQ)
+return A.b(B.WP(g,a0),$async$OP)
 case 10:f=a3
 if(f!=null&&J.cM(f)){m+=J.aa(f)
 k.n(0,"status","done")
@@ -906,14 +906,14 @@ d=A.A(new A.X(r,new B.cfZ(),q),n)
 q=A.A(e,y.P)
 C.d.u(q,A.cF(d,0,A.ds(50,"count",y.S),A.U(d).c))
 x=11
-return A.b(B.a8S("ngmy_doc_share_inbox_v1_"+u.toLowerCase(),A.J(["deliveries",q],p,o)),$async$OQ)
+return A.b(B.a8R("ngmy_doc_share_inbox_v1_"+u.toLowerCase(),A.J(["deliveries",q],p,o)),$async$OP)
 case 11:v=m
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$OQ,w)},
-b21(d,e){var x=0,w=A.j(y.S),v,u,t,s,r,q,p,o,n,m,l,k,j,i,h
-var $async$b21=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$OP,w)},
+b20(d,e){var x=0,w=A.j(y.S),v,u,t,s,r,q,p,o,n,m,l,k,j,i,h
+var $async$b20=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:h=d.h(0,"files")
 if(!y.j.b(h)||J.ca(h)){v=0
 x=1
@@ -938,19 +938,19 @@ if(k.length===0||j<=0){x=3
 break}i=B.ivG(k,j)
 C.d.u(s,i)
 x=5
-return A.b(B.E8(l,m,"Received via My Code",t,e,i),$async$b21)
+return A.b(B.E8(l,m,"Received via My Code",t,e,i),$async$b20)
 case 5:if(g!=null)++q
 x=3
 break
 case 4:x=q>0?6:7
 break
 case 6:x=8
-return A.b(B.aTa(s),$async$b21)
+return A.b(B.aT9(s),$async$b20)
 case 8:case 7:v=q
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b21,w)},
+return A.i($async$b20,w)},
 cg_:function cg_(){},
 cg0:function cg0(){},
 cg1:function cg1(){},
@@ -980,21 +980,21 @@ h_8:function h_8(d){this.a=d},
 h_9:function h_9(d,e,f){this.a=d
 this.b=e
 this.c=f},
-WG:function WG(d,e){this.c=d
+WF:function WF(d,e){this.c=d
 this.a=e},
-aFR:function aFR(d){var _=this
+aFQ:function aFQ(d){var _=this
 _.d=d
 _.e=null
 _.f=!0
 _.c=_.a=null},
 dZg:function dZg(d,e){this.a=d
 this.b=e},
-WK:function WK(d,e,f,g){var _=this
+WJ:function WJ(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-aFU:function aFU(d,e){var _=this
+aFT:function aFT(d,e){var _=this
 _.d=d
 _.e=e
 _.f=!1
@@ -1017,13 +1017,13 @@ e_A:function e_A(){},
 e_y:function e_y(d){this.a=d},
 e_z:function e_z(d,e){this.a=d
 this.b=e},
-bm9:function bm9(){},
-WH:function WH(d,e,f,g){var _=this
+bm8:function bm8(){},
+WG:function WG(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-aFS:function aFS(){var _=this
+aFR:function aFR(){var _=this
 _.f=_.e=_.d=$
 _.r=!1
 _.c=_.a=null},
@@ -1041,14 +1041,14 @@ return w},
 htV(d){var x=d.kK,w=y.N
 w=x.j6(x,new B.cg4(),w,w)
 return w},
-b24(d){var x=0,w=A.j(y.T),v,u=2,t=[],s,r,q,p,o
-var $async$b24=A.e(function(e,f){if(e===1){t.push(f)
+b23(d){var x=0,w=A.j(y.T),v,u=2,t=[],s,r,q,p,o
+var $async$b23=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:p=C.a.i(d.toLowerCase())
 if(J.aa(p)===0){v=null
 x=1
 break}u=4
 x=7
-return A.b(A.aB(),$async$b24)
+return A.b(A.aB(),$async$b23)
 case 7:s=f
 r=A.v(p)
 r=A.aZ(J.t(s.a,"ngmy_doc_share_path_"+r))
@@ -1069,27 +1069,27 @@ x=1
 break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$b24,w)},
-a8W(d,e){var x=0,w=A.j(y.H),v,u
-var $async$a8W=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$b23,w)},
+a8V(d,e){var x=0,w=A.j(y.H),v,u
+var $async$a8V=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:u=C.a.i(d.toLowerCase())
 if(u.length===0){x=1
 break}x=4
-return A.b(A.aB(),$async$a8W)
+return A.b(A.aB(),$async$a8V)
 case 4:x=3
-return A.b(g.aF("String","ngmy_doc_share_path_"+u,e),$async$a8W)
+return A.b(g.aF("String","ngmy_doc_share_path_"+u,e),$async$a8V)
 case 3:case 1:return A.h(v,w)}})
-return A.i($async$a8W,w)},
-WJ(d){var x=0,w=A.j(y.H),v,u
-var $async$WJ=A.e(function(e,f){if(e===1)return A.f(f,w)
+return A.i($async$a8V,w)},
+WI(d){var x=0,w=A.j(y.H),v,u
+var $async$WI=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:u=C.a.i(d.toLowerCase())
 if(u.length===0){x=1
 break}x=4
-return A.b(A.aB(),$async$WJ)
+return A.b(A.aB(),$async$WI)
 case 4:x=3
-return A.b(f.U(0,"ngmy_doc_share_path_"+u),$async$WJ)
+return A.b(f.U(0,"ngmy_doc_share_path_"+u),$async$WI)
 case 3:case 1:return A.h(v,w)}})
-return A.i($async$WJ,w)},
+return A.i($async$WI,w)},
 hcE(d,e){var x,w,v
 if(B.i_u(d)<=0)return!0
 x=C.a.i(e.toLowerCase())
@@ -1098,7 +1098,7 @@ w=B.i_t(d).h(0,x)
 if(w==null||w.length===0)return!1
 v=A.bm(w)
 return v!=null&&v.ca(new A.Y(Date.now(),0,!1))},
-b22(d,e){var x,w,v=C.a.i(e.toLowerCase())
+b21(d,e){var x,w,v=C.a.i(e.toLowerCase())
 if(v.length===0)return!1
 x=B.htV(d).h(0,v)
 if(x==null||x.length===0)return!1
@@ -1113,14 +1113,14 @@ v=A.bm(x==null?"":x)
 u=v!=null&&v.ca(new A.Y(Date.now(),0,!1))?v:new A.Y(Date.now(),0,!1)
 w.n(0,t,u.bO(A.dG(f,0,0,0,0,0).a).ac().al())
 d.kK=w},
-arG(d){var x=0,w=A.j(y.S),v,u=2,t=[],s,r,q,p,o
-var $async$arG=A.e(function(e,f){if(e===1){t.push(f)
+arF(d){var x=0,w=A.j(y.S),v,u=2,t=[],s,r,q,p,o
+var $async$arF=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:p=C.a.i(d.toLowerCase())
 if(J.aa(p)===0){v=0
 x=1
 break}u=4
 x=7
-return A.b(A.aB(),$async$arG)
+return A.b(A.aB(),$async$arF)
 case 7:s=f
 r=A.v(p)
 r=A.eu(J.t(s.a,"ngmy_doc_share_usage_"+r))
@@ -1142,22 +1142,22 @@ x=1
 break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$arG,w)},
-arH(d){var x=0,w=A.j(y.H),v,u,t
-var $async$arH=A.e(function(e,f){if(e===1)return A.f(f,w)
+return A.i($async$arF,w)},
+arG(d){var x=0,w=A.j(y.H),v,u,t
+var $async$arG=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:t=C.a.i(d.toLowerCase())
 if(t.length===0){x=1
 break}x=3
-return A.b(B.arG(d),$async$arH)
+return A.b(B.arF(d),$async$arG)
 case 3:u=f
 x=5
-return A.b(A.aB(),$async$arH)
+return A.b(A.aB(),$async$arG)
 case 5:x=4
-return A.b(f.aF("Int","ngmy_doc_share_usage_"+t,u+1),$async$arH)
+return A.b(f.aF("Int","ngmy_doc_share_usage_"+t,u+1),$async$arG)
 case 4:case 1:return A.h(v,w)}})
-return A.i($async$arH,w)},
-arF(d,e,f){var x=0,w=A.j(y.y),v,u
-var $async$arF=A.e(function(g,h){if(g===1)return A.f(h,w)
+return A.i($async$arG,w)},
+arE(d,e,f){var x=0,w=A.j(y.y),v,u
+var $async$arE=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:if(f){v=!1
 x=1
 break}u=B.hcF(d)
@@ -1166,16 +1166,16 @@ x=1
 break}if(B.hcE(d,e)){v=!1
 x=1
 break}x=3
-return A.b(B.arG(e),$async$arF)
+return A.b(B.arF(e),$async$arE)
 case 3:v=h>=u
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$arF,w)},
-b23(d,e){var x=0,w=A.j(y.S),v,u,t,s
-var $async$b23=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$arE,w)},
+b22(d,e){var x=0,w=A.j(y.S),v,u,t,s
+var $async$b22=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.JF(e,d),$async$b23)
+return A.b(B.JF(e,d),$async$b22)
 case 3:if(g){v=-1
 x=1
 break}u=B.hcF(d)
@@ -1186,12 +1186,12 @@ x=1
 break}t=C.n
 s=u
 x=4
-return A.b(B.arG(e),$async$b23)
+return A.b(B.arF(e),$async$b22)
 case 4:v=t.D(s-g,0,u)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b23,w)},
+return A.i($async$b22,w)},
 cg6(d,e,f){var x=0,w=A.j(y.y),v
 var $async$cg6=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:if(f){v=!1
@@ -1200,7 +1200,7 @@ break}x=3
 return A.b(B.JF(e,d),$async$cg6)
 case 3:if(h){v=!1
 x=1
-break}v=B.arF(d,e,!1)
+break}v=B.arE(d,e,!1)
 x=1
 break
 case 1:return A.h(v,w)}})
@@ -1217,37 +1217,37 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$cg5,w)},
-a8V(d,e,f,g,h,i){var x=0,w=A.j(y.y),v,u
-var $async$a8V=A.e(function(j,k){if(j===1)return A.f(k,w)
+a8U(d,e,f,g,h,i){var x=0,w=A.j(y.y),v,u
+var $async$a8U=A.e(function(j,k){if(j===1)return A.f(k,w)
 for(;;)switch(x){case 0:u=i.gd4()
 if(i.gV7()){v=!0
 x=1
-break}if(B.b22(d,u)){v=!0
+break}if(B.b21(d,u)){v=!0
 x=1
 break}x=5
-return A.b(A.lU(u,C.Vk),$async$a8V)
+return A.b(A.lU(u,C.Vk),$async$a8U)
 case 5:x=k?3:4
 break
 case 3:B.htW(d,u,30)
 g.$0()
 x=6
-return A.b(h.$0(),$async$a8V)
+return A.b(h.$0(),$async$a8U)
 case 6:v=!0
 x=1
 break
 case 4:x=7
-return A.b(A.lu(!1,e,u,!1,"Subscribe for your organization license \u2014 create team access codes (30 days).",C.Vk,"Doc Share for Organizations"),$async$a8V)
+return A.b(A.lu(!1,e,u,!1,"Subscribe for your organization license \u2014 create team access codes (30 days).",C.Vk,"Doc Share for Organizations"),$async$a8U)
 case 7:if(!k){v=!1
 x=1
 break}B.htW(d,u,30)
 g.$0()
 x=8
-return A.b(h.$0(),$async$a8V)
+return A.b(h.$0(),$async$a8U)
 case 8:v=!0
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a8V,w)},
+return A.i($async$a8U,w)},
 cg3:function cg3(){},
 cg4:function cg4(){},
 h06(d,e,f){var x=0,w=A.j(y.T),v,u,t,s,r
@@ -1260,7 +1260,7 @@ x=1
 break}u=C.a.i(d.toLowerCase())+"_"+e.a
 t=$.fpR.U(0,u)
 if(t!=null)(self.URL||self.webkitURL).revokeObjectURL(t)
-s=(self.URL||self.webkitURL).createObjectURL(A.i1([r],e.c))
+s=(self.URL||self.webkitURL).createObjectURL(A.i2([r],e.c))
 s.toString
 $.fpR.n(0,u,s)
 v=s
@@ -1275,7 +1275,7 @@ frA(d,e,f){var x=0,w=A.j(y.N),v,u,t,s,r
 var $async$frA=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:s=A.af("[^\\w\\-.]+",!0,!1,!1,!1)
 r=A.aE(e,s,"_")
-s=(self.URL||self.webkitURL).createObjectURL(A.i1([d],f))
+s=(self.URL||self.webkitURL).createObjectURL(A.i2([d],f))
 s.toString
 u=A.ni(s)
 u.download=r
@@ -1293,26 +1293,26 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$frA,w)},
-ahR(d,e,f){var x=0,w=A.j(y.H),v
-var $async$ahR=A.e(function(g,h){if(g===1)return A.f(h,w)
+ahQ(d,e,f){var x=0,w=A.j(y.H),v
+var $async$ahQ=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:v=y.N
-$.fqz.n(0,d,new B.adT(A.bA(e,!0,v)))
+$.fqz.n(0,d,new B.adS(A.bA(e,!0,v)))
 x=3
-return A.b(A.aB(),$async$ahR)
+return A.b(A.aB(),$async$ahQ)
 case 3:x=2
-return A.b(h.aF("String",d+"_manifest",C.R.au(A.J(["parts",e,"size",f],v,y.C),null)),$async$ahR)
+return A.b(h.aF("String",d+"_manifest",C.R.au(A.J(["parts",e,"size",f],v,y.C),null)),$async$ahQ)
 case 2:return A.h(null,w)}})
-return A.i($async$ahR,w)},
-ahM(d){return B.ifH(d)},
+return A.i($async$ahQ,w)},
+ahL(d){return B.ifH(d)},
 ifH(d){var x=0,w=A.j(y.cm),v,u,t,s,r,q,p,o,n,m,l,k,j,i
-var $async$ahM=A.e(function(e,f){if(e===1)return A.f(f,w)
+var $async$ahL=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:k=$.fqz.h(0,d)
 if(k!=null){v=k
 x=1
 break}j=A
 i=J
 x=3
-return A.b(A.aB(),$async$ahM)
+return A.b(A.aB(),$async$ahL)
 case 3:u=j.aZ(i.t(f.a,d+"_manifest"))
 if(u==null||u.length===0){v=null
 x=1
@@ -1328,43 +1328,43 @@ r=n
 o=A.aU(J.t(t,"size"))
 m=o==null?null:C.h.M(o)
 q=m==null?0:m
-p=new B.adT(r)
+p=new B.adS(r)
 $.fqz.n(0,d,p)
 v=p
 x=1
 break}catch(h){v=null
 x=1
 break}case 1:return A.h(v,w)}})
-return A.i($async$ahM,w)},
-Se(d,e){var x=0,w=A.j(y.y),v,u,t
-var $async$Se=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$ahL,w)},
+Sd(d,e){var x=0,w=A.j(y.y),v,u,t
+var $async$Sd=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:if(e.length===0){v=!1
 x=1
 break}u=new Uint8Array(A.c7(e))
 $.Hq.n(0,d,u)
 x=3
-return A.b(B.SL(d,u),$async$Se)
+return A.b(B.SK(d,u),$async$Sd)
 case 3:t=g
 if(!t)$.am.$1("[doc share persist] IndexedDB write failed for "+d+" ("+u.length+" bytes)")
 v=t
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$Se,w)},
-aQM(d){return B.ifF(d)},
+return A.i($async$Sd,w)},
+aQL(d){return B.ifF(d)},
 ifF(d){var x=0,w=A.j(y.K),v,u=2,t=[],s,r,q,p,o,n,m
-var $async$aQM=A.e(function(e,f){if(e===1){t.push(f)
+var $async$aQL=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:n=$.Hq.h(0,d)
 if(n!=null&&!C.aG.gar(n)){v=n
 x=1
 break}x=3
-return A.b(B.SK(d),$async$aQM)
+return A.b(B.SJ(d),$async$aQL)
 case 3:p=f
 if(p!=null&&!C.aG.gar(p)){$.Hq.n(0,d,p)
 v=p
 x=1
 break}x=4
-return A.b(A.aB(),$async$aQM)
+return A.b(A.aB(),$async$aQL)
 case 4:s=f
 r=A.aZ(J.t(s.a,d))
 if(r==null||r.length===0){v=null
@@ -1373,9 +1373,9 @@ break}u=6
 q=C.cN.aN(r)
 x=!J.ca(q)?9:10
 break
-case 9:B.Se(d,q)
+case 9:B.Sd(d,q)
 x=11
-return A.b(J.fI(s,d),$async$aQM)
+return A.b(J.fI(s,d),$async$aQL)
 case 11:case 10:v=q
 x=1
 break
@@ -1393,15 +1393,15 @@ case 5:x=2
 break
 case 8:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$aQM,w)},
+return A.i($async$aQL,w)},
 ibr(d){if(d==null)return A.fz(null,y.K)
 if(y.J.b(d))return A.fz(new Uint8Array(A.c7(J.ev(d,0,null))),y.K)
 if(y.D.b(d))return A.fz(new Uint8Array(A.c7(d)),y.K)
 if(y.Q.b(d))return A.fz(new Uint8Array(A.c7(A.vT(d,0,null))),y.K)
 if(y.I.b(d))return A.fz(new Uint8Array(A.c7(d)),y.K)
 return A.fz(null,y.K)},
-a3D(d){var x=0,w=A.j(y.K),v,u,t,s,r
-var $async$a3D=A.e(function(e,f){if(e===1)return A.f(f,w)
+a3C(d){var x=0,w=A.j(y.K),v,u,t,s,r
+var $async$a3C=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:r=new FileReader()
 r.toString
 u=new A.bn($.bF,y.cf)
@@ -1414,10 +1414,10 @@ v=u.hW(0,C.Pf,new B.fBo())
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a3D,w)},
-aR4(d,e,f){return B.ii1(d,e,f)},
+return A.i($async$a3C,w)},
+aR3(d,e,f){return B.ii1(d,e,f)},
 ii1(d,e,f){var x=0,w=A.j(y.H),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i,h
-var $async$aR4=A.e(function(g,a0){if(g===1){t.push(a0)
+var $async$aR3=A.e(function(g,a0){if(g===1){t.push(a0)
 x=u}for(;;)switch(x){case 0:k="ngmy_doc_share_blob_"+C.a.i(d.toLowerCase())+"_"+e
 j=A.a([],y.s)
 i=f.size
@@ -1431,13 +1431,13 @@ break}q=r+1048576<s?r+1048576:s
 i=f.slice(r,q)
 i.toString
 x=10
-return A.b(B.a3D(i),$async$aR4)
+return A.b(B.a3C(i),$async$aR3)
 case 10:p=a0
 if(p==null||p.length===0){$.am.$1("[doc share web persist chunked] empty slice "+A.v(r)+"-"+A.v(q)+" for "+e)
 x=8
 break}o=A.v(k)+"_part_"+J.aa(j)
 x=11
-return A.b(B.SL(o,p),$async$aR4)
+return A.b(B.SK(o,p),$async$aR3)
 case 11:n=a0
 if(!n){$.am.$1("[doc share web persist chunked] part write failed "+A.v(o))
 x=8
@@ -1447,7 +1447,7 @@ x=7
 break
 case 9:if(J.aa(j)===0){x=1
 break}x=12
-return A.b(B.ahR(k,j,s),$async$aR4)
+return A.b(B.ahQ(k,j,s),$async$aR3)
 case 12:u=2
 x=6
 break
@@ -1461,29 +1461,29 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$aR4,w)},
-aR3(d,e,f){return B.ii0(d,e,f)},
+return A.i($async$aR3,w)},
+aR2(d,e,f){return B.ii0(d,e,f)},
 ii0(d,e,f){var x=0,w=A.j(y.H),v,u=2,t=[],s,r,q,p,o,n,m
-var $async$aR3=A.e(function(g,h){if(g===1){t.push(h)
+var $async$aR2=A.e(function(g,h){if(g===1){t.push(h)
 x=u}for(;;)switch(x){case 0:n=f.size
 n.toString
 x=n>33554432?3:4
 break
 case 3:x=5
-return A.b(B.aR4(d,e,f),$async$aR3)
+return A.b(B.aR3(d,e,f),$async$aR2)
 case 5:x=1
 break
 case 4:s="ngmy_doc_share_blob_"+C.a.i(d.toLowerCase())+"_"+e
 u=7
 x=10
-return A.b(B.a3D(f),$async$aR3)
+return A.b(B.a3C(f),$async$aR2)
 case 10:r=h
 if(r==null||r.length===0){$.am.$1("[doc share web persist] empty read for "+e+" \u2014 keeping live file ref")
 x=1
 break}$.Hq.n(0,s,r)
-$.Sw.n(0,s,r)
+$.Sv.n(0,s,r)
 x=11
-return A.b(B.Se(s,r),$async$aR3)
+return A.b(B.Sd(s,r),$async$aR2)
 case 11:q=h
 if(!q)$.am.$1("[doc share web persist] durable write failed for "+e+" \u2014 kept memory + live file")
 u=2
@@ -1499,7 +1499,7 @@ case 6:x=2
 break
 case 9:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$aR3,w)},
+return A.i($async$aR2,w)},
 CF(d,e,f,g,h,i){return B.i_D(d,e,f,g,h,i)},
 i_D(d,e,f,g,h,a0){var x=0,w=A.j(y.l),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i
 var $async$CF=A.e(function(a1,a2){if(a1===1){t.push(a2)
@@ -1512,10 +1512,10 @@ if(q.length===0)q="file"
 o=C.a.i(g)
 if(o.length===0)o="application/octet-stream"
 n=d.length
-m=new B.jP(p,q,o,n,new A.Y(Date.now(),0,!1).ac().al(),a0,f,B.b2a(),null)
+m=new B.jP(p,q,o,n,new A.Y(Date.now(),0,!1).ac().al(),a0,f,B.b29(),null)
 s="ngmy_doc_share_blob_"+C.a.i(e.toLowerCase())+"_"+p
 x=3
-return A.b(B.Se(s,d),$async$CF)
+return A.b(B.Sd(s,d),$async$CF)
 case 3:l=a2
 x=n<=524288?4:5
 break
@@ -1547,13 +1547,13 @@ break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$CF,w)},
-WL(d,e,f){var x=0,w=A.j(y.n),v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g
-var $async$WL=A.e(function(a0,a1){if(a0===1)return A.f(a1,w)
+WK(d,e,f){var x=0,w=A.j(y.n),v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g
+var $async$WK=A.e(function(a0,a1){if(a0===1)return A.f(a1,w)
 for(;;)switch(x){case 0:if(C.a.i(d).length===0||e.length===0){v=A.a([],y.r)
 x=1
 break}u=A.a([],y.r)
 x=3
-return A.b(B.Bv(d),$async$WL)
+return A.b(B.Bv(d),$async$WK)
 case 3:t=a1
 s=e.length,r=J.cL(t),q=0
 case 4:if(!(q<e.length)){x=6
@@ -1571,21 +1571,21 @@ k=B.htY(n,null,l)
 l=o.size
 l.toString
 j=new A.Y(Date.now(),0,!1).ac().al()
-i=new B.jP(m,n,k,l,j,"From folder",null,B.b2a(),null)
-$.aif.n(0,m,o)
+i=new B.jP(m,n,k,l,j,"From folder",null,B.b29(),null)
+$.aie.n(0,m,o)
 h="ngmy_doc_share_blob_"+C.a.i(d.toLowerCase())+"_"+m
 x=7
-return A.b(B.a3D(o),$async$WL)
+return A.b(B.a3C(o),$async$WK)
 case 7:g=a1
 x=g!=null&&!C.aG.gar(g)?8:10
 break
 case 8:$.Hq.n(0,h,g)
-$.Sw.n(0,h,g)
-B.Se(h,g)
+$.Sv.n(0,h,g)
+B.Sd(h,g)
 x=9
 break
 case 10:x=11
-return A.b(B.aR3(d,m,o),$async$WL)
+return A.b(B.aR2(d,m,o),$async$WK)
 case 11:case 9:r.K(t,i)
 u.push(i)
 case 5:e.length===s||(0,A.H)(e),++q
@@ -1594,12 +1594,12 @@ break
 case 6:x=u.length!==0?12:13
 break
 case 12:x=14
-return A.b(B.HA(d,t),$async$WL)
+return A.b(B.HA(d,t),$async$WK)
 case 14:case 13:v=u
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$WL,w)},
+return A.i($async$WK,w)},
 hcJ(d,e,f){var x=0,w=A.j(y.l),v,u,t,s,r,q,p
 var $async$hcJ=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:r=e.b
@@ -1642,14 +1642,14 @@ if(J.ca(m)){x=6
 break}J.fs(n,m)
 o+=J.aa(m)
 case 9:if(!(J.aa(n)>=1048576)){x=10
-break}l=new Uint8Array(A.c7(J.Tn(n,0,1048576)))
+break}l=new Uint8Array(A.c7(J.Tm(n,0,1048576)))
 h=n
 h.$flags&1&&A.aj(h,18)
 A.ka(0,1048576,J.aa(h),null,null)
 h.splice(0,1048576)
 k=A.v(r)+"_part_"+A.v(p)
 x=11
-return A.b(B.SL(k,l),$async$JG)
+return A.b(B.SK(k,l),$async$JG)
 case 11:J.bR(q,k);++p
 x=9
 break
@@ -1668,14 +1668,14 @@ case 5:x=J.aa(n)!==0?13:14
 break
 case 13:k=A.v(r)+"_part_"+A.v(p)
 x=15
-return A.b(B.SL(k,new Uint8Array(A.c7(n))),$async$JG)
+return A.b(B.SK(k,new Uint8Array(A.c7(n))),$async$JG)
 case 15:J.bR(q,k)
 case 14:if(J.aa(q)===0){v=null
 x=1
 break}g=o>0?o:a3
 x=16
-return A.b(B.ahR(r,q,g),$async$JG)
-case 16:f=new B.jP(i,a1,a0,g,new A.Y(Date.now(),0,!1).ac().al(),a2,null,B.b2a(),null)
+return A.b(B.ahQ(r,q,g),$async$JG)
+case 16:f=new B.jP(i,a1,a0,g,new A.Y(Date.now(),0,!1).ac().al(),a2,null,B.b29(),null)
 x=17
 return A.b(B.Bv(d),$async$JG)
 case 17:e=a6
@@ -1688,26 +1688,26 @@ break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$JG,w)},
-WN(d,e,f,g){var x=0,w=A.j(y.K),v,u,t,s,r,q,p,o,n,m,l,k,j,i
-var $async$WN=A.e(function(h,a0){if(h===1)return A.f(a0,w)
+WM(d,e,f,g){var x=0,w=A.j(y.K),v,u,t,s,r,q,p,o,n,m,l,k,j,i
+var $async$WM=A.e(function(h,a0){if(h===1)return A.f(a0,w)
 for(;;)switch(x){case 0:if(g<=f){v=new Uint8Array(0)
 x=1
 break}u=e.a
-t=$.aif.h(0,u)
+t=$.aie.h(0,u)
 if(t!=null){u=t.slice(f,g)
 u.toString
-v=B.a3D(u)
+v=B.a3C(u)
 x=1
 break}s="ngmy_doc_share_blob_"+C.a.i(d.toLowerCase())+"_"+u
 x=3
-return A.b(B.ahM(s),$async$WN)
+return A.b(B.ahL(s),$async$WM)
 case 3:r=a0
 x=r!=null?4:5
 break
 case 4:u=r.a,q=u.length,p=0,o=0
 case 6:if(!(o<u.length)){x=8
 break}x=9
-return A.b(B.SK(u[o]),$async$WN)
+return A.b(B.SJ(u[o]),$async$WM)
 case 9:n=a0
 if(n==null||n.length===0){x=7
 break}m=n.length
@@ -1727,14 +1727,14 @@ break
 case 8:v=null
 x=1
 break
-case 5:i=$.Sw.h(0,s)
+case 5:i=$.Sv.h(0,s)
 if(i==null)i=$.Hq.h(0,s)
 x=i==null?10:11
 break
 case 10:x=12
-return A.b(B.tb(d,e),$async$WN)
+return A.b(B.tb(d,e),$async$WM)
 case 12:i=a0
-if(i!=null&&!C.aG.gar(i))$.Sw.n(0,s,i)
+if(i!=null&&!C.aG.gar(i))$.Sv.n(0,s,i)
 case 11:if(i==null||f>=i.length){v=null
 x=1
 break}m=i.length
@@ -1742,7 +1742,7 @@ v=A.vT(i,f,g>m?m:g)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$WN,w)},
+return A.i($async$WM,w)},
 htY(d,e,f){var x,w,v="application/octet-stream",u=C.a.i(f==null?"":f).toLowerCase()
 if(u.length!==0&&u!==v)return u
 x=d.split(".")
@@ -1782,20 +1782,20 @@ i_E(a0,a1){var x=0,w=A.j(y.K),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d
 var $async$tb=A.e(function(a2,a3){if(a2===1){t.push(a3)
 x=u}for(;;)switch(x){case 0:g=a1.a
 f="ngmy_doc_share_blob_"+C.a.i(a0.toLowerCase())+"_"+g
-e=$.Sw.h(0,f)
+e=$.Sv.h(0,f)
 if(e==null)e=$.Hq.h(0,f)
 if(e!=null&&!C.aG.gar(e)){v=e
 x=1
-break}s=$.aif.h(0,g)
+break}s=$.aie.h(0,g)
 x=s!=null?3:4
 break
 case 3:u=6
 x=9
-return A.b(B.a3D(s),$async$tb)
+return A.b(B.a3C(s),$async$tb)
 case 9:r=a3
 if(r!=null&&!C.aG.gar(r)){$.Hq.n(0,f,r)
-$.Sw.n(0,f,r)
-B.Se(f,r)
+$.Sv.n(0,f,r)
+B.Sd(f,r)
 v=r
 x=1
 break}u=2
@@ -1810,15 +1810,15 @@ break
 case 5:x=2
 break
 case 8:case 4:x=10
-return A.b(B.ahM(f),$async$tb)
+return A.b(B.ahL(f),$async$tb)
 case 10:o=a3
 x=o!=null&&o.a.length!==0?11:12
 break
-case 11:n=new A.adP(A.a([],y.a))
+case 11:n=new A.adO(A.a([],y.a))
 g=o.a,m=g.length,l=0
 case 13:if(!(l<g.length)){x=15
 break}x=16
-return A.b(B.SK(g[l]),$async$tb)
+return A.b(B.SJ(g[l]),$async$tb)
 case 16:k=a3
 if(k!=null&&!C.aG.gar(k))n.K(0,k)
 case 14:g.length===m||(0,A.H)(g),++l
@@ -1826,14 +1826,14 @@ x=13
 break
 case 15:r=n.a8b()
 if(!C.aG.gar(r)){$.Hq.n(0,f,r)
-$.Sw.n(0,f,r)
+$.Sv.n(0,f,r)
 v=r
 x=1
 break}$.am.$1("[doc share readBytes] incomplete chunks for "+a1.b)
 case 12:x=17
-return A.b(B.aQM(f),$async$tb)
+return A.b(B.aQL(f),$async$tb)
 case 17:j=a3
-if(j!=null&&!C.aG.gar(j)){$.Sw.n(0,f,j)
+if(j!=null&&!C.aG.gar(j)){$.Sv.n(0,f,j)
 v=j
 x=1
 break}x=s!=null?18:19
@@ -1841,12 +1841,12 @@ break
 case 18:g=s.size
 g.toString
 x=20
-return A.b(B.WN(a0,a1,0,g),$async$tb)
+return A.b(B.WM(a0,a1,0,g),$async$tb)
 case 20:i=a3
 if(i!=null&&!C.aG.gar(i)){h=new Uint8Array(A.c7(i))
 $.Hq.n(0,f,h)
-$.Sw.n(0,f,h)
-B.Se(f,h)
+$.Sv.n(0,f,h)
+B.Sd(f,h)
 v=h
 x=1
 break}case 19:v=null
@@ -1855,7 +1855,7 @@ break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$tb,w)},
-i_H(d){var x,w,v=$.aif.h(0,d)
+i_H(d){var x,w,v=$.aie.h(0,d)
 if(v==null)return null
 try{x=(self.URL||self.webkitURL).createObjectURL(v)
 x.toString
@@ -1863,18 +1863,18 @@ return x}catch(w){return null}},
 i_I(d,e){var x,w,v
 if(d.length===0)return null
 try{w=e.length===0?"application/octet-stream":e
-x=A.i1([d],w)
+x=A.i2([d],w)
 w=(self.URL||self.webkitURL).createObjectURL(x)
 w.toString
 return w}catch(v){return null}},
 i_F(d){var x
 if(d==null||d.length===0)return
 try{(self.URL||self.webkitURL).revokeObjectURL(d)}catch(x){}},
-arN(d,e,f,g,h){return B.i_G(d,e,f,g,h)},
+arM(d,e,f,g,h){return B.i_G(d,e,f,g,h)},
 i_G(d,e,f,g,h){var x=0,w=A.j(y.y),v,u=2,t=[],s,r,q,p,o,n,m,l
-var $async$arN=A.e(function(i,j){if(i===1){t.push(j)
+var $async$arM=A.e(function(i,j){if(i===1){t.push(j)
 x=u}for(;;)switch(x){case 0:u=4
-s=$.aif.h(0,e.a)
+s=$.aie.h(0,e.a)
 r=null
 x=s!=null?7:9
 break
@@ -1882,7 +1882,7 @@ case 7:n=s.size
 n.toString
 f.$2(0,n)
 x=10
-return A.b(B.a3D(s),$async$arN)
+return A.b(B.a3C(s),$async$arM)
 case 10:q=j
 if(q==null||q.length===0){v=!1
 x=1
@@ -1890,7 +1890,7 @@ break}r=q
 x=8
 break
 case 9:x=11
-return A.b(B.tb(g,e),$async$arN)
+return A.b(B.tb(g,e),$async$arM)
 case 11:p=j
 if(p==null||p.length===0){v=!1
 x=1
@@ -1901,7 +1901,7 @@ n===$&&A.d()
 n=n.at
 n===$&&A.d()
 x=12
-return A.b(n.jj(d).AO(h,r,new A.F1(!0,e.c)),$async$arN)
+return A.b(n.jj(d).AO(h,r,new A.F1(!0,e.c)),$async$arM)
 case 12:f.$2(J.aa(r),J.aa(r))
 v=!0
 x=1
@@ -1922,7 +1922,7 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$arN,w)},
+return A.i($async$arM,w)},
 hu_(d,e,f,g,h){var x,w,v,u,t=$.htZ
 $.htZ=t+1
 x=Date.now()
@@ -1930,7 +1930,7 @@ w=""+1000*x+"_"+C.d6.aL(99999)
 x=C.a.i(d.toLowerCase())
 v=A.a([],y.s)
 u=A.a([],y.a)
-$.cgh.n(0,t,new B.bz0(d,w,"ngmy_doc_share_blob_"+x+"_"+w,g,f,h,e,v,new A.adP(u)))
+$.cgh.n(0,t,new B.bz0(d,w,"ngmy_doc_share_blob_"+x+"_"+w,g,f,h,e,v,new A.adO(u)))
 return t},
 hcK(d){var x=0,w=A.j(y.H)
 var $async$hcK=A.e(function(e,f){if(e===1)return A.f(f,w)
@@ -1941,7 +1941,7 @@ x=s.pop()
 break
 case 1:t.push(a1)
 x=u}for(;;)switch(x){case 0:h=e.a
-g=$.aif.h(0,h)
+g=$.aie.h(0,h)
 f=0
 x=g!=null?3:4
 break
@@ -1952,7 +1952,7 @@ p=0
 case 5:if(!(p<q)){x=7
 break}o=p+1048576
 x=8
-return A.qL(B.WN(d,e,p,o<q?o:q),$async$JH,w)
+return A.qL(B.WM(d,e,p,o<q?o:q),$async$JH,w)
 case 8:n=a1
 x=n!=null&&!C.aG.gar(n)?9:10
 break
@@ -1965,14 +1965,14 @@ x=5
 break
 case 7:if(f>0){x=1
 break}case 4:x=12
-return A.qL(B.ahM("ngmy_doc_share_blob_"+C.a.i(d.toLowerCase())+"_"+h),$async$JH,w)
+return A.qL(B.ahL("ngmy_doc_share_blob_"+C.a.i(d.toLowerCase())+"_"+h),$async$JH,w)
 case 12:m=a1
 x=m!=null?13:14
 break
 case 13:h=m.a,r=h.length,l=0
 case 15:if(!(l<h.length)){x=17
 break}x=18
-return A.qL(B.SK(h[l]),$async$JH,w)
+return A.qL(B.SJ(h[l]),$async$JH,w)
 case 18:k=a1
 x=k!=null&&!C.aG.gar(k)?19:20
 break
@@ -2002,8 +2002,8 @@ case 27:case 24:case 1:return A.qL(null,0,w)
 case 2:return A.qL(t.at(-1),1,w)}})
 var x=0,w=A.hDi($async$JH,y.D),v,u=2,t=[],s=[],r,q,p,o,n,m,l,k,j,i,h,g,f
 return A.hFu(w)},
-b2c(d,e){var x=0,w=A.j(y.y),v,u,t
-var $async$b2c=A.e(function(f,g){if(f===1)return A.f(g,w)
+b2b(d,e){var x=0,w=A.j(y.y),v,u,t
+var $async$b2b=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:t=$.cgh.h(0,d)
 if(t==null||J.ca(e)){v=!1
 x=1
@@ -2011,54 +2011,54 @@ break}u=t.x
 u.K(0,e)
 case 3:if(!(u.gI(u)>=1048576)){x=4
 break}x=5
-return A.b(t.a6s(),$async$b2c)
+return A.b(t.a6s(),$async$b2b)
 case 5:x=3
 break
 case 4:v=!0
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b2c,w)},
-WM(d){var x=0,w=A.j(y.l),v,u,t,s,r
-var $async$WM=A.e(function(e,f){if(e===1)return A.f(f,w)
+return A.i($async$b2b,w)},
+WL(d){var x=0,w=A.j(y.l),v,u,t,s,r
+var $async$WL=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:r=$.cgh.U(0,d)
 if(r==null){v=null
 x=1
 break}x=3
-return A.b(r.a6s(),$async$WM)
+return A.b(r.a6s(),$async$WL)
 case 3:u=r.w
 if(u.length===0||r.z<=0){$.am.$1("[doc share web recv] empty receive id="+d)
 v=null
 x=1
 break}x=4
-return A.b(B.ahR(r.c,u,r.z),$async$WM)
-case 4:t=new B.jP(r.b,r.d,r.e,r.z,new A.Y(Date.now(),0,!1).ac().al(),r.f,r.r,B.b2a(),null)
+return A.b(B.ahQ(r.c,u,r.z),$async$WL)
+case 4:t=new B.jP(r.b,r.d,r.e,r.z,new A.Y(Date.now(),0,!1).ac().al(),r.f,r.r,B.b29(),null)
 u=r.a
 x=5
-return A.b(B.Bv(u),$async$WM)
+return A.b(B.Bv(u),$async$WL)
 case 5:s=f
 J.bR(s,t)
 x=6
-return A.b(B.HA(u,s),$async$WM)
+return A.b(B.HA(u,s),$async$WL)
 case 6:v=t
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$WM,w)},
-a91(d){var x=0,w=A.j(y.H),v,u,t,s,r
-var $async$a91=A.e(function(e,f){if(e===1)return A.f(f,w)
+return A.i($async$WL,w)},
+a90(d){var x=0,w=A.j(y.H),v,u,t,s,r
+var $async$a90=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:r=$.cgh.U(0,d)
 if(r==null){x=1
 break}u=r.w,t=u.length,s=0
 case 3:if(!(s<u.length)){x=5
 break}x=6
-return A.b(B.aiW(u[s]),$async$a91)
+return A.b(B.aiV(u[s]),$async$a90)
 case 6:case 4:u.length===t||(0,A.H)(u),++s
 x=3
 break
 case 5:r.x.a6(0)
 case 1:return A.h(v,w)}})
-return A.i($async$a91,w)},
+return A.i($async$a90,w)},
 cgj(d,e,f){var x=0,w=A.j(y.H)
 var $async$cgj=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:x=2
@@ -2079,9 +2079,9 @@ case 2:p=g
 J.mS(p,new B.cgi(e))
 v="ngmy_doc_share_blob_"+C.a.i(d.toLowerCase())+"_"+e
 $.Hq.U(0,v)
-$.aif.U(0,e)
+$.aie.U(0,e)
 x=3
-return A.b(B.ahM(v),$async$FM)
+return A.b(B.ahL(v),$async$FM)
 case 3:u=g
 $.fqz.U(0,v)
 x=4
@@ -2096,20 +2096,20 @@ break
 case 7:s=u.a,r=s.length,q=0
 case 9:if(!(q<s.length)){x=11
 break}x=12
-return A.b(B.aiW(s[q]),$async$FM)
+return A.b(B.aiV(s[q]),$async$FM)
 case 12:case 10:s.length===r||(0,A.H)(s),++q
 x=9
 break
 case 11:case 8:x=13
-return A.b(B.aiW(v),$async$FM)
+return A.b(B.aiV(v),$async$FM)
 case 13:x=14
 return A.b(B.HA(d,p),$async$FM)
 case 14:return A.h(null,w)}})
 return A.i($async$FM,w)},
-b2b(d,e){var x=0,w=A.j(y.N),v,u,t
-var $async$b2b=A.e(function(f,g){if(f===1)return A.f(g,w)
+b2a(d,e){var x=0,w=A.j(y.N),v,u,t
+var $async$b2a=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.tb(d,e),$async$b2b)
+return A.b(B.tb(d,e),$async$b2a)
 case 3:t=g
 if(t==null||t.length===0){v="File not found on this device."
 x=1
@@ -2118,7 +2118,7 @@ v=B.frA(t,A.aE(e.b,u,"_"),e.c)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b2b,w)},
+return A.i($async$b2a,w)},
 Bv(d){var x=0,w=A.j(y.n),v,u,t,s,r,q
 var $async$Bv=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=3
@@ -2179,7 +2179,7 @@ x=4
 return A.b(B.HA(d,u),$async$bE7)
 case 4:case 1:return A.h(v,w)}})
 return A.i($async$bE7,w)},
-adT:function adT(d){this.a=d},
+adS:function adS(d){this.a=d},
 fvx:function fvx(){},
 fBm:function fBm(d,e){this.a=d
 this.b=e},
@@ -2201,17 +2201,17 @@ fBp:function fBp(){},
 fFR:function fFR(){},
 fzB:function fzB(d){this.a=d},
 fzC:function fzC(d){this.a=d},
-a92(d,e){var x=0,w=A.j(y.L),v,u,t,s,r,q,p,o
-var $async$a92=A.e(function(f,g){if(f===1)return A.f(g,w)
+a91(d,e){var x=0,w=A.j(y.L),v,u,t,s,r,q,p,o
+var $async$a91=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:if(d.length===0){v=null
 x=1
 break}x=C.d.aS(d,new B.cgn())?3:4
 break
 case 3:x=5
-return A.b(B.b2d(d,e),$async$a92)
+return A.b(B.b2c(d,e),$async$a91)
 case 5:u=g
 if(u!=null){t=u.c
-B.OS(d,u.b,e,t)}v=u
+B.OR(d,u.b,e,t)}v=u
 x=1
 break
 case 4:x=d.length===1?6:7
@@ -2224,31 +2224,31 @@ break}else g=o
 x=9
 break
 case 8:x=10
-return A.b(B.b28(s),$async$a92)
-case 10:case 9:if(g){v=new A.Rz(1,D.V_,"NGMYDOCSYNC1|"+s)
+return A.b(B.b27(s),$async$a91)
+case 10:case 9:if(g){v=new A.Ry(1,D.V_,"NGMYDOCSYNC1|"+s)
 x=1
 break}case 7:x=11
-return A.b(B.WO(d,e),$async$a92)
+return A.b(B.WN(d,e),$async$a91)
 case 11:r=g
 if(r!=null){v=r
 x=1
 break}x=12
-return A.b(B.WT(!0,!0,d,e),$async$a92)
+return A.b(B.WS(!0,!0,d,e),$async$a91)
 case 12:q=g
 if(q!=null){t=q.b
 p=q.a
-B.OS(d,D.AN,e,t)
-v=new A.Rz(p,D.AN,t)
+B.OR(d,D.AN,e,t)
+v=new A.Ry(p,D.AN,t)
 x=1
 break}v=B.cgm(d,e)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a92,w)},
-WO(d,e){var x=0,w=A.j(y.L),v,u,t,s,r,q,p
-var $async$WO=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$a91,w)},
+WN(d,e){var x=0,w=A.j(y.L),v,u,t,s,r,q,p
+var $async$WN=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.a94(null,d,e),$async$WO)
+return A.b(B.a93(null,d,e),$async$WN)
 case 3:p=g
 try{u=C.R.aM(0,p,null)
 t=y.f.b(u)?J.t(u,"files"):null
@@ -2259,81 +2259,81 @@ x=1
 break}if(J.aa(p)>25165824){v=null
 x=1
 break}x=4
-return A.b(B.b27(p,d.length,e),$async$WO)
+return A.b(B.b26(p,d.length,e),$async$WN)
 case 4:r=g
 if(r==null){v=null
 x=1
 break}x=d.length===1?5:6
 break
 case 5:x=7
-return A.b(B.cgk(e,C.d.gH(d).a,r.b),$async$WO)
+return A.b(B.cgk(e,C.d.gH(d).a,r.b),$async$WN)
 case 7:case 6:q=r.a
 x=8
-return A.b(B.OS(d,D.V_,e,q),$async$WO)
-case 8:v=new A.Rz(d.length,D.V_,q)
+return A.b(B.OR(d,D.V_,e,q),$async$WN)
+case 8:v=new A.Ry(d.length,D.V_,q)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$WO,w)},
-WP(d,e){var x=0,w=A.j(y.y),v,u,t,s,r,q
-var $async$WP=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$WN,w)},
+WO(d,e){var x=0,w=A.j(y.y),v,u,t,s,r,q
+var $async$WO=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:if(C.a.Z(d.c,"video/")||d.n1(D.n6)){v=!1
 x=1
 break}u=d.x
 t=C.a.i(u==null?"":u)
 x=3
-return A.b(B.a93(d,e),$async$WP)
+return A.b(B.a92(d,e),$async$WO)
 case 3:s=g
 x=t.length!==0?4:5
 break
 case 4:x=8
-return A.b(B.cgf(s,d,e,t),$async$WP)
+return A.b(B.cgf(s,d,e,t),$async$WO)
 case 8:q=g
 if(q){x=6
 break}else g=q
 x=7
 break
 case 6:x=9
-return A.b(B.b28(t),$async$WP)
+return A.b(B.b27(t),$async$WO)
 case 9:case 7:v=g
 x=1
 break
 case 5:x=10
-return A.b(B.tb(e,d),$async$WP)
+return A.b(B.tb(e,d),$async$WO)
 case 10:r=g
 if(r==null||r.length===0){v=!1
 x=1
 break}x=11
-return A.b(B.WO(A.a([d],y.r),e),$async$WP)
+return A.b(B.WN(A.a([d],y.r),e),$async$WO)
 case 11:v=g!=null
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$WP,w)},
-WR(){var x=0,w=A.j(y.H)
-var $async$WR=A.e(function(d,e){if(d===1)return A.f(e,w)
+return A.i($async$WO,w)},
+WQ(){var x=0,w=A.j(y.H)
+var $async$WQ=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:x=2
-return A.b(B.hcD(),$async$WR)
+return A.b(B.hcD(),$async$WQ)
 case 2:x=3
-return A.b(B.aTw(),$async$WR)
+return A.b(B.aTv(),$async$WQ)
 case 3:return A.h(null,w)}})
-return A.i($async$WR,w)},
-a93(d,e){var x=0,w=A.j(y.N),v,u,t,s
-var $async$a93=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$WQ,w)},
+a92(d,e){var x=0,w=A.j(y.N),v,u,t,s
+var $async$a92=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:t=d.w
 s=C.a.i(t==null?"":t)
 if(s.length!==0){v=s.toUpperCase()
 x=1
-break}u=B.b2a()
+break}u=B.b29()
 x=3
-return A.b(B.cgj(e,d.a,u),$async$a93)
+return A.b(B.cgj(e,d.a,u),$async$a92)
 case 3:v=u
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a93,w)},
-OS(d,e,f,g){var x=0,w=A.j(y.H),v,u,t,s,r,q,p,o,n
-var $async$OS=A.e(function(h,i){if(h===1)return A.f(i,w)
+return A.i($async$a92,w)},
+OR(d,e,f,g){var x=0,w=A.j(y.H),v,u,t,s,r,q,p,o,n
+var $async$OR=A.e(function(h,i){if(h===1)return A.f(i,w)
 for(;;)switch(x){case 0:n=d.length
 if(n===0||C.a.i(g).length===0){x=1
 break}u=C.a.i(g)
@@ -2342,7 +2342,7 @@ s=e.a,r=t!=null,q=0
 case 3:if(!(q<d.length)){x=5
 break}p=d[q]
 x=6
-return A.b(B.a93(p,f),$async$OS)
+return A.b(B.a92(p,f),$async$OR)
 case 6:o=i
 case 7:switch(s){case 0:x=9
 break
@@ -2357,17 +2357,17 @@ break
 default:x=8
 break}break
 case 9:x=14
-return A.b(B.cge(o,p,u,f),$async$OS)
+return A.b(B.cge(o,p,u,f),$async$OR)
 case 14:x=8
 break
 case 10:x=r&&t.length!==0?15:16
 break
 case 15:x=17
-return A.b(B.cgf(o,p,f,t),$async$OS)
+return A.b(B.cgf(o,p,f,t),$async$OR)
 case 17:case 16:x=8
 break
 case 11:x=18
-return A.b(B.cgd(o,u,p,f),$async$OS)
+return A.b(B.cgd(o,u,p,f),$async$OR)
 case 18:x=8
 break
 case 12:case 13:x=8
@@ -2376,24 +2376,24 @@ case 8:case 4:d.length===n||(0,A.H)(d),++q
 x=3
 break
 case 5:case 1:return A.h(v,w)}})
-return A.i($async$OS,w)},
-b2d(d,e){var x=0,w=A.j(y.L),v,u,t
-var $async$b2d=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$OR,w)},
+b2c(d,e){var x=0,w=A.j(y.L),v,u,t
+var $async$b2c=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.cgl(e,d),$async$b2d)
+return A.b(B.cgl(e,d),$async$b2c)
 case 3:if(!g){v=null
 x=1
 break}x=4
-return A.b(B.WT(!1,!0,d,e),$async$b2d)
+return A.b(B.WS(!1,!0,d,e),$async$b2c)
 case 4:u=g
 if(u!=null){t=u.b
-v=new A.Rz(u.a,D.AN,t)
+v=new A.Ry(u.a,D.AN,t)
 x=1
 break}v=null
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b2d,w)},
+return A.i($async$b2c,w)},
 cgl(d,e){var x=0,w=A.j(y.y),v,u,t,s,r
 var $async$cgl=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:u=e.length,t=0
@@ -2402,7 +2402,7 @@ break}s=e[t]
 if(s.d<=0){v=!1
 x=1
 break}x=6
-return A.b(B.WN(d,s,0,1),$async$cgl)
+return A.b(B.WM(d,s,0,1),$async$cgl)
 case 6:r=g
 if(r==null||r.length===0){v=!1
 x=1
@@ -2421,25 +2421,25 @@ x=1
 break}if(C.d.gH(d).d>2048){v=null
 x=1
 break}x=3
-return A.b(B.a94(null,d,e),$async$cgm)
+return A.b(B.a93(null,d,e),$async$cgm)
 case 3:u=g
 t="NGMYDOCSYNC0|z|"+B.htX(u)
 if(t.length>800){v=null
 x=1
-break}v=new A.Rz(d.length,D.e3H,t)
+break}v=new A.Ry(d.length,D.e3H,t)
 x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$cgm,w)},
-arO(d,e,f){return B.i_L(d,e,f)},
+arN(d,e,f){return B.i_L(d,e,f)},
 i_L(d,e,a0){var x=0,w=A.j(y._),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i,h,g,f
-var $async$arO=A.e(function(a2,a3){if(a2===1){t.push(a3)
+var $async$arN=A.e(function(a2,a3){if(a2===1){t.push(a3)
 x=u}for(;;)switch(x){case 0:g=C.a.i(e)
 if(J.dx(g,"\ufeff"))g=J.oc(g,1)
 x=B.hcI(g)?3:4
 break
 case 3:x=5
-return A.b(B.cgg(g),$async$arO)
+return A.b(B.cgg(g),$async$arN)
 case 5:l=a3
 if(l!=null&&l.length!==0)g=l
 else{v=null
@@ -2457,12 +2457,12 @@ break
 case 6:q=C.a.i(J.oc(g,13))
 u=9
 x=12
-return A.b(B.b26(q),$async$arO)
+return A.b(B.b25(q),$async$arN)
 case 12:p=a3
 if(p==null){v=null
 x=1
 break}if(d!=null)d.$2(1,1)
-k=B.WQ(p,a0)
+k=B.WP(p,a0)
 v=k
 x=1
 break
@@ -2484,7 +2484,7 @@ case 11:case 7:if(J.dx(g,"NGMYDOCSYNC0|"))try{n=B.hcH(g,"NGMYDOCSYNC0")
 if(n==null){v=null
 x=1
 break}if(d!=null)d.$2(1,1)
-k=B.WQ(n,a0)
+k=B.WP(n,a0)
 v=k
 x=1
 break}catch(a1){m=A.ac(a1)
@@ -2503,14 +2503,14 @@ else h=k
 v=B.JI(h,d,a0)
 x=1
 break}if(J.er(g,"ngmyDocShareBundle")){if(d!=null)d.$2(1,1)
-v=B.WQ(g,a0)
+v=B.WP(g,a0)
 x=1
 break}v=null
 x=1
 break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$arO,w)},
+return A.i($async$arN,w)},
 JI(d,e,f){return B.i_J(d,e,f)},
 i_J(a0,a1,a2){var x=0,w=A.j(y._),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d
 var $async$JI=A.e(function(a3,a4){if(a3===1){t.push(a4)
@@ -2528,12 +2528,12 @@ r=A.cI(A.v(s)+"/manifest.json",0,null)
 q=A.cI(A.v(s)+"/bundle.json",0,null)
 u=4
 x=7
-return A.b(B.b1Z(r),$async$JI)
+return A.b(B.b1Y(r),$async$JI)
 case 7:p=a4
 x=p==null?8:9
 break
 case 8:x=10
-return A.b(B.b1Z(A.cI(s,0,null)),$async$JI)
+return A.b(B.b1Y(A.cI(s,0,null)),$async$JI)
 case 10:p=a4
 case 9:if(p==null){v=null
 x=1
@@ -2554,7 +2554,7 @@ x=l!=null&&C.a.q(l,"ngmyDocShareBundle")?15:16
 break
 case 15:if(a1!=null)a1.$2(1,1)
 x=17
-return A.b(B.WQ(l,a2),$async$JI)
+return A.b(B.WP(l,a2),$async$JI)
 case 17:i=a4
 m=i==null?A.a([],y.r):i
 case 16:case 13:g=J.ca(m)?null:m
@@ -2578,14 +2578,14 @@ break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$JI,w)},
-a94(d,e,f){var x=0,w=A.j(y.N),v,u,t,s,r,q,p
-var $async$a94=A.e(function(g,h){if(g===1)return A.f(h,w)
+a93(d,e,f){var x=0,w=A.j(y.N),v,u,t,s,r,q,p
+var $async$a93=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:p=A.a([],y.t)
 u=J.aJ(e),t=y.N,s=y.z
 case 3:if(!u.A()){x=4
 break}r=u.gN(u)
 x=5
-return A.b(B.tb(f,r),$async$a94)
+return A.b(B.tb(f,r),$async$a93)
 case 5:q=h
 if(q==null||q.length===0){x=3
 break}p.push(A.J(["name",r.b,"mime",r.c,"sizeBytes",r.d,"data",C.cP.gcm().aN(q)],t,s))
@@ -2602,10 +2602,10 @@ v=C.R.au(u,null)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a94,w)},
-WQ(d,e){return B.i_K(d,e)},
+return A.i($async$a93,w)},
+WP(d,e){return B.i_K(d,e)},
 i_K(a2,a3){var x=0,w=A.j(y._),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1
-var $async$WQ=A.e(function(a4,a5){if(a4===1){t.push(a5)
+var $async$WP=A.e(function(a4,a5){if(a4===1){t.push(a5)
 x=u}for(;;)switch(x){case 0:u=4
 s=C.R.aM(0,a2,null)
 f=y.f
@@ -2637,7 +2637,7 @@ if(J.aa(j)===0){x=7
 break}i=C.cN.aN(j)
 d=J.aa(q)!==0?q:null
 x=9
-return A.b(B.CF(i,a3,d,k,l,o),$async$WQ)
+return A.b(B.CF(i,a3,d,k,l,o),$async$WP)
 case 9:h=a5
 if(h!=null)J.bR(n,h)
 x=7
@@ -2662,20 +2662,20 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$WQ,w)},
-OR:function OR(d,e){this.a=d
+return A.i($async$WP,w)},
+OQ:function OQ(d,e){this.a=d
 this.b=e},
 cgn:function cgn(){},
-a3d(d){var x=A.Q(d).ax.a===C.H,w=x?D.ak5:D.ahw,v=x?D.alZ:C.c,u=x?C.aQ:C.a_,t=x?C.bQ:C.ao,s=x?D.aj2:C.bo
-return new A.aIU([w,s,v,u,t,x?C.fs:C.bW])},
+a3c(d){var x=A.Q(d).ax.a===C.H,w=x?D.ak5:D.ahw,v=x?D.alZ:C.c,u=x?C.aQ:C.a_,t=x?C.bQ:C.ao,s=x?D.aj2:C.bo
+return new A.aIT([w,s,v,u,t,x?C.fs:C.bW])},
 hL0(d,e){var x=e?C.w.j(0.72):C.ba
 return A.cp(null,x,!0,null,new B.h4u(e),d,null,!0,!0,y.N)},
-cg2(d,e,f,g,h,i,j,k,l){return new B.WI(e,l,d,f,k,j,g,h,i,null)},
-a07(d,e,f,g,h,i,j){return new B.bgG(g,h,j,e,i,d,f,null)},
+cg2(d,e,f,g,h,i,j,k,l){return new B.WH(e,l,d,f,k,j,g,h,i,null)},
+a06(d,e,f,g,h,i,j){return new B.bgF(g,h,j,e,i,d,f,null)},
 h4u:function h4u(d){this.a=d},
-a04:function a04(d,e){this.c=d
+a03:function a03(d,e){this.c=d
 this.a=e},
-aBX:function aBX(d,e){var _=this
+aBW:function aBW(d,e){var _=this
 _.d=d
 _.e=e
 _.c=_.a=null},
@@ -2683,7 +2683,7 @@ dfp:function dfp(d){this.a=d},
 dfn:function dfn(d){this.a=d},
 dfo:function dfo(d){this.a=d},
 byC:function byC(){},
-WI:function WI(d,e,f,g,h,i,j,k,l,m){var _=this
+WH:function WH(d,e,f,g,h,i,j,k,l,m){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -2694,7 +2694,7 @@ _.x=j
 _.y=k
 _.z=l
 _.a=m},
-aFT:function aFT(d,e){var _=this
+aFS:function aFS(d,e){var _=this
 _.d=d
 _.e=!1
 _.f=null
@@ -2814,19 +2814,19 @@ e_g:function e_g(d,e){this.a=d
 this.b=e},
 e_h:function e_h(d,e){this.a=d
 this.b=e},
-aBU:function aBU(d,e,f,g,h,i){var _=this
+aBT:function aBT(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.r=h
 _.a=i},
-bgF:function bgF(d,e,f){this.c=d
+bgE:function bgE(d,e,f){this.c=d
 this.d=e
 this.a=f},
 dfl:function dfl(){},
 dfm:function dfm(){},
-aec:function aec(d,e,f,g,h,i,j,k,l,m,n){var _=this
+aeb:function aeb(d,e,f,g,h,i,j,k,l,m,n){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -2840,10 +2840,10 @@ _.Q=m
 _.a=n},
 dfJ:function dfJ(){},
 dfI:function dfI(d){this.a=d},
-a06:function a06(d,e,f){this.c=d
+a05:function a05(d,e,f){this.c=d
 this.d=e
 this.a=f},
-aBZ:function aBZ(){var _=this
+aBY:function aBY(){var _=this
 _.e=_.d=null
 _.f=!0
 _.r=null
@@ -2865,10 +2865,10 @@ dfy:function dfy(d){this.a=d},
 dfE:function dfE(d){this.a=d},
 dfA:function dfA(d){this.a=d},
 dfx:function dfx(d){this.a=d},
-a03:function a03(d,e,f){this.c=d
+a02:function a02(d,e,f){this.c=d
 this.d=e
 this.a=f},
-aBW:function aBW(d,e,f){var _=this
+aBV:function aBV(d,e,f){var _=this
 _.d=d
 _.e=!0
 _.f=!1
@@ -2890,10 +2890,10 @@ dfc:function dfc(d){this.a=d},
 dfd:function dfd(d,e){this.a=d
 this.b=e},
 dfe:function dfe(d){this.a=d},
-R7:function R7(d,e,f){this.c=d
+R6:function R6(d,e,f){this.c=d
 this.d=e
 this.a=f},
-aC1:function aC1(){var _=this
+aC0:function aC0(){var _=this
 _.e=_.d=null
 _.f=!0
 _.c=_.a=_.r=null},
@@ -2906,13 +2906,13 @@ this.b=e},
 dg0:function dg0(d){this.a=d},
 dg2:function dg2(d){this.a=d},
 dg1:function dg1(d){this.a=d},
-a08:function a08(d,e,f,g,h){var _=this
+a07:function a07(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.a=h},
-aC_:function aC_(d){var _=this
+aBZ:function aBZ(d){var _=this
 _.d=d
 _.f=_.e=null
 _.w=_.r=!1
@@ -2936,23 +2936,23 @@ dfP:function dfP(d,e){this.a=d
 this.b=e},
 dfQ:function dfQ(d,e){this.a=d
 this.b=e},
-aea:function aea(d,e){this.c=d
+ae9:function ae9(d,e){this.c=d
 this.a=e},
 dfa:function dfa(d){this.a=d},
-a02:function a02(d){this.a=d},
-aBV:function aBV(d){var _=this
+a01:function a01(d){this.a=d},
+aBU:function aBU(d){var _=this
 _.d=d
 _.e=!1
 _.c=_.a=null},
-a09:function a09(d,e){this.c=d
+a08:function a08(d,e){this.c=d
 this.a=e},
-aC0:function aC0(d){var _=this
+aC_:function aC_(d){var _=this
 _.d=d
 _.f=_.e=!1
 _.c=_.a=null},
 dfV:function dfV(d){this.a=d},
 dfU:function dfU(d){this.a=d},
-bgG:function bgG(d,e,f,g,h,i,j,k){var _=this
+bgF:function bgF(d,e,f,g,h,i,j,k){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -2964,15 +2964,15 @@ _.a=k},
 i_M(){var x,w=$.ob(),v=J.eF(10,y.N)
 for(x=0;x<10;++x)v[x]="ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[w.aL(32)]
 return"VT"+C.d.i5(v)},
-OT(){var x=0,w=A.j(y.P),v,u=2,t=[],s,r,q,p,o,n
-var $async$OT=A.e(function(d,e){if(d===1){t.push(e)
+OS(){var x=0,w=A.j(y.P),v,u=2,t=[],s,r,q,p,o,n
+var $async$OS=A.e(function(d,e){if(d===1){t.push(e)
 x=u}for(;;)switch(x){case 0:x=3
-return A.b(A.cg(),$async$OT)
+return A.b(A.cg(),$async$OS)
 case 3:if(!e){v=A.S(y.N,y.z)
 x=1
 break}u=5
 x=8
-return A.b(A.fr("ngmy_doc_share_video_relay_v1",null,!1,C.bP),$async$OT)
+return A.b(A.fr("ngmy_doc_share_video_relay_v1",null,!1,C.bP),$async$OS)
 case 8:s=e
 if(s==null){v=A.S(y.N,y.z)
 x=1
@@ -2996,16 +2996,16 @@ x=1
 break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$OT,w)},
-a95(d){return B.i_N(d)},
+return A.i($async$OS,w)},
+a94(d){return B.i_N(d)},
 i_N(d){var x=0,w=A.j(y.H),v,u=2,t=[],s,r,q
-var $async$a95=A.e(function(e,f){if(e===1){t.push(f)
+var $async$a94=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:x=3
-return A.b(A.cg(),$async$a95)
+return A.b(A.cg(),$async$a94)
 case 3:if(!f){x=1
 break}u=5
 x=8
-return A.b(A.iR("ngmy_doc_share_video_relay_v1",A.J(["relays",d,"savedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z),!1,!1,C.d4,null),$async$a95)
+return A.b(A.iS("ngmy_doc_share_video_relay_v1",A.J(["relays",d,"savedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z),!1,!1,C.d4,null),$async$a94)
 case 8:u=2
 x=7
 break
@@ -3019,11 +3019,11 @@ case 4:x=2
 break
 case 7:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$a95,w)},
-WS(d,e){var x=0,w=A.j(y.H),v,u,t,s,r,q
-var $async$WS=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$a94,w)},
+WR(d,e){var x=0,w=A.j(y.H),v,u,t,s,r,q
+var $async$WR=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.OT(),$async$WS)
+return A.b(B.OS(),$async$WR)
 case 3:s=g
 r=J.a2(s)
 q=r.h(s,d)
@@ -3035,18 +3035,18 @@ t.u(0,e)
 t.n(0,"updatedAt",new A.Y(Date.now(),0,!1).ac().al())
 r.n(s,d,t)
 x=4
-return A.b(B.a95(s),$async$WS)
+return A.b(B.a94(s),$async$WR)
 case 4:case 1:return A.h(v,w)}})
-return A.i($async$WS,w)},
-WT(d,e,f,g){var x=0,w=A.j(y.aX),v,u,t,s,r,q,p
-var $async$WT=A.e(function(h,i){if(h===1)return A.f(i,w)
+return A.i($async$WR,w)},
+WS(d,e,f,g){var x=0,w=A.j(y.aX),v,u,t,s,r,q,p
+var $async$WS=A.e(function(h,i){if(h===1)return A.f(i,w)
 for(;;)switch(x){case 0:p=f.length===0
 if(p)i=p
 else{x=3
 break}x=4
 break
 case 3:x=5
-return A.b(A.cg(),$async$WT)
+return A.b(A.cg(),$async$WS)
 case 5:i=!i
 case 4:if(i){v=null
 x=1
@@ -3058,23 +3058,23 @@ break}s=B.i_M()
 t=A.U(u).k("O<1,a7<n,aF>>")
 r=A.A(new A.O(u,new B.cgq(s),t),t.k("ak.E"))
 x=6
-return A.b(B.OT(),$async$WT)
+return A.b(B.OS(),$async$WS)
 case 6:q=i
 J.aN(q,s,A.J(["ownerEmail",C.a.i(g).toLowerCase(),"ready",!1,"uploading",!0,"files",r,"usesRemaining",8,"createdAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.C))
 x=7
-return A.b(B.a95(q),$async$WT)
+return A.b(B.a94(q),$async$WS)
 case 7:x=8
-return A.b(B.a96(r,u,g,s),$async$WT)
+return A.b(B.a95(r,u,g,s),$async$WS)
 case 8:v=new A.bsu(u.length,"NGMYDOCSYNC4|"+s,s)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$WT,w)},
-arP(d){var x=0,w=A.j(y.y),v,u,t
-var $async$arP=A.e(function(e,f){if(e===1)return A.f(f,w)
+return A.i($async$WS,w)},
+arO(d){var x=0,w=A.j(y.y),v,u,t
+var $async$arO=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:t=J
 x=3
-return A.b(B.OT(),$async$arP)
+return A.b(B.OS(),$async$arO)
 case 3:u=t.t(f,C.a.i(d))
 if(!y.f.b(u)){v=!1
 x=1
@@ -3082,12 +3082,12 @@ break}v=J.z(J.t(u,"ready"),!0)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$arP,w)},
+return A.i($async$arO,w)},
 cgr(d){var x=0,w=A.j(y.dd),v,u,t,s,r
 var $async$cgr=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:r=J
 x=3
-return A.b(B.OT(),$async$cgr)
+return A.b(B.OS(),$async$cgr)
 case 3:s=r.t(f,C.a.i(d))
 if(!y.f.b(s)){v=null
 x=1
@@ -3100,9 +3100,9 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$cgr,w)},
-a96(d,e,f,g){return B.i_O(d,e,f,g)},
+a95(d,e,f,g){return B.i_O(d,e,f,g)},
 i_O(d,e,f,g){var x=0,w=A.j(y.H),v,u=2,t=[],s,r,q,p,o,n,m,l
-var $async$a96=A.e(function(h,i){if(h===1){t.push(i)
+var $async$a95=A.e(function(h,i){if(h===1){t.push(i)
 x=u}for(;;)switch(x){case 0:u=4
 s=0
 case 7:if(!(s<e.length)){x=9
@@ -3111,19 +3111,19 @@ n=J.t(d[s],"storagePath")
 q=J.m(n==null?"":n)
 if(J.aa(q)===0){x=8
 break}x=10
-return A.b(B.arN("media",r,new B.cgo(s,e,g),f,q),$async$a96)
+return A.b(B.arM("media",r,new B.cgo(s,e,g),f,q),$async$a95)
 case 10:p=i
 x=!p?11:12
 break
 case 11:x=13
-return A.b(B.WS(g,A.J(["ready",!1,"uploading",!1,"error","Upload failed for "+r.b],y.N,y.z)),$async$a96)
+return A.b(B.WR(g,A.J(["ready",!1,"uploading",!1,"error","Upload failed for "+r.b],y.N,y.z)),$async$a95)
 case 13:x=1
 break
 case 12:case 8:++s
 x=7
 break
 case 9:x=14
-return A.b(B.WS(g,A.J(["ready",!0,"uploading",!1,"uploadProgress",1,"readyAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z)),$async$a96)
+return A.b(B.WR(g,A.J(["ready",!0,"uploading",!1,"uploadProgress",1,"readyAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z)),$async$a95)
 case 14:u=2
 x=6
 break
@@ -3132,14 +3132,14 @@ l=t.pop()
 o=A.ac(l)
 $.am.$1("[doc share video cloud] upload: "+A.v(o))
 x=15
-return A.b(B.WS(g,A.J(["ready",!1,"uploading",!1,"error",J.m(o)],y.N,y.z)),$async$a96)
+return A.b(B.WR(g,A.J(["ready",!1,"uploading",!1,"error",J.m(o)],y.N,y.z)),$async$a95)
 case 15:x=6
 break
 case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$a96,w)},
+return A.i($async$a95,w)},
 FN(d,e,f){return B.i_P(d,e,f)},
 i_P(b6,b7,b8){var x=0,w=A.j(y._),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5
 var $async$FN=A.e(function(b9,c0){if(b9===1){t.push(c0)
@@ -3153,7 +3153,7 @@ x=1
 break}g=y.H,f=0
 case 4:if(!(f<7200)){x=6
 break}x=7
-return A.b(B.arP(b3),$async$FN)
+return A.b(B.arO(b3),$async$FN)
 case 7:if(c0){x=6
 break}x=8
 return A.b(A.bO(C.jh,null,g),$async$FN)
@@ -3161,11 +3161,11 @@ case 8:case 5:++f
 x=4
 break
 case 6:x=9
-return A.b(B.arP(b3),$async$FN)
+return A.b(B.arO(b3),$async$FN)
 case 9:if(!c0){v=null
 x=1
 break}x=10
-return A.b(B.OT(),$async$FN)
+return A.b(B.OS(),$async$FN)
 case 10:e=c0
 g=J.a2(e)
 d=g.h(e,b3)
@@ -3208,10 +3208,10 @@ a9=a8.c
 a9===$&&A.d()
 b0=A.nP(null,null,a5,a5)
 b0.u(0,a8.b)
-l=new A.acn(a8.a,b0,"media",a8.d,a9).O5(m)
+l=new A.acm(a8.a,b0,"media",a8.d,a9).O5(m)
 k=A.cI(l,0,null)
 x=17
-return A.b(B.b2_(k,n,o,s,b7),$async$FN)
+return A.b(B.b1Z(k,n,o,s,b7),$async$FN)
 case 17:j=c0
 if(j!=null){J.bR(p,j);++q
 if(!a6)b6.$2(q,r)}u=2
@@ -3252,7 +3252,7 @@ a6===$&&A.d()
 a8=A.nP(null,null,a5,a5)
 a8.u(0,a2.b)
 x=31
-return A.b(new A.acn(a2.a,a8,"media",a2.d,a6).U(0,A.a([h],a1)),$async$FN)
+return A.b(new A.acm(a2.a,a8,"media",a2.d,a6).U(0,A.a([h],a1)),$async$FN)
 case 31:u=2
 x=30
 break
@@ -3272,7 +3272,7 @@ a0.n(0,"usesRemaining",b2)
 a0.n(0,"lastUsedAt",new A.Y(Date.now(),0,!1).ac().al())
 g.n(e,b3,a0)
 case 19:x=32
-return A.b(B.a95(e),$async$FN)
+return A.b(B.a94(e),$async$FN)
 case 32:v=p
 x=1
 break
@@ -3284,23 +3284,23 @@ cgq:function cgq(d){this.a=d},
 cgo:function cgo(d,e,f){this.a=d
 this.b=e
 this.c=f},
-aTw(){var x=0,w=A.j(y.H),v,u
-var $async$aTw=A.e(function(d,e){if(d===1)return A.f(e,w)
+aTv(){var x=0,w=A.j(y.H),v,u
+var $async$aTv=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:$.iaH=null
 v=y.H
 u=A.ep(null,v)
 x=2
-return A.b(u,$async$aTw)
+return A.b(u,$async$aTv)
 case 2:u=A.ep(null,v)
 x=3
-return A.b(u,$async$aTw)
+return A.b(u,$async$aTv)
 case 3:u=$.hif
 u=u==null?null:u.bG(0)
 x=4
-return A.b(y.x.b(u)?u:A.ep(u,v),$async$aTw)
+return A.b(y.x.b(u)?u:A.ep(u,v),$async$aTv)
 case 4:$.hif=$.ijZ=$.ik_=null
 return A.h(null,w)}})
-return A.i($async$aTw,w)},
+return A.i($async$aTv,w)},
 fFp(d){var x=0,w=A.j(y.H),v,u
 var $async$fFp=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:if(d.CW===D.aaP){x=1
@@ -3319,7 +3319,7 @@ for(;;)switch(x){case 0:t=C.a.i(d)
 if(!C.a.Z(t,"NGMYDOCSYNC3|")){v=null
 x=1
 break}u=C.a.i(C.a.aX(t,13))
-if(C.a.Z(u,"WR")){v=B.arR(u)
+if(C.a.Z(u,"WR")){v=B.arQ(u)
 x=1
 break}v=B.hcH(t,"NGMYDOCSYNC3")
 x=1
@@ -3332,7 +3332,7 @@ for(;;)switch(x){case 0:t=C.a.i(d)
 if(!C.a.Z(t,"NGMYDOCSYNC3A|")){v=null
 x=1
 break}u=C.a.i(C.a.aX(t,14))
-if(C.a.Z(u,"WR")){v=B.arS(u)
+if(C.a.Z(u,"WR")){v=B.arR(u)
 x=1
 break}v=B.hcH(t,"NGMYDOCSYNC3A")
 x=1
@@ -3342,7 +3342,7 @@ return A.i($async$hik,w)},
 h_Q(d){var x=0,w=A.j(y.T),v
 var $async$h_Q=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.arS(d),$async$h_Q)
+return A.b(B.arR(d),$async$h_Q)
 case 3:if(f==null){v=null
 x=1
 break}v="NGMYDOCSYNC3A|"+d
@@ -3369,7 +3369,7 @@ case 1:return A.h(v,w)}})
 return A.i($async$bF4,w)},
 fsy(d,e,f,g,h){var x=0,w=A.j(y.l),v
 var $async$fsy=A.e(function(i,j){if(i===1)return A.f(j,w)
-for(;;)switch(x){case 0:if(g!=null){v=B.WM(g)
+for(;;)switch(x){case 0:if(g!=null){v=B.WL(g)
 x=1
 break}if(d.gI(d)<=0){v=null
 x=1
@@ -3408,14 +3408,14 @@ return A.b($.hN_().aH4(D.dMD,null),$async$HB)
 case 4:l=d.hif=a4
 f.a="file"
 f.b="application/octet-stream"
-k=new A.adP(A.a([],y.a))
+k=new A.adO(A.a([],y.a))
 f.c=null
 j=A.a([],y.r)
 f.d=0
 t=new A.bn($.bF,y.b1)
 l.y=new B.fGk(f,k,new B.fGl(f,a2,k,j,a0,p),a2,j,a0,p,new A.c5(t,y.ch))
 x=5
-return A.b(l.a9z(0,new B.Z2(r,"offer")),$async$HB)
+return A.b(l.a9z(0,new B.Z1(r,"offer")),$async$HB)
 case 5:d=l
 x=7
 return A.b(l.an2(0),$async$HB)
@@ -3436,7 +3436,7 @@ h=C.R.au(A.J(["s",i],f,f),null)
 x=!s?10:12
 break
 case 10:x=13
-return A.b(B.arT(m,h),$async$HB)
+return A.b(B.arS(m,h),$async$HB)
 case 13:g="NGMYDOCSYNC3A|"+m
 x=11
 break
@@ -3496,13 +3496,13 @@ case"connected":return D.aTV
 case"closed":return D.aaQ
 case"disconnected":return D.aTS
 case"failed":return D.aTR}return D.aaQ},
-abl:function abl(d,e){this.a=d
-this.b=e},
-PR:function PR(d,e){this.a=d
-this.b=e},
-Z1:function Z1(d,e){this.a=d
+abk:function abk(d,e){this.a=d
 this.b=e},
 PQ:function PQ(d,e){this.a=d
+this.b=e},
+Z0:function Z0(d,e){this.a=d
+this.b=e},
+PP:function PP(d,e){this.a=d
 this.b=e},
 Ge:function Ge(d,e){this.a=d
 this.b=e},
@@ -3512,9 +3512,9 @@ x.a=d
 x.b=!0
 return x},
 Gd:function Gd(){this.b=this.a=$},
-abk:function abk(){},
-awa:function awa(){},
-Z2:function Z2(d,e){this.a=d
+abj:function abj(){},
+aw9:function aw9(){},
+Z1:function Z1(d,e){this.a=d
 this.b=e},
 hcD(){var x=0,w=A.j(y.H)
 var $async$hcD=A.e(function(d,e){if(d===1)return A.f(e,w)
@@ -3560,14 +3560,14 @@ if(C.a.Z(t,"a=candidate")){if(v>=2)continue;++v}s.push(t)}return C.d.aJ(s,"\n")}
 i_x(){var x,w=$.ob(),v=J.eF(10,y.N)
 for(x=0;x<10;++x)v[x]="ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[w.aL(32)]
 return"DS"+C.d.i5(v)},
-b25(d){var x=0,w=A.j(y.h),v,u=2,t=[],s,r,q,p,o
-var $async$b25=A.e(function(e,f){if(e===1){t.push(f)
+b24(d){var x=0,w=A.j(y.h),v,u=2,t=[],s,r,q,p,o
+var $async$b24=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:p=C.a.i(d)
 if(J.aa(p)===0){v=null
 x=1
 break}u=4
 x=7
-return A.b(A.fr("ngmy_doc_share_stash_v2_"+C.a.i(p),null,!1,C.bP),$async$b25)
+return A.b(A.fr("ngmy_doc_share_stash_v2_"+C.a.i(p),null,!1,C.bP),$async$b24)
 case 7:r=f
 v=r
 x=1
@@ -3588,7 +3588,7 @@ x=1
 break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$b25,w)},
+return A.i($async$b24,w)},
 cg7(d,e){return B.i_y(d,e)},
 i_y(d,e){var x=0,w=A.j(y.y),v,u=2,t=[],s,r,q,p,o
 var $async$cg7=A.e(function(f,g){if(f===1){t.push(g)
@@ -3597,7 +3597,7 @@ if(J.aa(p)===0){v=!1
 x=1
 break}u=4
 x=7
-return A.b(A.iR("ngmy_doc_share_stash_v2_"+C.a.i(p),e,!1,!1,C.d4,null),$async$cg7)
+return A.b(A.iS("ngmy_doc_share_stash_v2_"+C.a.i(p),e,!1,!1,C.d4,null),$async$cg7)
 case 7:r=g
 v=r
 x=1
@@ -3619,10 +3619,10 @@ break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$cg7,w)},
-b28(d){var x=0,w=A.j(y.y),v,u,t
-var $async$b28=A.e(function(e,f){if(e===1)return A.f(f,w)
+b27(d){var x=0,w=A.j(y.y),v,u,t
+var $async$b27=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.b25(d),$async$b28)
+return A.b(B.b24(d),$async$b27)
 case 3:t=f
 if(t!=null){u=J.t(t,"payload")
 u=J.m(u==null?"":u).length!==0}else u=!1
@@ -3630,9 +3630,9 @@ v=u
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b28,w)},
-b27(d,e,f){var x=0,w=A.j(y.cw),v,u,t,s,r
-var $async$b27=A.e(function(g,h){if(g===1)return A.f(h,w)
+return A.i($async$b27,w)},
+b26(d,e,f){var x=0,w=A.j(y.cw),v,u,t,s,r
+var $async$b26=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:s=C.a.i(d)
 r=s.length
 if(r===0||r>25165824){v=null
@@ -3641,21 +3641,21 @@ break}u=B.i_x()
 r=C.a.i(f)
 t=C.dY.aN(s)
 x=3
-return A.b(B.cg7(u,A.J(["ownerEmail",r.toLowerCase(),"fileCount",e,"payload",C.cP.gcm().aN(t),"usesRemaining",999999,"createdAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z)),$async$b27)
+return A.b(B.cg7(u,A.J(["ownerEmail",r.toLowerCase(),"fileCount",e,"payload",C.cP.gcm().aN(t),"usesRemaining",999999,"createdAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z)),$async$b26)
 case 3:if(!h){v=null
 x=1
-break}v=new A.a2a("NGMYDOCSYNC1|"+u,u,999999)
+break}v=new A.a29("NGMYDOCSYNC1|"+u,u,999999)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b27,w)},
-b26(d){var x=0,w=A.j(y.T),v,u,t,s,r,q,p,o
-var $async$b26=A.e(function(e,f){if(e===1)return A.f(f,w)
+return A.i($async$b26,w)},
+b25(d){var x=0,w=A.j(y.T),v,u,t,s,r,q,p,o
+var $async$b25=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:o=C.a.i(d)
 if(J.aa(o)===0){v=null
 x=1
 break}x=3
-return A.b(B.b25(o),$async$b26)
+return A.b(B.b24(o),$async$b25)
 case 3:r=f
 if(r==null){v=null
 x=1
@@ -3664,7 +3664,7 @@ u=J.m(q==null?"":q)
 if(J.aa(u)===0){v=null
 x=1
 break}try{t=C.ch.cF(0,C.cN.aN(u))
-if(J.iT(t).length===0){v=null
+if(J.iU(t).length===0){v=null
 x=1
 break}v=t
 x=1
@@ -3673,7 +3673,7 @@ $.am.$1("[doc share qr stash] decode "+A.v(o)+": "+A.v(s))
 v=null
 x=1
 break}case 1:return A.h(v,w)}})
-return A.i($async$b26,w)},
+return A.i($async$b25,w)},
 cg8(d){var x=0,w=A.j(y.H),v,u=2,t=[],s,r,q,p
 var $async$cg8=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:q=C.a.i(d)
@@ -3695,11 +3695,11 @@ break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$cg8,w)},
-b29(d){var x=0,w=A.j(y.h),v,u,t
-var $async$b29=A.e(function(e,f){if(e===1)return A.f(f,w)
+b28(d){var x=0,w=A.j(y.h),v,u,t
+var $async$b28=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:t=J
 x=3
-return A.b(A.JE(),$async$b29)
+return A.b(A.JE(),$async$b28)
 case 3:u=t.t(f,C.a.i(d.toLowerCase()))
 if(!y.f.b(u)){v=null
 x=1
@@ -3707,33 +3707,33 @@ break}v=A.a4(u,y.N,y.z)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$b29,w)},
-arK(d){var x=0,w=A.j(y.h),v,u,t,s
-var $async$arK=A.e(function(e,f){if(e===1)return A.f(f,w)
+return A.i($async$b28,w)},
+arJ(d){var x=0,w=A.j(y.h),v,u,t,s
+var $async$arJ=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=3
-return A.b(A.aB(),$async$arK)
+return A.b(A.aB(),$async$arJ)
 case 3:u=f
 t=C.a.i(d.toLowerCase())
 s=A.aZ(J.t(u.a,"ngmy_doc_share_org_owner_portal_"+t))
 if(s==null||s.length===0){v=null
 x=1
-break}v=B.b29(s)
+break}v=B.b28(s)
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$arK,w)},
-arI(d,e){var x=0,w=A.j(y.H)
-var $async$arI=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$arJ,w)},
+arH(d,e){var x=0,w=A.j(y.H)
+var $async$arH=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:x=3
-return A.b(A.aB(),$async$arI)
+return A.b(A.aB(),$async$arH)
 case 3:x=2
-return A.b(g.aF("String","ngmy_doc_share_org_owner_portal_"+C.a.i(d.toLowerCase()),C.a.i(e)),$async$arI)
+return A.b(g.aF("String","ngmy_doc_share_org_owner_portal_"+C.a.i(d.toLowerCase()),C.a.i(e)),$async$arH)
 case 2:return A.h(null,w)}})
-return A.i($async$arI,w)},
-a8Y(d,e,f,g){var x=0,w=A.j(y.y),v,u,t,s,r,q,p
-var $async$a8Y=A.e(function(h,i){if(h===1)return A.f(i,w)
+return A.i($async$arH,w)},
+a8X(d,e,f,g){var x=0,w=A.j(y.y),v,u,t,s,r,q,p
+var $async$a8X=A.e(function(h,i){if(h===1)return A.f(i,w)
 for(;;)switch(x){case 0:x=3
-return A.b(A.cg(),$async$a8Y)
+return A.b(A.cg(),$async$a8X)
 case 3:if(!i){v=!1
 x=1
 break}u=C.a.i(d)
@@ -3741,7 +3741,7 @@ t=C.a.i(g)
 if(u.length<3||t.length<4){v=!1
 x=1
 break}x=4
-return A.b(A.JE(),$async$a8Y)
+return A.b(A.JE(),$async$a8X)
 case 4:s=i
 r=C.a.i(u.toLowerCase())
 q=J.dm(s)
@@ -3750,22 +3750,22 @@ x=1
 break}p=C.a.i(e)
 q.n(s,r,A.J(["schoolName",p,"organizationName",p,"loginCode",u,"password",t,"ownerEmail",C.a.i(f.toLowerCase()),"active",!0,"createdAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.C))
 x=5
-return A.b(A.a8X(s),$async$a8Y)
+return A.b(A.a8W(s),$async$a8X)
 case 5:x=6
-return A.b(B.arI(f,u),$async$a8Y)
+return A.b(B.arH(f,u),$async$a8X)
 case 6:v=!0
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a8Y,w)},
-a8Z(d,e,f,g,h){var x=0,w=A.j(y.y),v,u,t,s,r,q,p,o
-var $async$a8Z=A.e(function(i,j){if(i===1)return A.f(j,w)
+return A.i($async$a8X,w)},
+a8Y(d,e,f,g,h){var x=0,w=A.j(y.y),v,u,t,s,r,q,p,o
+var $async$a8Y=A.e(function(i,j){if(i===1)return A.f(j,w)
 for(;;)switch(x){case 0:x=3
-return A.b(A.cg(),$async$a8Z)
+return A.b(A.cg(),$async$a8Y)
 case 3:if(!j){v=!1
 x=1
 break}x=4
-return A.b(A.JE(),$async$a8Z)
+return A.b(A.JE(),$async$a8Y)
 case 4:u=j
 t=C.a.i(d.toLowerCase())
 s=J.a2(u)
@@ -3789,26 +3789,26 @@ p.n(0,"loginCode",q)
 s.U(u,t)
 s.n(u,o,p)
 x=8
-return A.b(B.arI(g,q),$async$a8Z)
+return A.b(B.arH(g,q),$async$a8Y)
 case 8:x=6
 break
 case 7:s.n(u,t,p)
 case 6:x=9
-return A.b(A.a8X(u),$async$a8Z)
+return A.b(A.a8W(u),$async$a8Y)
 case 9:v=!0
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a8Z,w)},
-a9_(d,e,f,g){var x=0,w=A.j(y.y),v,u,t,s,r,q,p,o
-var $async$a9_=A.e(function(h,i){if(h===1)return A.f(i,w)
+return A.i($async$a8Y,w)},
+a8Z(d,e,f,g){var x=0,w=A.j(y.y),v,u,t,s,r,q,p,o
+var $async$a8Z=A.e(function(h,i){if(h===1)return A.f(i,w)
 for(;;)switch(x){case 0:x=3
-return A.b(A.cg(),$async$a9_)
+return A.b(A.cg(),$async$a8Z)
 case 3:if(!i){v=!1
 x=1
 break}o=J
 x=4
-return A.b(A.JE(),$async$a9_)
+return A.b(A.JE(),$async$a8Z)
 case 4:u=o.t(i,C.a.i(e.toLowerCase()))
 if(!y.f.b(u)){v=!1
 x=1
@@ -3819,11 +3819,11 @@ break}s=t.h(u,"password")
 if(J.m(s==null?"":s)!==C.a.i(g)){v=!1
 x=1
 break}s=t.h(u,"ownerEmail")
-s=B.b22(d,J.m(s==null?"":s))
+s=B.b21(d,J.m(s==null?"":s))
 if(!s){v=!1
 x=1
 break}x=5
-return A.b(A.aB(),$async$a9_)
+return A.b(A.aB(),$async$a8Z)
 case 5:r=i
 s=C.a.i(f.toLowerCase())
 q=C.a.i(e)
@@ -3831,12 +3831,12 @@ p=t.h(u,"schoolName")
 t=p==null?t.h(u,"organizationName"):p
 p=y.N
 x=6
-return A.b(r.aF("String","ngmy_doc_share_school_session_"+s,C.R.au(A.J(["loginCode",q,"schoolName",J.m(t==null?"Organization":t),"loginAt",new A.Y(Date.now(),0,!1).ac().al()],p,p),null)),$async$a9_)
+return A.b(r.aF("String","ngmy_doc_share_school_session_"+s,C.R.au(A.J(["loginCode",q,"schoolName",J.m(t==null?"Organization":t),"loginAt",new A.Y(Date.now(),0,!1).ac().al()],p,p),null)),$async$a8Z)
 case 6:v=!0
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$a9_,w)},
+return A.i($async$a8Z,w)},
 cg9(d){var x=0,w=A.j(y.h),v,u=2,t=[],s,r,q,p,o,n,m
 var $async$cg9=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:n=C.a.i(d.toLowerCase())
@@ -3884,21 +3884,21 @@ t=J.m(u==null?"":u)
 if(t.length===0){v=!1
 x=1
 break}x=4
-return A.b(B.b29(t),$async$JF)
+return A.b(B.b28(t),$async$JF)
 case 4:s=g
 x=s==null||!J.z(J.t(s,"active"),!0)?5:6
 break
 case 5:x=7
-return A.b(B.arJ(d),$async$JF)
+return A.b(B.arI(d),$async$JF)
 case 7:v=!1
 x=1
 break
 case 6:u=J.t(s,"ownerEmail")
-u=B.b22(e,J.m(u==null?"":u))
+u=B.b21(e,J.m(u==null?"":u))
 x=!u?8:9
 break
 case 8:x=10
-return A.b(B.arJ(d),$async$JF)
+return A.b(B.arI(d),$async$JF)
 case 10:v=!1
 x=1
 break
@@ -3907,18 +3907,18 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$JF,w)},
-arJ(d){var x=0,w=A.j(y.H)
-var $async$arJ=A.e(function(e,f){if(e===1)return A.f(f,w)
+arI(d){var x=0,w=A.j(y.H)
+var $async$arI=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=3
-return A.b(A.aB(),$async$arJ)
+return A.b(A.aB(),$async$arI)
 case 3:x=2
-return A.b(f.U(0,"ngmy_doc_share_school_session_"+C.a.i(d.toLowerCase())),$async$arJ)
+return A.b(f.U(0,"ngmy_doc_share_school_session_"+C.a.i(d.toLowerCase())),$async$arI)
 case 2:return A.h(null,w)}})
-return A.i($async$arJ,w)},
-b2a(){var x,w=$.ob(),v=J.eF(6,y.N)
+return A.i($async$arI,w)},
+b29(){var x,w=$.ob(),v=J.eF(6,y.N)
 for(x=0;x<6;++x)v[x]="23456789ABCDEFGHJKLMNPQRSTUVWXYZ"[w.aL(32)]
 return C.d.i5(v)},
-a90(d){var x=C.a.i(d),w=A.af("[^A-Z0-9]",!0,!1,!1,!1),v=A.aE(x.toUpperCase(),w,"")
+a9_(d){var x=C.a.i(d),w=A.af("[^A-Z0-9]",!0,!1,!1,!1),v=A.aE(x.toUpperCase(),w,"")
 x=v.length
 if(x<5||x>6)return null
 return v},
@@ -3932,7 +3932,7 @@ return x.b.test(w)},
 cgc(d){return B.i_A(d)},
 i_A(d){var x=0,w=A.j(y.h),v,u=2,t=[],s,r,q,p,o
 var $async$cgc=A.e(function(e,f){if(e===1){t.push(f)
-x=u}for(;;)switch(x){case 0:p=B.a90(d)
+x=u}for(;;)switch(x){case 0:p=B.a9_(d)
 if(p==null){v=null
 x=1
 break}u=4
@@ -3959,15 +3959,15 @@ break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$cgc,w)},
-arM(d,e){return B.i_B(d,e)},
+arL(d,e){return B.i_B(d,e)},
 i_B(d,e){var x=0,w=A.j(y.y),v,u=2,t=[],s,r,q,p,o
-var $async$arM=A.e(function(f,g){if(f===1){t.push(g)
-x=u}for(;;)switch(x){case 0:p=B.a90(d)
+var $async$arL=A.e(function(f,g){if(f===1){t.push(g)
+x=u}for(;;)switch(x){case 0:p=B.a9_(d)
 if(p==null){v=!1
 x=1
 break}u=4
 x=7
-return A.b(A.iR("ngmy_doc_share_code_v2_"+C.a.i(p).toUpperCase(),e,!1,!1,C.d4,null),$async$arM)
+return A.b(A.iS("ngmy_doc_share_code_v2_"+C.a.i(p).toUpperCase(),e,!1,!1,C.d4,null),$async$arL)
 case 7:r=g
 v=r
 x=1
@@ -3988,29 +3988,29 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$arM,w)},
+return A.i($async$arL,w)},
 cge(d,e,f,g){var x=0,w=A.j(y.H),v,u
 var $async$cge=A.e(function(h,i){if(h===1)return A.f(i,w)
-for(;;)switch(x){case 0:u=B.a90(d)
+for(;;)switch(x){case 0:u=B.a9_(d)
 if(u==null||C.a.i(f).length===0){x=1
 break}x=3
-return A.b(B.arM(u,A.J(["ownerEmail",C.a.i(g.toLowerCase()),"itemId",e.a,"itemName",e.b,"lanPayload",C.a.i(f),"updatedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z)),$async$cge)
+return A.b(B.arL(u,A.J(["ownerEmail",C.a.i(g.toLowerCase()),"itemId",e.a,"itemName",e.b,"lanPayload",C.a.i(f),"updatedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z)),$async$cge)
 case 3:case 1:return A.h(v,w)}})
 return A.i($async$cge,w)},
 cgd(d,e,f,g){var x=0,w=A.j(y.H),v,u
 var $async$cgd=A.e(function(h,i){if(h===1)return A.f(i,w)
-for(;;)switch(x){case 0:u=B.a90(d)
+for(;;)switch(x){case 0:u=B.a9_(d)
 if(u==null||C.a.i(e).length===0){x=1
 break}x=3
-return A.b(B.arM(u,A.J(["ownerEmail",C.a.i(g.toLowerCase()),"itemId",f.a,"itemName",f.b,"inlinePayload",C.a.i(e),"updatedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z)),$async$cgd)
+return A.b(B.arL(u,A.J(["ownerEmail",C.a.i(g.toLowerCase()),"itemId",f.a,"itemName",f.b,"inlinePayload",C.a.i(e),"updatedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z)),$async$cgd)
 case 3:case 1:return A.h(v,w)}})
 return A.i($async$cgd,w)},
 cgf(d,e,f,g){var x=0,w=A.j(y.y),v,u
 var $async$cgf=A.e(function(h,i){if(h===1)return A.f(i,w)
-for(;;)switch(x){case 0:u=B.a90(d)
+for(;;)switch(x){case 0:u=B.a9_(d)
 if(u==null||C.a.i(g).length===0){v=!1
 x=1
-break}v=B.arM(u,A.J(["ownerEmail",C.a.i(f.toLowerCase()),"itemId",e.a,"itemName",e.b,"stashToken",C.a.i(g),"updatedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z))
+break}v=B.arL(u,A.J(["ownerEmail",C.a.i(f.toLowerCase()),"itemId",e.a,"itemName",e.b,"stashToken",C.a.i(g),"updatedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z))
 x=1
 break
 case 1:return A.h(v,w)}})
@@ -4042,15 +4042,15 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$cgg,w)},
-a97(){var x=0,w=A.j(y.P),v,u=2,t=[],s,r,q,p,o,n
-var $async$a97=A.e(function(d,e){if(d===1){t.push(e)
+a96(){var x=0,w=A.j(y.P),v,u=2,t=[],s,r,q,p,o,n
+var $async$a96=A.e(function(d,e){if(d===1){t.push(e)
 x=u}for(;;)switch(x){case 0:x=3
-return A.b(A.cg(),$async$a97)
+return A.b(A.cg(),$async$a96)
 case 3:if(!e){v=A.S(y.N,y.z)
 x=1
 break}u=5
 x=8
-return A.b(A.fr("ngmy_doc_share_webrtc_signal_v1",null,!1,C.bP),$async$a97)
+return A.b(A.fr("ngmy_doc_share_webrtc_signal_v1",null,!1,C.bP),$async$a96)
 case 8:s=e
 if(s==null){v=A.S(y.N,y.z)
 x=1
@@ -4074,16 +4074,16 @@ x=1
 break
 case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$a97,w)},
-arQ(d){return B.i_Q(d)},
+return A.i($async$a96,w)},
+arP(d){return B.i_Q(d)},
 i_Q(d){var x=0,w=A.j(y.H),v,u=2,t=[],s,r,q
-var $async$arQ=A.e(function(e,f){if(e===1){t.push(f)
+var $async$arP=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:x=3
-return A.b(A.cg(),$async$arQ)
+return A.b(A.cg(),$async$arP)
 case 3:if(!f){x=1
 break}u=5
 x=8
-return A.b(A.iR("ngmy_doc_share_webrtc_signal_v1",A.J(["signals",d,"savedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z),!1,!1,C.d4,null),$async$arQ)
+return A.b(A.iS("ngmy_doc_share_webrtc_signal_v1",A.J(["signals",d,"savedAt",new A.Y(Date.now(),0,!1).ac().al()],y.N,y.z),!1,!1,C.d4,null),$async$arP)
 case 8:u=2
 x=7
 break
@@ -4097,18 +4097,18 @@ case 4:x=2
 break
 case 7:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$arQ,w)},
-arR(d){var x=0,w=A.j(y.T),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i
-var $async$arR=A.e(function(e,f){if(e===1){t.push(f)
+return A.i($async$arP,w)},
+arQ(d){var x=0,w=A.j(y.T),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i
+var $async$arQ=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:j=C.a.i(d)
 if(J.aa(j)===0||!J.dx(j,"WR")){v=null
 x=1
 break}x=3
-return A.b(A.cg(),$async$arR)
+return A.b(A.cg(),$async$arQ)
 case 3:if(!f){v=null
 x=1
 break}x=4
-return A.b(B.a97(),$async$arR)
+return A.b(B.a96(),$async$arQ)
 case 4:s=f
 r=J.t(s,j)
 if(!y.f.b(r)){v=null
@@ -4119,7 +4119,7 @@ if(J.aa(q)===0){v=null
 x=1
 break}u=6
 p=C.ch.cF(0,C.cN.aN(q))
-if(J.iT(p).length===0){v=null
+if(J.iU(p).length===0){v=null
 x=1
 break}m=y.N
 l=y.z
@@ -4127,7 +4127,7 @@ o=A.dC(A.a4(r,m,l),m,l)
 J.aN(o,"offerConsumedAt",new A.Y(Date.now(),0,!1).ac().al())
 J.aN(s,j,o)
 x=9
-return A.b(B.arQ(s),$async$arR)
+return A.b(B.arP(s),$async$arQ)
 case 9:v=p
 x=1
 break
@@ -4147,18 +4147,18 @@ case 5:x=2
 break
 case 8:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$arR,w)},
-arT(d,e){var x=0,w=A.j(y.y),v,u,t,s,r,q,p
-var $async$arT=A.e(function(f,g){if(f===1)return A.f(g,w)
+return A.i($async$arQ,w)},
+arS(d,e){var x=0,w=A.j(y.y),v,u,t,s,r,q,p
+var $async$arS=A.e(function(f,g){if(f===1)return A.f(g,w)
 for(;;)switch(x){case 0:p=C.a.i(d)
 if(p.length===0){v=!1
 x=1
 break}x=3
-return A.b(A.cg(),$async$arT)
+return A.b(A.cg(),$async$arS)
 case 3:if(!g){v=!1
 x=1
 break}x=4
-return A.b(B.a97(),$async$arT)
+return A.b(B.a96(),$async$arS)
 case 4:u=g
 t=J.a2(u)
 s=t.h(u,p)
@@ -4172,24 +4172,24 @@ q.n(0,"answer",C.cP.gcm().aN(r))
 q.n(0,"answerAt",new A.Y(Date.now(),0,!1).ac().al())
 t.n(u,p,q)
 x=5
-return A.b(B.arQ(u),$async$arT)
+return A.b(B.arP(u),$async$arS)
 case 5:v=!0
 x=1
 break
 case 1:return A.h(v,w)}})
-return A.i($async$arT,w)},
-arS(d){var x=0,w=A.j(y.T),v,u,t,s,r,q,p,o
-var $async$arS=A.e(function(e,f){if(e===1)return A.f(f,w)
+return A.i($async$arS,w)},
+arR(d){var x=0,w=A.j(y.T),v,u,t,s,r,q,p,o
+var $async$arR=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:p=C.a.i(d)
 if(p.length===0){v=null
 x=1
 break}x=3
-return A.b(A.cg(),$async$arS)
+return A.b(A.cg(),$async$arR)
 case 3:if(!f){v=null
 x=1
 break}o=J
 x=4
-return A.b(B.a97(),$async$arS)
+return A.b(B.a96(),$async$arR)
 case 4:s=o.t(f,p)
 if(!y.f.b(s)){v=null
 x=1
@@ -4205,9 +4205,9 @@ $.am.$1("[doc share webrtc stash] answer decode: "+A.v(t))
 v=null
 x=1
 break}case 1:return A.h(v,w)}})
-return A.i($async$arS,w)},
-aqG(d,e){var x=0,w=A.j(y.K),v,u=2,t=[],s=[],r,q,p,o,n
-var $async$aqG=A.e(function(f,g){if(f===1){t.push(g)
+return A.i($async$arR,w)},
+aqF(d,e){var x=0,w=A.j(y.K),v,u=2,t=[],s=[],r,q,p,o,n
+var $async$aqF=A.e(function(f,g){if(f===1){t.push(g)
 x=u}for(;;)switch(x){case 0:n=$.aV.aE$.x.h(0,d)
 if(n==null){v=null
 x=1
@@ -4215,11 +4215,11 @@ break}p=n.gbg()
 if(!(p instanceof A.oz)){v=null
 x=1
 break}x=3
-return A.b(p.lG(e),$async$aqG)
+return A.b(p.lG(e),$async$aqF)
 case 3:r=g
 u=4
 x=7
-return A.b(r.hg(C.h7),$async$aqG)
+return A.b(r.hg(C.h7),$async$aqF)
 case 7:q=g
 o=q
 o=o==null?null:J.eP(J.tE(o))
@@ -4237,7 +4237,7 @@ x=s.pop()
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$aqG,w)},
+return A.i($async$aqF,w)},
 ivG(d,e){var x,w,v=J.eF(e,y.N)
 for(x=d+".part",w=0;w<e;++w)v[w]=x+C.a.b4(C.n.v(w),5,"0")
 return v},
@@ -4294,7 +4294,7 @@ case 11:n=b2
 x=n==null||n.length===0?12:13
 break
 case 12:x=14
-return A.b(B.a91(r),$async$E8)
+return A.b(B.a90(r),$async$E8)
 case 14:v=null
 x=1
 break
@@ -4302,12 +4302,12 @@ case 13:e=$.bF.h(0,C.aXB)
 d=e==null?null:h.a(e).$0()
 if(d==null)d=new A.Ii(A.a([],g))
 x=15
-return A.b(d.fl(0,A.ax_("GET",A.cI(n,0,null))).d5(0,C.Ho),$async$E8)
+return A.b(d.fl(0,A.awZ("GET",A.cI(n,0,null))).d5(0,C.Ho),$async$E8)
 case 15:m=b2
 x=m.b!==200?16:17
 break
 case 16:x=18
-return A.b(B.a91(r),$async$E8)
+return A.b(B.a90(r),$async$E8)
 case 18:v=null
 x=1
 break
@@ -4324,7 +4324,7 @@ q+=J.aa(k)
 a0=a3
 if(a0!=null){a1=q
 a0.$2(a1,p>0?p:null)}x=25
-return A.b(B.b2c(r,k),$async$E8)
+return A.b(B.b2b(r,k),$async$E8)
 case 25:x=22
 break
 case 23:s.push(21)
@@ -4339,7 +4339,7 @@ break
 case 21:case 9:b0.length===i||(0,A.H)(b0),++f
 x=8
 break
-case 10:i=B.WM(r)
+case 10:i=B.WL(r)
 v=i
 x=1
 break
@@ -4351,7 +4351,7 @@ a4=t.pop()
 j=A.ac(a4)
 $.am.$1("[supabase multipart download] "+a6+": "+A.v(j))
 x=27
-return A.b(B.a91(r),$async$E8)
+return A.b(B.a90(r),$async$E8)
 case 27:v=null
 x=1
 break
@@ -4362,9 +4362,9 @@ break
 case 7:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$E8,w)},
-aTa(d){return B.ivH(d)},
+aT9(d){return B.ivH(d)},
 ivH(d){var x=0,w=A.j(y.H),v,u=2,t=[],s,r,q,p
-var $async$aTa=A.e(function(e,f){if(e===1){t.push(f)
+var $async$aT9=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:if(d.length===0){x=1
 break}u=4
 r=$.f4().b
@@ -4372,7 +4372,7 @@ r===$&&A.d()
 r=r.at
 r===$&&A.d()
 x=7
-return A.b(r.jj("media").U(0,d),$async$aTa)
+return A.b(r.jj("media").U(0,d),$async$aT9)
 case 7:u=2
 x=6
 break
@@ -4386,7 +4386,7 @@ case 3:x=2
 break
 case 6:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
-return A.i($async$aTa,w)}},D,N,W,X,Y,Z
+return A.i($async$aT9,w)}},D,N,W,X,Y,Z
 J=c[1]
 A=c[0]
 C=c[2]
@@ -4430,7 +4430,7 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$aH4,w)}}
-B.b76.prototype={
+B.b75.prototype={
 bCO(d){var x=this,w=x.w
 w.onclose=A.hI(new B.ctS(x))
 w.onopen=A.hI(new B.ctT(x))
@@ -4457,7 +4457,7 @@ case 6:t=B
 s=A
 x=8
 return A.b(A.ee(d.arrayBuffer(),y.af),$async$ajk)
-case 8:v=t.heq(s.apU(f,0,null))
+case 8:v=t.heq(s.apT(f,0,null))
 x=1
 break
 case 7:case 4:v=B.heq(new Uint8Array(0))
@@ -4465,7 +4465,7 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$ajk,w)}}
-B.b77.prototype={
+B.b76.prototype={
 bCP(d,e){var x=this,w=x.at
 w===$&&A.d()
 w.addEventListener("datachannel",A.hI(new B.ctY(x)))
@@ -4483,7 +4483,7 @@ s===$&&A.d()
 x=3
 return A.b(A.ee(s.createAnswer(A.ky(A.cy(A.S(y.N,y.z)))),y.aQ),$async$an2)
 case 3:t=f
-v=new B.Z2(t.sdp,t.type)
+v=new B.Z1(t.sdp,t.type)
 x=1
 break
 case 1:return A.h(v,w)}})
@@ -4523,7 +4523,7 @@ x=1
 break}r=r.localDescription
 t=r==null
 s=t?null:r.sdp
-v=new B.Z2(s,t?null:r.type)
+v=new B.Z1(s,t?null:r.type)
 x=1
 break
 case 1:return A.h(v,w)}})
@@ -4538,19 +4538,19 @@ x=1
 break
 case 1:return A.h(v,w)}})
 return A.i($async$bG,w)}}
-B.aeb.prototype={
+B.aea.prototype={
 a8(){return"_DocShareEntry."+this.b}}
-B.a05.prototype={
-S(){return new B.aBY()},
+B.a04.prototype={
+S(){return new B.aBX()},
 gd4(){return this.c}}
-B.aBY.prototype={
+B.aBX.prototype={
 a1(){this.a3()
 this.afR()},
 afR(){var x=0,w=A.j(y.H),v=this,u,t
 var $async$afR=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:u=v.a
 x=2
-return A.b(B.b23(u.e,u.c),$async$afR)
+return A.b(B.b22(u.e,u.c),$async$afR)
 case 2:t=e
 if(v.c!=null)v.l(new B.dft(v,t))
 return A.h(null,w)}})
@@ -4559,13 +4559,13 @@ RN(){var x=0,w=A.j(y.H),v,u=this,t
 var $async$RN=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:t=u.a
 x=3
-return A.b(B.arF(t.e,t.c,!1),$async$RN)
+return A.b(B.arE(t.e,t.c,!1),$async$RN)
 case 3:if(e){t=u.c
 if(t==null){x=1
-break}t.L(y.q).f.T(D.fF_)
+break}t.L(y.q).f.T(D.fEZ)
 x=1
 break}x=4
-return A.b(B.a8W(u.a.c,"individual"),$async$RN)
+return A.b(B.a8V(u.a.c,"individual"),$async$RN)
 case 4:t=u.c
 if(t==null){x=1
 break}x=5
@@ -4585,14 +4585,14 @@ s=o.c
 r=t.a
 q=t.b
 x=4
-return A.b(B.a9_(o.e,r,s,q),$async$Kx)
+return A.b(B.a8Z(o.e,r,s,q),$async$Kx)
 case 4:p=e
 o=u.c
 if(o==null){x=1
-break}if(!p){o.L(y.q).f.T(D.fC0)
+break}if(!p){o.L(y.q).f.T(D.fC_)
 x=1
 break}x=5
-return A.b(B.a8W(u.a.c,"member"),$async$Kx)
+return A.b(B.a8V(u.a.c,"member"),$async$Kx)
 case 5:o=u.c
 if(o==null){x=1
 break}x=6
@@ -4606,12 +4606,12 @@ o.toString
 t=u.a
 s=t.d
 x=3
-return A.b(B.a8V(t.e,o,t.f,t.r,t.w,s),$async$zi)
+return A.b(B.a8U(t.e,o,t.f,t.r,t.w,s),$async$zi)
 case 3:if(!e||u.c==null){x=1
 break}x=4
-return A.b(B.a8W(u.a.c,"org_owner"),$async$zi)
+return A.b(B.a8V(u.a.c,"org_owner"),$async$zi)
 case 4:x=5
-return A.b(B.arK(u.a.c),$async$zi)
+return A.b(B.arJ(u.a.c),$async$zi)
 case 5:r=e
 x=r==null||!J.z(J.t(r,"active"),!0)?6:7
 break
@@ -4625,14 +4625,14 @@ break}o=u.a.c
 t=q.a
 s=q.b
 x=9
-return A.b(B.a8Y(s,t,o,q.c),$async$zi)
+return A.b(B.a8X(s,t,o,q.c),$async$zi)
 case 9:p=e
 o=u.c
 if(o==null){x=1
-break}if(!p){o.L(y.q).f.T(D.fBX)
+break}if(!p){o.L(y.q).f.T(D.fBW)
 x=1
 break}x=10
-return A.b(B.arK(u.a.c),$async$zi)
+return A.b(B.arJ(u.a.c),$async$zi)
 case 10:o=u.c
 if(o==null){x=1
 break}o.L(y.q).f.T(A.b6(null,null,null,null,null,C.t,null,A.c('Portal ready. Share code "'+s+'" and your member password.',null,null,null,null,null,null,null,null,null,null),null,C.Z,null,null,null,null,null,null,null,null,null,null))
@@ -4649,17 +4649,17 @@ o=A.aH(d,C.e9,y.m).w
 w=A.p(28)
 v=A.a([new A.ad(0,C.I,C.ax.j(0.35),C.fQ,24)],y.V)
 u=y.p
-v=A.r(s,A.x(A.a([A.r(s,D.fYC,C.f,s,s,new A.q(C.c.j(0.2),s,s,A.p(20),s,s,C.o),s,s,s,s,C.hw,s,s,s),C.ay,D.hh1,C.Y,A.c("Photos, documents, long videos \u2014 share with My Code or QR.",s,s,s,s,s,s,A.o(s,s,C.c.j(0.92),s,s,s,s,s,s,s,s,14,s,s,s,s,1.45,!0,s,s,s,s,s,s,s,s),s,s,s)],u),C.B,s,C.e,C.j,0,C.p),C.f,s,s,new A.q(s,s,s,w,v,D.cdG,C.o),s,s,s,s,C.eC,s,s,s)
+v=A.r(s,A.x(A.a([A.r(s,D.fYB,C.f,s,s,new A.q(C.c.j(0.2),s,s,A.p(20),s,s,C.o),s,s,s,s,C.hw,s,s,s),C.ay,D.hh0,C.Y,A.c("Photos, documents, long videos \u2014 share with My Code or QR.",s,s,s,s,s,s,A.o(s,s,C.c.j(0.92),s,s,s,s,s,s,s,s,14,s,s,s,s,1.45,!0,s,s,s,s,s,s,s,s),s,s,s)],u),C.B,s,C.e,C.j,0,C.p),C.f,s,s,new A.q(s,s,s,w,v,D.cdG,C.o),s,s,s,s,C.eC,s,s,s)
 w=t.a.x?"Choose how to continue":"Who are you?"
 w=A.a([new A.lQ(s,new B.dfv(),s),C.P,v,C.ee,A.c(w,s,s,s,s,s,s,A.o(s,s,r?C.c:C.a_,s,s,s,s,s,s,s,s,16,s,s,C.u,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)],u)
 if(t.a.x)C.d.u(w,A.a([C.ak,A.c("Your free personal uploads are used up. Join a team or subscribe for your organization.",s,s,s,s,s,s,A.o(s,s,r?C.aR:C.ao,s,s,s,s,s,s,s,s,13,s,s,s,s,1.4,!0,s,s,s,s,s,s,s,s),s,s,s)],u))
 w.push(C.ad)
-if(!t.a.x)C.d.u(w,A.a([new B.aeF(C.f9,C.aG4,"Individual","Personal use \xb7 "+x+" uploads/shares",t.gcjN(),s),C.ad],u))
-w.push(new B.aeF(C.pM,C.a67,"Team Member","Sign in with your organization access code + password",t.gckF(),s))
+if(!t.a.x)C.d.u(w,A.a([new B.aeE(C.f9,C.aG4,"Individual","Personal use \xb7 "+x+" uploads/shares",t.gcjN(),s),C.ad],u))
+w.push(new B.aeE(C.pM,C.a67,"Team Member","Sign in with your organization access code + password",t.gckF(),s))
 w.push(C.ad)
-w.push(new B.aeF(C.as_,C.a7Q,"Organization Owner","Subscribe for your team \xb7 create member logins",t.gcka(),s))
+w.push(new B.aeE(C.as_,C.a7Q,"Organization Owner","Subscribe for your team \xb7 create member logins",t.gcka(),s))
 return A.cd(s,q,A.bo(!0,A.cf(A.x(w,C.al,s,C.e,C.j,0,C.p),C.t,s,C.y,s,s,new A.R(20,o.r.b+12,20,28),s,s,C.ah),!0,!1,C.af,!0,!1),s,!1,!1,s,s)}}
-B.aeF.prototype={
+B.aeE.prototype={
 C(d){var x,w,v,u,t=this,s=null,r=A.Q(d).ax,q=r.RG,p=(q==null?r.k2:q).j(0.55)
 r=A.p(22)
 q=A.p(22)
@@ -4668,8 +4668,8 @@ w=A.M(C.d.gH(x).j(0.35),C.r,1)
 v=A.p(16)
 u=y.p
 return A.aI(!1,C.a4,!0,s,A.aM(!1,r,!0,A.eM(A.B(A.a([A.r(s,A.W(t.c,C.c,s,s,s,30),C.f,s,s,new A.q(s,s,s,v,s,new A.ab(C.a5,C.a9,C.x,x,s,s),C.o),s,56,s,s,s,s,s,56),C.eP,A.E(A.x(A.a([A.c(t.e,s,s,s,s,s,s,C.nf,s,s,s),C.at,A.c(t.f,s,s,s,s,s,s,A.o(s,s,A.Q(d).ax.k3.j(0.65),s,s,s,s,s,s,s,s,12,s,s,s,s,1.35,!0,s,s,s,s,s,s,s,s),s,s,s)],u),C.B,s,C.e,C.j,0,C.p),1),A.W(C.zF,C.d.gH(x).j(0.7),s,s,s,16)],u),C.m,s,C.e,C.j,0,s,s),s,new A.q(p,s,w,q,s,s,C.o),s,C.bR,s),s,!0,s,s,s,s,s,s,s,s,s,s,s,t.r,s,s,s,s,s,s,s),C.f,C.L,0,s,s,s,s,s,C.aj)}}
-B.aEw.prototype={}
-B.aHD.prototype={}
+B.aEv.prototype={}
+B.aHC.prototype={}
 B.jP.prototype={
 n1(d){var x=this.b,w=C.a.ow(x,".")
 if(w<0||w>=x.length-1)return!1
@@ -4698,10 +4698,10 @@ bg6(d,e){var x=this,w=d==null?x.w:d,v=e==null?x.x:e
 return new B.jP(x.a,x.b,x.c,x.d,x.e,x.f,x.r,w,v)},
 cPq(d){return this.bg6(null,d)},
 aGL(d){return this.bg6(d,null)}}
-B.WG.prototype={
-S(){return new B.aFR(new A.cA(null,y.A))},
+B.WF.prototype={
+S(){return new B.aFQ(new A.cA(null,y.A))},
 gd4(){return this.c}}
-B.aFR.prototype={
+B.aFQ.prototype={
 a1(){this.a3()
 this.afS()},
 afS(){var x=0,w=A.j(y.H),v,u=this,t
@@ -4720,7 +4720,7 @@ if(s==null){x=1
 break}x=3
 return A.b(A.h1(new A.fS(s)),$async$afT)
 case 3:t=u.c
-if(t!=null)t.L(y.q).f.T(D.fFU)
+if(t!=null)t.L(y.q).f.T(D.fFT)
 case 1:return A.h(v,w)}})
 return A.i($async$afT,w)},
 a0e(){var x=0,w=A.j(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l
@@ -4729,7 +4729,7 @@ x=u}for(;;)switch(x){case 0:m=s.e
 if(m==null){x=1
 break}u=4
 x=7
-return A.b(B.aqG(s.d,4),$async$a0e)
+return A.b(B.aqF(s.d,4),$async$a0e)
 case 7:r=e
 if(r==null||r.length===0){x=1
 break}x=8
@@ -4757,7 +4757,7 @@ var $async$ajI=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:t=u.e
 if(t==null){x=1
 break}x=3
-return A.b(A.abX("Send me documents on NGMY Doc Share using My Code: "+t+"\nOr scan my QR in Doc Share \u2192 Scan QR.",null),$async$ajI)
+return A.b(A.abW("Send me documents on NGMY Doc Share using My Code: "+t+"\nOr scan my QR in Doc Share \u2192 Scan QR.",null),$async$ajI)
 case 3:case 1:return A.h(v,w)}})
 return A.i($async$ajI,w)},
 C(d){var x,w,v,u,t,s,r,q=this,p=null,o=A.Q(d).ax.a===C.H,n=o?C.wH:C.uA,m=o?C.c:C.a_,l=A.ff(p,p,p,!0,!0,n,p,1,p,p,0,!1,p,!1,m,p,p,p,!0,p,p,p,p,p,A.c("My Code",p,p,p,p,p,p,A.o(p,p,m,p,p,p,p,p,p,p,p,p,p,p,C.u,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p,p,p,1,p,!0)
@@ -4777,11 +4777,11 @@ v=A.p(20)
 u=A.a([new A.ad(0,C.I,C.ax.j(0.2),C.e_,24)],y.V)
 s=q.e
 s.toString
-r=A.cf(A.x(A.a([x,C.o6,w,C.lU,new A.dS(A.r(p,A.r2(p,p,!1,B.i_r(s),p,!0,!0,220,!1,C.c),C.f,p,p,new A.q(C.c,p,p,v,u,p,C.o),p,p,p,p,C.bR,p,p,p),q.d),C.ad,A.c("Others scan this in Doc Share \u2192 Scan QR to send you a file.",p,p,p,p,p,p,A.o(p,p,m.j(0.55),p,p,p,p,p,p,p,p,12,p,p,p,p,1.4,!0,p,p,p,p,p,p,p,p),C.K,p,p),C.lU,A.B(A.a([A.E(A.eh(I.DN,p,C.Xo,q.gcc_(),p),1),C.ar,A.E(A.dp(C.A7,p,C.ade,q.gcc0(),A.br(C.ax,p,p,p,p,p,p,p,p,p,p,p)),1)],r),C.m,p,C.e,C.j,0,p,p),C.Y,new A.a6(1/0,p,A.eh(N.a4Z,p,D.hcH,q.gczC(),p),p)],r),C.m,p,C.e,C.j,0,C.p),C.t,p,C.y,p,p,W.aoY,p,p,C.ah)
+r=A.cf(A.x(A.a([x,C.o6,w,C.lU,new A.dS(A.r(p,A.r2(p,p,!1,B.i_r(s),p,!0,!0,220,!1,C.c),C.f,p,p,new A.q(C.c,p,p,v,u,p,C.o),p,p,p,p,C.bR,p,p,p),q.d),C.ad,A.c("Others scan this in Doc Share \u2192 Scan QR to send you a file.",p,p,p,p,p,p,A.o(p,p,m.j(0.55),p,p,p,p,p,p,p,p,12,p,p,p,p,1.4,!0,p,p,p,p,p,p,p,p),C.K,p,p),C.lU,A.B(A.a([A.E(A.eh(I.DN,p,C.Xo,q.gcc_(),p),1),C.ar,A.E(A.dp(C.A7,p,C.ade,q.gcc0(),A.br(C.ax,p,p,p,p,p,p,p,p,p,p,p)),1)],r),C.m,p,C.e,C.j,0,p,p),C.Y,new A.a6(1/0,p,A.eh(N.a4Z,p,D.hcG,q.gczC(),p),p)],r),C.m,p,C.e,C.j,0,C.p),C.t,p,C.y,p,p,W.aoY,p,p,C.ah)
 x=r}return A.cd(l,n,x,p,!1,!1,p,p)}}
-B.WK.prototype={
-S(){return new B.aFU(new A.aw(C.az,$.aA()),A.jJ(!0,null,!0,!0,null,null,!1))}}
-B.aFU.prototype={
+B.WJ.prototype={
+S(){return new B.aFT(new A.aw(C.az,$.aA()),A.jJ(!0,null,!0,!0,null,null,!1))}}
+B.aFT.prototype={
 a1(){var x,w
 this.a3()
 x=this.a.e
@@ -4802,7 +4802,7 @@ break}u.l(new B.e_q(u))
 s=u.a
 r=s.c
 x=3
-return A.b(B.a8U(s.d,new B.e_r(u),t,r),$async$a0f)
+return A.b(B.a8T(s.d,new B.e_r(u),t,r),$async$a0f)
 case 3:q=e
 if(u.c==null){x=1
 break}u.l(new B.e_s(u))
@@ -4827,7 +4827,7 @@ l=q.c.length===0?"application/octet-stream":q.c
 k=q.b
 j=J.aa(r.a.d)>1?"NGMY Doc Share ("+J.aa(r.a.d)+" files \u2014 sharing first)":"Shared from NGMY Doc Share"
 x=8
-return A.b(A.ajG(p,m,l,j,k),$async$a3K)
+return A.b(A.ajF(p,m,l,j,k),$async$a3K)
 case 8:o=e
 if(r.c!=null)r.l(new B.e_v(r,o))
 s.push(6)
@@ -4867,7 +4867,7 @@ t=A.r(k,A.B(A.a([A.r(k,D.c1n,C.f,k,k,new A.q(k,k,k,A.p(16),k,new A.ab(C.aC,C.aH,
 s=A.c("THEIR CODE",k,k,k,k,k,k,A.o(k,k,i[4],k,k,k,k,k,k,k,k,11,k,k,C.F,k,k,!0,k,1.1,k,k,k,k,k,k),k,k,k)
 u=l.a.e
 e=A.o(k,k,i[3],k,k,k,k,k,k,k,L.Ak,28,k,k,C.u,k,k,!0,k,6,k,k,k,k,k,k)
-q=A.a([new A.zS(A.af("[0-9A-Za-z]",!0,!1,!1,!1),!0,""),new B.bm9()],y.E)
+q=A.a([new A.zS(A.af("[0-9A-Za-z]",!0,!1,!1,!1),!0,""),new B.bm8()],y.E)
 p=A.o(k,k,i[4].j(0.45),k,k,k,k,k,k,k,k,28,k,k,C.u,k,k,!0,k,6,k,k,k,k,k,k)
 o=i[2]
 e=A.aQ(k,C.M,u==null,k,!0,C.t,k,A.aS(),l.d,k,k,k,k,k,2,A.bC(k,k,k,C.Pw,k,k,"",k,!0,new A.b8(4,A.p(18),new A.az(i[1],1,C.r,-1)),k,k,k,k,k,o,!0,k,k,k,k,new A.b8(4,A.p(18),new A.az(C.ax,1.7,C.r,-1)),k,k,k,k,k,k,k,k,p,"12345A",k,k,k,k,k,k,k,k,k,!0,!0,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k),C.y,!0,k,!0,k,!1,l.e,C.am,k,k,q,k,k,k,k,6,k,1,k,k,!1,"\u2022",k,k,k,new B.e_y(l),k,!1,k,k,!1,k,!0,k,C.ag,k,k,k,k,k,k,k,k,k,k,k,e,!0,C.K,k,C.nc,k,k,k,k)
@@ -4877,7 +4877,7 @@ o=i[2]
 u=A.p(18)
 n=A.M(i[1],C.r,1)
 m=J.I4(l.a.d,4)
-m=A.A(new A.O(m,new B.e_z(x,new A.aIU(i)),m.$ti.k("O<ak.E,w>")),y.c7)
+m=A.A(new A.O(m,new B.e_z(x,new A.aIT(i)),m.$ti.k("O<ak.E,w>")),y.c7)
 if(J.aa(l.a.d)>4)m.push(new A.C(C.kT,A.c("+ "+(J.aa(l.a.d)-4)+" more",k,k,k,k,k,k,A.o(k,k,i[4],k,k,k,k,k,k,k,k,12,k,k,C.a7,k,k,!0,k,k,k,k,k,k,k,k),k,k,k),k))
 e=A.a([t,C.bI,s,C.P,e,C.P,q,C.du,p,C.P,A.r(k,A.x(m,C.m,k,C.e,C.j,0,C.p),C.f,k,k,new A.q(o,k,n,u,k,k,C.o),k,k,k,k,C.ek,k,k,k)],r)
 if(l.r!=null){u=C.ax.j(x?0.16:0.1)
@@ -4895,12 +4895,12 @@ u=l.f?k:l.gczD()
 t=i[3]
 s=i[1]
 q=A.p(16)
-s=A.eh(N.a4Z,k,D.hdM,u,A.dq(k,k,i[2].j(0.75),k,k,k,k,k,k,t,k,k,C.cB,k,new A.bc(q,C.a1),new A.az(s,1,C.r,-1),k,k,k,k))
+s=A.eh(N.a4Z,k,D.hdL,u,A.dq(k,k,i[2].j(0.75),k,k,k,k,k,k,t,k,k,C.cB,k,new A.bc(q,C.a1),new A.az(s,1,C.r,-1),k,k,k,k))
 i=A.c("Device share sheet when available. Or send in-app with their code below.",k,k,k,k,k,k,A.o(k,k,i[4],k,k,k,k,k,k,k,k,11,k,k,k,k,1.35,!0,k,k,k,k,k,k,k,k),C.K,k,k)
 u=l.f?k:l.gcc1()
 t=A.br(C.ax,k,k,0,C.c,k,C.oD,k,new A.bc(A.p(16),C.a1),k,k,k)
-return A.cd(g,h,new A.an(C.a0,k,C.ac,C.t,A.a([f,v,A.bo(!0,A.lB(new B.e_A(),A.x(A.a([e,new A.C(D.bJi,A.x(A.a([s,C.P,i,C.ad,A.bS(l.f?C.vV:D.hc2,k,u,t)],r),C.al,k,C.e,C.j,0,C.p),k)],r),C.m,k,C.e,C.j,0,C.p),C.co,C.an9,k,k,new A.bp(0,1,y.X),y.i),!0,!1,C.af,!0,!0)],r),k),k,!1,!1,k,k)}}
-B.bm9.prototype={
+return A.cd(g,h,new A.an(C.a0,k,C.ac,C.t,A.a([f,v,A.bo(!0,A.lB(new B.e_A(),A.x(A.a([e,new A.C(D.bJi,A.x(A.a([s,C.P,i,C.ad,A.bS(l.f?C.vV:D.hc1,k,u,t)],r),C.al,k,C.e,C.j,0,C.p),k)],r),C.m,k,C.e,C.j,0,C.p),C.co,C.an9,k,k,new A.bp(0,1,y.X),y.i),!0,!1,C.af,!0,!0)],r),k),k,!1,!1,k,k)}}
+B.bm8.prototype={
 tS(d,e){var x,w,v,u=e.a.toUpperCase(),t=new A.f5(""),s=u.length,r=0
 for(;;){if(!(r<s&&r<6))break
 x=u[r]
@@ -4909,9 +4909,9 @@ if(w.b.test(x))t.a+=x}else{w=A.af("[A-Z]",!0,!1,!1,!1)
 if(w.b.test(x))t.a+=x}++r}s=t.a
 v=s.charCodeAt(0)==0?s:s
 return new A.bi(v,A.hy(C.bz,v.length),C.aN)}}
-B.WH.prototype={
-S(){return new B.aFS()}}
-B.aFS.prototype={
+B.WG.prototype={
+S(){return new B.aFR()}}
+B.aFR.prototype={
 a1(){var x,w,v,u=this
 u.a3()
 x=u.a
@@ -4956,15 +4956,15 @@ l=r.f
 l===$&&A.d()
 l=l.a.a
 x=6
-return A.b(B.a8Z(p,m,n,o,C.a.i(l).length===0?null:l),$async$afU)
+return A.b(B.a8Y(p,m,n,o,C.a.i(l).length===0?null:l),$async$afU)
 case 6:q=e
 p=r.c
 if(p==null){s=[1]
 x=4
-break}if(!q){p.L(y.q).f.T(D.fFw)
+break}if(!q){p.L(y.q).f.T(D.fFv)
 s=[1]
 x=4
-break}p.L(y.q).f.T(D.fE8)
+break}p.L(y.q).f.T(D.fE7)
 p=r.c
 p.toString
 A.a8(p,!1).P(!0)
@@ -4979,7 +4979,7 @@ break
 case 5:case 1:return A.h(v,w)
 case 2:return A.f(t.at(-1),w)}})
 return A.i($async$afU,w)},
-C(d){var x,w,v,u,t=this,s=null,r=A.Q(d).ax.a===C.H?C.wH:C.uA,q=A.ff(s,s,s,!0,!0,r,s,1,s,s,0,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,D.h4Q,s,s,s,1,s,!0),p=A.r(s,D.bBs,C.f,s,s,new A.q(s,s,s,A.p(22),s,E.IX,C.o),s,s,s,s,C.ag,s,s,s),o=t.d
+C(d){var x,w,v,u,t=this,s=null,r=A.Q(d).ax.a===C.H?C.wH:C.uA,q=A.ff(s,s,s,!0,!0,r,s,1,s,s,0,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,D.h4P,s,s,s,1,s,!0),p=A.r(s,D.bBs,C.f,s,s,new A.q(s,s,s,A.p(22),s,E.IX,C.o),s,s,s,s,C.ag,s,s,s),o=t.d
 o===$&&A.d()
 o=A.aQ(s,C.M,!1,s,!0,C.t,s,A.aS(),o,s,s,s,s,s,2,D.c8q,C.y,!0,s,!0,s,!1,s,C.am,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.ag,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.a8,s,C.as,s,s,s,s)
 x=t.e
@@ -4991,7 +4991,7 @@ w=A.aQ(s,C.M,!1,s,!0,C.t,s,A.aS(),w,s,s,s,s,s,2,D.c8z,C.y,!0,s,!0,s,!1,s,C.am,s,
 v=t.r?s:t.gcc2()
 u=A.br(C.ax,s,s,s,s,C.iV,s,s,s,s,s,s)
 return A.cd(q,r,A.cf(A.x(A.a([p,C.du,o,C.ad,x,C.ad,w,C.o6,A.bS(t.r?C.vV:C.b_n,s,v,u)],y.p),C.al,s,C.e,C.j,0,C.p),C.t,s,C.y,s,s,C.ag,s,s,C.ah),s,!1,!1,s,s)}}
-B.adT.prototype={}
+B.adS.prototype={}
 B.bz0.prototype={
 a6s(){var x=0,w=A.j(y.H),v,u=this,t,s,r
 var $async$a6s=A.e(function(d,e){if(d===1)return A.f(e,w)
@@ -5000,7 +5000,7 @@ if(r.gI(r)<=0){x=1
 break}t=u.c+"_rx_"+u.y
 s=new Uint8Array(A.c7(r.a8b()))
 x=3
-return A.b(B.SL(t,s),$async$a6s)
+return A.b(B.SK(t,s),$async$a6s)
 case 3:if(!e){$.am.$1("[doc share web recv] part write failed "+t)
 x=1
 break}u.w.push(t)
@@ -5008,11 +5008,11 @@ u.z=u.z+s.length;++u.y
 case 1:return A.h(v,w)}})
 return A.i($async$a6s,w)},
 gd4(){return this.a}}
-B.OR.prototype={
+B.OQ.prototype={
 a8(){return"NgmyDocShareQrMode."+this.b}}
-B.a04.prototype={
-S(){return new B.aBX(new A.aw(C.az,$.aA()),A.jJ(!0,null,!0,!0,null,null,!1))}}
-B.aBX.prototype={
+B.a03.prototype={
+S(){return new B.aBW(new A.aw(C.az,$.aA()),A.jJ(!0,null,!0,!0,null,null,!1))}}
+B.aBW.prototype={
 a1(){this.a3()
 $.aV.ry$.push(new B.dfp(this))},
 t(){var x=this.d
@@ -5025,29 +5025,29 @@ w.toString
 x=C.a.i(this.d.a.a)
 A.a8(w,!1).P(x)
 return null},
-C(d){var x=this,w=null,v=B.a3d(d),u=x.a.c,t=u?C.Cb:v.a[2],s=u?C.c:v.a[3],r=u?C.aR:v.a[4],q=u?C.wH:v.a[0],p=A.p(24),o=A.M(C.ax.j(0.35),C.r,1),n=y.V,m=A.a([new A.ad(0,C.I,C.ax.j(u?0.25:0.12),C.fQ,32)],n),l=A.r(w,D.c67,C.f,w,w,new A.q(w,w,w,A.p(18),A.a([new A.ad(0,C.I,C.ax.j(0.4),C.cH,16)],n),C.avy,C.o),w,56,w,w,w,w,w,56),k=A.c("Enter share code",w,w,w,w,w,w,A.o(w,w,s,w,w,w,w,w,w,w,w,20,w,w,C.u,w,w,!0,w,-0.3,w,w,w,w,w,w),C.K,w,w),j=A.c("Type the 5\u20136 character code shown under the sender's file.",w,w,w,w,w,w,A.o(w,w,r,w,w,w,w,w,w,w,w,13,w,w,w,w,1.45,!0,w,w,w,w,w,w,w,w),C.K,w,w),i=A.o(w,w,s,w,w,w,w,w,w,w,w,28,w,w,C.F,w,w,!0,w,8,w,w,w,w,w,w),h=A.a([new A.zS(A.af("[A-Za-z0-9]",!0,!1,!1,!1),!0,""),new B.byC()],y.E),g=A.o(w,w,r.j(0.45),w,w,w,w,w,w,w,w,28,w,w,C.Q,w,w,!0,w,8,w,w,w,w,w,w),f=v.a
+C(d){var x=this,w=null,v=B.a3c(d),u=x.a.c,t=u?C.Cb:v.a[2],s=u?C.c:v.a[3],r=u?C.aR:v.a[4],q=u?C.wH:v.a[0],p=A.p(24),o=A.M(C.ax.j(0.35),C.r,1),n=y.V,m=A.a([new A.ad(0,C.I,C.ax.j(u?0.25:0.12),C.fQ,32)],n),l=A.r(w,D.c67,C.f,w,w,new A.q(w,w,w,A.p(18),A.a([new A.ad(0,C.I,C.ax.j(0.4),C.cH,16)],n),C.avy,C.o),w,56,w,w,w,w,w,56),k=A.c("Enter share code",w,w,w,w,w,w,A.o(w,w,s,w,w,w,w,w,w,w,w,20,w,w,C.u,w,w,!0,w,-0.3,w,w,w,w,w,w),C.K,w,w),j=A.c("Type the 5\u20136 character code shown under the sender's file.",w,w,w,w,w,w,A.o(w,w,r,w,w,w,w,w,w,w,w,13,w,w,w,w,1.45,!0,w,w,w,w,w,w,w,w),C.K,w,w),i=A.o(w,w,s,w,w,w,w,w,w,w,w,28,w,w,C.F,w,w,!0,w,8,w,w,w,w,w,w),h=A.a([new A.zS(A.af("[A-Za-z0-9]",!0,!1,!1,!1),!0,""),new B.byC()],y.E),g=A.o(w,w,r.j(0.45),w,w,w,w,w,w,w,w,28,w,w,C.Q,w,w,!0,w,8,w,w,w,w,w,w),f=v.a
 i=A.aQ(!1,C.M,!1,w,!0,C.t,w,A.aS(),x.d,w,w,w,w,w,2,A.bC(w,w,w,C.HF,w,w,"",w,!0,new A.b8(4,A.p(16),new A.az(f[1],1,C.r,-1)),w,w,w,w,w,q,!0,w,w,w,w,new A.b8(4,A.p(16),D.b9b),w,w,w,w,w,w,w,w,g,"A3K9P2",w,w,w,w,w,w,w,w,w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.y,!0,w,!1,w,!1,x.e,C.am,w,w,h,w,w,w,w,6,w,1,w,w,!1,"\u2022",w,w,w,new B.dfn(x),w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,i,!0,C.K,w,C.nc,w,w,w,w)
 f=f[1]
 h=y.p
 return A.eX(w,C.L,new A.cV(E.Z9,new A.bQ(new A.q(t,w,o,p,m,w,C.o),C.bl,new A.C(C.HO,A.x(A.a([l,C.aO,k,C.P,j,C.ee,i,C.ee,A.B(A.a([A.E(A.ec(C.qe,new B.dfo(d),A.dq(w,w,w,w,w,w,w,w,w,s,w,w,C.cB,w,new A.bc(A.p(14),C.a1),new A.az(f,1,C.r,-1),w,w,w,w)),1),C.ar,A.E(new A.bQ(new A.q(w,w,w,A.p(14),A.a([new A.ad(0,C.I,C.ax.j(0.35),C.cZ,12)],n),M.RB,C.o),C.bl,A.aI(!1,C.a4,!0,w,A.aM(!1,A.p(14),!0,D.eHU,w,!0,w,w,w,w,w,w,w,w,w,w,w,x.gcc7(),w,w,w,w,w,w,w),C.f,C.L,0,w,w,w,w,w,C.aj),w),2)],h),C.m,w,C.e,C.j,0,w,w)],h),C.m,w,C.e,C.O,0,C.p),w),w),w),w,w,w,C.a2i,w,C.dh,w,w,w)}}
 B.byC.prototype={
 tS(d,e){return e.aGN(e.a.toUpperCase())}}
-B.WI.prototype={
-S(){return new B.aFT(A.a([],y.r),A.aT(y.N))},
+B.WH.prototype={
+S(){return new B.aFS(A.a([],y.r),A.aT(y.N))},
 gd4(){return this.c}}
-B.aFT.prototype={
+B.aFS.prototype={
 a1(){var x=this
 x.a3()
 x.uO()
 x.w=A.dD(C.lh,new B.e_n(x))},
 t(){var x=this.w
 if(x!=null)x.a5(0)
-B.WR()
+B.WQ()
 this.a4()},
 a2v(){var x=0,w=A.j(y.H),v,u=this,t,s
 var $async$a2v=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.OQ(u.a.c),$async$a2v)
+return A.b(B.OP(u.a.c),$async$a2v)
 case 3:t=e
 if(u.c==null||t<=0){x=1
 break}s=B
@@ -5060,7 +5060,7 @@ return A.i($async$a2v,w)},
 uO(){var x=0,w=A.j(y.H),v,u=this,t,s
 var $async$uO=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.OQ(u.a.c),$async$uO)
+return A.b(B.OP(u.a.c),$async$uO)
 case 3:t=e
 x=4
 return A.b(B.Bv(u.a.c),$async$uO)
@@ -5082,7 +5082,7 @@ q=r.w
 x=C.a.i(q==null?"":q).length===0?6:7
 break
 case 6:x=8
-return A.b(B.a93(r,u.a.c),$async$OR)
+return A.b(B.a92(r,u.a.c),$async$OR)
 case 8:p=f
 if(u.c==null){x=1
 break}new B.dZk(u,r,p).$0()
@@ -5092,7 +5092,7 @@ q=C.a.i(q==null?"":q).length===0}else q=!1
 x=q?9:10
 break
 case 9:x=11
-return A.b(B.WP(r,u.a.c),$async$OR)
+return A.b(B.WO(r,u.a.c),$async$OR)
 case 11:if(u.c==null){x=1
 break}case 10:case 4:d.length===t||(0,A.H)(d),++s
 x=3
@@ -5112,7 +5112,7 @@ r=C.a.i(s==null?"":s)
 x=r.length===0?3:4
 break
 case 3:x=5
-return A.b(B.a93(d,u.a.c),$async$Ph)
+return A.b(B.a92(d,u.a.c),$async$Ph)
 case 5:t=f
 if(u.c==null){x=1
 break}u.l(new B.dZq(u,d,t))
@@ -5194,7 +5194,7 @@ return A.i($async$Jm,w)},
 a1x(){var x=0,w=A.j(y.H),v,u=this,t,s,r,q,p
 var $async$a1x=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:x=3
-return A.b(B.arK(u.a.c),$async$a1x)
+return A.b(B.arJ(u.a.c),$async$a1x)
 case 3:p=e
 if(u.c==null){x=1
 break}if(p==null){u.iC("No organization portal found.")
@@ -5219,7 +5219,7 @@ for(;;)switch(x){case 0:if(u.gaYx()){x=1
 break}t=0
 case 3:if(!(t<d)){x=5
 break}x=6
-return A.b(B.arH(u.a.c),$async$a2G)
+return A.b(B.arG(u.a.c),$async$a2G)
 case 6:case 4:++t
 x=3
 break
@@ -5332,7 +5332,7 @@ cAE(d){var x=0,w=A.j(y.H),v,u=this,t,s,r
 var $async$ak0=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:r=u.c
 r.toString
-t=B.a3d(r)
+t=B.a3c(r)
 r=u.c
 r.toString
 x=3
@@ -5376,7 +5376,7 @@ for(;;)switch(x){case 0:x=3
 return A.b(B.hL0(d,!1),$async$aiB)
 case 3:s=f
 r=s==null
-q=B.a90(r?"":s)
+q=B.a9_(r?"":s)
 if(q==null){t=C.a.i(r?"":s).length!==0
 r=t}else r=!1
 if(r)u.iC("Enter a valid 5\u20136 character code.")
@@ -5540,7 +5540,7 @@ akd(){var x=0,w=A.j(y.H),v,u=this,t,s,r
 var $async$akd=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:r=u.c
 r.toString
-t=B.a3d(r)
+t=B.a3c(r)
 r=u.c
 r.toString
 x=3
@@ -5557,7 +5557,7 @@ if(C.a.Z(x,"video/")||d.n1(D.n6))return C.rc
 if(C.a.Z(x,"image/")||d.n1(D.TI))return C.xe
 if(C.a.q(x,"pdf"))return S.IC
 return D.asp},
-C(d){var x,w,v=this,u=null,t=B.a3d(d),s=t.a,r=s[0],q=s[3],p=A.aK(u,u,u,u,C.a54,u,u,u,new B.e_i(d),u,u,u,u,u,u),o=y.p,n=A.a([],o)
+C(d){var x,w,v=this,u=null,t=B.a3c(d),s=t.a,r=s[0],q=s[3],p=A.aK(u,u,u,u,C.a54,u,u,u,new B.e_i(d),u,u,u,u,u,u),o=y.p,n=A.a([],o)
 if(v.a.w)n.push(A.aK(u,u,u,u,D.c1Z,u,u,u,v.e?u:v.gckb(),u,u,u,u,"Organization settings",u))
 x=v.d.length
 if(x!==0){w=v.e?u:v.gcyb()
@@ -5574,13 +5574,13 @@ if(v.f!=null)x.push(A.kn(s[1].j(0.5),u,C.ax,2.5,u,u,u))
 if(v.d.length!==0){s=v.r.a
 s=s===0?"Share QR":"QR ("+s+")"
 w=v.e
-s=A.E(new B.aBU(C.jE,s,!0,t,w?u:v.gcB6(),u),1)
-x.push(new A.C(C.aoj,A.lB(new B.e_l(),A.B(A.a([s,C.ar,A.E(new B.aBU(C.tr,"Export",!1,t,w?u:v.gbTk(),u),1)],o),C.m,u,C.e,C.j,0,u,u),C.co,C.iz,u,u,new A.bp(0,1,y.X),y.i),u))}s=v.d.length
-if(s===0)s=new B.bgF(t,v.e?u:v.gb59(),u)
+s=A.E(new B.aBT(C.jE,s,!0,t,w?u:v.gcB6(),u),1)
+x.push(new A.C(C.aoj,A.lB(new B.e_l(),A.B(A.a([s,C.ar,A.E(new B.aBT(C.tr,"Export",!1,t,w?u:v.gbTk(),u),1)],o),C.m,u,C.e,C.j,0,u,u),C.co,C.iz,u,u,new A.bp(0,1,y.X),y.i),u))}s=v.d.length
+if(s===0)s=new B.bgE(t,v.e?u:v.gb59(),u)
 else s=A.ko(!0,u,u,new B.e_m(v,t),s,u,D.bHU,u,u,!1,!1)
 x.push(A.E(s,1))
 return A.cd(q,r,new A.an(C.a0,u,C.ac,C.t,A.a([p,n,A.x(x,C.m,u,C.e,C.j,0,C.p)],o),u),u,!1,!1,u,u)}}
-B.aBU.prototype={
+B.aBT.prototype={
 C(d){var x,w,v,u=this,t=null,s=A.p(16)
 if(u.e){x=A.br(C.ax,t,t,0,C.c,t,C.tj,t,new A.bc(s,C.a1),t,t,t)
 return A.dp(A.W(u.c,t,t,t,t,18),t,A.c(u.d,t,t,t,t,t,t,C.cm,t,t,t),u.r,x)}x=u.f.a
@@ -5588,10 +5588,10 @@ w=x[3]
 v=x[1]
 v=A.dq(t,t,x[2].j(0.7),t,t,t,t,t,t,w,t,t,C.tj,t,new A.bc(s,C.a1),new A.az(v,1,C.r,-1),t,t,t,t)
 return A.eh(A.W(u.c,t,t,t,t,18),t,A.c(u.d,t,t,t,t,t,t,C.fd,t,t,t),u.r,v)}}
-B.bgF.prototype={
+B.bgE.prototype={
 C(d){var x=null,w=y.X,v=this.c.a,u=A.a([v[5].j(0.22),C.ax.j(0.16)],y.O),t=A.M(v[5].j(0.35),C.r,1),s=y.i
-return A.at(A.lB(new B.dfl(),new A.C(E.a2j,A.x(A.a([A.lB(new B.dfm(),A.r(x,A.W(C.zL,v[5],x,x,x,36),C.f,x,x,new A.q(x,x,t,x,x,new A.ab(C.aC,C.aH,C.x,u,x,x),C.a6),x,88,x,x,x,x,x,88),C.ej,C.hN,x,x,new A.bp(0.86,1,w),s),C.ee,A.c("Your Doc Share is empty",x,x,x,x,x,x,A.o(x,x,v[3],x,x,x,x,x,x,x,x,20,x,x,C.u,x,x,!0,x,-0.2,x,x,x,x,x,x),C.K,x,x),C.Y,A.c("Add photos, videos, or documents \u2014 then share with a QR or Send to their Code.",x,x,x,x,x,x,A.o(x,x,v[4],x,x,x,x,x,x,x,x,14,x,x,x,x,1.5,!0,x,x,x,x,x,x,x,x),C.K,x,x),C.ee,A.dp(C.oM,x,D.hhj,this.d,A.br(C.ax,x,x,x,C.c,x,Y.a2f,x,new A.bc(A.p(16),C.a1),x,x,x))],y.p),C.m,x,C.e,C.O,0,C.p),x),C.co,C.Hr,x,x,new A.bp(0,1,w),s),x,x,x)}}
-B.aec.prototype={
+return A.at(A.lB(new B.dfl(),new A.C(E.a2j,A.x(A.a([A.lB(new B.dfm(),A.r(x,A.W(C.zL,v[5],x,x,x,36),C.f,x,x,new A.q(x,x,t,x,x,new A.ab(C.aC,C.aH,C.x,u,x,x),C.a6),x,88,x,x,x,x,x,88),C.ej,C.hN,x,x,new A.bp(0.86,1,w),s),C.ee,A.c("Your Doc Share is empty",x,x,x,x,x,x,A.o(x,x,v[3],x,x,x,x,x,x,x,x,20,x,x,C.u,x,x,!0,x,-0.2,x,x,x,x,x,x),C.K,x,x),C.Y,A.c("Add photos, videos, or documents \u2014 then share with a QR or Send to their Code.",x,x,x,x,x,x,A.o(x,x,v[4],x,x,x,x,x,x,x,x,14,x,x,x,x,1.5,!0,x,x,x,x,x,x,x,x),C.K,x,x),C.ee,A.dp(C.oM,x,D.hhi,this.d,A.br(C.ax,x,x,x,C.c,x,Y.a2f,x,new A.bc(A.p(16),C.a1),x,x,x))],y.p),C.m,x,C.e,C.O,0,C.p),x),C.co,C.Hr,x,x,new A.bp(0,1,w),s),x,x,x)}}
+B.aeb.prototype={
 C(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=null,i=k.d,h=i.w,g=C.a.i(h==null?"":h).toUpperCase()
 h=A.dG(0,0,0,380+C.n.D(k.c*45,0,360),0,0)
 x=k.f.a
@@ -5622,10 +5622,10 @@ if(!(!o||i.n1(D.n6)))l.push(A.hat(C.ax,!1,j,j,j,!1,j,j,new B.dfI(k),j,j,new A.bc
 x=A.W(C.pN,x[4],j,j,j,j)
 l.push(A.aK(j,j,j,j,x,j,j,j,k.r?j:k.Q,j,j,j,j,"Options",C.cy))
 return A.lB(new B.dfJ(),new A.C(C.ed,A.aI(!1,C.a4,!0,j,A.aM(!1,r,!0,new A.C(C.anL,A.B(l,C.m,j,C.e,C.j,0,j,j),j),j,!0,j,j,j,j,j,j,j,j,j,j,k.y,k.x,j,j,j,j,j,j,j),C.f,w,0,j,j,new A.bc(v,new A.az(t,s,C.r,-1)),j,j,C.aj),j),C.co,h,new A.b7("docshare_row_"+i.a,y.aw),j,new A.bp(0,1,y.X),y.i)}}
-B.a06.prototype={
-S(){return new B.aBZ()},
+B.a05.prototype={
+S(){return new B.aBY()},
 gd4(){return this.c}}
-B.aBZ.prototype={
+B.aBY.prototype={
 a1(){this.a3()
 this.z8()},
 t(){B.i_F(this.e)
@@ -5677,13 +5677,13 @@ return A.b(B.tb(t.c,t.d),$async$a3J)
 case 5:q=e
 case 4:if(q==null||q.length===0){t=u.c
 if(t==null){x=1
-break}t.L(y.q).f.T(D.fCx)
+break}t.L(y.q).f.T(D.fCw)
 x=1
 break}t=u.a.d
 s=t.b
 t=t.c
 x=6
-return A.b(A.ajG(q,s,t.length===0?"image/jpeg":t,null,s),$async$a3J)
+return A.b(A.ajF(q,s,t.length===0?"image/jpeg":t,null,s),$async$a3J)
 case 6:r=e
 t=u.c
 if(t==null){x=1
@@ -5695,7 +5695,7 @@ if(u!=null&&u.length!==0)x=A.kG(u,C.A,v,new B.dfD(w,t),C.h5,C.dP,!0,v,v,v,v)
 else if(t!=null&&!C.aG.gar(t))x=A.hb(t,C.A,v,new B.dfE(w),C.h5,C.dP,!0,v,!1,v,v)
 else return C.bL
 return A.wv(C.af,x,!0,4,0.5,v)},
-C(d){var x,w,v=this,u=null,t=B.a3d(d).a,s=t[0],r=t[3],q=A.c(v.a.d.b,u,u,u,u,u,u,A.o(u,u,r,u,u,u,u,u,u,u,u,15,u,u,C.F,u,u,!0,u,u,u,u,u,u,u,u),u,u,u),p=y.p,o=A.a([],p)
+C(d){var x,w,v=this,u=null,t=B.a3c(d).a,s=t[0],r=t[3],q=A.c(v.a.d.b,u,u,u,u,u,u,A.o(u,u,r,u,u,u,u,u,u,u,u,15,u,u,C.F,u,u,!0,u,u,u,u,u,u,u,u),u,u,u),p=y.p,o=A.a([],p)
 if(v.d!=null||v.e!=null)o.push(A.aK(u,u,u,u,C.DP,u,u,u,v.gb8Q(),u,u,u,u,"Share / save",u))
 r=A.ff(o,u,u,!0,!0,s,u,1,u,u,0,!1,u,!1,r,u,u,u,!0,u,u,u,u,u,q,u,u,u,1,u,!0)
 if(v.f)t=C.G8
@@ -5705,12 +5705,12 @@ else if(v.w){q=v.a.d
 x=q.c.toLowerCase()
 w=q.b.toLowerCase()
 q=C.a.q(x,"heic")||C.a.q(x,"heif")||C.a.c9(w,".heic")||C.a.c9(w,".heif")?"This HEIC/HEIF photo cannot be previewed here. Use Share to open it in Photos or AirDrop it.":"Could not display this image in-app. Use Share to open or save it on your device."
-p=new A.C(C.eC,A.x(A.a([A.c(q,u,u,u,u,u,u,A.o(u,u,t[4],u,u,u,u,u,u,u,u,u,u,u,u,u,1.4,!0,u,u,u,u,u,u,u,u),C.K,u,u),C.aO,A.dp(C.DP,u,D.h0_,v.gb8Q(),A.br(C.ax,u,u,u,u,u,u,u,u,u,u,u))],p),C.m,u,C.e,C.O,0,C.p),u)
+p=new A.C(C.eC,A.x(A.a([A.c(q,u,u,u,u,u,u,A.o(u,u,t[4],u,u,u,u,u,u,u,u,u,u,u,u,u,1.4,!0,u,u,u,u,u,u,u,u),C.K,u,u),C.aO,A.dp(C.DP,u,D.h_Z,v.gb8Q(),A.br(C.ax,u,u,u,u,u,u,u,u,u,u,u))],p),C.m,u,C.e,C.O,0,C.p),u)
 t=p}else t=v.c2D()}return A.cd(r,s,A.at(t,u,u,u),u,!1,!1,u,u)}}
-B.a03.prototype={
-S(){return new B.aBW(A.a5e(),C.bC,C.bC)},
+B.a02.prototype={
+S(){return new B.aBV(A.a5d(),C.bC,C.bC)},
 gd4(){return this.c}}
-B.aBW.prototype={
+B.aBV.prototype={
 a1(){var x,w,v=this
 v.a3()
 x=v.d
@@ -5734,7 +5734,7 @@ if(s.c==null){x=1
 break}if(r==null||r.length===0){s.l(new B.dfb(s))
 x=1
 break}x=8
-return A.b(s.d.u4(0,new A.a5u(r,s.a.d.c)),$async$z8)
+return A.b(s.d.u4(0,new A.a5t(r,s.a.d.c)),$async$z8)
 case 8:if(s.c==null){x=1
 break}s.l(new B.dfc(s))
 u=2
@@ -5769,7 +5769,7 @@ aWn(d){var x=d.a
 return C.a.b4(C.n.v(C.n.aq(x,6e7)%60),2,"0")+":"+C.a.b4(C.n.v(C.n.aq(x,1e6)%60),2,"0")},
 t(){this.d.t()
 this.a4()},
-C(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=B.a3d(d),m=C.n.aq(p.x.a,1000)
+C(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=B.a3c(d),m=C.n.aq(p.x.a,1000)
 m=m>0?m:1
 x=n.a
 w=x[0]
@@ -5785,10 +5785,10 @@ s=A.br(C.ax,o,o,o,o,D.fyZ,o,o,o,o,o,o)
 r=p.f
 q=A.W(r?K.vb:C.fP,o,o,o,o,o)
 x=A.x(A.a([u,C.lU,t,x,C.du,A.dp(q,o,A.c(r?"Pause":"Play",o,o,o,o,o,o,o,o,o,o),p.gcc9(),s)],y.p),C.m,o,C.e,C.O,0,C.p)}}return A.cd(v,w,A.at(new A.C(C.pA,x,o),o,o,o),o,!1,!1,o,o)}}
-B.R7.prototype={
-S(){return new B.aC1()},
+B.R6.prototype={
+S(){return new B.aC0()},
 gd4(){return this.c}}
-B.aC1.prototype={
+B.aC0.prototype={
 a1(){this.a3()
 this.R1()},
 R1(){var x=0,w=A.j(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m
@@ -5841,27 +5841,27 @@ afX(){var x=0,w=A.j(y.H),v=this,u,t
 var $async$afX=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:u=v.a
 x=2
-return A.b(B.b2b(u.c,u.d),$async$afX)
+return A.b(B.b2a(u.c,u.d),$async$afX)
 case 2:t=e
 u=v.c
 if(u!=null)u.L(y.q).f.T(A.b6(null,null,null,null,null,C.t,null,A.c(t,null,null,null,null,null,null,null,null,null,null),null,C.Z,null,null,null,null,null,null,null,null,null,null))
 return A.h(null,w)}})
 return A.i($async$afX,w)},
-C(d){var x,w,v,u=this,t=null,s=B.a3d(d).a,r=s[0],q=s[3],p=A.c(u.a.d.b,t,t,t,t,t,t,A.o(t,t,q,t,t,t,t,t,t,t,t,15,t,t,C.F,t,t,!0,t,t,t,t,t,t,t,t),t,t,t),o=y.p
-p=A.ff(A.a([A.aK(t,t,t,t,C.nW,t,t,t,u.gcc3(),t,t,t,t,"Download",t)],o),t,t,!0,!0,r,t,1,t,t,0,!1,t,!1,q,new A.ik(t,t,t,t,t,q,t,t,t),t,t,!0,t,t,t,t,t,p,t,t,t,1,t,!0)
+C(d){var x,w,v,u=this,t=null,s=B.a3c(d).a,r=s[0],q=s[3],p=A.c(u.a.d.b,t,t,t,t,t,t,A.o(t,t,q,t,t,t,t,t,t,t,t,15,t,t,C.F,t,t,!0,t,t,t,t,t,t,t,t),t,t,t),o=y.p
+p=A.ff(A.a([A.aK(t,t,t,t,C.nW,t,t,t,u.gcc3(),t,t,t,t,"Download",t)],o),t,t,!0,!0,r,t,1,t,t,0,!1,t,!1,q,new A.il(t,t,t,t,t,q,t,t,t),t,t,!0,t,t,t,t,t,p,t,t,t,1,t,!0)
 if(u.f)s=C.G8
 else{q=u.r
 if(q!=null)s=new A.C(C.eC,A.c(q,t,t,t,t,t,t,A.o(t,t,s[4],t,t,t,t,t,t,t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t),C.K,t,t),t)
 else{s=u.d
 if(s!=null&&s.a.ax){q=s.a
-x=J.ak2(q)
+x=J.ak1(q)
 q=q.f
 w=q?0:0.85
 v=A.p(50)
 s=new A.h7(x,new A.an(C.A,t,C.ac,C.t,A.a([new A.AZ(s,t),A.ax(t,A.xF(A.r(t,A.W(q?K.vb:C.fP,C.c,t,t,t,48),C.f,t,t,new A.q(C.ba,t,t,v,t,t,C.o),t,t,t,t,C.bR,t,t,t),C.b4,C.a4,w),C.y,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,new B.dg2(u),t,t,t,t,t,t,!1,C.a3)],o),t),t)}else s=C.bL}}return A.cd(p,r,A.at(s,t,t,t),t,!1,!1,t,t)}}
-B.a08.prototype={
-S(){return new B.aC_(new A.cA(null,y.A))}}
-B.aC_.prototype={
+B.a07.prototype={
+S(){return new B.aBZ(new A.cA(null,y.A))}}
+B.aBZ.prototype={
 gcKo(){var x,w,v=this.a
 if(v.e!==D.V0)return null
 x=C.a.i(v.c)
@@ -5893,7 +5893,7 @@ cpE(d){var x=0,w=A.j(y.H),v,u=this,t,s
 var $async$S8=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:if(u.c==null){x=1
 break}x=3
-return A.b(B.arP(d),$async$S8)
+return A.b(B.arO(d),$async$S8)
 case 3:t=f
 x=4
 return A.b(B.cgr(d),$async$S8)
@@ -5930,7 +5930,7 @@ case 4:return this.w?"Video is ready. Receiver scans with Doc Share \u2192 Scan 
 a3s(){var x=0,w=A.j(y.H),v,u=this,t,s
 var $async$a3s=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:if(!A.HI()){t=u.c
-if(t!=null)t.L(y.q).f.T(D.fFF)
+if(t!=null)t.L(y.q).f.T(D.fFE)
 x=1
 break}t=u.c
 t.toString
@@ -5959,7 +5959,7 @@ bMQ(d){var x=0,w=A.j(y.H),v=this
 var $async$afV=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=2
 return A.b(A.h1(new A.fS(v.a.c)),$async$afV)
-case 2:if(d.e!=null)d.L(y.q).f.T(D.fD1)
+case 2:if(d.e!=null)d.L(y.q).f.T(D.fD0)
 return A.h(null,w)}})
 return A.i($async$afV,w)},
 a3m(d){return this.cwJ(d)},
@@ -5967,7 +5967,7 @@ cwJ(d){var x=0,w=A.j(y.H),v,u=2,t=[],s=this,r,q,p,o,n
 var $async$a3m=A.e(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:u=4
 x=7
-return A.b(B.aqG(s.d,4),$async$a3m)
+return A.b(B.aqF(s.d,4),$async$a3m)
 case 7:r=f
 if(r==null||r.length===0){x=1
 break}x=8
@@ -6002,18 +6002,18 @@ for(;;)switch(x){case 0:t=u.gaZM()
 if(t==null){x=1
 break}x=3
 return A.b(A.h1(new A.fS(C.a.Z(t,"http")?t:"N2|"+t)),$async$aby)
-case 3:if(d.e!=null)d.L(y.q).f.T(D.fEG)
+case 3:if(d.e!=null)d.L(y.q).f.T(D.fEF)
 case 1:return A.h(v,w)}})
 return A.i($async$aby,w)},
 afW(){var x=0,w=A.j(y.H),v=this,u
 var $async$afW=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:x=2
-return A.b(B.WR(),$async$afW)
+return A.b(B.WQ(),$async$afW)
 case 2:u=v.c
 if(u!=null)A.a8(u,!1).P(null)
 return A.h(null,w)}})
 return A.i($async$afW,w)},
-C(d){var x,w,v,u,t,s,r,q,p,o,n,m=this,l=null,k="Keep screen open",j=B.a3d(d),i=m.a,h=i.c
+C(d){var x,w,v,u,t,s,r,q,p,o,n,m=this,l=null,k="Keep screen open",j=B.a3c(d),i=m.a,h=i.c
 if(h.length>48)h=C.a.aw(h,0,44)+"\u2026"
 i=i.e
 i=i!==D.K6&&i!==D.V0&&i!==D.AN
@@ -6036,7 +6036,7 @@ q.push(A.c(m.gcc4(),l,l,l,l,l,l,A.o(l,l,x[4],l,l,l,l,l,l,l,l,12,l,l,l,l,1.45,!0,
 t=m.a.f
 o=t.length
 if(o!==0){t=o===1?"Type-in code: "+C.d.gH(t):"Type-in codes: "+C.d.aJ(t,", ")
-C.d.u(q,A.a([C.Y,A.c(t,l,l,l,l,l,l,A.o(l,l,x[4],l,l,l,l,l,l,l,l,11,l,l,C.Q,l,l,!0,l,l,l,l,l,l,l,l),C.K,l,l),A.iB(D.c7u,D.h9o,new B.dfN(m,d),l)],p))}if(m.a.e===D.K6&&m.gaZM()!=null)C.d.u(q,A.a([C.Y,A.c("Code: "+h,l,l,l,l,l,l,A.o(l,l,x[4],l,l,l,l,l,l,l,l,11,l,l,C.a7,l,l,!0,l,l,l,l,l,l,l,l),C.K,l,l),A.iB(D.c42,D.h6c,new B.dfO(m,d),l)],p))
+C.d.u(q,A.a([C.Y,A.c(t,l,l,l,l,l,l,A.o(l,l,x[4],l,l,l,l,l,l,l,l,11,l,l,C.Q,l,l,!0,l,l,l,l,l,l,l,l),C.K,l,l),A.iC(D.c7u,D.h9n,new B.dfN(m,d),l)],p))}if(m.a.e===D.K6&&m.gaZM()!=null)C.d.u(q,A.a([C.Y,A.c("Code: "+h,l,l,l,l,l,l,A.o(l,l,x[4],l,l,l,l,l,l,l,l,11,l,l,C.a7,l,l,!0,l,l,l,l,l,l,l,l),C.K,l,l),A.iC(D.c42,D.h6b,new B.dfO(m,d),l)],p))
 if(m.a.e===D.AN){x=(m.w?C.dZ:C.ax).j(0.12)
 t=A.p(20)
 o=m.w?"Ready to receive":"Uploading "+C.h.a7(C.h.D(m.x*100,0,99),0)+"%"
@@ -6044,14 +6044,14 @@ C.d.u(q,A.a([C.P,A.r(l,A.c(o,l,l,l,l,l,l,A.o(l,l,m.w?C.Ge:C.ax,l,l,l,l,l,l,l,l,1
 t=A.p(20)
 o=m.r
 n=o?"Connected \u2014 sending\u2026":k
-C.d.u(q,A.a([C.P,A.r(l,A.c(n,l,l,l,l,l,l,A.o(l,l,o?C.Ge:C.ax,l,l,l,l,l,l,l,l,12,l,l,C.F,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),C.f,l,l,new A.q(x,l,l,t,l,l,C.o),l,l,l,l,C.mi,l,l,l),C.ad,A.dp(D.c_E,l,D.hcm,m.gcx6(),A.br(C.ax,l,l,l,l,l,l,l,l,l,l,l))],p))}return A.pT(i,A.cd(v,w,new A.C(C.ag,A.x(A.a([A.E(A.r(l,A.x(q,C.m,l,C.bb,C.j,0,C.p),C.f,l,l,new A.q(u,l,r,s,l,l,C.o),l,l,l,l,C.ag,l,l,1/0),1),C.ad,A.B(A.a([A.E(A.eh(I.DN,l,C.Xo,new B.dfP(m,d),l),1),C.ar,A.E(A.dp(C.A7,l,C.ade,new B.dfQ(m,d),A.br(C.ax,l,l,l,l,l,l,l,l,l,l,l)),1)],p),C.m,l,C.e,C.j,0,l,l),C.P,new A.a6(1/0,l,A.bS(T.Fq,l,m.gb1V(),A.br(C.bk,l,l,l,l,C.iV,l,l,l,l,l,l)),l)],p),C.m,l,C.e,C.j,0,C.p),l),l,!1,!1,l,l),new B.dfR(),y.C)}}
-B.aea.prototype={
+C.d.u(q,A.a([C.P,A.r(l,A.c(n,l,l,l,l,l,l,A.o(l,l,o?C.Ge:C.ax,l,l,l,l,l,l,l,l,12,l,l,C.F,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),C.f,l,l,new A.q(x,l,l,t,l,l,C.o),l,l,l,l,C.mi,l,l,l),C.ad,A.dp(D.c_E,l,D.hcl,m.gcx6(),A.br(C.ax,l,l,l,l,l,l,l,l,l,l,l))],p))}return A.pT(i,A.cd(v,w,new A.C(C.ag,A.x(A.a([A.E(A.r(l,A.x(q,C.m,l,C.bb,C.j,0,C.p),C.f,l,l,new A.q(u,l,r,s,l,l,C.o),l,l,l,l,C.ag,l,l,1/0),1),C.ad,A.B(A.a([A.E(A.eh(I.DN,l,C.Xo,new B.dfP(m,d),l),1),C.ar,A.E(A.dp(C.A7,l,C.ade,new B.dfQ(m,d),A.br(C.ax,l,l,l,l,l,l,l,l,l,l,l)),1)],p),C.m,l,C.e,C.j,0,l,l),C.P,new A.a6(1/0,l,A.bS(T.Fq,l,m.gb1V(),A.br(C.bk,l,l,l,l,C.iV,l,l,l,l,l,l)),l)],p),C.m,l,C.e,C.j,0,C.p),l),l,!1,!1,l,l),new B.dfR(),y.C)}}
+B.ae9.prototype={
 C(d){var x=null,w=A.c('Sender taps "Scan receiver answer QR" and points at this code.',x,x,x,x,x,x,A.o(x,x,C.c.j(0.7),x,x,x,x,x,x,x,x,12,x,x,x,x,1.4,!0,x,x,x,x,x,x,x,x),C.K,x,x),v=A.p(16),u=y.p
 v=A.cf(A.x(A.a([w,C.aO,A.r(x,A.r2(x,x,!1,this.c,x,!0,!0,x,!1,C.c),C.f,x,x,new A.q(C.c,x,x,v,x,x,C.o),x,x,x,x,C.bH,x,x,x)],u),C.m,x,C.e,C.O,0,C.p),C.t,x,C.y,x,x,x,x,x,C.ah)
-return A.es(A.a([A.bS(C.Bp,x,new B.dfa(d),x)],u),x,x,C.nq,v,x,x,x,x,D.fZZ,x)}}
-B.a02.prototype={
-S(){return new B.aBV(A.Cq(C.CE,C.pg,C.xA))}}
-B.aBV.prototype={
+return A.es(A.a([A.bS(C.Bp,x,new B.dfa(d),x)],u),x,x,C.nq,v,x,x,x,x,D.fZY,x)}}
+B.a01.prototype={
+S(){return new B.aBU(A.Cq(C.CE,C.pg,C.xA))}}
+B.aBU.prototype={
 t(){this.d.t()
 this.a4()},
 azM(d){var x,w,v,u,t
@@ -6065,24 +6065,24 @@ x.toString
 A.a8(x,!1).P(t)
 return}}},
 C(d){var x=null
-return A.cd(A.ff(x,x,x,!0,!0,C.w,x,1,x,x,x,!1,x,!1,C.c,x,x,x,!0,x,x,x,x,x,D.h6I,x,x,x,1,x,!0),C.w,A.Cp(this.d,C.c1,this.gazL()),x,!1,!1,x,x)}}
-B.a09.prototype={
-S(){return new B.aC0(A.Cq(C.CE,C.pg,C.xA))},
+return A.cd(A.ff(x,x,x,!0,!0,C.w,x,1,x,x,x,!1,x,!1,C.c,x,x,x,!0,x,x,x,x,x,D.h6H,x,x,x,1,x,!0),C.w,A.Cp(this.d,C.c1,this.gazL()),x,!1,!1,x,x)}}
+B.a08.prototype={
+S(){return new B.aC_(A.Cq(C.CE,C.pg,C.xA))},
 gd4(){return this.c}}
-B.aC0.prototype={
+B.aC_.prototype={
 c3F(d){var x=C.a.i(d)
 if(x.length===0)return!1
 return C.a.Z(x,"NGMYDOCSYNC")||C.a.Z(x,"N2|")||C.a.Z(x,"http://")||C.a.q(x,"ngmyDocShareBundle")},
 ahZ(){var x=0,w=A.j(y.H),v,u=this,t,s,r
 var $async$ahZ=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:x=3
-return A.b(A.Na("text/plain"),$async$ahZ)
+return A.b(A.N9("text/plain"),$async$ahZ)
 case 3:r=e
 if(r==null)t=null
 else{s=C.a.i(r.a)
 t=s}if(t==null)t=""
 if(t.length===0){s=u.c
-if(s!=null)s.L(y.q).f.T(D.fFA)
+if(s!=null)s.L(y.q).f.T(D.fFz)
 x=1
 break}s=u.c
 if(s!=null)A.a8(s,!1).P(t)
@@ -6096,11 +6096,11 @@ x=3
 return A.b(B.hL0(p,!0),$async$aco)
 case 3:t=e
 p=t==null
-s=B.a90(p?"":t)
+s=B.a9_(p?"":t)
 if(s==null){r=u.c
 if(r!=null){q=C.a.i(p?"":t).length!==0
 p=q}else p=!1
-if(p)r.L(y.q).f.T(D.fC7)
+if(p)r.L(y.q).f.T(D.fC6)
 x=1
 break}p=u.c
 if(p!=null)A.a8(p,!1).P(s)
@@ -6120,11 +6120,11 @@ x.toString
 A.a8(x,!1).P(t)
 return}},
 C(d){var x,w=this,v=null,u=A.aK(v,v,v,v,F.atR,v,v,v,w.gbSO(),v,v,v,v,"Enter QR share code",v),t=A.aK(v,v,v,v,F.a51,v,v,v,w.gcn7(),v,v,v,v,"Paste Wi\u2011Fi link",v),s=y.p
-t=A.ff(A.a([u,t,A.aK(v,v,v,v,A.W(w.f?C.r5:R.QI,v,v,v,v,v),v,v,v,new B.dfV(w),v,v,v,v,v,v)],s),v,v,!0,!0,C.w,v,1,v,v,v,!1,v,!1,C.c,v,v,v,!0,v,v,v,v,v,D.hdh,v,v,v,1,v,!0)
+t=A.ff(A.a([u,t,A.aK(v,v,v,v,A.W(w.f?C.r5:R.QI,v,v,v,v,v),v,v,v,new B.dfV(w),v,v,v,v,v,v)],s),v,v,!0,!0,C.w,v,1,v,v,v,!1,v,!1,C.c,v,v,v,!0,v,v,v,v,v,D.hdg,v,v,v,1,v,!0)
 u=A.Cp(w.d,C.c1,w.gazL())
 x=A.p(20)
 return A.cd(t,C.w,new A.an(C.a0,v,C.ac,C.t,A.a([u,A.at(A.r(v,v,C.f,v,v,new A.q(v,v,A.M(C.bk,C.r,4),x,v,v,C.o),v,300,v,v,v,v,v,300),v,v,v),D.eOe],s),v),v,!1,!1,v,v)}}
-B.bgG.prototype={
+B.bgF.prototype={
 C(d){var x,w,v,u,t,s=this,r=null,q=s.x
 if(q)x=C.pt
 else x=s.w?C.ax:s.f.a[3].j(0.85)
@@ -6137,22 +6137,22 @@ t=A.a([A.c(s.d,r,r,r,r,r,r,A.o(r,r,q?C.pt:s.f.a[3],r,r,r,r,r,r,r,r,14,r,r,C.F,r,
 q=s.e
 if(q!=null)t.push(A.c(q,r,r,r,r,r,r,A.o(r,r,s.f.a[4],r,r,r,r,r,r,r,r,11,r,r,r,r,1.3,!0,r,r,r,r,r,r,r,r),r,r,r))
 return A.aI(!1,C.a4,!0,r,A.aM(!1,w,!0,new A.C(C.a2p,A.B(A.a([u,C.bc,A.E(A.x(t,C.B,r,C.e,C.j,0,C.p),1),A.W(C.eT,s.f.a[4],r,r,r,22)],v),C.m,r,C.e,C.j,0,r,r),r),r,!0,r,r,r,r,r,r,r,r,r,r,r,s.r,r,r,r,r,r,r,r),C.f,C.L,0,r,r,r,r,r,C.aj)}}
-B.abl.prototype={
+B.abk.prototype={
 a8(){return"RTCDataChannelState."+this.b}}
-B.PR.prototype={
-a8(){return"RTCSignalingState."+this.b}}
-B.Z1.prototype={
-a8(){return"RTCIceGatheringState."+this.b}}
 B.PQ.prototype={
+a8(){return"RTCSignalingState."+this.b}}
+B.Z0.prototype={
+a8(){return"RTCIceGatheringState."+this.b}}
+B.PP.prototype={
 a8(){return"RTCPeerConnectionState."+this.b}}
 B.Ge.prototype={
 a8(){return"RTCIceConnectionState."+this.b}}
 B.ctW.prototype={}
 B.Gd.prototype={}
-B.abk.prototype={}
-B.awa.prototype={}
-B.Z2.prototype={}
-var z=a.updateTypes(["ay<~>()","P(jP)","n(jP)","WI(a_)","~()","a05(a_)","G(G,jP)","R7(a_)","~(lJ)","cu(Gd)","ay<jP?>(@)","WG(a_)","WK(a_)","C(jP)","jP(@)","a7<n,@>(jP)","a04(a_)","WH(a_)","a06(a_)","a03(a_)","a08(a_)","aea(a_)","ag<jP>()","a09(a_)","aec(a_,G)","a02(a_)","a7<n,aF>(jP)","cu(Z1)","cu(abk)","ay<cu>(Gd)"])
+B.abj.prototype={}
+B.aw9.prototype={}
+B.Z1.prototype={}
+var z=a.updateTypes(["ay<~>()","P(jP)","n(jP)","WH(a_)","~()","a04(a_)","G(G,jP)","R6(a_)","~(lJ)","cu(Gd)","ay<jP?>(@)","WF(a_)","WJ(a_)","C(jP)","jP(@)","a7<n,@>(jP)","a03(a_)","WG(a_)","a05(a_)","a02(a_)","a07(a_)","ae9(a_)","ag<jP>()","a08(a_)","aeb(a_,G)","a01(a_)","a7<n,aF>(jP)","cu(Z0)","cu(abj)","ay<cu>(Gd)"])
 B.ctS.prototype={
 $1(d){var x=this.a
 x.x=D.aTO
@@ -6165,7 +6165,7 @@ x.y.K(0,D.aTN)},
 $S:74}
 B.ctU.prototype={
 $1(d){var x=this.a
-x.ajk(A.a3X(d.data)).bD(new B.ctR(x),y.b)},
+x.ajk(A.a3W(d.data)).bD(new B.ctR(x),y.b)},
 $S:74}
 B.ctR.prototype={
 $1(d){var x=this.a
@@ -6290,7 +6290,7 @@ o=A.aQ(v,C.M,!1,v,!0,C.t,v,A.aS(),p,v,v,v,v,v,2,A.bC(v,new A.b8(4,A.p(16),C.a1),
 x=this.c
 t=t?C.c.j(0.06):C.aQ
 w=y.p
-return new A.C(new A.R(0,0,0,u.f.d),A.r(v,A.x(A.a([q,new A.C(C.D_,A.x(A.a([o,C.ad,A.aQ(v,C.M,!1,v,!0,C.t,v,A.aS(),x,v,v,v,v,v,2,A.bC(v,new A.b8(4,A.p(16),C.a1),v,v,v,v,v,v,!0,v,v,v,v,v,v,t,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,"Password",!0,!0,!1,v,C.au5,v,v,v,v,v,v,v,v,v,v,v,v),C.y,!0,v,!0,v,!1,v,C.am,v,v,v,v,v,v,v,v,v,1,v,v,!0,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.ag,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.a8,v,C.as,v,v,v,v),C.bI,A.B(A.a([A.E(A.ec(C.dF,new B.fDg(d),v),1),C.ar,A.E(A.bS(D.h5d,v,new B.fDh(p,x,d),A.br(C.b5,v,v,v,v,v,v,v,v,v,v,v)),2)],w),C.m,v,C.e,C.j,0,v,v)],w),C.m,v,C.e,C.j,0,C.p),v)],w),C.m,v,C.e,C.O,0,C.p),C.f,v,v,new A.q(s,v,v,r,v,v,C.o),v,v,v,C.Hy,v,v,v,v),v)},
+return new A.C(new A.R(0,0,0,u.f.d),A.r(v,A.x(A.a([q,new A.C(C.D_,A.x(A.a([o,C.ad,A.aQ(v,C.M,!1,v,!0,C.t,v,A.aS(),x,v,v,v,v,v,2,A.bC(v,new A.b8(4,A.p(16),C.a1),v,v,v,v,v,v,!0,v,v,v,v,v,v,t,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,"Password",!0,!0,!1,v,C.au5,v,v,v,v,v,v,v,v,v,v,v,v),C.y,!0,v,!0,v,!1,v,C.am,v,v,v,v,v,v,v,v,v,1,v,v,!0,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.ag,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.a8,v,C.as,v,v,v,v),C.bI,A.B(A.a([A.E(A.ec(C.dF,new B.fDg(d),v),1),C.ar,A.E(A.bS(D.h5c,v,new B.fDh(p,x,d),A.br(C.b5,v,v,v,v,v,v,v,v,v,v,v)),2)],w),C.m,v,C.e,C.j,0,v,v)],w),C.m,v,C.e,C.j,0,C.p),v)],w),C.m,v,C.e,C.O,0,C.p),C.f,v,v,new A.q(s,v,v,r,v,v,C.o),v,v,v,C.Hy,v,v,v,v),v)},
 $S:67}
 B.fDg.prototype={
 $0(){A.a8(this.a,!1).P(null)
@@ -6298,20 +6298,20 @@ return null},
 $S:0}
 B.fDh.prototype={
 $0(){var x,w=this,v=C.a.i(w.a.a.a)
-if(v.length<3||C.a.i(w.b.a.a).length<4){w.c.L(y.q).f.T(D.fDi)
+if(v.length<3||C.a.i(w.b.a.a).length<4){w.c.L(y.q).f.T(D.fDh)
 return}x=w.b.a.a
-A.a8(w.c,!1).P(new B.aEw(v,x))},
+A.a8(w.c,!1).P(new B.aEv(v,x))},
 $S:0}
 B.fDM.prototype={
 $1(d){var x=this,w=null,v=A.aH(d,C.f2,y.m).w,u=x.a,t=u?C.Cb:C.c,s=A.p(28),r=x.b,q=x.c,p=x.d,o=y.p
-return new A.C(new A.R(0,0,0,v.f.d),A.r(w,A.x(A.a([A.r(w,D.bBC,C.f,w,w,D.bc8,w,w,w,w,D.ap1,w,w,1/0),new A.C(C.D_,A.x(A.a([A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),r,w,w,w,w,w,2,B.hi3(u,"Organization name",C.I9,w),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.Y,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),q,w,w,w,w,w,2,B.hi3(u,"Access code",C.ml,"e.g. acme-team"),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.Y,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),p,w,w,w,w,w,2,B.hi3(u,"Member password",C.DM,w),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!0,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.bI,A.bS(D.hdo,w,new B.fDL(r,q,p,d),A.br(C.ax,w,w,w,w,C.iV,w,w,w,w,w,w))],o),C.m,w,C.e,C.j,0,C.p),w)],o),C.m,w,C.e,C.O,0,C.p),C.f,w,w,new A.q(t,w,w,s,w,w,C.o),w,w,w,C.Hy,w,w,w,w),w)},
+return new A.C(new A.R(0,0,0,v.f.d),A.r(w,A.x(A.a([A.r(w,D.bBC,C.f,w,w,D.bc8,w,w,w,w,D.ap1,w,w,1/0),new A.C(C.D_,A.x(A.a([A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),r,w,w,w,w,w,2,B.hi3(u,"Organization name",C.I9,w),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.Y,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),q,w,w,w,w,w,2,B.hi3(u,"Access code",C.ml,"e.g. acme-team"),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.Y,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),p,w,w,w,w,w,2,B.hi3(u,"Member password",C.DM,w),C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!0,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.bI,A.bS(D.hdn,w,new B.fDL(r,q,p,d),A.br(C.ax,w,w,w,w,C.iV,w,w,w,w,w,w))],o),C.m,w,C.e,C.j,0,C.p),w)],o),C.m,w,C.e,C.O,0,C.p),C.f,w,w,new A.q(t,w,w,s,w,w,C.o),w,w,w,C.Hy,w,w,w,w),w)},
 $S:67}
 B.fDL.prototype={
 $0(){var x,w,v=this,u=C.a.i(v.a.a.a)
-if(u.length===0||C.a.i(v.b.a.a).length<3||C.a.i(v.c.a.a).length<4){v.d.L(y.q).f.T(D.fDn)
+if(u.length===0||C.a.i(v.b.a.a).length<3||C.a.i(v.c.a.a).length<4){v.d.L(y.q).f.T(D.fDm)
 return}x=C.a.i(v.b.a.a)
 w=C.a.i(v.c.a.a)
-A.a8(v.d,!1).P(new B.aHD(u,x,w))},
+A.a8(v.d,!1).P(new B.aHC(u,x,w))},
 $S:0}
 B.cfU.prototype={
 $1(d){var x=0,w=A.j(y.l),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h
@@ -6388,10 +6388,10 @@ $1(d){var x=J.t(d,"status")
 return J.z(x==null?"":x,"done")},
 $S:4}
 B.h_8.prototype={
-$1(d){return new B.WG(this.a,null)},
+$1(d){return new B.WF(this.a,null)},
 $S:z+11}
 B.h_9.prototype={
-$1(d){return new B.WK(this.a,this.b,this.c,null)},
+$1(d){return new B.WJ(this.a,this.b,this.c,null)},
 $S:z+12}
 B.dZg.prototype={
 $0(){var x=this.a
@@ -6513,7 +6513,7 @@ B.cgn.prototype={
 $1(d){return C.a.Z(d.c,"video/")||d.n1(D.n6)},
 $S:z+1}
 B.h4u.prototype={
-$1(d){return new B.a04(this.a,null)},
+$1(d){return new B.a03(this.a,null)},
 $S:z+16}
 B.dfp.prototype={
 $1(d){var x=this.a
@@ -6576,7 +6576,7 @@ x.e=!1
 x.f=null},
 $S:0}
 B.dZI.prototype={
-$1(d){return new B.WH(this.a.a.c,this.b,this.c,null)},
+$1(d){return new B.WG(this.a.a.c,this.b,this.c,null)},
 $S:z+17}
 B.dZF.prototype={
 $0(){var x=0,w=A.j(y.H),v,u=this,t,s,r
@@ -6586,7 +6586,7 @@ x=3
 return A.b(r.Jm(),$async$$0)
 case 3:if(!e){x=1
 break}x=4
-return A.b(B.WL(r.a.c,u.b,u.c),$async$$0)
+return A.b(B.WK(r.a.c,u.b,u.c),$async$$0)
 case 4:t=e
 x=5
 return A.b(r.uO(),$async$$0)
@@ -6645,7 +6645,7 @@ if(!C.a.q(m,"ngmyDocShareBundle")&&!C.a.Z(m,"NGMYDOCSYNC")&&!C.a.Z(m,"{")){s.a.i
 x=1
 break}o=s.a
 x=8
-return A.b(B.arO(null,m,o.a.c),$async$$0)
+return A.b(B.arN(null,m,o.a.c),$async$$0)
 case 8:l=e
 if(l==null||J.ca(l)){o.iC("Could not import \u2014 use a Doc Share file or scan a QR code.")
 x=1
@@ -6657,16 +6657,16 @@ case 2:return A.f(t.at(-1),w)}})
 return A.i($async$$0,w)},
 $S:1}
 B.e_8.prototype={
-$1(d){return new B.R7(this.a.a.c,this.b,null)},
+$1(d){return new B.R6(this.a.a.c,this.b,null)},
 $S:z+7}
 B.e_9.prototype={
-$1(d){return new B.a06(this.a.a.c,this.b,null)},
+$1(d){return new B.a05(this.a.a.c,this.b,null)},
 $S:z+18}
 B.e_a.prototype={
-$1(d){return new B.a03(this.a.a.c,this.b,null)},
+$1(d){return new B.a02(this.a.a.c,this.b,null)},
 $S:z+19}
 B.dZG.prototype={
-$1(d){return new B.R7(this.a.a.c,this.b,null)},
+$1(d){return new B.R6(this.a.a.c,this.b,null)},
 $S:z+7}
 B.dZH.prototype={
 $0(){var x=this.a.r,w=this.b.a
@@ -6682,7 +6682,7 @@ return A.b(p.Jm(),$async$$0)
 case 3:if(!e){x=1
 break}t=u.b
 x=4
-return A.b(B.a92(t,p.a.c),$async$$0)
+return A.b(B.a91(t,p.a.c),$async$$0)
 case 4:s=e
 if(p.c==null){x=1
 break}if(s==null){p.iC("Could not create share QR. Check your connection and try again.")
@@ -6702,7 +6702,7 @@ case 7:p=p.a
 x=8
 return A.b(G.r9(p.c,p.f),$async$$0)
 case 8:x=9
-return A.b(B.WR(),$async$$0)
+return A.b(B.WQ(),$async$$0)
 case 9:case 1:return A.h(v,w)}})
 return A.i($async$$0,w)},
 $S:1}
@@ -6722,7 +6722,7 @@ $1(d){return d.length!==0},
 $S:3}
 B.e_0.prototype={
 $1(d){var x=this.a
-return new B.a08(x.c,x.a,x.b,this.b,null)},
+return new B.a07(x.c,x.a,x.b,this.b,null)},
 $S:z+20}
 B.e_2.prototype={
 $1(d){return d.a},
@@ -6736,7 +6736,7 @@ t=A.c(p.gas9(),v,v,v,v,v,v,A.o(v,v,t[4],v,v,v,v,v,v,v,v,12,v,v,v,v,v,!0,v,v,v,v,
 x=!C.a.Z(p.c,"video/")
 w=!x||p.n1(D.n6)?C.tt:C.nU
 p=!x||p.n1(D.n6)?"Play video":"View"
-return new A.bQ(new A.q(s,v,new A.bD(new A.az(r,1,C.r,-1),C.a1,C.a1,C.a1),C.ly,v,v,C.o),C.bl,A.bo(!0,new A.C(C.CX,A.x(A.a([q,o,t,C.ay,B.a07(!1,u,!1,w,p,new B.dZR(d),v),B.a07(!1,u,!1,C.jE,"Share via QR",new B.dZS(d),"Letters/numbers QR code"),B.a07(!1,u,!1,D.a4i,"Send to their Code",new B.dZT(d),"Enter someone else's personal code"),B.a07(!1,u,!1,C.hz,"Download / save",new B.dZU(d),v),C.ak,B.a07(!1,u,!0,C.ey,"Delete",new B.dZV(d),v)],y.p),C.al,v,C.e,C.O,0,C.p),v),!0,!1,C.af,!0,!0),v)},
+return new A.bQ(new A.q(s,v,new A.bD(new A.az(r,1,C.r,-1),C.a1,C.a1,C.a1),C.ly,v,v,C.o),C.bl,A.bo(!0,new A.C(C.CX,A.x(A.a([q,o,t,C.ay,B.a06(!1,u,!1,w,p,new B.dZR(d),v),B.a06(!1,u,!1,C.jE,"Share via QR",new B.dZS(d),"Letters/numbers QR code"),B.a06(!1,u,!1,D.a4i,"Send to their Code",new B.dZT(d),"Enter someone else's personal code"),B.a06(!1,u,!1,C.hz,"Download / save",new B.dZU(d),v),C.ak,B.a06(!1,u,!0,C.ey,"Delete",new B.dZV(d),v)],y.p),C.al,v,C.e,C.O,0,C.p),v),!0,!1,C.af,!0,!0),v)},
 $S:498}
 B.dZR.prototype={
 $0(){A.a8(this.a,!1).P("view")
@@ -6770,7 +6770,7 @@ var $async$$0=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:u=v.a
 r=A
 x=3
-return A.b(B.a94(null,v.b,u.a.c),$async$$0)
+return A.b(B.a93(null,v.b,u.a.c),$async$$0)
 case 3:x=2
 return A.b(r.M8(e,"ngmy_doc_share_"+Date.now()+".ngmydoc",!1),$async$$0)
 case 2:t=e
@@ -6793,7 +6793,7 @@ if(q.length===0){u.a.iC("No files selected.")
 x=1
 break}t=u.a
 x=3
-return A.b(B.WL(t.a.c,q,null),$async$$0)
+return A.b(B.WK(t.a.c,q,null),$async$$0)
 case 3:s=e
 if(J.ca(s)){t.iC("Could not read selected file(s). Try again.")
 x=1
@@ -6864,7 +6864,7 @@ B.dZw.prototype={
 $0(){return this.a.f="Receiving video "+this.b+" of "+this.c+"\u2026"},
 $S:0}
 B.dZA.prototype={
-$1(d){return new B.aea(this.a.a,null)},
+$1(d){return new B.ae9(this.a.a,null)},
 $S:z+21}
 B.dZB.prototype={
 $0(){return this.a.f="Receiving video\u2026 keep both screens open"},
@@ -6879,7 +6879,7 @@ for(;;)switch(x){case 0:o=u.b
 x=B.JD(o)!=null?3:4
 break
 case 3:x=5
-return A.b(B.a8T(o),$async$$0)
+return A.b(B.a8S(o),$async$$0)
 case 5:t=e
 x=t!=null&&t!==C.a.i(u.a.a.c).toLowerCase()?6:7
 break
@@ -6889,7 +6889,7 @@ case 8:x=1
 break
 case 7:case 4:s=u.a
 x=9
-return A.b(B.arO(new B.dZx(s),o,s.a.c),$async$$0)
+return A.b(B.arN(new B.dZx(s),o,s.a.c),$async$$0)
 case 9:r=e
 if(r==null||J.ca(r)){if(B.hcI(o))q="Invalid code or file no longer shared. Ask sender to re-upload the file."
 else q=C.a.Z(o,"N2|")||C.a.q(o,"http://")?"File did not arrive. Same Wi\u2011Fi or hotspot, keep sender screen open, then try again.":"Could not restore files. Ask sender to upload again, then scan or paste the new QR code."
@@ -6914,7 +6914,7 @@ B.dZy.prototype={
 $1(d){return C.a.Z(d.c,"video/")||d.n1(D.n6)},
 $S:z+1}
 B.dZO.prototype={
-$1(d){return new B.a09(this.a.a.c,null)},
+$1(d){return new B.a08(this.a.a.c,null)},
 $S:z+23}
 B.dZN.prototype={
 $0(){var x=0,w=A.j(y.H),v=this,u,t
@@ -6922,14 +6922,14 @@ var $async$$0=A.e(function(d,e){if(d===1)return A.f(e,w)
 for(;;)switch(x){case 0:u=v.a
 t=u
 x=2
-return A.b(B.b2b(u.a.c,v.b),$async$$0)
+return A.b(B.b2a(u.a.c,v.b),$async$$0)
 case 2:t.iC(e)
 return A.h(null,w)}})
 return A.i($async$$0,w)},
 $S:1}
 B.e_7.prototype={
 $1(d){var x=null,w=this.b,v=w.a
-return new A.bQ(new A.q(v[2],x,new A.bD(new A.az(C.ax.j(0.35),1,C.r,-1),C.a1,C.a1,C.a1),C.ly,x,x,C.o),C.bl,A.bo(!0,new A.C(C.CX,A.x(A.a([A.at(A.r(x,x,C.f,x,x,new A.q(v[4].j(0.35),x,x,A.p(99),x,x,C.o),x,4,x,C.lH,x,x,x,40),x,x,x),A.c("Doc Share options",x,x,x,x,x,x,A.o(x,x,v[3],x,x,x,x,x,x,x,x,16,x,x,C.u,x,x,!0,x,x,x,x,x,x,x,x),x,x,x),C.ay,B.a07(!0,w,!1,C.ml,"My Code",new B.e_4(d),"Your personal code & QR \u2014 others send docs to you"),B.a07(!1,w,!1,D.a4i,"Send to their Code",new B.e_5(this.a,d),"Enter someone else's 5-digit code + letter"),B.a07(!1,w,!1,V.A0,"Import backup",new B.e_6(d),".ngmydoc file from another device")],y.p),C.al,x,C.e,C.O,0,C.p),x),!0,!1,C.af,!0,!0),x)},
+return new A.bQ(new A.q(v[2],x,new A.bD(new A.az(C.ax.j(0.35),1,C.r,-1),C.a1,C.a1,C.a1),C.ly,x,x,C.o),C.bl,A.bo(!0,new A.C(C.CX,A.x(A.a([A.at(A.r(x,x,C.f,x,x,new A.q(v[4].j(0.35),x,x,A.p(99),x,x,C.o),x,4,x,C.lH,x,x,x,40),x,x,x),A.c("Doc Share options",x,x,x,x,x,x,A.o(x,x,v[3],x,x,x,x,x,x,x,x,16,x,x,C.u,x,x,!0,x,x,x,x,x,x,x,x),x,x,x),C.ay,B.a06(!0,w,!1,C.ml,"My Code",new B.e_4(d),"Your personal code & QR \u2014 others send docs to you"),B.a06(!1,w,!1,D.a4i,"Send to their Code",new B.e_5(this.a,d),"Enter someone else's 5-digit code + letter"),B.a06(!1,w,!1,V.A0,"Import backup",new B.e_6(d),".ngmydoc file from another device")],y.p),C.al,x,C.e,C.O,0,C.p),x),!0,!1,C.af,!0,!0),x)},
 $S:498}
 B.e_4.prototype={
 $0(){A.a8(this.a,!1).P("my_code")
@@ -6962,7 +6962,7 @@ $3(d,e,f){return A.d2(A.dT(f,new A.k(0,(1-e)*10)),e)},
 $S:88}
 B.e_m.prototype={
 $2(d,e){var x=this.a,w=x.d[e],v=x.r.q(0,w.a)
-return new B.aec(e,w,v,this.b,x.e,x.cc5(w),new B.e_e(x,w),new B.e_f(x,v,w),new B.e_g(x,w),new B.e_h(x,w),null)},
+return new B.aeb(e,w,v,this.b,x.e,x.cc5(w),new B.e_e(x,w),new B.e_f(x,v,w),new B.e_g(x,w),new B.e_h(x,w),null)},
 $S:z+24}
 B.e_e.prototype={
 $0(){this.a.ahs(this.b)
@@ -7141,10 +7141,10 @@ B.dfL.prototype={
 $0(){return this.a.r=!0},
 $S:0}
 B.dfM.prototype={
-$1(d){return D.hPA},
+$1(d){return D.hPB},
 $S:z+25}
 B.dfR.prototype={
-$2(d,e){if(d)B.WR()},
+$2(d,e){if(d)B.WQ()},
 $S:148}
 B.dfN.prototype={
 $0(){return this.a.abB(this.b)},
@@ -7193,7 +7193,7 @@ break}r=u.b.length
 t=u.a/r
 s=d/e/r
 x=3
-return A.b(B.WS(u.c,A.J(["uploadProgress",C.h.D(t+s,0,0.99)],y.N,y.z)),$async$$2)
+return A.b(B.WR(u.c,A.J(["uploadProgress",C.h.D(t+s,0,0.99)],y.N,y.z)),$async$$2)
 case 3:case 1:return A.h(v,w)}})
 return A.i($async$$2,w)},
 $S:1851}
@@ -7244,7 +7244,7 @@ x=n!=null?9:11
 break
 case 9:m===$&&A.d()
 x=12
-return A.b(B.b2c(n,m),$async$$1)
+return A.b(B.b2b(n,m),$async$$1)
 case 12:x=10
 break
 case 11:m===$&&A.d()
@@ -7291,7 +7291,7 @@ m=n.c
 x=m!=null?20:21
 break
 case 20:x=22
-return A.b(B.a91(m),$async$$1)
+return A.b(B.a90(m),$async$$1)
 case 22:n.c=null
 case 21:n=s.w
 if((n.a.a&30)===0)n.dc(0,s.e)
@@ -7304,47 +7304,47 @@ case 2:return A.f(t.at(-1),w)}})
 return A.i($async$$1,w)},
 $S:z+29};(function installTearOffs(){var x=a._instance_0u,w=a._instance_1u
 var v
-x(v=B.aBY.prototype,"gcjN","RN",0)
+x(v=B.aBX.prototype,"gcjN","RN",0)
 x(v,"gckF","Kx",0)
 x(v,"gcka","zi",0)
-x(v=B.aFR.prototype,"gcc_","afT",0)
+x(v=B.aFQ.prototype,"gcc_","afT",0)
 x(v,"gcc0","a0e",0)
 x(v,"gczC","ajI",0)
-x(v=B.aFU.prototype,"gcc1","a0f",0)
+x(v=B.aFT.prototype,"gcc1","a0f",0)
 x(v,"gczD","a3K",0)
-x(B.aFS.prototype,"gcc2","afU",0)
-x(B.aBX.prototype,"gcc7","cc8",4)
-x(v=B.aFT.prototype,"gckb","a1x",0)
+x(B.aFR.prototype,"gcc2","afU",0)
+x(B.aBW.prototype,"gcc7","cc8",4)
+x(v=B.aFS.prototype,"gckb","a1x",0)
 x(v,"gcyb","cyc",4)
 x(v,"gb59","aBg",0)
 x(v,"gcB6","ak7",0)
 x(v,"gbTk","Z1",0)
 x(v,"gcc6","Fx",0)
-x(B.aBZ.prototype,"gb8Q","a3J",0)
-x(B.aBW.prototype,"gcc9","a0g",0)
-x(v=B.aC1.prototype,"gb3V","cit",4)
+x(B.aBY.prototype,"gb8Q","a3J",0)
+x(B.aBV.prototype,"gcc9","a0g",0)
+x(v=B.aC0.prototype,"gb3V","cit",4)
 x(v,"gcc3","afX",0)
-x(v=B.aC_.prototype,"gcx6","a3s",0)
+x(v=B.aBZ.prototype,"gcx6","a3s",0)
 x(v,"gb1V","afW",0)
-w(B.aBV.prototype,"gazL","azM",8)
-x(v=B.aC0.prototype,"gcn7","ahZ",0)
+w(B.aBU.prototype,"gazL","azM",8)
+x(v=B.aC_.prototype,"gcn7","ahZ",0)
 x(v,"gbSO","aco",0)
 w(v,"gazL","azM",8)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.aF,[B.ctW,B.abk,B.awa,B.aEw,B.aHD,B.jP,B.adT,B.bz0,B.Gd,B.Z2])
+x(A.aF,[B.ctW,B.abj,B.aw9,B.aEv,B.aHC,B.jP,B.adS,B.bz0,B.Gd,B.Z1])
 w(B.ctX,B.ctW)
-w(B.b76,B.abk)
+w(B.b75,B.abj)
 x(A.hi,[B.ctS,B.ctT,B.ctU,B.ctR,B.ctV,B.ctY,B.ctZ,B.cu_,B.cu0,B.cu1,B.cu2,B.cu3,B.cu4,B.fyz,B.fZW,B.fZY,B.fZX,B.h_a,B.h_b,B.fB8,B.dfq,B.dfs,B.dfr,B.dfv,B.fDi,B.fDM,B.cfU,B.cg0,B.cg1,B.cfX,B.cfV,B.cfY,B.cfZ,B.h_8,B.h_9,B.e_r,B.e_A,B.e_y,B.e_z,B.fvx,B.fBm,B.fBn,B.cgi,B.fBp,B.fFR,B.fzB,B.fzC,B.cgn,B.h4u,B.dfp,B.dfn,B.e_n,B.dZj,B.dZp,B.dZI,B.dZo,B.dZP,B.e_8,B.e_9,B.e_a,B.dZG,B.dZY,B.dZX,B.dZZ,B.e__,B.e_0,B.e_2,B.e_3,B.dZW,B.dZr,B.dZs,B.dZn,B.dZJ,B.dZA,B.dZy,B.dZO,B.e_7,B.e_k,B.e_l,B.dfl,B.dfm,B.dfJ,B.dfI,B.dfD,B.dfB,B.dfz,B.dfC,B.dfE,B.dfA,B.dfi,B.dfj,B.dfk,B.dfe,B.dfS,B.dfT,B.dfM,B.cgp,B.cgq,B.fFq,B.fGk,B.fGj])
-w(B.b77,B.awa)
-x(A.iJ,[B.fZV,B.dft,B.dfu,B.fDg,B.fDh,B.fDL,B.dZg,B.e_p,B.e_q,B.e_o,B.e_s,B.e_t,B.e_u,B.e_v,B.e_w,B.e_x,B.dZh,B.dZi,B.fBo,B.dfo,B.dZL,B.dZM,B.dZk,B.dZl,B.dZq,B.e_b,B.e_c,B.dZF,B.dZQ,B.dZu,B.dZH,B.e_1,B.dZR,B.dZS,B.dZT,B.dZU,B.dZV,B.dZt,B.dZm,B.dZK,B.dZD,B.dZw,B.dZB,B.dZC,B.dZE,B.dZv,B.dZN,B.e_4,B.e_5,B.e_6,B.e_i,B.e_j,B.e_e,B.e_f,B.e_d,B.e_g,B.e_h,B.dfF,B.dfG,B.dfH,B.dfw,B.dfy,B.dfx,B.dfh,B.dfg,B.dff,B.dfb,B.dfc,B.dfd,B.dfW,B.dfX,B.dfY,B.dfZ,B.dg_,B.dg0,B.dg2,B.dg1,B.dfK,B.dfL,B.dfN,B.dfO,B.dfP,B.dfQ,B.dfa,B.dfV,B.dfU,B.fFr])
-x(A.lY,[B.aeb,B.OR,B.abl,B.PR,B.Z1,B.PQ,B.Ge])
-x(A.ah,[B.a05,B.WG,B.WK,B.WH,B.a04,B.WI,B.a06,B.a03,B.R7,B.a08,B.a02,B.a09])
-x(A.ai,[B.aBY,B.aFR,B.aFU,B.aFS,B.aBX,B.aFT,B.aBZ,B.aBW,B.aC1,B.aC_,B.aBV,B.aC0])
-x(A.av,[B.aeF,B.aBU,B.bgF,B.aec,B.aea,B.bgG])
+w(B.b76,B.aw9)
+x(A.iK,[B.fZV,B.dft,B.dfu,B.fDg,B.fDh,B.fDL,B.dZg,B.e_p,B.e_q,B.e_o,B.e_s,B.e_t,B.e_u,B.e_v,B.e_w,B.e_x,B.dZh,B.dZi,B.fBo,B.dfo,B.dZL,B.dZM,B.dZk,B.dZl,B.dZq,B.e_b,B.e_c,B.dZF,B.dZQ,B.dZu,B.dZH,B.e_1,B.dZR,B.dZS,B.dZT,B.dZU,B.dZV,B.dZt,B.dZm,B.dZK,B.dZD,B.dZw,B.dZB,B.dZC,B.dZE,B.dZv,B.dZN,B.e_4,B.e_5,B.e_6,B.e_i,B.e_j,B.e_e,B.e_f,B.e_d,B.e_g,B.e_h,B.dfF,B.dfG,B.dfH,B.dfw,B.dfy,B.dfx,B.dfh,B.dfg,B.dff,B.dfb,B.dfc,B.dfd,B.dfW,B.dfX,B.dfY,B.dfZ,B.dg_,B.dg0,B.dg2,B.dg1,B.dfK,B.dfL,B.dfN,B.dfO,B.dfP,B.dfQ,B.dfa,B.dfV,B.dfU,B.fFr])
+x(A.lY,[B.aea,B.OQ,B.abk,B.PQ,B.Z0,B.PP,B.Ge])
+x(A.ah,[B.a04,B.WF,B.WJ,B.WG,B.a03,B.WH,B.a05,B.a02,B.R6,B.a07,B.a01,B.a08])
+x(A.ai,[B.aBX,B.aFQ,B.aFT,B.aFR,B.aBW,B.aFS,B.aBY,B.aBV,B.aC0,B.aBZ,B.aBU,B.aC_])
+x(A.av,[B.aeE,B.aBT,B.bgE,B.aeb,B.ae9,B.bgF])
 x(A.jf,[B.cg_,B.cfW,B.cg3,B.cg4,B.h08,B.dZz,B.dZx,B.e_m,B.dfR,B.cgo,B.fGl])
-x(A.kv,[B.bm9,B.byC])})()
-A.j9(b.typeUniverse,JSON.parse('{"b76":{"abk":[]},"b77":{"awa":[]},"a05":{"ah":[],"w":[]},"aBY":{"ai":["a05"]},"aeF":{"av":[],"w":[]},"WG":{"ah":[],"w":[]},"WK":{"ah":[],"w":[]},"aFR":{"ai":["WG"]},"aFU":{"ai":["WK"]},"bm9":{"kv":[]},"WH":{"ah":[],"w":[]},"aFS":{"ai":["WH"]},"a04":{"ah":[],"w":[]},"WI":{"ah":[],"w":[]},"aec":{"av":[],"w":[]},"a06":{"ah":[],"w":[]},"a03":{"ah":[],"w":[]},"R7":{"ah":[],"w":[]},"a08":{"ah":[],"w":[]},"aea":{"av":[],"w":[]},"a02":{"ah":[],"w":[]},"a09":{"ah":[],"w":[]},"aBX":{"ai":["a04"]},"byC":{"kv":[]},"aFT":{"ai":["WI"]},"aBU":{"av":[],"w":[]},"bgF":{"av":[],"w":[]},"aBZ":{"ai":["a06"]},"aBW":{"ai":["a03"]},"aC1":{"ai":["R7"]},"aC_":{"ai":["a08"]},"aBV":{"ai":["a02"]},"aC0":{"ai":["a09"]},"bgG":{"av":[],"w":[]}}'))
+x(A.kv,[B.bm8,B.byC])})()
+A.ja(b.typeUniverse,JSON.parse('{"b75":{"abj":[]},"b76":{"aw9":[]},"a04":{"ah":[],"w":[]},"aBX":{"ai":["a04"]},"aeE":{"av":[],"w":[]},"WF":{"ah":[],"w":[]},"WJ":{"ah":[],"w":[]},"aFQ":{"ai":["WF"]},"aFT":{"ai":["WJ"]},"bm8":{"kv":[]},"WG":{"ah":[],"w":[]},"aFR":{"ai":["WG"]},"a03":{"ah":[],"w":[]},"WH":{"ah":[],"w":[]},"aeb":{"av":[],"w":[]},"a05":{"ah":[],"w":[]},"a02":{"ah":[],"w":[]},"R6":{"ah":[],"w":[]},"a07":{"ah":[],"w":[]},"ae9":{"av":[],"w":[]},"a01":{"ah":[],"w":[]},"a08":{"ah":[],"w":[]},"aBW":{"ai":["a03"]},"byC":{"kv":[]},"aFS":{"ai":["WH"]},"aBT":{"av":[],"w":[]},"bgE":{"av":[],"w":[]},"aBY":{"ai":["a05"]},"aBV":{"ai":["a02"]},"aC0":{"ai":["R6"]},"aBZ":{"ai":["a07"]},"aBU":{"ai":["a01"]},"aC_":{"ai":["a08"]},"bgF":{"av":[],"w":[]}}'))
 var y=(function rtii(){var x=A.ar
-return{J:x("mU"),k:x("N8()"),o:x("bl<n,n>"),F:x("rL"),g:x("ay<jP?>"),x:x("ay<~>"),V:x("N<ad>"),O:x("N<u>"),W:x("N<bj>"),Y:x("N<a7<n,P>>"),t:x("N<a7<n,@>>"),r:x("N<jP>"),w:x("N<+file,name(md,n)>"),u:x("N<d0>"),s:x("N<n>"),E:x("N<kv>"),a:x("N<dE>"),p:x("N<w>"),Z:x("N<G>"),G:x("bj"),A:x("cA<ai<ah>>"),n:x("ag<jP>"),j:x("ag<@>"),I:x("ag<G>"),M:x("bt<n,n>"),P:x("a7<n,@>"),f:x("a7<@,@>"),m:x("iL"),e:x("iDM"),af:x("Ft"),U:x("jP"),b:x("cu"),C:x("aF"),aK:x("wS"),ab:x("Gd"),br:x("awa"),v:x("Z2"),N:x("n"),X:x("bp<F>"),Q:x("mq"),D:x("dE"),aw:x("b7<n>"),cd:x("X<a7<n,@>>"),c7:x("w"),ch:x("c5<ag<jP>>"),aW:x("c5<dE?>"),aY:x("c5<~>"),cx:x("aeb"),b1:x("bn<ag<jP>>"),cf:x("bn<dE?>"),d4:x("bn<~>"),c4:x("aEw"),bG:x("aHD"),q:x("lk"),B:x("q4<Gd>"),c6:x("q4<abl>"),y:x("P"),i:x("F"),z:x("@"),S:x("G"),aQ:x("bj?"),_:x("ag<jP>?"),aL:x("ag<@>?"),h:x("a7<n,@>?"),l:x("jP?"),R:x("aF?"),c:x("Z2?"),d:x("+answerQr,transfer(n,ay<ag<jP>>)?"),cw:x("+qrPayload,token,usesRemaining(n,n,G)?"),L:x("+fileCount,mode,qrPayload(G,OR,n)?"),aX:x("+fileCount,qrPayload,token(G,n,n)?"),T:x("n?"),K:x("dE?"),cm:x("adT?"),bk:x("aEw?"),ag:x("aHD?"),dd:x("F?"),H:x("~")}})();(function constants(){var x=a.makeConstList
+return{J:x("mU"),k:x("N8()"),o:x("bl<n,n>"),F:x("rL"),g:x("ay<jP?>"),x:x("ay<~>"),V:x("N<ad>"),O:x("N<u>"),W:x("N<bj>"),Y:x("N<a7<n,P>>"),t:x("N<a7<n,@>>"),r:x("N<jP>"),w:x("N<+file,name(md,n)>"),u:x("N<d0>"),s:x("N<n>"),E:x("N<kv>"),a:x("N<dE>"),p:x("N<w>"),Z:x("N<G>"),G:x("bj"),A:x("cA<ai<ah>>"),n:x("ag<jP>"),j:x("ag<@>"),I:x("ag<G>"),M:x("bt<n,n>"),P:x("a7<n,@>"),f:x("a7<@,@>"),m:x("iM"),e:x("iDM"),af:x("Ft"),U:x("jP"),b:x("cu"),C:x("aF"),aK:x("wS"),ab:x("Gd"),br:x("aw9"),v:x("Z1"),N:x("n"),X:x("bp<F>"),Q:x("mq"),D:x("dE"),aw:x("b7<n>"),cd:x("X<a7<n,@>>"),c7:x("w"),ch:x("c5<ag<jP>>"),aW:x("c5<dE?>"),aY:x("c5<~>"),cx:x("aea"),b1:x("bn<ag<jP>>"),cf:x("bn<dE?>"),d4:x("bn<~>"),c4:x("aEv"),bG:x("aHC"),q:x("lk"),B:x("q4<Gd>"),c6:x("q4<abk>"),y:x("P"),i:x("F"),z:x("@"),S:x("G"),aQ:x("bj?"),_:x("ag<jP>?"),aL:x("ag<@>?"),h:x("a7<n,@>?"),l:x("jP?"),R:x("aF?"),c:x("Z1?"),d:x("+answerQr,transfer(n,ay<ag<jP>>)?"),cw:x("+qrPayload,token,usesRemaining(n,n,G)?"),L:x("+fileCount,mode,qrPayload(G,OQ,n)?"),aX:x("+fileCount,qrPayload,token(G,n,n)?"),T:x("n?"),K:x("dE?"),cm:x("adS?"),bk:x("aEv?"),ag:x("aHC?"),dd:x("F?"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.b9b=new A.az(C.ax,2,C.r,-1)
 D.cbV=new A.ab(C.a5,C.a9,C.x,C.a67,null,null)
 D.baH=new A.q(null,null,null,C.oi,null,D.cbV,C.o)
@@ -7353,17 +7353,17 @@ D.ahw=new A.u(1,0.9529411764705882,0.9686274509803922,0.984313725490196,C.q)
 D.aj2=new A.u(1,0.1411764705882353,0.18823529411764706,0.2549019607843137,C.q)
 D.ak5=new A.u(1,0.03137254901960784,0.06274509803921569,0.09411764705882353,C.q)
 D.alZ=new A.u(1,0.07058823529411765,0.10196078431372549,0.14901960784313725,C.q)
-D.h_S=new A.D("Your team portal",null,C.dj,null,null,null,null,null,null,null,null,null)
-D.hej=new A.D("Share the access code and member password with your team. They only sign in once.",null,H.Fk,null,null,null,null,null,null,null,null,null)
-D.dqR=x([D.h_S,C.ak,D.hej],y.p)
+D.h_R=new A.D("Your team portal",null,C.dj,null,null,null,null,null,null,null,null,null)
+D.hei=new A.D("Share the access code and member password with your team. They only sign in once.",null,H.Fk,null,null,null,null,null,null,null,null,null)
+D.dqR=x([D.h_R,C.ak,D.hei],y.p)
 D.bBs=new A.ft(C.ah,C.e,C.j,C.B,null,C.p,null,0,D.dqR,null)
-D.hiE=new A.D("Create your organization",null,C.fS,null,null,null,null,null,null,null,null,null)
-D.h4o=new A.D("Set an access code and member password. Share them with your team \u2014 they sign in once.",null,H.Fk,null,null,null,null,null,null,null,null,null)
-D.dJF=x([D.hiE,C.ak,D.h4o],y.p)
+D.hiD=new A.D("Create your organization",null,C.fS,null,null,null,null,null,null,null,null,null)
+D.h4n=new A.D("Set an access code and member password. Share them with your team \u2014 they sign in once.",null,H.Fk,null,null,null,null,null,null,null,null,null)
+D.dJF=x([D.hiD,C.ak,D.h4n],y.p)
 D.bBC=new A.ft(C.ah,C.e,C.j,C.B,null,C.p,null,0,D.dJF,null)
-D.heV=new A.D("Team Member sign-in",null,C.fS,null,null,null,null,null,null,null,null,null)
-D.h8c=new A.D("Enter the access code and password from your organization.",null,H.Fk,null,null,null,null,null,null,null,null,null)
-D.dHa=x([D.heV,C.ak,D.h8c],y.p)
+D.heU=new A.D("Team Member sign-in",null,C.fS,null,null,null,null,null,null,null,null,null)
+D.h8b=new A.D("Enter the access code and password from your organization.",null,H.Fk,null,null,null,null,null,null,null,null,null)
+D.dHa=x([D.heU,C.ak,D.h8b],y.p)
 D.bBL=new A.ft(C.ah,C.e,C.j,C.B,null,C.p,null,0,D.dHa,null)
 D.bHU=new A.R(16,10,16,28)
 D.bJi=new A.R(20,0,20,16)
@@ -7402,23 +7402,23 @@ D.dNA=new A.bl(D.aOc,["stun:stun.l.google.com:19302"],y.o)
 D.dNz=new A.bl(D.aOc,["stun:stun1.l.google.com:19302"],y.o)
 D.dfd=x([D.dNA,D.dNz],A.ar("N<a7<n,n>>"))
 D.dMD=new A.bl(D.eAh,[D.dfd],A.ar("bl<n,@>"))
-D.K6=new B.OR(0,"lanDirect")
-D.V_=new B.OR(1,"cloudStash")
-D.e3H=new B.OR(2,"inlineInstant")
-D.V0=new B.OR(3,"webrtcLink")
-D.AN=new B.OR(4,"videoCloud")
-D.hei=new A.D("Receive file",null,C.oc,null,null,null,null,null,null,null,null,null)
-D.cN_=x([E.aue,C.aa,D.hei],y.p)
+D.K6=new B.OQ(0,"lanDirect")
+D.V_=new B.OQ(1,"cloudStash")
+D.e3H=new B.OQ(2,"inlineInstant")
+D.V0=new B.OQ(3,"webrtcLink")
+D.AN=new B.OQ(4,"videoCloud")
+D.heh=new A.D("Receive file",null,C.oc,null,null,null,null,null,null,null,null,null)
+D.cN_=x([E.aue,C.aa,D.heh],y.p)
 D.ftS=new A.c1(C.aK,C.bb,C.j,C.m,null,C.p,null,0,D.cN_,null)
 D.eHU=new A.C(C.cB,D.ftS,null)
-D.fRE=new A.I(!0,C.c,null,null,null,null,null,C.Q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,X.Jr,null,null,null)
-D.h0u=new A.D("Fill the frame \xb7 bright screen \xb7 Paste link or tap # to type code",null,D.fRE,null,C.K,null,null,null,null,null,null,null)
-D.eGZ=new A.C(C.zj,D.h0u,null)
+D.fRD=new A.I(!0,C.c,null,null,null,null,null,C.Q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,X.Jr,null,null,null)
+D.h0t=new A.D("Fill the frame \xb7 bright screen \xb7 Paste link or tap # to type code",null,D.fRD,null,C.K,null,null,null,null,null,null,null)
+D.eGZ=new A.C(C.zj,D.h0t,null)
 D.bgF=new A.cw(C.A,null,null,D.eGZ,null)
 D.eOe=new A.cS(0,null,0,28,null,null,D.bgF,null)
-D.eOy=new B.abl(0,"RTCDataChannelConnecting")
-D.aTN=new B.abl(1,"RTCDataChannelOpen")
-D.aTO=new B.abl(3,"RTCDataChannelClosed")
+D.eOy=new B.abk(0,"RTCDataChannelConnecting")
+D.aTN=new B.abk(1,"RTCDataChannelOpen")
+D.aTO=new B.abk(3,"RTCDataChannelClosed")
 D.eOz=new B.Ge(0,"RTCIceConnectionStateNew")
 D.eOA=new B.Ge(1,"RTCIceConnectionStateChecking")
 D.eOB=new B.Ge(2,"RTCIceConnectionStateCompleted")
@@ -7427,80 +7427,80 @@ D.eOD=new B.Ge(4,"RTCIceConnectionStateCount")
 D.eOE=new B.Ge(5,"RTCIceConnectionStateFailed")
 D.eOF=new B.Ge(6,"RTCIceConnectionStateDisconnected")
 D.aTP=new B.Ge(7,"RTCIceConnectionStateClosed")
-D.aTQ=new B.Z1(0,"RTCIceGatheringStateNew")
-D.eOG=new B.Z1(1,"RTCIceGatheringStateGathering")
-D.aaP=new B.Z1(2,"RTCIceGatheringStateComplete")
-D.aaQ=new B.PQ(0,"RTCPeerConnectionStateClosed")
-D.aTR=new B.PQ(1,"RTCPeerConnectionStateFailed")
-D.aTS=new B.PQ(2,"RTCPeerConnectionStateDisconnected")
-D.aTT=new B.PQ(3,"RTCPeerConnectionStateNew")
-D.aTU=new B.PQ(4,"RTCPeerConnectionStateConnecting")
-D.aTV=new B.PQ(5,"RTCPeerConnectionStateConnected")
-D.eOH=new B.PR(0,"RTCSignalingStateStable")
-D.eOI=new B.PR(1,"RTCSignalingStateHaveLocalOffer")
-D.eOJ=new B.PR(2,"RTCSignalingStateHaveRemoteOffer")
-D.eOK=new B.PR(3,"RTCSignalingStateHaveLocalPrAnswer")
-D.eOL=new B.PR(4,"RTCSignalingStateHaveRemotePrAnswer")
-D.aTW=new B.PR(5,"RTCSignalingStateClosed")
+D.aTQ=new B.Z0(0,"RTCIceGatheringStateNew")
+D.eOG=new B.Z0(1,"RTCIceGatheringStateGathering")
+D.aaP=new B.Z0(2,"RTCIceGatheringStateComplete")
+D.aaQ=new B.PP(0,"RTCPeerConnectionStateClosed")
+D.aTR=new B.PP(1,"RTCPeerConnectionStateFailed")
+D.aTS=new B.PP(2,"RTCPeerConnectionStateDisconnected")
+D.aTT=new B.PP(3,"RTCPeerConnectionStateNew")
+D.aTU=new B.PP(4,"RTCPeerConnectionStateConnecting")
+D.aTV=new B.PP(5,"RTCPeerConnectionStateConnected")
+D.eOH=new B.PQ(0,"RTCSignalingStateStable")
+D.eOI=new B.PQ(1,"RTCSignalingStateHaveLocalOffer")
+D.eOJ=new B.PQ(2,"RTCSignalingStateHaveRemoteOffer")
+D.eOK=new B.PQ(3,"RTCSignalingStateHaveLocalPrAnswer")
+D.eOL=new B.PQ(4,"RTCSignalingStateHaveRemotePrAnswer")
+D.aTW=new B.PQ(5,"RTCSignalingStateClosed")
 D.fyZ=new A.au(160,48)
 D.bhU=new A.fn(2,null,null,null,null,C.ax,null,null,null,null)
 D.fAu=new A.a6(16,16,D.bhU,null)
-D.h3K=new A.D("Could not create portal. Access code may already be in use.",null,null,null,null,null,null,null,null,null,null,null)
-D.fBX=new A.b3(D.h3K,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hb2=new A.D("Access code or password incorrect, or organization subscription expired.",null,null,null,null,null,null,null,null,null,null,null)
-D.fC0=new A.b3(D.hb2,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hjF=new A.D("Enter a valid 5\u20136 character code.",null,null,null,null,null,null,null,null,null,null,null)
-D.fC7=new A.b3(D.hjF,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h3j=new A.D("Could not read this image to share.",null,null,null,null,null,null,null,null,null,null,null)
-D.fCx=new A.b3(D.h3j,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hf6=new A.D("Connected \u2014 sending files now\u2026",null,null,null,null,null,null,null,null,null,null,null)
-D.aXa=new A.b3(D.hf6,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hgy=new A.D("Share code copied",null,null,null,null,null,null,null,null,null,null,null)
-D.fD1=new A.b3(D.hgy,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hl9=new A.D("Enter a valid access code and password.",null,null,null,null,null,null,null,null,null,null,null)
-D.fDi=new A.b3(D.hl9,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hj6=new A.D("Fill in organization name, access code, and password.",null,null,null,null,null,null,null,null,null,null,null)
-D.fDn=new A.b3(D.hj6,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hkk=new A.D("Organization settings saved.",null,null,null,null,null,null,null,null,null,null,null)
-D.fE8=new A.b3(D.hkk,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h1T=new A.D("Link copied",null,null,null,null,null,null,null,null,null,null,null)
-D.fEG=new A.b3(D.h1T,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hcV=new A.D("Free uploads used up. Join an organization or subscribe as an owner.",null,null,null,null,null,null,null,null,null,null,null)
-D.fF_=new A.b3(D.hcV,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h61=new A.D("Could not save. Access code may already be in use.",null,null,null,null,null,null,null,null,null,null,null)
-D.fFw=new A.b3(D.h61,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hle=new A.D("Copy the share code or Wi\u2011Fi link from sender first.",null,null,null,null,null,null,null,null,null,null,null)
-D.fFA=new A.b3(D.hle,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h27=new A.D("Use the phone app camera to scan the answer QR.",null,null,null,null,null,null,null,null,null,null,null)
-D.fFF=new A.b3(D.h27,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h0R=new A.D("My Code copied",null,null,null,null,null,null,null,null,null,null,null)
-D.fFU=new A.b3(D.h0R,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.fYC=new A.D("NGMY DOC SHARE",null,C.aYA,null,null,null,null,null,null,null,null,null)
-D.fZZ=new A.D("Show this to sender",null,C.ke,null,null,null,null,null,null,null,null,null)
-D.h0_=new A.D("Share / save",null,null,null,null,null,null,null,null,null,null,null)
-D.h4Q=new A.D("Organization settings",null,C.d2,null,null,null,null,null,null,null,null,null)
-D.h5d=new A.D("Sign in",null,C.cm,null,null,null,null,null,null,null,null,null)
-D.h6c=new A.D("Copy link for Paste",null,null,null,null,null,null,null,null,null,null,null)
-D.h6I=new A.D("Scan answer QR",null,null,null,null,null,null,null,null,null,null,null)
-D.h9o=new A.D("Copy 6-digit code",null,null,null,null,null,null,null,null,null,null,null)
-D.hc2=new A.D("Send to their Doc Share",null,C.nd,null,null,null,null,null,null,null,null,null)
-D.hcm=new A.D("Scan receiver answer QR",null,null,null,null,null,null,null,null,null,null,null)
-D.hcH=new A.D("Share code & instructions",null,null,null,null,null,null,null,null,null,null,null)
-D.hdh=new A.D("Scan Doc Share QR",null,null,null,null,null,null,null,null,null,null,null)
-D.hdo=new A.D("Create portal",null,C.cm,null,null,null,null,null,null,null,null,null)
-D.hdM=new A.D("Share via AirDrop / Bluetooth / Nearby",null,C.fd,null,null,null,null,null,null,null,null,null)
-D.hh1=new A.D("Share files & videos\nwith a scan.",null,C.aYD,null,null,null,null,null,null,null,null,null)
-D.hhj=new A.D("Add files",null,C.cm,null,null,null,null,null,null,null,null,null)
-D.hPA=new B.a02(null)
-D.aeh=new B.aeb(0,"docShare")
-D.aei=new B.aeb(1,"gate")
-D.Y_=new B.aeb(2,"gateNoIndividual")})();(function staticFields(){$.aQp=null
+D.h3J=new A.D("Could not create portal. Access code may already be in use.",null,null,null,null,null,null,null,null,null,null,null)
+D.fBW=new A.b3(D.h3J,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hb1=new A.D("Access code or password incorrect, or organization subscription expired.",null,null,null,null,null,null,null,null,null,null,null)
+D.fC_=new A.b3(D.hb1,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hjE=new A.D("Enter a valid 5\u20136 character code.",null,null,null,null,null,null,null,null,null,null,null)
+D.fC6=new A.b3(D.hjE,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h3i=new A.D("Could not read this image to share.",null,null,null,null,null,null,null,null,null,null,null)
+D.fCw=new A.b3(D.h3i,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hf5=new A.D("Connected \u2014 sending files now\u2026",null,null,null,null,null,null,null,null,null,null,null)
+D.aXa=new A.b3(D.hf5,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hgx=new A.D("Share code copied",null,null,null,null,null,null,null,null,null,null,null)
+D.fD0=new A.b3(D.hgx,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hl8=new A.D("Enter a valid access code and password.",null,null,null,null,null,null,null,null,null,null,null)
+D.fDh=new A.b3(D.hl8,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hj5=new A.D("Fill in organization name, access code, and password.",null,null,null,null,null,null,null,null,null,null,null)
+D.fDm=new A.b3(D.hj5,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hkj=new A.D("Organization settings saved.",null,null,null,null,null,null,null,null,null,null,null)
+D.fE7=new A.b3(D.hkj,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h1S=new A.D("Link copied",null,null,null,null,null,null,null,null,null,null,null)
+D.fEF=new A.b3(D.h1S,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hcU=new A.D("Free uploads used up. Join an organization or subscribe as an owner.",null,null,null,null,null,null,null,null,null,null,null)
+D.fEZ=new A.b3(D.hcU,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h60=new A.D("Could not save. Access code may already be in use.",null,null,null,null,null,null,null,null,null,null,null)
+D.fFv=new A.b3(D.h60,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hld=new A.D("Copy the share code or Wi\u2011Fi link from sender first.",null,null,null,null,null,null,null,null,null,null,null)
+D.fFz=new A.b3(D.hld,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h26=new A.D("Use the phone app camera to scan the answer QR.",null,null,null,null,null,null,null,null,null,null,null)
+D.fFE=new A.b3(D.h26,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h0Q=new A.D("My Code copied",null,null,null,null,null,null,null,null,null,null,null)
+D.fFT=new A.b3(D.h0Q,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.fYB=new A.D("NGMY DOC SHARE",null,C.aYA,null,null,null,null,null,null,null,null,null)
+D.fZY=new A.D("Show this to sender",null,C.ke,null,null,null,null,null,null,null,null,null)
+D.h_Z=new A.D("Share / save",null,null,null,null,null,null,null,null,null,null,null)
+D.h4P=new A.D("Organization settings",null,C.d2,null,null,null,null,null,null,null,null,null)
+D.h5c=new A.D("Sign in",null,C.cm,null,null,null,null,null,null,null,null,null)
+D.h6b=new A.D("Copy link for Paste",null,null,null,null,null,null,null,null,null,null,null)
+D.h6H=new A.D("Scan answer QR",null,null,null,null,null,null,null,null,null,null,null)
+D.h9n=new A.D("Copy 6-digit code",null,null,null,null,null,null,null,null,null,null,null)
+D.hc1=new A.D("Send to their Doc Share",null,C.nd,null,null,null,null,null,null,null,null,null)
+D.hcl=new A.D("Scan receiver answer QR",null,null,null,null,null,null,null,null,null,null,null)
+D.hcG=new A.D("Share code & instructions",null,null,null,null,null,null,null,null,null,null,null)
+D.hdg=new A.D("Scan Doc Share QR",null,null,null,null,null,null,null,null,null,null,null)
+D.hdn=new A.D("Create portal",null,C.cm,null,null,null,null,null,null,null,null,null)
+D.hdL=new A.D("Share via AirDrop / Bluetooth / Nearby",null,C.fd,null,null,null,null,null,null,null,null,null)
+D.hh0=new A.D("Share files & videos\nwith a scan.",null,C.aYD,null,null,null,null,null,null,null,null,null)
+D.hhi=new A.D("Add files",null,C.cm,null,null,null,null,null,null,null,null,null)
+D.hPB=new B.a01(null)
+D.aeh=new B.aea(0,"docShare")
+D.aei=new B.aea(1,"gate")
+D.Y_=new B.aea(2,"gateNoIndividual")})();(function staticFields(){$.aQo=null
 $.fpR=function(){var x=y.N
 return A.S(x,x)}()
 $.Hq=A.S(y.N,y.D)
-$.aif=A.S(y.N,A.ar("md"))
-$.Sw=A.S(y.N,y.D)
-$.fqz=A.S(y.N,A.ar("adT"))
+$.aie=A.S(y.N,A.ar("md"))
+$.Sv=A.S(y.N,y.D)
+$.fqz=A.S(y.N,A.ar("adS"))
 $.cgh=A.S(y.S,A.ar("bz0"))
 $.htZ=1
 $.ik_=null
@@ -7509,4 +7509,4 @@ $.iaH=null
 $.hif=null})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"iEi","hN_",()=>new B.ctX())
 x($,"iCb","hmr",()=>C.a.q(A.bu(A.bu(A.bu(A.HX(),"window"),"navigator"),"userAgent"),"Firefox"))})()};
-(a=>{a["iFd5JfZSefSwqQ/9BayMGS3nJ8g="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["mrWlmb4S2kIxU3+JJbvj7pLyyZc="]=a.current})($__dart_deferred_initializers__);
