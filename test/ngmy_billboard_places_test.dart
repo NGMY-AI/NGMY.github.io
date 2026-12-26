@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
@@ -5,6 +6,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ngmy/ngmy_3d.dart';
+import 'package:ngmy/ngmy_billboard_street.dart';
 import 'package:ngmy/ngmy_billboard_studio.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -43,8 +45,11 @@ void main() {
         expect(f.lengthSync(), lessThan(900 * 1024), reason: '$a is too big');
       }
     }
-    expect(kBbSettings.where((s) => s.photo).length, greaterThanOrEqualTo(10));
-    expect(kBbSettings.first.photo, isFalse, reason: 'the green field with the stars stays the first place');
+    // Every place is a real photo, and there are two places in every row of the list.
+    expect(kBbSettings.every((s) => s.photo), isTrue);
+    expect(kBbSettings.length, greaterThanOrEqualTo(12));
+    expect(kBbSettings.length.isEven, isTrue, reason: 'two places in every row');
+    expect(kBbSettings.first.id, 'field');
   });
 
   test('in a real place the scene has no green grass (the place has its own ground), and keeps its boards', () {
@@ -54,7 +59,7 @@ void main() {
     for (final s in kBbSettings.where((s) => s.photo)) {
       final sc = buildBillboardScene(tp, BbContent(), place: s);
       expect(sc.polys.any((p) => p.color == const Color(0xFF55A055)), isFalse, reason: '${s.id} still has the green grass');
-      expect(sc.screens.length, field.screens.length, reason: '${s.id} lost a sign');
+      expect(sc.screens.length, greaterThanOrEqualTo(field.screens.length), reason: '${s.id} lost a sign');
     }
   });
 
@@ -107,16 +112,31 @@ void main() {
     final key = GlobalKey<NgmyBillboardStudioState>();
     await tester.pumpWidget(MaterialApp(home: NgmyBillboardStudioPage(key: key)));
     await tester.pump(const Duration(milliseconds: 50));
-    expect(find.textContaining('📍 Place: Green field'), findsOneWidget);
-    await tester.tap(find.textContaining('📍 Place'));
+    final st = key.currentState!;
+    await tester.runAsync(() => st.setPlace('field'));
+    await tester.pump();
+    expect(find.textContaining('📍 Green field'), findsOneWidget);
+    expect(st.panoramaForTest, isNotNull, reason: 'the green field is a real photo now');
+    await tester.tap(find.textContaining('📍'));
     // The 3D view never stops moving, so the sheet is given time to open instead of waiting for stillness.
     await tester.pump(const Duration(milliseconds: 700));
     for (final s in kBbSettings) {
       await tester.scrollUntilVisible(find.byKey(ValueKey('bb-place-${s.id}')), 120, scrollable: find.descendant(of: find.byKey(const ValueKey('bb-places')), matching: find.byType(Scrollable)));
       expect(find.text(s.name), findsOneWidget);
     }
+    // At the top of the sheet: what stands round the boards of this place. A change is kept for this place only.
+    expect(find.byKey(const ValueKey('bb-setup')), findsOneWidget);
+    await tester.scrollUntilVisible(find.byKey(const ValueKey('bb-extra-trees')), -120, scrollable: find.descendant(of: find.byKey(const ValueKey('bb-places')), matching: find.byType(Scrollable)));
+    await tester.tap(find.byKey(const ValueKey('bb-extra-trees')));
+    await tester.pump();
+    expect(st.extrasFor('field'), contains(BbExtra.trees));
+    expect(st.extrasFor('desert'), isNot(contains(BbExtra.trees)));
+    // Turning on something that lives on the road also turns the road on.
+    await tester.tap(find.byKey(const ValueKey('bb-extra-busStop')));
+    await tester.pump();
+    expect(st.extrasFor('field'), containsAll([BbExtra.busStop, BbExtra.road]));
+    expect(jsonDecode((await SharedPreferences.getInstance()).getString('ngmy_billboard_place_setup_v1')!)['field'], containsAll(['trees', 'busStop', 'road']));
     // Opening a place loads its photo; until then the old place stays on the screen.
-    final st = key.currentState!;
     await tester.runAsync(() => st.setPlace('desert'));
     await tester.pump();
     expect(st.placeId, 'desert');
@@ -124,10 +144,10 @@ void main() {
     expect(st.panoramaForTest, isNotNull);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('ngmy_billboard_place_v1'), 'desert');
-    // Back to the field: no photo.
-    await tester.runAsync(() => st.setPlace('field'));
+    // The city has its moving street.
+    await tester.runAsync(() => st.setPlace('street'));
     await tester.pump();
-    expect(st.panoramaForTest, isNull);
+    expect(st.streetForTest, isNotNull);
     await tester.pumpWidget(const SizedBox());
     await tester.pump(const Duration(seconds: 1));
   });

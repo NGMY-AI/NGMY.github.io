@@ -12,6 +12,8 @@ import 'ngmy_billboard_props.dart';
 const Color _steel = Color(0xFF4B5563), _conc = Color(0xFF9CA3AF), _dark = Color(0xFF111827), _lamp = Color(0xFFFFF1A8);
 
 /// Adds the surroundings of one board to [out]. [place] puts a point of the board's own space into the scene (the board's turn and position).
+/// With [extras] off (a real place, whose street and people are its own) the hut, the cones, the shrub planters, the parked
+/// pickup, the diner and the strip of road with its two still cars are left out; [flowers] puts flower beds at the foot.
 void billboardDecor(
   MeshBuilder out,
   String kind,
@@ -23,6 +25,8 @@ void billboardDecor(
   required double yTop,
   required double thick,
   required Color frame,
+  bool extras = true,
+  bool flowers = false,
 }) {
   final d = MeshBuilder()..order = 2;
   void box(double x, double y, double z, double sx, double sy, double sz, Color c, {double shine = 0.1}) => d.box(place(V3(x, y, z)), V3(sx, sy, sz), c, shine: shine, yaw: yaw);
@@ -73,22 +77,29 @@ void billboardDecor(
     final x = -bw * 0.36 + i * bw * 0.24;
     cyl(x, yTop + 6, -2, x, yTop + 24, 34, 1.8, _steel, sides: 6);
     box(x, yTop + 25, 40, 26, 9, 16, _dark, shine: 0.2);
+    // The lamp glass shines (it is not dimmed at night).
+    d.glow = true;
     box(x, yTop + 20.5, 40, 22, 1.4, 12, _lamp, shine: 0.8);
+    d.glow = false;
   }
   // Red beacons on the top corners.
   for (final x in const [-1.0, 1.0]) {
     cyl(x * (bw / 2 + 8), yTop, 3, x * (bw / 2 + 8), yTop + 16, 3, 1.6, _steel, sides: 5);
+    d.glow = true;
     ball(x * (bw / 2 + 8), yTop + 20, 3, 6, const Color(0xFFEF4444), shine: 0.6);
+    d.glow = false;
   }
 
   // ── On the ground round it ──
   // A service hut at the side, with a door, a window and a slanted roof.
   final hx = bw * 0.62 + 60;
-  box(hx, 32, -50, 90, 64, 70, const Color(0xFFE5E7EB));
-  box(hx, 66, -50, 100, 6, 80, const Color(0xFF7F1D1D));
-  box(hx - 22, 24, -14, 24, 46, 2, const Color(0xFF6B3F1D));
-  box(hx + 18, 36, -14, 26, 20, 2, const Color(0xFF93C5FD), shine: 0.5);
-  box(hx, 56, -13.5, 70, 6, 1, frame);
+  if (extras) {
+    box(hx, 32, -50, 90, 64, 70, const Color(0xFFE5E7EB));
+    box(hx, 66, -50, 100, 6, 80, const Color(0xFF7F1D1D));
+    box(hx - 22, 24, -14, 24, 46, 2, const Color(0xFF6B3F1D));
+    box(hx + 18, 36, -14, 26, 20, 2, const Color(0xFF93C5FD), shine: 0.5);
+    box(hx, 56, -13.5, 70, 6, 1, frame);
+  }
   // A fence behind the board and the hut.
   for (var i = -6; i <= 6; i++) {
     cyl(i * bw * 0.14, 0, -150, i * bw * 0.14, 28, -150, 1.8, _steel, sides: 5);
@@ -96,19 +107,20 @@ void billboardDecor(
   box(0, 24, -150, bw * 1.68, 2, 2, _steel);
   box(0, 10, -150, bw * 1.68, 2, 2, _steel);
   // Traffic cones.
-  for (final x in [-bw * 0.55, -bw * 0.5, bw * 0.55]) {
+  for (final x in extras ? [-bw * 0.55, -bw * 0.5, bw * 0.55] : const <double>[]) {
     cyl(x, 0, 95, x, 18, 95, 8, const Color(0xFFF97316), sides: 8, r1: 2.5);
     box(x, 1.5, 95, 18, 3, 18, _dark);
   }
   // At the foot of the board: two concrete planters with low shrubs, and two ground floodlights lighting the face.
   final pw = math.min(bw * 0.3, 150.0);
   for (final x in const [-1.0, 1.0]) {
-    bbPlanter(d, place, yaw, V3(x * bw * 0.3, 0, 64), pw, x > 0 ? 3 : 1);
+    if (extras) bbPlanter(d, place, yaw, V3(x * bw * 0.3, 0, 64), pw, x > 0 ? 3 : 1);
+    if (flowers) bbFlowerBed(d, place, yaw, V3(x * bw * 0.3, 0, 66), pw + 24, x > 0 ? 4 : 2);
     bbFloodlight(d, place, yaw, V3(x * bw * 0.13, 0, 86), V3(x * bw * 0.2, (yBottom + yTop) / 2, 2));
   }
   // A parked pickup.
   final tx = -bw * 0.72 - 40;
-  bbCar(d, (p) => place(V3(tx + p.x, p.y, 140 + p.z)), BbCarStyle.pickup, kBbCarPaints[4]);
+  if (extras) bbCar(d, (p) => place(V3(tx + p.x, p.y, 140 + p.z)), BbCarStyle.pickup, kBbCarPaints[4]);
 
   // ── What makes each kind its own ──
   switch (kind) {
@@ -119,6 +131,7 @@ void billboardDecor(
         box(i * bw * 0.16, 25, 210, bw * 0.12, 3, 9, const Color(0xFFFACC15));
       }
       // The road strip lies on the ground (the ground tier, like the main road), so it never covers the cars on it.
+      if (!extras) break;
       d.order = 1;
       d.quad(place(V3(-bw * 1.0, 0.6, 250)), place(V3(bw * 1.0, 0.6, 250)), place(V3(bw * 1.0, 0.6, 400)), place(V3(-bw * 1.0, 0.6, 400)), const Color(0xFF2B2F38), normal: const V3(0, 1, 0));
       d.order = 2;
@@ -159,10 +172,12 @@ void billboardDecor(
       d.quad(place(V3(-bw * 0.4, 0.8, 60)), place(V3(bw * 0.4, 0.8, 60)), place(V3(bw * 0.3, 0.8, 200)), place(V3(-bw * 0.3, 0.8, 200)), pink, normal: const V3(0, 1, 0));
       d.alpha = 1;
       final fx = -bw * 0.62 - 90;
-      box(fx, 50, -30, 150, 100, 90, const Color(0xFF1F2937));
-      box(fx, 90, 20, 160, 10, 24, pink, shine: 0.5);
-      box(fx, 40, 16, 110, 50, 2, const Color(0xFFFDE68A), shine: 0.6);
-      box(fx, 76, 16, 90, 12, 2, cyan, shine: 0.9);
+      if (extras) box(fx, 50, -30, 150, 100, 90, const Color(0xFF1F2937));
+      if (extras) {
+        box(fx, 90, 20, 160, 10, 24, pink, shine: 0.5);
+        box(fx, 40, 16, 110, 50, 2, const Color(0xFFFDE68A), shine: 0.6);
+        box(fx, 76, 16, 90, 12, 2, cyan, shine: 0.9);
+      }
       for (final x in [bw * 0.55, -bw * 0.5]) {
         cyl(x, 0, 150, x, 110, 150, 2.6, _steel, sides: 6);
         ball(x, 116, 150, 9, x > 0 ? pink : cyan, shine: 0.9);

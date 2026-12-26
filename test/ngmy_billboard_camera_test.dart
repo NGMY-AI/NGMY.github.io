@@ -92,9 +92,9 @@ void main() {
     final key = GlobalKey<NgmyBillboardStudioState>();
     await tester.pumpWidget(MaterialApp(home: NgmyBillboardStudioPage(key: key)));
     await tester.pump(const Duration(milliseconds: 50));
-    expect(find.textContaining('Camera: Drone tour'), findsOneWidget);
+    expect(find.textContaining('🎥 Drone tour'), findsOneWidget);
 
-    await tester.tap(find.textContaining('Camera:'));
+    await tester.tap(find.textContaining('🎥'));
     for (var i = 0; i < 12; i++) {
       await tester.pump(const Duration(milliseconds: 60));
     }
@@ -108,7 +108,7 @@ void main() {
       await tester.pump(const Duration(milliseconds: 60));
     }
     expect(key.currentState!.cameraMove, 'crane');
-    expect(find.textContaining('Camera: Crane rise'), findsOneWidget);
+    expect(find.textContaining('🎥 Crane rise'), findsOneWidget);
     expect((await SharedPreferences.getInstance()).getString('ngmy_billboard_camera_move_v1'), 'crane');
 
     // Start the show, let some real time pass, then change the move: the shot starts again from 0:00 with the new move.
@@ -190,7 +190,7 @@ void main() {
     expect(find.text('REC'), findsNothing);
 
     // Off: the shot starts at once, as before.
-    await tester.tap(find.textContaining('30 second drone shot'));
+    await tester.tap(find.textContaining('🎬 Drone shot'));
     await tester.pump(const Duration(milliseconds: 50));
     expect(key.currentState!.flying, isTrue);
     expect(find.byKey(const ValueKey('bb-countdown')), findsNothing);
@@ -202,7 +202,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 50));
     expect(key.currentState!.recordMode, isTrue);
     expect(find.text('REC'), findsOneWidget);
-    await tester.tap(find.textContaining('30 second drone shot'));
+    await tester.tap(find.textContaining('🎬 Drone shot'));
     await tester.pump(const Duration(milliseconds: 100));
     expect(find.text('3'), findsOneWidget);
     expect(key.currentState!.flying, isFalse);
@@ -248,7 +248,7 @@ void main() {
       if (identical(e, element)) builds++;
     };
     try {
-      await tester.tap(find.textContaining('30 second drone shot'));
+      await tester.tap(find.textContaining('🎬 Drone shot'));
       for (var i = 0; i < 60; i++) {
         await tester.pump(const Duration(milliseconds: 40));
       }
@@ -304,7 +304,7 @@ void main() {
     expect(find.byKey(const ValueKey('bb-quick-pins')), findsNothing, reason: 'nothing pinned yet');
 
     Future<void> openSheet() async {
-      await tester.tap(find.textContaining('Camera:'));
+      await tester.tap(find.textContaining('🎥'));
       for (var i = 0; i < 12; i++) {
         await tester.pump(const Duration(milliseconds: 60));
       }

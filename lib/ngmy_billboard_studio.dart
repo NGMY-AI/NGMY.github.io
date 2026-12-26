@@ -12,6 +12,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'ngmy_3d.dart';
 import 'ngmy_billboard_decor.dart';
 import 'ngmy_billboard_props.dart';
+import 'ngmy_billboard_street.dart';
 import 'ngmy_city_ads.dart';
 import 'ngmy_construction_homescene.dart';
 import 'ngmy_frame_loop.dart';
@@ -319,8 +320,11 @@ void _paintDoor(Canvas c, Size s, double t) {
 /// Kiara 1 Dawn and Moonless Golf by Greg Zaal; The Sky Is On Fire by Greg Zaal and Rico Cilliers; Canary Wharf,
 /// Spiaggia di Mondello and Snowy Field by Andreas Mischok; Wide Street 01 by Sergej Majboroda.
 class BbSetting {
-  const BbSetting(this.id, this.emoji, this.name, this.blurb, {this.file, this.light = const Color(0xFFFFFFFF), this.road = true, this.lamps = true, this.trees = false, this.shore = 0, this.groundTile = 108, this.shallow = const Color(0xFF7DB6BC), this.sea = const Color(0xFF4F8098)});
+  const BbSetting(this.id, this.emoji, this.name, this.blurb, {this.file, this.light = const Color(0xFFFFFFFF), this.road = true, this.lamps = true, this.trees = false, this.shore = 0, this.groundTile = 144, this.shallow = const Color(0xFF7DB6BC), this.sea = const Color(0xFF4F8098), this.extras = const {}});
   final String id, emoji, name, blurb;
+
+  /// What stands round the boards in this place until it is set up otherwise in the Place sheet (see [BbExtra]).
+  final Set<BbExtra> extras;
   final String? file;
   final Color light;
 
@@ -335,42 +339,51 @@ class BbSetting {
 }
 
 const List<BbSetting> kBbSettings = [
-  BbSetting('field', '🌍', 'Green field', 'Grass and trees under the stars, the Earth and the Moon', trees: true),
-  BbSetting('citynight', '🌃', 'City lights', 'A big city at night by the river, with its towers all lit up', file: 'shanghai_bund', light: Color(0xFFB8B4C8)),
-  BbSetting('towers', '🏙️', 'Skyscrapers', 'Tall glass towers in the middle of a big city', file: 'canary_wharf', light: Color(0xFFEEF0F4)),
-  BbSetting('street', '🚦', 'City street', 'A wide sunny street with trees and flats', file: 'wide_street_01', lamps: false),
-  BbSetting('hills', '⛰️', 'Country road', 'A road through green hills under a blue sky', file: 'derelict_overpass', lamps: false),
-  BbSetting('beach', '🏖️', 'Beach', 'Soft sand, the blue sea and mountains', file: 'spiaggia_di_mondello', road: false, lamps: false, shore: 1500, shallow: Color(0xFFC8B8A4), sea: Color(0xFFBFAF9C)),
-  BbSetting('sunset', '🌅', 'Sunset by the sea', 'A fiery orange sky over the waves', file: 'the_sky_is_on_fire', light: Color(0xFFF2C6B6), road: false, shore: 1300, groundTile: 90, shallow: Color(0xFF8E6660), sea: Color(0xFF9C7068)),
-  BbSetting('desert', '🏜️', 'Desert', 'Red sand and rocky hills under a hot sun', file: 'goegap', light: Color(0xFFFFF6EA), lamps: false),
-  BbSetting('mountains', '🏔️', 'Mountains', 'A mountain valley in the pink light of dawn', file: 'kiara_1_dawn', light: Color(0xFFD6C8DE), road: false, lamps: false, groundTile: 61),
-  BbSetting('snow', '❄️', 'Snow', 'A snowy park on a bright winter day', file: 'snowy_field', road: false, lamps: false),
-  BbSetting('stars', '✨', 'Starry night', 'The Milky Way over a quiet field at night', file: 'moonless_golf', light: Color(0xFF8088A8), road: false, lamps: false),
+  BbSetting('field', '🌳', 'Green field', 'Fresh green grass and big trees under a blue sky', file: 'noon_grass', extras: {BbExtra.road, BbExtra.traffic}),
+  BbSetting('citynight', '🌃', 'City lights', 'A big city at night by the river, with its towers all lit up', file: 'shanghai_bund', light: Color(0xFFB8B4C8), extras: _kCity),
+  BbSetting('towers', '🏙️', 'Skyscrapers', 'Tall glass towers in the middle of a big city', file: 'canary_wharf', light: Color(0xFFEEF0F4), extras: _kCity),
+  BbSetting('street', '🚦', 'City street', 'A wide sunny street with trees and flats', file: 'wide_street_01', extras: _kCity),
+  BbSetting('crossroads', '🚥', 'City crossroads', 'A busy crossroads in Berlin with tall glass towers', file: 'potsdamer_platz', light: Color(0xFFEEF0F4), groundTile: 48, extras: _kCity),
+  BbSetting('hills', '⛰️', 'Country road', 'A road through green hills under a blue sky', file: 'derelict_overpass', extras: {BbExtra.road, BbExtra.traffic}),
+  BbSetting('beach', '🏖️', 'Beach', 'Soft sand, the blue sea and mountains', file: 'spiaggia_di_mondello', shore: 1500, shallow: Color(0xFFC8B8A4), sea: Color(0xFFBFAF9C), extras: {BbExtra.people}),
+  BbSetting('sunset', '🌅', 'Sunset by the sea', 'A fiery orange sky over the waves', file: 'the_sky_is_on_fire', light: Color(0xFFF2C6B6), shore: 1300, groundTile: 120, shallow: Color(0xFF8E6660), sea: Color(0xFF9C7068), extras: {BbExtra.people}),
+  BbSetting('desert', '🏜️', 'Desert', 'Red sand and rocky hills under a hot sun', file: 'goegap', light: Color(0xFFFFF6EA), extras: {BbExtra.road, BbExtra.traffic}),
+  BbSetting('mountains', '🏔️', 'Mountains', 'A mountain valley in the pink light of dawn', file: 'kiara_1_dawn', light: Color(0xFFD6C8DE), groundTile: 82),
+  BbSetting('snow', '❄️', 'Snow', 'A snowy park on a bright winter day', file: 'snowy_field', extras: {BbExtra.people}),
+  BbSetting('stars', '✨', 'Starry night', 'The Milky Way over a quiet field at night', file: 'moonless_golf', light: Color(0xFF8088A8), extras: {BbExtra.road, BbExtra.traffic}),
 ];
+
+/// A city: the road with its traffic, traffic lights, people, street lamps and a bus stop.
+const Set<BbExtra> _kCity = {BbExtra.road, BbExtra.traffic, BbExtra.lights, BbExtra.people, BbExtra.lamps, BbExtra.busStop};
 
 BbSetting bbSettingById(String id) => kBbSettings.firstWhere((s) => s.id == id, orElse: () => kBbSettings.first);
 
-/// Opens a place's photo and ground picture (null for the field with the stars, which has none).
+/// Opens a picture of the app.
+Future<ui.Image> bbOpenAssetImage(String asset) async {
+  final data = await rootBundle.load(asset);
+  final codec = await ui.instantiateImageCodec(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes));
+  try {
+    return (await codec.getNextFrame()).image;
+  } finally {
+    codec.dispose();
+  }
+}
+
+/// Opens a place's photo and ground picture (null for a place without a photo).
 Future<NgmyPanorama?> loadBillboardPlace(BbSetting s) async {
   if (!s.photo) return null;
-  Future<ui.Image> open(String asset) async {
-    final data = await rootBundle.load(asset);
-    final codec = await ui.instantiateImageCodec(data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes));
-    try {
-      return (await codec.getNextFrame()).image;
-    } finally {
-      codec.dispose();
-    }
-  }
-
-  final pics = await Future.wait([open(s.skyAsset), open(s.groundAsset)]);
+  final pics = await Future.wait([bbOpenAssetImage(s.skyAsset), bbOpenAssetImage(s.groundAsset)]);
   return NgmyPanorama(image: pics[0], ground: pics[1], groundTile: s.groundTile, light: s.light, shore: s.shore, shallow: s.shallow, sea: s.sea);
 }
 
 /// The scene: the ground, a road, trees and lamps, and the billboard layout of the chosen kind, with the signs on both sides of every board.
 /// The poles and braces always stop below or behind the board, so nothing ever pokes through a sign. In a real [place]
-/// the ground is the place's own (drawn under the scene by the 3D view), and the road, lamps and trees are the place's.
-Scene3D buildBillboardScene(BbTemplate tp, BbContent content, {BbSetting place = const BbSetting('field', '', '', '', trees: true)}) {
+/// the ground is the place's own (drawn under the scene by the 3D view), and what stands round the boards is [extras] (the
+/// place's own unless set up otherwise): a real street (see [bbStreetScene], painted with [look]), lamps, a bus stop
+/// (its advert painted by [adPaint]), flower beds and trees.
+Scene3D buildBillboardScene(BbTemplate tp, BbContent content, {BbSetting place = const BbSetting('plain', '', '', '', trees: true), Set<BbExtra>? extras, BbStreetLook? look, void Function(Canvas, Size, double)? adPaint}) {
+  final real = place.photo;
+  final ex = extras ?? place.extras;
   final b = MeshBuilder();
   const grass = Color(0xFF55A055), road = Color(0xFF3F4450), line = Color(0xFFF3C94A), steel = Color(0xFF4B5563), dark = Color(0xFF111827);
   const up = V3(0, 1, 0);
@@ -378,7 +391,7 @@ Scene3D buildBillboardScene(BbTemplate tp, BbContent content, {BbSetting place =
   if (!place.photo) b.quad(const V3(-3000, 0, -3000), const V3(3000, 0, -3000), const V3(3000, 0, 3000), const V3(-3000, 0, 3000), grass, normal: up);
   // A road in front of the billboards, and a dashed line down it.
   b.order = 1;
-  if (place.road) {
+  if (!real && place.road) {
     b.quad(const V3(-2200, 0.4, 560), const V3(2200, 0.4, 560), const V3(2200, 0.4, 720), const V3(-2200, 0.4, 720), road, normal: up);
     for (var x = -2100.0; x < 2100; x += 90) {
       b.quad(V3(x, 0.8, 637), V3(x + 45, 0.8, 637), V3(x + 45, 0.8, 643), V3(x, 0.8, 643), line, normal: up);
@@ -501,7 +514,7 @@ Scene3D buildBillboardScene(BbTemplate tp, BbContent content, {BbSetting place =
         }
     }
     b.polys.addAll(sb.polys);
-    if (tp.id != 'roof') billboardDecor(b, tp.id, place, yaw: pl.yaw, bw: bw, bh: bh, yBottom: yb, yTop: yt, thick: thick, frame: frame);
+    if (tp.id != 'roof') billboardDecor(b, tp.id, place, yaw: pl.yaw, bw: bw, bh: bh, yBottom: yb, yTop: yt, thick: thick, frame: frame, extras: !real, flowers: real && ex.contains(BbExtra.flowers));
     // The sign, on both sides.
     final signFront = content.signs[bi];
     screens.add(ScreenQuad([place(V3(x0, yt, 0.8)), place(V3(x1, yt, 0.8)), place(V3(x1, yb, 0.8)), place(V3(x0, yb, 0.8))], 0, (c, size, t) => paintBillboard(c, size, t, signFront, bi), width: pw, height: ph, bias: 60, order: bo));
@@ -510,16 +523,18 @@ Scene3D buildBillboardScene(BbTemplate tp, BbContent content, {BbSetting place =
   // A few trees and lamp posts, so there is something to fly past.
   const spots = [(-700.0, 330.0), (700.0, 380.0), (-1100.0, -420.0), (1100.0, -480.0), (-1300.0, 100.0), (1350.0, 30.0), (0.0, -900.0), (-1500.0, -300.0), (1550.0, -200.0)];
   final tb = MeshBuilder()..order = 2;
-  for (var i = 0; i < spots.length && place.trees; i++) {
+  final trees = real ? ex.contains(BbExtra.trees) : place.trees;
+  for (var i = 0; i < spots.length && trees; i++) {
     final (x, z) = spots[i];
     if (tp.id == 'roof' && z > 200) continue;
     bbTree(tb, V3(x, 0, z), i);
   }
-  for (final x in place.lamps ? const [-400.0, 400.0, -900.0, 900.0, -1400.0, 1400.0] : const <double>[]) {
+  for (final x in !real && place.lamps ? const [-400.0, 400.0, -900.0, 900.0, -1400.0, 1400.0] : const <double>[]) {
     tb.cyl(V3(x, 0, 580), V3(x, 90, 580), 3, steel, sides: 5);
     tb.ball(V3(x, 95, 580), 8, const Color(0xFFFFF1A8), lat: 3, lon: 6);
   }
   b.polys.addAll(tb.polys);
+  if (real) bbStreetScene(b, screens, ex, look ?? BbStreetLook(), crossX: BbStreet.crossingX(tp.cx + tp.tw / 2), adPaint: adPaint);
   return Scene3D(b.polys, screens: screens, farMin: 6000);
 }
 
@@ -777,6 +792,7 @@ const Set<String> kBillboardCutMoves = {'zoomcut', 'flash', 'fade', 'whip', 'wip
 /// The saved choice of camera move on this phone.
 const String _kCameraMovePrefs = 'ngmy_billboard_camera_move_v1';
 const String _kPlacePrefs = 'ngmy_billboard_place_v1';
+const String _kPlaceSetupPrefs = 'ngmy_billboard_place_setup_v1';
 
 /// The pinned camera moves (the top three) on this phone, in the order they were pinned.
 const String _kCameraPinsPrefs = 'ngmy_billboard_camera_pins_v1';
@@ -1205,9 +1221,92 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
   /// Where the boards stand (see [kBbSettings]): the place picked, kept on this phone.
   String placeId = 'field';
 
+  /// What stands round the boards in each place that was set up in the Place sheet, kept on this phone.
+  final Map<String, Set<BbExtra>> _setups = {};
+
+  /// What stands round the boards in the place [id].
+  Set<BbExtra> extrasFor(String id) => _setups[id] ?? bbSettingById(id).extras;
+
+  /// The asphalt and paving the street is painted with, and what moves on it.
+  final BbStreetLook _look = BbStreetLook();
+  BbStreetLife? _life;
+  bool _lookLoading = false;
+
+  /// What moves in the street now (null when nothing does), for tests.
+  @visibleForTesting
+  BbStreetLife? get streetForTest => _life;
+
+  /// Builds the scene of the place on the screen, with what stands round the boards, and the life of its street.
+  Scene3D _buildScene() {
+    final ex = extrasFor(_shown.id);
+    _look.light = _shown.light;
+    final real = _shown.photo;
+    final crossX = BbStreet.crossingX(tpl.cx + tpl.tw / 2);
+    _life = real && (ex.contains(BbExtra.traffic) || ex.contains(BbExtra.lights) || ex.contains(BbExtra.people)) ? BbStreetLife(ex, crossX: crossX, night: _look.night) : null;
+    // The road reaches to the horizon, so nothing near it may be left out for being far away.
+    cam.farExtra = real && ex.contains(BbExtra.road) ? 32000 : 0;
+    if (real && ex.contains(BbExtra.road)) unawaited(_loadStreetLook());
+    return buildBillboardScene(tpl, content, place: _shown, extras: ex, look: _look, adPaint: _paintBusAd);
+  }
+
+  /// Opens the asphalt and paving pictures the first time a road is shown, then paints the road with them.
+  Future<void> _loadStreetLook() async {
+    if (_look.asphalt != null || _lookLoading) return;
+    _lookLoading = true;
+    try {
+      final pics = await Future.wait([bbOpenAssetImage('assets/images/billboard_places/wide_street_01_ground.jpg'), bbOpenAssetImage('assets/images/billboard_places/canary_wharf_ground.jpg')]);
+      if (!mounted) {
+        for (final p in pics) {
+          p.dispose();
+        }
+        return;
+      }
+      _look.setImages(pics[0], pics[1]);
+      // Fresh road pictures, painted with the photos (the traffic carries on where it was).
+      final life = _life;
+      setState(() {
+        scene = _buildScene();
+        if (life != null && _life != null) _life = life;
+      });
+    } catch (_) {
+      // Without the pictures the road is painted in plain grey.
+    } finally {
+      _lookLoading = false;
+    }
+  }
+
+  /// The advert in the light box of the bus stop: the NGMY medallion and the web address.
+  void _paintBusAd(Canvas c, Size s, double t) {
+    final r = Offset.zero & s;
+    c.drawRect(r, Paint()..shader = const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF0B1E4A), Color(0xFF1E3A8A)]).createShader(r));
+    final m = s.width * 0.78;
+    c.save();
+    c.translate((s.width - m) / 2, s.height * 0.1);
+    paintNgmyMedallion(c, Size(m, m), t);
+    c.restore();
+    final tp = TextPainter(
+      text: const TextSpan(text: 'NGMY\nngmy.org', style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w900, height: 1.25)),
+      textAlign: TextAlign.center,
+      textDirection: TextDirection.ltr,
+    )..layout(maxWidth: s.width);
+    tp.paint(c, Offset((s.width - tp.width) / 2, s.height * 0.1 + m + 12));
+  }
+
+  /// Turns [e] on or off round the boards of the place picked, and keeps it on this phone.
+  void toggleExtra(BbExtra e) {
+    final next = bbToggleExtra(extrasFor(placeId), e);
+    _setups[placeId] = next;
+    final json = jsonEncode({for (final en in _setups.entries) en.key: [for (final x in en.value) x.name]});
+    unawaited(SharedPreferences.getInstance().then((p) => p.setString(_kPlaceSetupPrefs, json)).catchError((_) => false));
+    setState(() {
+      if (placeId == _shown.id) scene = _buildScene();
+    });
+  }
+
   /// The place on the screen now. A newly picked place shows when its photo has opened, together with its own
   /// ground, road and trees, so the picture never shows one place's scene in another place's photo.
-  BbSetting _shown = kBbSettings.first;
+  /// Until the first place's photo has opened, a plain field with grass under a blue sky.
+  BbSetting _shown = const BbSetting('plain', '', '', '', trees: true);
   NgmyPanorama? _pano;
   bool loadingPlace = false;
   int _placeTicket = 0;
@@ -1246,7 +1345,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
       _shown = next;
       _pano = pano;
       loadingPlace = false;
-      scene = buildBillboardScene(tpl, content, place: _shown);
+      scene = _buildScene();
     });
     // The old photo is let go after the next frame, when nothing draws it any more.
     if (old != null) WidgetsBinding.instance.addPostFrameCallback((_) => old.dispose());
@@ -1265,7 +1364,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
           if (hidden) setState(() => hideUi = true);
         }
       });
-    scene = buildBillboardScene(tpl, content, place: _shown);
+    scene = _buildScene();
     _frameBoard();
     unawaited(_loadMove());
     NgmyLogo.load().then((_) {
@@ -1282,6 +1381,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
     _cover.dispose();
     _sec.dispose();
     _placeTicket++;
+    _look.dispose();
     _pano?.dispose();
     _pano = null;
     super.dispose();
@@ -1304,7 +1404,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
       }
       if (!mounted) return;
       setState(() {
-        scene = buildBillboardScene(tpl, content, place: _shown);
+        scene = _buildScene();
         _frameBoard();
       });
     } catch (_) {}
@@ -1431,8 +1531,18 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
   Future<void> _loadMove() async {
     try {
       final p = await SharedPreferences.getInstance();
+      final setup = p.getString(_kPlaceSetupPrefs);
+      if (setup != null) {
+        final m = jsonDecode(setup);
+        if (m is Map) {
+          for (final en in m.entries) {
+            if (en.value is List) _setups['${en.key}'] = bbExtrasFromNames([for (final x in en.value as List) '$x']);
+          }
+        }
+      }
       final place = p.getString(_kPlacePrefs);
-      if (place != null && place != 'field' && kBbSettings.any((s) => s.id == place) && mounted) unawaited(setPlace(place, keep: false));
+      // The first place now has a photo too, so it opens like the others.
+      if (mounted) unawaited(setPlace(place != null && kBbSettings.any((s) => s.id == place) ? place : 'field', keep: false));
       final saved = p.getString(_kCameraMovePrefs);
       if (saved != null && kBillboardCameraMoves.any((m) => m.$1 == saved) && mounted) setState(() => cameraMove = saved);
       final savedPins = p.getStringList(_kCameraPinsPrefs) ?? const <String>[];
@@ -1661,7 +1771,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
 
   void _setTemplate(String id) {
     content.template = id;
-    setState(() => scene = buildBillboardScene(tpl, content, place: _shown));
+    setState(() => scene = _buildScene());
     _frameBoard();
     _save();
   }
@@ -1700,16 +1810,55 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
       backgroundColor: const Color(0xFF111827),
       isScrollControlled: true,
       shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(22))),
-      builder: (ctx) => SafeArea(
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, redraw) => SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(14, 16, 14, 10),
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-            const Text('Where the billboards stand', style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.w900)),
+            // At the top: what stands round the boards in the place picked (each place keeps its own).
+            Text('Set up ${bbSettingById(placeId).name}', style: const TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.w900)),
             const SizedBox(height: 4),
-            const Text('Real places, from 360 degree photos: the camera looks all round them. Kept on this phone.', style: TextStyle(color: Colors.white60, fontSize: 12.5)),
-            const SizedBox(height: 12),
-            ConstrainedBox(
-              constraints: BoxConstraints(maxHeight: MediaQuery.of(ctx).size.height * 0.68),
+            const Text('Tap to put things round the boards or take them away.', style: TextStyle(color: Colors.white60, fontSize: 12)),
+            const SizedBox(height: 8),
+            Wrap(
+              key: const ValueKey('bb-setup'),
+              spacing: 6,
+              runSpacing: 6,
+              children: [
+                for (final e in BbExtra.values)
+                  GestureDetector(
+                    key: ValueKey('bb-extra-${e.name}'),
+                    onTap: () {
+                      toggleExtra(e);
+                      redraw(() {});
+                    },
+                    child: Builder(builder: (_) {
+                      final on = extrasFor(placeId).contains(e);
+                      final info = kBbExtras[e]!;
+                      return Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 6),
+                        decoration: BoxDecoration(
+                          color: on ? const Color(0xFF134E4A) : const Color(0xFF1F2937),
+                          borderRadius: BorderRadius.circular(18),
+                          border: Border.all(color: on ? const Color(0xFF2DD4BF) : Colors.white24, width: on ? 2 : 1),
+                        ),
+                        child: Row(mainAxisSize: MainAxisSize.min, children: [
+                          Text(info.emoji, style: const TextStyle(fontSize: 13)),
+                          const SizedBox(width: 4),
+                          Text(info.name, style: TextStyle(color: on ? Colors.white : Colors.white70, fontWeight: FontWeight.w800, fontSize: 12)),
+                        ]),
+                      );
+                    }),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 14),
+            const Text('Where the billboards stand', style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.w900)),
+            const SizedBox(height: 2),
+            const Text('Real places from 360 degree photos. Kept on this phone.', style: TextStyle(color: Colors.white60, fontSize: 12)),
+            const SizedBox(height: 10),
+            // The places take the rest of the height, so the sheet always fits the screen.
+            Flexible(
               child: GridView.count(
                 key: const ValueKey('bb-places'),
                 shrinkWrap: true,
@@ -1759,6 +1908,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
             ),
           ]),
         ),
+      ),
       ),
     );
   }
@@ -1990,11 +2140,21 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
   Widget _pill(String label, VoidCallback onTap, {Color color = const Color(0xFF38BDF8), bool on = false}) => GestureDetector(
         onTap: onTap,
         child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-          decoration: BoxDecoration(color: on ? color.withValues(alpha: 0.3) : Colors.black.withValues(alpha: 0.6), borderRadius: BorderRadius.circular(20), border: Border.all(color: color)),
-          child: Text(label, style: TextStyle(color: color, fontWeight: FontWeight.w800, fontSize: 13)),
+          height: 42,
+          alignment: Alignment.center,
+          padding: const EdgeInsets.symmetric(horizontal: 8),
+          decoration: BoxDecoration(color: on ? color.withValues(alpha: 0.3) : Colors.black.withValues(alpha: 0.6), borderRadius: BorderRadius.circular(21), border: Border.all(color: color)),
+          child: Text(label, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: TextStyle(color: color, fontWeight: FontWeight.w800, fontSize: 13)),
         ),
       );
+
+  /// One line of the buttons at the bottom: the buttons share the width evenly, so the two lines line up.
+  Widget _line(List<Widget> buttons) => Row(children: [
+        for (var i = 0; i < buttons.length; i++) ...[
+          if (i > 0) const SizedBox(width: 8),
+          buttons[i],
+        ],
+      ]);
 
   /// The record mode switch next to Edit: a grey dot when off, a glowing red dot and REC when on.
   Widget _recordButton() {
@@ -2040,7 +2200,7 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
     return Scaffold(
       backgroundColor: Colors.black,
       body: Stack(children: [
-        Positioned.fill(child: Scene3DView(scene: scene, cam: cam, background: const Color(0xFF0E1218), sky: _pano == null, panorama: _pano)),
+        Positioned.fill(child: Scene3DView(scene: scene, cam: cam, background: const Color(0xFF8DB2D8), panorama: _pano, movers: _life?.movers)),
         // The fade or flash between boards: only this cover changes during the shot.
         Positioned.fill(
           child: IgnorePointer(
@@ -2107,16 +2267,27 @@ class NgmyBillboardStudioState extends State<NgmyBillboardStudioPage> with Singl
                 ),
               // The pinned top three, one tap away (also while the show plays).
               if (pins.isNotEmpty) Padding(padding: const EdgeInsets.only(bottom: 8), child: _quickPins()),
-              Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
-                if (!_live) _pill('🪧 Choose billboard', _templateSheet, color: const Color(0xFFF5C14B)),
-                if (!_live) _pill('✏️ Edit', _editSheet, color: const Color(0xFF4ADE80)),
-                if (!_live) _recordButton(),
-                if (!_live) _pill(loadingPlace ? '📍 Opening the place…' : '📍 Place: ${bbSettingById(placeId).name}', _placeSheet, color: const Color(0xFF2DD4BF)),
-                if (_live) _pill('⏹ Stop the drone', countingDown ? _cancelCountdown : _stopShot, color: const Color(0xFFF87171), on: true),
-                if (_live) _pill('👁 Hide everything', () => setState(() => hideUi = true), color: const Color(0xFFE2E8F0)),
-                _pill('🎥 Camera: $_cameraMoveName', _cameraSheet, color: const Color(0xFFC084FC)),
-                if (!_live) _pill('🎬 30 second drone shot', tapShot, on: true),
-              ]),
+              // Always two lines of buttons, each sharing its width evenly.
+              if (!_live) ...[
+                _line([
+                  Expanded(flex: 5, child: _pill('🪧 Billboard', _templateSheet, color: const Color(0xFFF5C14B))),
+                  Expanded(flex: 4, child: _pill('✏️ Edit', _editSheet, color: const Color(0xFF4ADE80))),
+                  _recordButton(),
+                  Expanded(flex: 6, child: _pill('🎬 Drone shot', tapShot, on: true)),
+                ]),
+                const SizedBox(height: 8),
+                _line([
+                  Expanded(child: _pill(loadingPlace ? '📍 Opening…' : '📍 ${bbSettingById(placeId).name}', _placeSheet, color: const Color(0xFF2DD4BF))),
+                  Expanded(child: _pill('🎥 $_cameraMoveName', _cameraSheet, color: const Color(0xFFC084FC))),
+                ]),
+              ] else ...[
+                _line([
+                  Expanded(child: _pill('⏹ Stop the drone', countingDown ? _cancelCountdown : _stopShot, color: const Color(0xFFF87171), on: true)),
+                  Expanded(child: _pill('👁 Hide everything', () => setState(() => hideUi = true), color: const Color(0xFFE2E8F0))),
+                ]),
+                const SizedBox(height: 8),
+                _line([Expanded(child: _pill('🎥 Camera: $_cameraMoveName', _cameraSheet, color: const Color(0xFFC084FC)))]),
+              ],
             ]),
           ),
       ]),

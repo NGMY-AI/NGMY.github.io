@@ -278,6 +278,37 @@ void bbPlanter(MeshBuilder d, V3 Function(V3) place, double yaw, V3 c, double wi
   }
 }
 
+/// A flower bed at the foot of a board: a low granite edge, dark soil, a clipped hedge along the back and rows of flowers
+/// in front (red, pink, yellow, white and purple, in little clusters with leaves), centred at [c] in the board's own space.
+void bbFlowerBed(MeshBuilder d, V3 Function(V3) place, double yaw, V3 c, double width, int seed) {
+  final r = math.Random(seed * 977 + 31);
+  const granite = Color(0xFFC9C6BF), soil = Color(0xFF2E241B), hedge = Color(0xFF2F5A33), hedgeTop = Color(0xFF3C6B3E), leaf = Color(0xFF2F6B3A);
+  const depth = 46.0, edge = 6.0;
+  void box(V3 p, V3 s, Color col, {double shine = 0.05}) => d.box(place(p), s, col, shine: shine, yaw: yaw);
+  // The granite edge on all four sides, and the soil inside it.
+  box(c + V3(0, edge / 2, -depth / 2), V3(width, edge, 4), granite, shine: 0.15);
+  box(c + V3(0, edge / 2, depth / 2), V3(width, edge, 4), granite, shine: 0.15);
+  box(c + V3(-width / 2, edge / 2, 0), V3(4, edge, depth), granite, shine: 0.15);
+  box(c + V3(width / 2, edge / 2, 0), V3(4, edge, depth), granite, shine: 0.15);
+  d.quad(place(c + V3(-width / 2 + 2, edge - 1, depth / 2 - 2)), place(c + V3(width / 2 - 2, edge - 1, depth / 2 - 2)),
+      place(c + V3(width / 2 - 2, edge - 1, -depth / 2 + 2)), place(c + V3(-width / 2 + 2, edge - 1, -depth / 2 + 2)), soil, normal: const V3(0, 1, 0));
+  // A clipped hedge along the back.
+  box(c + V3(0, edge + 8, -depth / 2 + 9), V3(width - 10, 16, 12), hedge, shine: 0.04);
+  box(c + V3(0, edge + 16.5, -depth / 2 + 9), V3(width - 12, 1.5, 10), hedgeTop, shine: 0.04);
+  // Two rows of flowers in front of it.
+  const flowers = [Color(0xFFD7263D), Color(0xFFF46FA8), Color(0xFFF7C948), Color(0xFFF4F1EA), Color(0xFF8E5CC4), Color(0xFFE8572A)];
+  final n = math.max(4, (width / 16).round());
+  for (final row in const [0, 1]) {
+    for (var i = 0; i < n; i++) {
+      final x = -width / 2 + 9 + (i + 0.5 + row * 0.5) * (width - 18) / (n + 0.5);
+      final z = -depth / 2 + 22 + row * 11 + r.nextDouble() * 3;
+      final col = flowers[(i + row * 2 + seed) % flowers.length];
+      d.ball(place(c + V3(x, edge + 3, z)), 4.2, leaf, shine: 0.03, lat: 2, lon: 4);
+      d.ball(place(c + V3(x + r.nextDouble() * 2 - 1, edge + 7 + r.nextDouble() * 2, z)), 3.1, col, shine: 0.1, lat: 2, lon: 4);
+    }
+  }
+}
+
 /// A ground floodlight in front of a board: a dark housing on a short stand, tilted up at the face, with a faint beam.
 void bbFloodlight(MeshBuilder d, V3 Function(V3) place, double yaw, V3 c, V3 aim) {
   const housing = Color(0xFF2A2F36), lamp = Color(0xFFFFF4C2);

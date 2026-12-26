@@ -63,8 +63,8 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await t.pumpWidget(const MaterialApp(home: NgmyBillboardStudioPage()));
     await t.pump(const Duration(milliseconds: 300));
-    expect(find.text('🎬 30 second drone shot'), findsOneWidget);
-    await t.tap(find.text('🪧 Choose billboard'));
+    expect(find.text('🎬 Drone shot'), findsOneWidget);
+    await t.tap(find.text('🪧 Billboard'));
     await t.pump(const Duration(milliseconds: 100));
     await t.pump(const Duration(milliseconds: 500));
     expect(find.text('Neon board'), findsOneWidget);
@@ -89,7 +89,7 @@ void main() {
     await t.tap(find.text('Done'));
     await t.pump(const Duration(milliseconds: 100));
     await t.pump(const Duration(milliseconds: 500));
-    await t.tap(find.text('🎬 30 second drone shot'));
+    await t.tap(find.text('🎬 Drone shot'));
     await t.pump(const Duration(milliseconds: 200));
     expect(find.text('⏹ Stop the drone'), findsOneWidget);
     expect(find.text('Crane shot'), findsNothing, reason: 'no shot name or bar on screen while flying');
@@ -102,7 +102,7 @@ void main() {
     expect(find.text('⏹ Stop the drone'), findsOneWidget);
     await t.tap(find.text('⏹ Stop the drone'));
     await t.pump(const Duration(milliseconds: 200));
-    expect(find.text('🎬 30 second drone shot'), findsOneWidget);
+    expect(find.text('🎬 Drone shot'), findsOneWidget);
   });
 
   test('no boards are joined, the layouts have taller boards standing behind and the house is tall', () {

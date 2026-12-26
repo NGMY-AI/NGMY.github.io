@@ -882,7 +882,8 @@ class GlbAvatar {
 
   /// The character as faces of the game: feet on y = 0, facing +z (turned by [yaw]), standing at [x], [z].
   /// [walkedUnits] is how far the person has walked (it keeps the feet in step with the ground); null means just use [time].
-  List<Poly> polys({required double time, required double x, required double z, required double yaw, bool walking = false, bool running = false, double lift = 0, double? walkedUnits, int id = 0, bool close = true, Color? tint, Color? skin, Color? pants}) {
+  /// [scale] makes the person smaller or bigger (a scene drawn at another size than the house, like the billboards).
+  List<Poly> polys({required double time, required double x, required double z, required double yaw, bool walking = false, bool running = false, double lift = 0, double? walkedUnits, int id = 0, bool close = true, Color? tint, Color? skin, Color? pants, double scale = 1}) {
     final lod = close ? _guide : _resident;
     final clip = clipFor(walking: walking, running: running);
     final len = clipLength(clip);
@@ -919,7 +920,7 @@ class GlbAvatar {
     // The same person in the same pose at the same spot is not built again (a person standing still between two moves).
     // Only the last body of each person is kept (one per person, so the memory used stays small however long the game runs).
     final who = '${close ? 1 : 0}|$id|${tint?.toARGB32()}|${skin?.toARGB32()}|${pants?.toARGB32()}';
-    final polyKey = '$poseKey|$x|$z|$yaw|$lift';
+    final polyKey = '$poseKey|$x|$z|$yaw|$lift|$scale';
     final built = _polyCache[who];
     if (built != null && built.$1 == polyKey) return built.$2;
     final p = pose.p, ox = pose.ox, oz = pose.oz;
@@ -927,7 +928,7 @@ class GlbAvatar {
     final a = yaw + (_faceFix[key] ?? 0);
     final c = math.cos(a), sn = math.sin(a);
     final pts = List<V3>.generate(lod.vertices, (i) {
-      final px = (p[i * 3] - ox) * s, py = (p[i * 3 + 1] - _floor) * s + lift, pz = (p[i * 3 + 2] - oz) * s;
+      final px = (p[i * 3] - ox) * s * scale, py = (p[i * 3 + 1] - _floor) * s * scale + lift, pz = (p[i * 3 + 2] - oz) * s * scale;
       return V3(px * c + pz * sn + x, py, -px * sn + pz * c + z);
     });
     // What does not depend on where the person stands or faces is worked out once per pose and shared: the way each

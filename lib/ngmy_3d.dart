@@ -41,7 +41,11 @@ V3 rotY(V3 p, double a) {
 
 /// One flat face. [id] says which object it belongs to (0 means it cannot be tapped).
 class Poly {
-  const Poly(this.pts, this.n, this.color, this.id, {this.shine = 0, this.alpha = 1, this.twoSided = false, this.layer = 0, this.bias = 0, this.order = 2, this.group = 0, this.biasDir});
+  const Poly(this.pts, this.n, this.color, this.id, {this.shine = 0, this.alpha = 1, this.twoSided = false, this.layer = 0, this.bias = 0, this.order = 2, this.group = 0, this.biasDir, this.glow = false});
+
+  /// A light (a lamp, a headlight, a traffic light): drawn in its own colour, not shaded and not dimmed by the light of
+  /// the place, so it shines at night.
+  final bool glow;
 
   /// The side of the big face that a small part with a [bias] sits on (outwards). When set, the part is drawn nearer only while that side
   /// faces you; from the other side it is sorted by its real distance, so the big face hides it (no screws or slots seen through a device).
@@ -132,6 +136,17 @@ class ScreenQuad {
 
 final Float64List _kIdentity4 = Float64List.fromList(const [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
 
+/// A thing that moves as one piece (a car, a person walking): its faces are built once round its own middle and only
+/// moved each frame ([x], [y], [z]), so nothing new is made for it while it moves. [back] turns it half way round (a car
+/// driving the other way). [polys] may be swapped for a new pose now and then (a person's steps).
+class Mover3 {
+  Mover3(this.polys);
+  List<Poly> polys;
+  double x = 0, y = 0, z = 0;
+  bool back = false;
+  bool hidden = false;
+}
+
 // ─── Building shapes ─────────────────────────────────────────────────────────
 
 class MeshBuilder {
@@ -146,6 +161,9 @@ class MeshBuilder {
   /// The tier the next shapes are drawn in (see [Poly.order]), and whether each shape is one sorted group.
   int order = 2;
   bool grouped = false;
+
+  /// The next shapes are lights (see [Poly.glow]).
+  bool glow = false;
   static int _groups = 0;
 
   /// A fresh group number, for faces made somewhere else that must be sorted together as one part.
@@ -167,12 +185,12 @@ class MeshBuilder {
 
   void quad(V3 a, V3 b, V3 c, V3 d, Color col, {V3? normal, double shine = 0, bool twoSided = false}) {
     final n = (normal ?? (b - a).cross(d - a)).unit;
-    polys.add(Poly([a, b, c, d], n, col, id, shine: shine, alpha: alpha, twoSided: twoSided, layer: layer, bias: bias, order: order, group: _g));
+    polys.add(Poly([a, b, c, d], n, col, id, shine: shine, alpha: alpha, twoSided: twoSided, layer: layer, bias: bias, order: order, group: _g, glow: glow));
   }
 
   void tri(V3 a, V3 b, V3 c, Color col, {V3? normal, double shine = 0, bool twoSided = true}) {
     final n = (normal ?? (b - a).cross(c - a)).unit;
-    polys.add(Poly([a, b, c], n, col, id, shine: shine, alpha: alpha, twoSided: twoSided, layer: layer, bias: bias, order: order, group: _g));
+    polys.add(Poly([a, b, c], n, col, id, shine: shine, alpha: alpha, twoSided: twoSided, layer: layer, bias: bias, order: order, group: _g, glow: glow));
   }
 
   /// A block centred on [c] with size [s]. Big faces can be cut into [split] x [split] tiles so they sort properly.
@@ -189,7 +207,7 @@ class MeshBuilder {
           final b = a + u * (1 / split);
           final cc = b + v * (1 / split);
           final d = a + v * (1 / split);
-          polys.add(Poly([r(a), r(b), r(cc), r(d)], rn(n), col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g));
+          polys.add(Poly([r(a), r(b), r(cc), r(d)], rn(n), col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g, glow: glow));
         }
       }
     }
@@ -215,10 +233,10 @@ class MeshBuilder {
     for (var i = 0; i < sides; i++) {
       final d0 = dir(i), d1 = dir(i + 1);
       final n = (d0 + d1).unit;
-      polys.add(Poly([p0 + d0 * r, p0 + d1 * r, p1 + d1 * rEnd, p1 + d0 * rEnd], n, col, id, shine: shine, alpha: alpha, twoSided: inner, layer: layer, bias: bias, order: order, group: _g));
+      polys.add(Poly([p0 + d0 * r, p0 + d1 * r, p1 + d1 * rEnd, p1 + d0 * rEnd], n, col, id, shine: shine, alpha: alpha, twoSided: inner, layer: layer, bias: bias, order: order, group: _g, glow: glow));
       if (caps) {
-        polys.add(Poly([p0, p0 + d1 * r, p0 + d0 * r], axis * -1, col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g));
-        polys.add(Poly([p1, p1 + d0 * rEnd, p1 + d1 * rEnd], axis, col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g));
+        polys.add(Poly([p0, p0 + d1 * r, p0 + d0 * r], axis * -1, col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g, glow: glow));
+        polys.add(Poly([p1, p1 + d0 * rEnd, p1 + d1 * rEnd], axis, col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g, glow: glow));
       }
     }
   }
@@ -234,7 +252,7 @@ class MeshBuilder {
     for (var i = 0; i < lat; i++) {
       for (var j = 0; j < lon; j++) {
         final a = pt(i, j), b = pt(i, j + 1), cc = pt(i + 1, j + 1), d = pt(i + 1, j);
-        polys.add(Poly([c + a * r, c + b * r, c + cc * r, c + d * r], (a + b + cc + d).unit, col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g));
+        polys.add(Poly([c + a * r, c + b * r, c + cc * r, c + d * r], (a + b + cc + d).unit, col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g, glow: glow));
       }
     }
   }
@@ -264,7 +282,7 @@ class MeshBuilder {
     V3 dir(int i) => u * math.cos(i * 2 * math.pi / sides) + v * math.sin(i * 2 * math.pi / sides);
     for (final (pp, nn) in [(p0, axis * -1), (p1, axis)]) {
       for (var i = 0; i < sides; i++) {
-        polys.add(Poly([pp + dir(i) * rIn, pp + dir(i) * rOut, pp + dir(i + 1) * rOut, pp + dir(i + 1) * rIn], nn, col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g));
+        polys.add(Poly([pp + dir(i) * rIn, pp + dir(i) * rOut, pp + dir(i + 1) * rOut, pp + dir(i + 1) * rIn], nn, col, id, shine: shine, alpha: alpha, layer: layer, bias: bias, order: order, group: _g, glow: glow));
       }
     }
   }
@@ -277,7 +295,7 @@ List<Poly> transformPolys(List<Poly> ps, {double rx = 0, double ry = 0, V3 t = V
   V3 fix(V3 p) => ry == 0 ? p : rotY(p, ry);
   V3 pt(V3 p) => fix(rx == 0 ? p : rotX(p)) + t;
   V3 dir(V3 p) => fix(rx == 0 ? p : rotX(p));
-  return [for (final p in ps) Poly([for (final v in p.pts) pt(v)], dir(p.n), p.color, p.id, shine: p.shine, alpha: p.alpha, twoSided: p.twoSided, layer: p.layer, bias: p.bias, order: p.order, group: p.group, biasDir: p.biasDir == null ? null : dir(p.biasDir!))];
+  return [for (final p in ps) Poly([for (final v in p.pts) pt(v)], dir(p.n), p.color, p.id, shine: p.shine, alpha: p.alpha, twoSided: p.twoSided, layer: p.layer, bias: p.bias, order: p.order, group: p.group, biasDir: p.biasDir == null ? null : dir(p.biasDir!), glow: p.glow)];
 }
 
 /// Turns sharp corners of a path into smooth bends of about [radius].
@@ -686,7 +704,10 @@ class HitCache {
 }
 
 class Scene3DPainter extends CustomPainter {
-  Scene3DPainter({required this.scene, required this.cam, required this.hits, this.highlight = 0, this.layerOn, this.clock, this.dynamicPolys, this.dynamicScreens, Listenable? repaint, this.background = const Color(0xFF0E1218), this.sky = false, this.panorama}) : super(repaint: repaint);
+  Scene3DPainter({required this.scene, required this.cam, required this.hits, this.highlight = 0, this.layerOn, this.clock, this.dynamicPolys, this.dynamicScreens, Listenable? repaint, this.background = const Color(0xFF0E1218), this.sky = false, this.panorama, this.movers}) : super(repaint: repaint);
+
+  /// Things that move as one piece (see [Mover3]), for each moment.
+  final List<Mover3> Function(double t)? movers;
 
   /// A real place round the scene (a 360 degree photo and its ground), drawn instead of [sky] or [background].
   final NgmyPanorama? panorama;
@@ -857,7 +878,7 @@ class Scene3DPainter extends CustomPainter {
     double invZ(double sy) => ((sy - cy) * cp + f * sp) / (f * ey);
     final nearInv = invZ(h + 4);
     if (nearInv <= 0) return;
-    const fadeFrom = 9000.0, fadeTo = 22000.0;
+    const fadeTo = 60000.0;
     final zNear = math.max(1.0, 1 / nearInv);
     final topInv = invZ(-4);
     // Far enough that from high up the ground still reaches past where the photo stops (7 degrees down).
@@ -893,8 +914,10 @@ class Scene3DPainter extends CustomPainter {
         // How far below the horizon this point is seen, in degrees. The photo only reaches [photoDown] below it, so
         // where it is seen steeper than that the ground (or the water) must cover it.
         final down = math.atan2(ey, math.sqrt((px - ex) * (px - ex) + (pz - ez) * (pz - ez))) * 180 / math.pi;
-        var alpha = far <= fadeFrom ? 1.0 : (far >= fadeTo ? 0.0 : 1 - (far - fadeFrom) / (fadeTo - fadeFrom));
-        alpha = math.max(alpha, ramp(down, photoDown - 3, photoDown - 1.5));
+        // The ground of the place covers what is seen steeply below (near the camera). Close to the horizon it fades
+        // and the photo's own ground shows: its roads, kerbs and the wheels of its parked cars are never covered.
+        var alpha = math.max(ramp(down, 2.2, 4.2), ramp(down, photoDown - 3, photoDown - 1.5));
+        if (far > fadeTo) alpha = 0;
         if (shore > 0) {
           final land = ((pz + shore + 160) / 320).clamp(0.0, 1.0);
           alpha *= land;
@@ -1012,9 +1035,12 @@ class Scene3DPainter extends CustomPainter {
     // The light of the place the scene stands in (white when there is none).
     final lr = place == null ? 1.0 : place.light.r, lg = place == null ? 1.0 : place.light.g, lb = place == null ? 1.0 : place.light.b;
     var cxs = Float64List(24), cys = Float64List(24), czs = Float64List(24), sxs = Float64List(24), sys = Float64List(24);
-    void facePoly(Poly p, int seqNo) {
+    void facePoly(Poly p, int seqNo, [Mover3? mv]) {
       if (layerOn != null && !layerOn!(p.layer)) return;
       final pts = p.pts;
+      // A moving piece: its faces are moved (and turned round) here, so they are never built again.
+      final flip = mv != null && mv.back;
+      final mx = mv?.x ?? 0.0, my = mv?.y ?? 0.0, mz = mv?.z ?? 0.0;
       var cnt = pts.length;
       if (cnt > cxs.length) {
         cxs = Float64List(cnt * 2);
@@ -1026,7 +1052,7 @@ class Scene3DPainter extends CustomPainter {
       var allNear = true;
       for (var i = 0; i < cnt; i++) {
         final q = pts[i];
-        final dx = q.x - tgx, dy = q.y - tgy, dz = q.z - tgz;
+        final dx = (flip ? -q.x : q.x) + mx - tgx, dy = q.y + my - tgy, dz = (flip ? -q.z : q.z) + mz - tgz;
         final x1 = dx * cyw + dz * syw;
         final z1 = -dx * syw + dz * cyw;
         cxs[i] = x1;
@@ -1037,8 +1063,9 @@ class Scene3DPainter extends CustomPainter {
       }
       // A face that looks away is dropped before anything else is worked out (it is about half of them).
       final pn = p.n;
-      final nz1 = -pn.x * syw + pn.z * cyw;
-      var nX = pn.x * cyw + pn.z * syw, nY = pn.y * cp - nz1 * sp, nZ = -(pn.y * sp + nz1 * cp);
+      final pnx = flip ? -pn.x : pn.x, pnz = flip ? -pn.z : pn.z;
+      final nz1 = -pnx * syw + pnz * cyw;
+      var nX = pnx * cyw + pnz * syw, nY = pn.y * cp - nz1 * sp, nZ = -(pn.y * sp + nz1 * cp);
       final away = nX * cxs[0] + nY * cys[0] + nZ * czs[0] > 0;
       if (away && !p.twoSided) return;
       if (away) {
@@ -1084,8 +1111,9 @@ class Scene3DPainter extends CustomPainter {
       var bias = p.bias;
       final bd = p.biasDir;
       if (bias != 0 && bd != null) {
-        final bz1 = -bd.x * syw + bd.z * cyw;
-        final bX = bd.x * cyw + bd.z * syw, bY = bd.y * cp - bz1 * sp, bZ = -(bd.y * sp + bz1 * cp);
+        final bdx = flip ? -bd.x : bd.x, bdz = flip ? -bd.z : bd.z;
+        final bz1 = -bdx * syw + bdz * cyw;
+        final bX = bdx * cyw + bdz * syw, bY = bd.y * cp - bz1 * sp, bZ = -(bd.y * sp + bz1 * cp);
         // The mounting side faces you when it points back towards the camera from the part.
         if (bX * cxs[0] + bY * cys[0] + bZ * czs[0] >= 0) bias = 0;
       }
@@ -1110,9 +1138,10 @@ class Scene3DPainter extends CustomPainter {
         col = Color.lerp(col, const Color(0xFF67E8F9), 0.28 + 0.14 * math.sin(time * 6))!;
         shade += 0.12;
       }
-      final r = ((col.r * 255 * shade + 255 * spec * 0.55) * lr).clamp(0.0, 255.0).round();
-      final g = ((col.g * 255 * shade + 255 * spec * 0.55) * lg).clamp(0.0, 255.0).round();
-      final b = ((col.b * 255 * shade + 255 * spec * 0.55) * lb).clamp(0.0, 255.0).round();
+      final lit = p.glow;
+      final r = lit ? (col.r * 255).round() : ((col.r * 255 * shade + 255 * spec * 0.55) * lr).clamp(0.0, 255.0).round();
+      final g = lit ? (col.g * 255).round() : ((col.g * 255 * shade + 255 * spec * 0.55) * lg).clamp(0.0, 255.0).round();
+      final b = lit ? (col.b * 255).round() : ((col.b * 255 * shade + 255 * spec * 0.55) * lb).clamp(0.0, 255.0).round();
       // The corners go into one shared list of numbers (no shape object per face).
       final start = hits._reserve(cnt);
       final xy = hits._xy;
@@ -1170,6 +1199,15 @@ class Scene3DPainter extends CustomPainter {
     }
     for (var i = 0; i < dyn.length; i++) {
       facePoly(dyn[i], still.length + i);
+    }
+    if (movers != null) {
+      var seq = still.length + dyn.length;
+      for (final m in movers!(time)) {
+        if (m.hidden) continue;
+        for (final p in m.polys) {
+          facePoly(p, seq++, m);
+        }
+      }
     }
     final allScreens = dynamicScreens == null ? scene.screens : [...scene.screens, ...dynamicScreens!(time)];
     // Painting a picture (an ad) is the dearest thing in a frame, so only the biggest few are painted in full and the small, far ones are a flat colour.
@@ -1602,7 +1640,7 @@ class _Face {
 // ─── The view: turn with a finger, pinch or scroll to zoom, tap to pick ───────
 
 class Scene3DView extends StatefulWidget {
-  const Scene3DView({super.key, required this.scene, required this.cam, this.highlight = 0, this.onPick, this.layerOn, this.dynamicPolys, this.dynamicScreens, this.background = const Color(0xFF0E1218), this.overlay, this.onDoubleTap, this.sky = false, this.panorama});
+  const Scene3DView({super.key, required this.scene, required this.cam, this.highlight = 0, this.onPick, this.layerOn, this.dynamicPolys, this.dynamicScreens, this.background = const Color(0xFF0E1218), this.overlay, this.onDoubleTap, this.sky = false, this.panorama, this.movers});
   final Scene3D scene;
   final Cam3 cam;
   final int highlight;
@@ -1616,6 +1654,9 @@ class Scene3DView extends StatefulWidget {
 
   /// A real place round the scene (see [NgmyPanorama]).
   final NgmyPanorama? panorama;
+
+  /// Things that move as one piece (see [Mover3]).
+  final List<Mover3> Function(double t)? movers;
 
   /// A double tap: where on the view (and how big the view is), for "go to where I tapped".
   final void Function(Offset local, Size size)? onDoubleTap;
@@ -1720,7 +1761,7 @@ class _Scene3DViewState extends State<Scene3DView> with SingleTickerProviderStat
               },
               child: RepaintBoundary(
               child: CustomPaint(
-                painter: Scene3DPainter(scene: widget.scene, cam: widget.cam, hits: _hits, highlight: widget.highlight, layerOn: widget.layerOn, clock: _time, dynamicPolys: widget.dynamicPolys, dynamicScreens: widget.dynamicScreens, repaint: Listenable.merge([widget.cam, _time]), background: widget.background, sky: widget.sky, panorama: widget.panorama),
+                painter: Scene3DPainter(scene: widget.scene, cam: widget.cam, hits: _hits, highlight: widget.highlight, layerOn: widget.layerOn, clock: _time, dynamicPolys: widget.dynamicPolys, dynamicScreens: widget.dynamicScreens, repaint: Listenable.merge([widget.cam, _time]), background: widget.background, sky: widget.sky, panorama: widget.panorama, movers: widget.movers),
                 size: Size.infinite,
               ),
             ),
