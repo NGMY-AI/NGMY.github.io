@@ -16690,6 +16690,19 @@ class _NgmyLogoutConfirmDialogState extends State<_NgmyLogoutConfirmDialog>
 }
 
 /// Full-height home shell — avoids Stack/SizedBox.expand collapse on iOS Safari PWA.
+/// Cuts only what goes above [top] (where the home list starts). The sides and the bottom stay open, so shadows, glows
+/// and the cards that run on down behind the menu are never cut.
+class _NgmyTopEdgeOnlyClipper extends CustomClipper<Rect> {
+  const _NgmyTopEdgeOnlyClipper({required this.top});
+  final double top;
+
+  @override
+  Rect getClip(Size size) => Rect.fromLTRB(-400, top, size.width + 400, size.height + 4000);
+
+  @override
+  bool shouldReclip(_NgmyTopEdgeOnlyClipper oldClipper) => oldClipper.top != top;
+}
+
 class _NgmyHomeScaffold extends StatelessWidget {
   const _NgmyHomeScaffold({required this.child});
 
@@ -18694,6 +18707,8 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
   @override Widget build(BuildContext context) {
     final isLight = Theme.of(context).brightness == Brightness.light;
     final bg = isLight ? const Color(0xFFF3FBFF) : const Color(0xFF121212);
+    // On an iPhone the phone blurs what sits just under its clock: the top row starts below that band there.
+    final clockBand = ngmyIphoneClockBlurBand();
     return ColoredBox(
       color: bg,
       child: LayoutBuilder(
@@ -18714,17 +18729,24 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                   child: IgnorePointer(child: _homePastelBackdrop(isLight)),
                 ),
                 // Scroll only so a small Neural/Signal bump can push Core/Vault down
-                // without shrinking the cards above. No ClipRect / hard cut edges.
-                Padding(
-                  padding: EdgeInsets.fromLTRB(20, 2, 20, _ngmyBottomNavScrollPadding(context)),
+                // without shrinking the cards above. The sides and the bottom stay open (no hard cut edges there).
+                // Only the top edge is cut: nothing scrolls up under the clock, where an iPhone blurs what it shows.
+                ClipRect(
+                  key: const ValueKey('ngmy-home-top-edge'),
+                  clipper: _NgmyTopEdgeOnlyClipper(top: 2 + clockBand),
+                  child: Padding(
+                  padding: EdgeInsets.fromLTRB(20, 2 + clockBand, 20, _ngmyBottomNavScrollPadding(context)),
                   child: SingleChildScrollView(
                     physics: const BouncingScrollPhysics(),
                     clipBehavior: Clip.none,
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
+                        // On an iPhone: a little room under the cut edge for the glow of the NGMY badge.
+                        if (clockBand > 0) const SizedBox(height: 4),
                         // Slim icon row — Loan | animated NGMY | Local Growth.
                         Row(
+                          key: const ValueKey('ngmy-home-top-row'),
                           children: [
                             widget.homeLeadingOverride ??
                                 _roundGlassButton(
@@ -18749,8 +18771,9 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                           const SizedBox(height: 6),
                           _buildFreeTrialGlassBanner(isLight),
                         ],
-                        // Room above cards so top peeks can show without pushing the deck down.
-                        const SizedBox(height: 32),
+                        // Room above cards so top peeks can show without pushing the deck down. On an iPhone the top row
+                        // moved down out of the clock band, so this gap is a little smaller there and the cards hardly move.
+                        SizedBox(height: clockBand > 0 ? 22 : 32),
                         NgmyHomeGlassCardsPanel(
                           userEmail: widget.user.email,
                           displayName: widget.user.username,
@@ -18792,6 +18815,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
                       ],
                     ),
                   ),
+                ),
                 ),
               ],
             ),
