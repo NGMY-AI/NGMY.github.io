@@ -11,16 +11,6 @@ bool get ngmyPreferLightGraphics => true;
 /// Opaque surfaces — avoids washed-out, blurry glass stacking on web PWA.
 bool get ngmyCrispUi => ngmyPreferLightGraphics;
 
-/// Tests only: behave as the web app does (the band below is for the web app on iPhone).
-@visibleForTesting
-bool ngmyDebugPretendWeb = false;
-
-/// On iPhone and iPad (iOS 26) the phone itself softly blurs whatever an app draws just under its clock, from the clock
-/// down to about 17 points below it (measured on an iPhone screenshot: the app draws no blur there itself). A row that
-/// must stay sharp keeps this much further down there, and nothing should scroll up into this band. 0 everywhere else.
-double ngmyIphoneClockBlurBand() =>
-    (kIsWeb || ngmyDebugPretendWeb) && defaultTargetPlatform == TargetPlatform.iOS ? 18 : 0;
-
 Color ngmyCrispSurfaceColor(BuildContext context, {bool elevated = false}) {
   final isDark = Theme.of(context).brightness == Brightness.dark;
   if (!ngmyCrispUi) {
