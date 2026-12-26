@@ -7,20 +7,20 @@ return v},
 bVS:function bVS(d,e,f){this.a=d
 this.b=e
 this.c=f},
-a64:function a64(d,e,f,g,h){var _=this
+a65:function a65(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.a=h},
-aBo:function aBo(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s){var _=this
+aBp:function aBp(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s){var _=this
 _.d=d
 _.e=e
 _.f=0
 _.r=null
 _.w=!1
 _.lu$=f
-_.k0$=g
+_.k_$=g
 _.lX$=h
 _.mK$=i
 _.nH$=j
@@ -38,7 +38,7 @@ dcj:function dcj(d){this.a=d},
 dck:function dck(d){this.a=d},
 dch:function dch(){},
 dci:function dci(d){this.a=d},
-aL4:function aL4(d,e){var _=this
+aL5:function aL5(d,e){var _=this
 _.y1=_.xr=_.x2=_.x1=_.to=_.ry=_.rx=_.RG=_.R8=_.p4=_.p3=_.p2=_.p1=_.ok=_.k4=_.k3=_.k2=_.k1=_.id=_.go=_.fy=_.fx=_.fr=_.dy=_.dx=null
 _.y2=d
 _.aK=_.a0=_.bC=_.bo=null
@@ -48,15 +48,15 @@ _.ax=_.at=_.as=_.Q=_.z=_.y=_.x=_.w=_.r=_.f=_.e=_.d=_.c=_.b=_.a=null
 _.V$=0
 _.W$=e
 _.ce$=_.bW$=0},
-aMY:function aMY(){},
 aMZ:function aMZ(){},
+aN_:function aN_(){},
 bUF:function bUF(){},
 F3:function F3(d,e,f){var _=this
 _.e=null
 _.h4$=d
 _.bH$=e
 _.a=f},
-awz:function awz(d,e,f,g,h,i,j,k,l,m){var _=this
+awA:function awA(d,e,f,g,h,i,j,k,l,m){var _=this
 _.a0=d
 _.aK=e
 _.aO=f
@@ -83,13 +83,13 @@ _.db=!1
 _.dx=$},
 cw6:function cw6(d){this.a=d},
 cw5:function cw5(d){this.a=d},
-aJ7:function aJ7(){},
+aJ8:function aJ8(){},
 bt_:function bt_(){},
 i4N(d){var w,v,u,t,s=A.a([],x.aE)
 for(w=x.f1,v=0;v<d.length;++v){u=d[v]
 t=u.a
 s.push(new A.dS(u,new A.b7(t==null?v:t,w)))}return s},
-aXO:function aXO(d,e,f){this.e=d
+aXP:function aXP(d,e,f){this.e=d
 this.c=e
 this.a=f},
 hHu(d,e){var w,v,u=C.a.i(d).toUpperCase(),t=D.dMg.h(0,u)
@@ -101,21 +101,21 @@ return new B.ji(v.a,v.b+" \u2014 "+u+", NGMY Advisors.",v.c)}return new B.ji("Ce
 ji:function ji(d,e,f){this.a=d
 this.b=e
 this.c=f},
-aq4:function aq4(d,e,f,g){var _=this
+aq5:function aq5(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.r=f
 _.a=g},
-aFb:function aFb(){this.c=this.a=null},
+aFc:function aFc(){this.c=this.a=null},
 dIA:function dIA(){},
 dIz:function dIz(d){this.a=d},
 dIx:function dIx(d){this.a=d},
 dIy:function dIy(d){this.a=d},
 dIB:function dIB(d){this.a=d},
-aGK:function aGK(d,e,f){this.c=d
+aGL:function aGL(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bnF:function bnF(){var _=this
+bnG:function bnG(){var _=this
 _.d=null
 _.e=!1
 _.c=_.a=null},
@@ -134,7 +134,7 @@ v=v==null?s:J.m(v)
 u=d.h(0,"text")
 u=u==null?s:J.m(u)
 t=d.h(0,"selector")
-return new B.a83(w,r,v,u,t==null?s:J.m(t))},
+return new B.a84(w,r,v,u,t==null?s:J.m(t))},
 ipL(d){var w,v,u,t=A.nZ(C.a.i(d))
 if(t==null||t.gkm(t).length===0)return!1
 w=t.gkm(t).toLowerCase()
@@ -143,15 +143,15 @@ if((w==="facebook.com"||C.a.c9(w,".facebook.com"))&&C.a.q(t.gfp(t),"login"))retu
 v=A.af("/(log-?in|sign-?in|sign-?up|register|auth|oauth2?|sso|account/create)(/|$|\\?)",!1,!1,!1,!1)
 u=t.gfp(t)
 return v.b.test(u+"/")},
-ajg(d){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n
-var $async$ajg=A.e(function(e,f){if(e===1){s.push(f)
+ajh(d){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n
+var $async$ajh=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:o=A.nZ(C.a.i(d))
-if(o!=null)q=!(o.gkf()==="http"||o.gkf()==="https")
+if(o!=null)q=!(o.gke()==="http"||o.gke()==="https")
 else q=!0
 if(q){w=1
 break}t=4
 w=7
-return A.b(A.jd(o,C.fw,"_blank"),$async$ajg)
+return A.b(A.jc(o,C.fw,"_blank"),$async$ajh)
 case 7:t=2
 w=6
 break
@@ -165,12 +165,12 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$ajg,v)},
+return A.i($async$ajh,v)},
 ipR(d,e){var w=new B.fOo()
 return J.z(w.$1(d),w.$1(e))},
-a84:function a84(d,e){this.a=d
+a85:function a85(d,e){this.a=d
 this.b=e},
-aq5:function aq5(d,e){var _=this
+aq6:function aq6(d,e){var _=this
 _.b=_.a=""
 _.c=!1
 _.d=0
@@ -182,7 +182,7 @@ _.W$=e
 _.ce$=_.bW$=0},
 c5i:function c5i(d,e){this.a=d
 this.b=e},
-a83:function a83(d,e,f,g,h){var _=this
+a84:function a84(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -373,13 +373,13 @@ u=A.bm(A.v(u==null?"":u))
 t=J.z(w.h(d,"started"),!0)
 w=w.h(d,"rapport")
 w=A.co(A.v(w==null?0:w),null)
-return new B.a86(v,u,t,w==null?0:w)},
-aS3(d,e){return B.ipQ(d,e)},
+return new B.a87(v,u,t,w==null?0:w)},
+aS4(d,e){return B.ipQ(d,e)},
 ipQ(d,e){var w=0,v=A.j(x.eG),u,t=2,s=[],r,q,p,o
-var $async$aS3=A.e(function(f,g){if(f===1){s.push(g)
+var $async$aS4=A.e(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(A.fC(A.J(["action",d,"advisorId",e],x.N,x.z),!1,!1,!1,!1,C.bP),$async$aS3)
+return A.b(A.fC(A.J(["action",d,"advisorId",e],x.N,x.z),!1,!1,!1,!1,C.bP),$async$aS4)
 case 7:r=g
 q=B.hXh(r)
 u=q
@@ -399,7 +399,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$aS3,v)},
+return A.i($async$aS4,v)},
 ipO(d){var w
 switch(d.a){case"taken":w='You are in a relationship with someone else. If they flirt or ask you out, kindly tell them you are seeing someone. Always let someone down gently, like a kind real person: thank them, say you are flattered, explain softly, and stay warm and friendly \u2014 never cold, blunt or preachy (never "you gotta respect that").'
 break
@@ -435,19 +435,19 @@ w=A.af("[ \\t]{2,}",!0,!1,!1,!1)
 v=A.aE(u,w," ")
 u=A.af("^[,.\\s]+",!0,!1,!1,!1)
 return C.a.i(A.aE(v,u,""))},
-a86:function a86(d,e,f,g){var _=this
+a87:function a87(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
 fYY:function fYY(){},
 fYZ:function fYZ(){},
-aq6:function aq6(d,e,f,g){var _=this
+aq7:function aq7(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-aFc:function aFc(d){var _=this
+aFd:function aFd(d){var _=this
 _.d=$
 _.f=_.e=null
 _.r=""
@@ -568,8 +568,8 @@ return r.charCodeAt(0)==0?r:r},
 bGx(d,e){return B.itD(d,e)},
 itD(d,e){var w=0,v=A.j(x.H),u,t=2,s=[],r=[],q
 var $async$bGx=A.e(function(f,g){if(f===1){s.push(g)
-w=t}for(;;)switch(w){case 0:q=A.dI()
-if(q===C.dS){u=B.fVI(e)
+w=t}for(;;)switch(w){case 0:q=A.dL()
+if(q===C.dW){u=B.fVI(e)
 w=1
 break}e.as=!0
 if(!e.cx)e.aZ()
@@ -593,14 +593,14 @@ var $async$fVI=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:t=d.c
 if(t.length===0){w=1
 break}w=3
-return A.b(A.jd(A.cI(t,0,null),C.fw,"_blank"),$async$fVI)
+return A.b(A.jc(A.cI(t,0,null),C.fw,"_blank"),$async$fVI)
 case 3:case 1:return A.h(u,v)}})
 return A.i($async$fVI,v)},
-VZ:function VZ(d,e){this.a=d
+W_:function W_(d,e){this.a=d
 this.b=e},
 Jh:function Jh(d,e){this.a=d
 this.b=e},
-VY:function VY(d,e,f){var _=this
+VZ:function VZ(d,e,f){var _=this
 _.b=_.a=null
 _.f=_.e=_.d=_.c=""
 _.x=_.w=_.r=null
@@ -628,7 +628,7 @@ c5g:function c5g(d){this.a=d},
 fSv:function fSv(){},
 fSw:function fSw(){},
 fOa:function fOa(){},
-b0c:function b0c(d,e,f){this.c=d
+b0d:function b0d(d,e,f){this.c=d
 this.d=e
 this.a=f},
 c5l:function c5l(){},
@@ -637,9 +637,9 @@ c5n:function c5n(d,e){this.a=d
 this.b=e},
 fVJ:function fVJ(d){this.a=d},
 fVK:function fVK(){},
-a1a:function a1a(d,e){this.c=d
+a1b:function a1b(d,e){this.c=d
 this.a=e},
-aFd:function aFd(){this.d=!0
+aFe:function aFe(){this.d=!0
 this.c=this.a=null},
 dIQ:function dIQ(){},
 dIR:function dIR(d,e,f){this.a=d
@@ -649,12 +649,12 @@ dIT:function dIT(d){this.a=d},
 dIS:function dIS(d){this.a=d},
 dIU:function dIU(d){this.a=d},
 dIV:function dIV(d){this.a=d},
-aq7:function aq7(d,e,f,g){var _=this
+aq8:function aq8(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-aFe:function aFe(d,e){var _=this
+aFf:function aFf(d,e){var _=this
 _.d=$
 _.bv$=d
 _.ab$=e
@@ -667,10 +667,10 @@ dIZ:function dIZ(d,e){this.a=d
 this.b=e},
 dJ0:function dJ0(d,e){this.a=d
 this.b=e},
-aGB:function aGB(d,e,f){this.c=d
+aGC:function aGC(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bnx:function bnx(){var _=this
+bny:function bny(){var _=this
 _.e=_.d=null
 _.f=!1
 _.r=!0
@@ -681,7 +681,7 @@ ens:function ens(d){this.a=d},
 enq:function enq(d,e){this.a=d
 this.b=e},
 enr:function enr(d){this.a=d},
-aNT:function aNT(){},
+aNU:function aNU(){},
 bAZ:function bAZ(){},
 hAY(){var w,v,u,t,s,r,q,p,o="ngmy_live_view_crashes",n="ngmy_live_view_open"
 try{s=window.localStorage
@@ -702,10 +702,10 @@ u=q
 J.hQp(w,o,J.Eg(u,","))
 s=J.aa(u)
 return s}catch(p){return 0}},
-a85:function a85(d,e){this.c=d
+a86:function a86(d,e){this.c=d
 this.a=e},
 fqw:function fqw(d){this.a=d},
-bmq:function bmq(){var _=this
+bmr:function bmr(){var _=this
 _.d=$
 _.c=_.a=_.f=_.e=null},
 dJ1:function dJ1(d){this.a=d},
@@ -769,17 +769,17 @@ return"question"},
 ivx(d){var w,v,u,t,s,r,q,p,o=C.a.i(d),n=A.af("(?:[:\u2014\u2013]|\\s-\\s)\\s*(?=\"?(?:have|has|had|do|does|did|are|is|am|was|were|can|could|will|would|should|shall|may|might|what|what's|which|when|where|who|whom|whose|why|how|if|whether)\\b)",!1,!1,!1,!1).l4(0,o),m=!n.gar(0)?n.gak(0).gdP(0):null
 if(m==null){w=A.af("\\b(?:is asking(?: you)?|asks(?: you)?|asked(?: you)?|is saying|says|said|wants to know|would like to know|needs to know|is wondering|question is|asking you|the question)(?:,)?\\s+(?:is\\s+)?(?:if\\s+|whether\\s+)?(?=(?:have|has|had|do|does|did|are|is|am|was|were|can|could|will|would|should|shall|may|might|what|what's|which|when|where|who|whom|whose|why|how|if|whether)\\b)",!1,!1,!1,!1).cE(o)
 if(w!=null)m=w.gdP(0)}if(m==null){v=A.af(",\\s+(?=(?:have|has|had|do|does|did|are|is|am|was|were|can|could|will|would|should|shall|may|might|what|what's|which|when|where|who|whom|whose|why|how|if|whether)\\b)",!1,!1,!1,!1).l4(0,o)
-if(!v.gar(0))m=v.gH(0).gdP(0)}if(m==null||m<=0||m>=o.length-2)return new A.ag6("",o)
+if(!v.gar(0))m=v.gH(0).gdP(0)}if(m==null||m<=0||m>=o.length-2)return new A.ag7("",o)
 u=C.a.ey(C.a.i(C.a.aX(o,m)),A.af('^"',!0,!1,!1,!1),"")
 t=A.af("^(?:if|whether)\\s+you\\s+(have|had|are|were|can|do|did|will|would)\\b",!1,!1,!1,!1).cE(u)
 if(t!=null){s=t.b[1].toLowerCase()
 r=C.a.aX(u,t.gdP(0))
 if(s==="have"){q=A.af("^\\s+(ever|been|had|done|worked|lived|used)\\b",!1,!1,!1,!1)
 q=!q.b.test(r)}else q=!1
-u=q?"Do you have"+r:s+" you"+r}if(u.length<4)return new A.ag6("",o)
+u=q?"Do you have"+r:s+" you"+r}if(u.length<4)return new A.ag7("",o)
 q=u[0]
 p=C.a.aX(u,1)
-return new A.ag6(C.a.i(C.a.ey(C.a.i(C.a.aw(o,0,m)),A.af("[:\u2014\u2013-]\\s*$",!0,!1,!1,!1),"")),q.toUpperCase()+p)},
+return new A.ag7(C.a.i(C.a.ey(C.a.i(C.a.aw(o,0,m)),A.af("[:\u2014\u2013-]\\s*$",!0,!1,!1,!1),"")),q.toUpperCase()+p)},
 ivw(a1,a2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=A.a([],x.dw),d=new A.f5(""),a0=new B.fYT(d,e)
 for(w=a1.split("\n"),v=w.length,u=0;u<w.length;w.length===v||(0,A.H)(w),++u){t=C.a.w7(w[u])
 s=C.a.i(t)
@@ -789,10 +789,10 @@ continue}r=$.hOH()
 q=r.b.test(t)
 p=A.af("^\\s*[A-Za-z][A-Za-z /()&+-]{1,40}:\\s*",!0,!1,!1,!1)
 o=p.b.test(t)
-n=C.a.i(A.aTw(t,r,"",0))
+n=C.a.i(A.aTx(t,r,"",0))
 m=(q||o)&&n.length<=160?B.iri(n):null
 if(m!=null){a0.$0()
-e.push(new B.Pf(n,m,!0))
+e.push(new B.Pg(n,m,!0))
 continue}l=C.a.fm(s,$.hPA())
 for(s=l.length,k=0;k<l.length;l.length===s||(0,A.H)(l),++k){j=C.a.i(l[k])
 r=A.af("[\\s\\p{So}\\p{Sk}\\p{Cs}\u200d\ufe0f]+$",!0,!1,!1,!0)
@@ -804,7 +804,7 @@ r=g.a
 if(r.length!==0){p=d.a
 d.a=(p.length!==0&&!C.a.c9(p.charCodeAt(0)==0?p:p,"\n")?d.a=p+" ":p)+r}a0.$0()
 r=g.b
-e.push(new B.Pf(r,B.iul(r,a2),!1))
+e.push(new B.Pg(r,B.iul(r,a2),!1))
 f=C.a.i(C.a.aX(j,i.length))
 if(f.length!==0)d.a+=f}else{r=d.a
 d.a=(r.length!==0&&!C.a.c9(r.charCodeAt(0)==0?r:r,"\n")?d.a=r+" ":r)+j}}s=d.a
@@ -818,16 +818,16 @@ _.d=g
 _.e=h},
 fVi:function fVi(d){this.a=d},
 fVj:function fVj(){},
-Pf:function Pf(d,e,f){this.a=d
+Pg:function Pg(d,e,f){this.a=d
 this.b=e
 this.c=f},
 fYT:function fYT(d,e){this.a=d
 this.b=e},
-b2t:function b2t(d,e,f){this.c=d
+b2u:function b2u(d,e,f){this.c=d
 this.d=e
 this.a=f},
 chq:function chq(){},
-bn2:function bn2(d,e,f){this.c=d
+bn3:function bn3(d,e,f){this.c=d
 this.d=e
 this.a=f},
 bFG(d,e,f,g){var w,v,u,t="assets/images/advisors/",s="companion",r=B.bEj(e,f)
@@ -870,7 +870,7 @@ if(s.$1("sophie")||s.$1("morgan"))return"person_sophie_morgan"
 if(s.$1("olivia")||s.$1("bennett"))return"person_olivia_bennett"
 if(s.$1("chloe")||s.$1("mitchell"))return"person_chloe_mitchell"
 return null},
-hjO(d,e,f,g){var w=$.aQc.h(0,B.bFG(d,e,f,g))
+hjO(d,e,f,g){var w=$.aQd.h(0,B.bFG(d,e,f,g))
 if(w!=null&&!C.aG.gar(w))return w
 return null},
 igx(d,e){var w,v,u,t=C.a.i(d).toLowerCase()
@@ -879,22 +879,22 @@ return w>=0?D.dqE[w]:null}v=C.d.cd(D.dEN,t)
 if(v>=0)return D.d5Y[v]
 u=C.d.cd(D.dIo,t)
 return u>=0?D.dqf[u]:null},
-a48(d,e,f,g){var w=0,v=A.j(x.K),u,t=2,s=[],r,q,p,o,n,m
-var $async$a48=A.e(function(h,i){if(h===1){s.push(i)
+a49(d,e,f,g){var w=0,v=A.j(x.K),u,t=2,s=[],r,q,p,o,n,m
+var $async$a49=A.e(function(h,i){if(h===1){s.push(i)
 w=t}for(;;)switch(w){case 0:w=3
-return A.b(A.aTa(),$async$a48)
+return A.b(A.aTb(),$async$a49)
 case 3:r=B.bFG(d,e,f,g)
-o=$.aQc.h(0,r)
+o=$.aQd.h(0,r)
 if(o!=null&&!C.aG.gar(o)){u=o
 w=1
 break}t=5
 w=8
-return A.b($.nF().i6(0,r),$async$a48)
+return A.b($.nF().i6(0,r),$async$a49)
 case 8:q=i
 p=J.eP(J.tE(q))
 if(J.aa(p)===0){u=null
 w=1
-break}$.aQc.n(0,r,p)
+break}$.aQd.n(0,r,p)
 u=p
 w=1
 break
@@ -912,7 +912,7 @@ case 4:w=2
 break
 case 7:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$a48,v)},
+return A.i($async$a49,v)},
 ipN(d,e,f,g){var w,v,u,t,s,r,q,p,o,n,m,l=B.hjO(d,e,f,g)
 if(l!=null)return l
 w=C.a.i(d).toLowerCase()==="male"
@@ -938,15 +938,15 @@ return r},
 bFH(d,e,f,g){var w=0,v=A.j(x.E),u,t=2,s=[],r,q,p,o
 var $async$bFH=A.e(function(h,i){if(h===1){s.push(i)
 w=t}for(;;)switch(w){case 0:w=3
-return A.b(A.aTa(),$async$bFH)
+return A.b(A.aTb(),$async$bFH)
 case 3:r=B.bFG(d,e,f,g)
-w=!$.aQc.an(0,r)?4:5
+w=!$.aQd.an(0,r)?4:5
 break
 case 4:t=7
 w=10
 return A.b($.nF().i6(0,r),$async$bFH)
 case 10:q=i
-$.aQc.n(0,r,J.eP(J.tE(q)))
+$.aQd.n(0,r,J.eP(J.tE(q)))
 t=2
 w=9
 break
@@ -962,7 +962,7 @@ break
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$bFH,v)},
-z9(d,e){return A.a5R(d>>>16&255,d>>>8&255,d&255,e)},
+z9(d,e){return A.a5S(d>>>16&255,d>>>8&255,d&255,e)},
 ilF(d,e,f){var w,v,u,t,s,r,q=null,p=e>>>16&255,o=f>>>16&255,n=e>>>8&255,m=f>>>8&255,l=e&255,k=f&255,j=0
 for(;;){w=d.a
 v=w==null
@@ -980,7 +980,7 @@ r=new Uint8Array(3)
 r[0]=v
 r[1]=s
 r[2]=u
-F.iR(d,!1,C.d_,new A.Na(r),q,C.cM,1,0,w-1,j,j);++j}},
+F.iQ(d,!1,C.d_,new A.Nb(r),q,C.cM,1,0,w-1,j,j);++j}},
 hBU(d,e,f,g,h){F.BB(d,h,A.a([new F.fO(e,f-g),new F.fO(e+g,f),new F.fO(e,f+g),new F.fO(e-g,f)],x.fj))},
 icW(d,e,f,g,h){var w,v,u,t,s,r,q,p,o,n,m=null,l=B.z9(e.b,255)
 switch(e.c.a){case 0:w=C.n.R(f)
@@ -999,7 +999,7 @@ A.l5(d,!1,C.d_,l,m,C.cM,C.h.R(h*1.05),w,v)
 for(w=h*0.08,v=g+h*0.2,t=g+h*1.15,u=-2;u<=2;++u){s=f+u*h*0.28
 r=C.h.R(s-w)
 q=C.h.R(v)
-A.jc(d,!0,l,r,C.h.R(s+w),q,C.h.R(t))}break
+A.jb(d,!0,l,r,C.h.R(s+w),q,C.h.R(t))}break
 case 3:w=C.n.R(f)
 v=C.h.R(g-h*0.2)
 A.l5(d,!1,C.d_,l,m,C.cM,C.h.R(h*0.95),w,v)
@@ -1037,8 +1037,8 @@ t=C.h.R(f-w)
 s=h*0.55
 r=C.h.R(f-s)
 q=C.h.R(g+h*1.1)
-A.jc(d,!0,l,t,r,v,q)
-A.jc(d,!0,l,C.h.R(f+s),C.h.R(f+w),v,q)
+A.jb(d,!0,l,t,r,v,q)
+A.jb(d,!0,l,C.h.R(f+s),C.h.R(f+w),v,q)
 break
 case 9:w=C.n.R(f)
 v=C.h.R(g-h*0.15)
@@ -1055,7 +1055,7 @@ v=C.h.R(g-h*0.25)
 A.l5(d,!1,C.d_,l,m,C.cM,C.h.R(h*0.95),w,v)
 v=C.h.R(f+h*0.55)
 w=C.h.R(g-h*0.3)
-A.jc(d,!0,l,v,C.h.R(f+h*0.85),w,C.h.R(g+h*1.3))
+A.jb(d,!0,l,v,C.h.R(f+h*0.85),w,C.h.R(g+h*1.3))
 break
 case 11:w=C.n.R(f)
 v=C.h.R(g-h*0.15)
@@ -1063,18 +1063,18 @@ A.l5(d,!1,C.d_,l,m,C.cM,C.h.R(h*0.95),w,v)
 v=C.h.R(g-h*1.15)
 A.l5(d,!1,C.d_,l,m,C.cM,C.h.R(h*0.32),w,v)
 break}},
-hEN(d){var w=null,v=4279308561,u=4294967295,t=4292128567,s=A.h5(w,w,C.bZ,0,C.dV,220,w,0,3,w,C.bZ,220,!1),r=d.d
+hEN(d){var w=null,v=4279308561,u=4294967295,t=4292128567,s=A.h5(w,w,C.bZ,0,C.dU,220,w,0,3,w,C.bZ,220,!1),r=d.d
 B.ilF(s,r[0],r[1])
 B.icW(s,d,110,92.39999999999999,61.60000000000001)
 r=d.a
 A.l5(s,!1,C.d_,B.z9(r,255),w,C.cM,62,110,92)
-A.jc(s,!0,B.z9(r,255),76,144,136,176)
+A.jb(s,!0,B.z9(r,255),76,144,136,176)
 A.l5(s,!1,C.d_,B.z9(4280232247,255),w,C.cM,92,110,202)
 A.l5(s,!1,C.d_,B.z9(v,255),w,C.cM,6,90,87)
 A.l5(s,!1,C.d_,B.z9(v,255),w,C.cM,6,130,87)
 A.l5(s,!1,C.d_,B.z9(u,255),w,C.cM,2,93,86)
 A.l5(s,!1,C.d_,B.z9(u,255),w,C.cM,2,132,86)
-F.iR(s,!1,C.d_,B.z9(4283051548,255),w,C.cM,2,93,127,116,116)
+F.iQ(s,!1,C.d_,B.z9(4283051548,255),w,C.cM,2,93,127,116,116)
 if(d.e)A.l5(s,!1,C.d_,B.z9(d.b,180),w,C.cM,26,110,126)
 if(d.f){B.hBU(s,51.48,101.63999999999999,4.928000000000001,B.z9(t,255))
 B.hBU(s,168.52,101.63999999999999,4.928000000000001,B.z9(t,255))}return s},
@@ -1094,13 +1094,13 @@ this.c=f},
 fOk:function fOk(){},
 fOl:function fOl(){},
 fOm:function fOm(){},
-a47(d,e){var w
+a48(d,e){var w
 if(C.d.q(D.dp2,C.a.i(e).toUpperCase()))return!0
 w=C.a.i(d).toLowerCase()
 if(C.a.q(w,"mariam")||C.a.q(w,"dusabe"))return!0
 if(C.a.q(w,"suzana-vanessa")||w==="cmp-suzana-vanessa")return!0
 return!1},
-aS4(d,e){var w
+aS5(d,e){var w
 if(C.d.q(D.dak,C.a.i(e).toUpperCase()))return!0
 w=C.a.i(d).toLowerCase()
 if(C.a.q(w,"suzana-vanessa")||w==="cmp-suzana-vanessa")return!0
@@ -1383,14 +1383,14 @@ fVC:function fVC(){},
 fVD:function fVD(){},
 fVE:function fVE(){},
 fVF:function fVF(){},
-b4g(d){return B.i23(d)},
+b4h(d){return B.i23(d)},
 i23(d){var w=0,v=A.j(x.Q),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i
-var $async$b4g=A.e(function(e,f){if(e===1){s.push(f)
+var $async$b4h=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:if(C.a.i(d).length===0){u=D.Kc
 w=1
 break}t=4
 w=7
-return A.b(A.aB(),$async$b4g)
+return A.b(A.aB(),$async$b4h)
 case 7:r=f
 m=C.a.i(d.toLowerCase())
 q=A.aZ(J.t(r.a,"ngmy_shared_profile_v1_"+m))
@@ -1401,7 +1401,7 @@ if(!x.f.b(p)){u=D.Kc
 w=1
 break}m=x.N
 o=A.S(m,m)
-for(m=J.ij(p),m=m.gad(m);m.A();){n=m.gN(m)
+for(m=J.ii(p),m=m.gad(m);m.A();){n=m.gN(m)
 l=A.v(n.a)
 k=n.b
 J.aN(o,l,A.v(k==null?"":k))}u=new B.FV(o)
@@ -1421,14 +1421,14 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$b4g,v)},
+return A.i($async$b4h,v)},
 JV(d,e){return B.i25(d,e)},
 i25(d,e){var w=0,v=A.j(x.Q),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h
 var $async$JV=A.e(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:k=x.N
 h=A
 w=3
-return A.b(B.b4g(d),$async$JV)
+return A.b(B.b4h(d),$async$JV)
 case 3:j=h.a4(g.a,k,k)
 for(k=J.aJ(D.Ux.geE(D.Ux)),q=!1;k.A();){p=k.gN(k)
 o=e.h(0,p)
@@ -1491,15 +1491,15 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$cmb,v)},
-atE(d){return B.i24(d)},
+atF(d){return B.i24(d)},
 i24(d){var w=0,v=A.j(x.H),u=1,t=[],s,r,q
-var $async$atE=A.e(function(e,f){if(e===1){t.push(f)
+var $async$atF=A.e(function(e,f){if(e===1){t.push(f)
 w=u}for(;;)switch(w){case 0:u=3
 w=6
-return A.b(A.aB(),$async$atE)
+return A.b(A.aB(),$async$atF)
 case 6:s=f
 w=7
-return A.b(s.aF("Bool","ngmy_shared_profile_scanned_v2_"+C.a.i(d.toLowerCase()),!0),$async$atE)
+return A.b(s.aF("Bool","ngmy_shared_profile_scanned_v2_"+C.a.i(d.toLowerCase()),!0),$async$atF)
 case 7:u=1
 w=5
 break
@@ -1511,7 +1511,7 @@ case 2:w=1
 break
 case 5:return A.h(null,v)
 case 1:return A.f(t.at(-1),v)}})
-return A.i($async$atE,v)},
+return A.i($async$atF,v)},
 hJW(d,e){var w,v,u=C.a.i(d),t=u.length
 if(t===0||t>1500)return!1
 w=u.toLowerCase()
@@ -1666,7 +1666,7 @@ if(s.length===0)return null
 w=$.hPX().cE(s)
 v=w==null?null:w.b[0]
 if(v!=null){w=A.af("[).,!?]+$",!0,!1,!1,!1)
-return new A.afZ(A.aE(v,w,""))}u=$.hOD().cE(s)
+return new A.ag_(A.aE(v,w,""))}u=$.hOD().cE(s)
 w=$.hOF()
 if(!w.b.test(s))if(u!=null){w=A.af("\\b(open|go to|goto|visit|pull up|load|check|look at|browse|go on|get on|log ?in)\\b",!1,!1,!1,!1)
 w=w.b.test(s)
@@ -1675,9 +1675,9 @@ else t=!0
 if(!t)return null
 if(u!=null){w=u.b[0]
 w=!C.a.q(w==null?"":w,"@")}else w=!1
-if(w)return new A.afZ("https://"+A.v(u.b[0]))
+if(w)return new A.ag_("https://"+A.v(u.b[0]))
 return D.ePM},
-hAI(d,e){return new A.aIU([e,!1,null,D.dtV,"","",d==null?"":d])},
+hAI(d,e){return new A.aIV([e,!1,null,D.dtV,"","",d==null?"":d])},
 fOc(d,e){return B.ipH(d,e)},
 ipH(a1,a2){var w=0,v=A.j(x.g4),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
 var $async$fOc=A.e(function(a3,a4){if(a3===1){s.push(a4)
@@ -1713,7 +1713,7 @@ g=C.a.i(J.m(g==null?"":g))
 f=J.aa(l)===0?null:l
 e=J.t(q,"error")
 e=e==null?null:J.m(e)
-u=new A.aIU([e,r,f,p,h,g,i])
+u=new A.aIV([e,r,f,p,h,g,i])
 w=1
 break
 t=2
@@ -1745,15 +1745,15 @@ u+="The page did not load ("+(t==null?"unknown error":t)+"). Say so honestly and
 hHv(d){var w=A.nZ(d),v=w==null?null:w.gkm(w)
 if(v==null)v=""
 return C.a.Z(v,"www.")?C.a.aX(v,4):v},
-ih_(d){var w,v,u=d.length,t=C.a.aw(d,0,u<128?u:128),s=A.bx(u,t,C.a.aX(d,u>128?u-128:0),C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i),r=$.aQU.h(0,s)
+ih_(d){var w,v,u=d.length,t=C.a.aw(d,0,u<128?u:128),s=A.bx(u,t,C.a.aX(d,u>128?u-128:0),C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i,C.i),r=$.aQV.h(0,s)
 if(r!=null)return r
 w=C.cN.aN(d)
-$.aQU.n(0,s,w)
-for(u=A.a1($.aQU).k("cx<1>");$.aQU.a>8;){v=new A.cx($.aQU,u).gad(0)
+$.aQV.n(0,s,w)
+for(u=A.a1($.aQV).k("cx<1>");$.aQV.a>8;){v=new A.cx($.aQV,u).gad(0)
 if(!v.A())A.bf(A.fa())
-$.aQU.U(0,v.gN(0))}return w},
+$.aQV.U(0,v.gN(0))}return w},
 fOb:function fOb(){},
-b0a:function b0a(d,e,f,g,h,i){var _=this
+b0b:function b0b(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -1761,29 +1761,29 @@ _.f=g
 _.r=h
 _.a=i},
 c5h:function c5h(){},
-b0b:function b0b(d,e){this.c=d
+b0c:function b0c(d,e){this.c=d
 this.a=e},
 c5k:function c5k(){},
-hXm(){var w,v,u,t,s,r,q,p=A.a1($.Op).k("cx<1>"),o=A.A(new A.cx($.Op,p),p.k("L.E"))
+hXm(){var w,v,u,t,s,r,q,p=A.a1($.Oq).k("cx<1>"),o=A.A(new A.cx($.Oq,p),p.k("L.E"))
 C.d.fA(o)
 for(p=o.length,w=0,v="";w<o.length;o.length===p||(0,A.H)(o),++w,v=r){u=o[w]
-t=$.Op.h(0,u)
+t=$.Oq.h(0,u)
 s=t.a
 r=t.b
 r=r.length===0?"":" (fields: "+r+")"
-r=v+("- "+u+" \u2014 "+s+r+"\n")}p=A.a1($.W_).k("cx<1>")
+r=v+("- "+u+" \u2014 "+s+r+"\n")}p=A.a1($.W0).k("cx<1>")
 s=p.k("X<L.E>")
-q=A.A(new A.X(new A.cx($.W_,p),new B.c5t(),s),s.k("L.E"))
+q=A.A(new A.X(new A.cx($.W0,p),new B.c5t(),s),s.k("L.E"))
 C.d.fA(q)
 p=q.length!==0?v+("- also: "+C.d.aJ(q,", ")+"\n"):v
 return C.a.w7(p.charCodeAt(0)==0?p:p)},
 hXo(){var w,v,u
-for(w=new A.cc($.b0d,A.a1($.b0d).k("cc<1,2>")).gad(0),v="";w.A();){u=w.d
+for(w=new A.cc($.b0e,A.a1($.b0e).k("cc<1,2>")).gad(0),v="";w.A();){u=w.d
 v+="- "+u.a+" \u2014 "+u.b.a+"\n"}return C.a.w7(v.charCodeAt(0)==0?v:v)},
 c5u(d,e){return B.hXn(d,e)},
 hXn(d,e){var w=0,v=A.j(x.e8),u,t=2,s=[],r,q,p,o,n
 var $async$c5u=A.e(function(f,g){if(f===1){s.push(g)
-w=t}for(;;)switch(w){case 0:o=$.b0d.h(0,C.a.i(d).toLowerCase())
+w=t}for(;;)switch(w){case 0:o=$.b0e.h(0,C.a.i(d).toLowerCase())
 if(o==null){u=new A.yc("I can't look that up from here yet.",C.E8)
 w=1
 break}t=4
@@ -1837,7 +1837,7 @@ q=A.ac(o)
 if(q instanceof A.vQ){u=new A.ny("timeout",null)
 w=1
 break}else{r=q
-q=A.a3d(r)
+q=A.a3e(r)
 u=new A.ny(q,null)
 w=1
 break}w=6
@@ -1847,7 +1847,7 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$zo,v)},
-aiQ(d,e){var w=C.a.i(e==null?"":e)
+aiR(d,e){var w=C.a.i(e==null?"":e)
 if(C.a.i(d).length===0)return"Hang tight \u2014 I'm still waking up. Send again in a few seconds \ud83d\udc95"
 if(A.HN(w)||w==="empty reply"||w==="timeout"){if(w==="timeout"||w==="empty reply")return"My signal hiccuped \u2014 connect to Wi\u2011Fi and send that one more time \ud83d\udc95"
 return A.aE("NGMY AI can't reach the internet right now. Connect to Wi-Fi or mobile data and we'll be right back!","NGMY AI","I")}return"One sec \u2014 that glitched on my side. Send your message again and I'll catch it \ud83d\udc95"},
@@ -1887,7 +1887,7 @@ break
 case 4:t=3
 h=s.pop()
 l=A.ac(h)
-p=A.a3d(l)
+p=A.a3e(l)
 u=new A.ke(null,p)
 w=1
 break
@@ -1927,7 +1927,7 @@ break
 case 4:t=3
 i=s.pop()
 n=A.ac(i)
-r=A.a3d(n)
+r=A.a3e(n)
 u=new A.ke(null,r)
 w=1
 break
@@ -1938,10 +1938,10 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$fqd,v)},
-SQ(d,e,f,g,h,i,j,k,l){var w=!1,v=!0
+SR(d,e,f,g,h,i,j,k,l){var w=!1,v=!0
 return B.irS(d,e,f,g,h,i,j,k,l)},
 irS(b9,c0,c1,c2,c3,c4,c5,c6,c7){var w=0,v=A.j(x.W),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8
-var $async$SQ=A.e(function(c8,c9){if(c8===1){s.push(c9)
+var $async$SR=A.e(function(c8,c9){if(c8===1){s.push(c9)
 w=t}for(;;)switch(w){case 0:b2={}
 b3=!1
 b4=!0
@@ -1965,7 +1965,7 @@ i=J.aa(q)>120?J.I3(q,0,120):q
 w=c0?7:8
 break
 case 7:w=9
-return A.b(j.$3$adultMode$seed("Photorealistic adult dating partner photo: "+A.v(i)+". No watermark, no text.",!0,n),$async$SQ)
+return A.b(j.$3$adultMode$seed("Photorealistic adult dating partner photo: "+A.v(i)+". No watermark, no text.",!0,n),$async$SR)
 case 9:h=c9
 if(h.a!=null){b6=h.a
 b6.toString
@@ -1974,15 +1974,15 @@ if(b6){u=h
 w=1
 break}case 8:b6=c6?"Brand-new photorealistic full-body photo, different outfit and pose: "+A.v(i)+", whole body visible, natural light, no text":"Photorealistic flattering photo of "+A.v(i)+", new angle, natural light, no text, no watermark"
 a9=r?"Photorealistic sexy full-body photo matching: "+A.v(q)+". Lingerie or fitted outfit, seductive, no text.":"Photorealistic photo matching: "+A.v(q)+". New wardrobe and background. Full body or three-quarter. No text, no watermark."
-g=A.a([new A.a1Z(!1,b6),new A.a1Z(r,a9),new A.a1Z(!1,"Completely new photograph, NOT a profile selfie copy: "+A.v(i)+". Different clothes and setting. Photorealistic.")],x.e_)
-if(r)J.bR(g,new A.a1Z(!0,"Photorealistic sexy full-body standing photo of "+A.v(i)+", fitted clothes or lingerie, whole body visible, seductive, no text"))
+g=A.a([new A.a2_(!1,b6),new A.a2_(r,a9),new A.a2_(!1,"Completely new photograph, NOT a profile selfie copy: "+A.v(i)+". Different clothes and setting. Photorealistic.")],x.e_)
+if(r)J.bR(g,new A.a2_(!0,"Photorealistic sexy full-body standing photo of "+A.v(i)+", fitted clothes or lingerie, whole body visible, seductive, no text"))
 f=g
 e=b3?2:J.aa(f)
 d=new B.fSE(b2,b4,k,l,m,c3,r,q,c6,o,p,c5,c4)
 w=c3?10:11
 break
 case 10:w=12
-return A.b(d.$0(),$async$SQ)
+return A.b(d.$0(),$async$SR)
 case 12:a0=c9
 if(a0.a!=null){g=a0.a
 g.toString
@@ -1994,7 +1994,7 @@ case 13:if(!(a1<e)){w=15
 break}g=J.t(f,a1)
 b6=a1
 w=16
-return A.b(j.$3$adultMode$seed(g.b,J.t(f,a1).a,n+b6*91),$async$SQ)
+return A.b(j.$3$adultMode$seed(g.b,J.t(f,a1).a,n+b6*91),$async$SR)
 case 16:a2=c9
 if(a2.a!=null){g=a2.a
 g.toString
@@ -2010,7 +2010,7 @@ if(!c3)if(b4)if(k){g=b3?C.Z:C.eo
 g=m.$1(g)}w=g?17:18
 break
 case 17:w=19
-return A.b(d.$0(),$async$SQ)
+return A.b(d.$0(),$async$SR)
 case 19:a3=c9
 if(a3.a!=null){g=a3.a
 g.toString
@@ -2026,7 +2026,7 @@ g=new A.Y(Date.now(),0,!1).by(p)
 a4=new A.bh(o.a-g.a)
 g=B.hjQ(c2,J.eD(f).b)
 w=26
-return A.b(g.d5(0,a4.a>1e7?a4:C.kq),$async$SQ)
+return A.b(g.d5(0,a4.a>1e7?a4:C.kq),$async$SR)
 case 26:a5=c9
 if(a5.a!=null){g=a5.a
 g.toString
@@ -2041,7 +2041,7 @@ break
 case 23:t=22
 b7=s.pop()
 a6=A.ac(b7)
-b2.a=A.a3d(a6)
+b2.a=A.a3e(a6)
 w=25
 break
 case 22:w=4
@@ -2057,7 +2057,7 @@ break
 case 4:t=3
 b8=s.pop()
 a7=A.ac(b8)
-g=A.a3d(a7)
+g=A.a3e(a7)
 u=new A.ke(null,g)
 w=1
 break
@@ -2067,7 +2067,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$SQ,v)},
+return A.i($async$SR,v)},
 hjQ(d,e){var w=0,v=A.j(x.W),u,t
 var $async$hjQ=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:t=C.a.i(e)
@@ -2105,7 +2105,7 @@ break
 case 4:t=3
 k=s.pop()
 n=A.ac(k)
-m=A.a3d(n)
+m=A.a3e(n)
 u=new A.ke(null,m)
 w=1
 break
@@ -2142,15 +2142,15 @@ _.y=m
 _.z=n
 _.Q=o
 _.as=p},
-b0f(d,e){var w=0,v=A.j(x.S),u,t,s,r,q,p,o,n,m,l,k,j
-var $async$b0f=A.e(function(f,g){if(f===1)return A.f(g,v)
+b0g(d,e){var w=0,v=A.j(x.S),u,t,s,r,q,p,o,n,m,l,k,j
+var $async$b0g=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0||J.ca(e)){u=0
 w=1
 break}t=x.N
 s=A.S(t,x.P)
 j=J
 w=3
-return A.b(A.Or(d),$async$b0f)
+return A.b(A.Os(d),$async$b0g)
 case 3:r=j.aJ(g)
 case 4:if(!r.A()){w=5
 break}q=r.gN(r)
@@ -2173,20 +2173,20 @@ s.n(0,n,A.J(["role",m,"text",l,"at",(p==null?new A.Y(Date.now(),0,!1):p).ac().al
 k=A.A(new A.ba(s,t),t.k("L.E"))
 C.d.b_(k,new B.c5v())
 w=6
-return A.b(A.aqa(d,k),$async$b0f)
+return A.b(A.aqb(d,k),$async$b0g)
 case 6:u=k.length
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b0f,v)},
+return A.i($async$b0g,v)},
 hse(d){var w,v=J.a2(d),u=v.h(d,"at"),t=J.m(u==null?"":u)
 u=v.h(d,"role")
 w=J.m(u==null?"":u)
 v=v.h(d,"text")
 return t+"|"+w+"|"+J.m(v==null?"":v)},
 c5v:function c5v(){},
-aqH(d,e){var w=0,v=A.j(x.af),u,t,s,r,q,p
-var $async$aqH=A.e(function(f,g){if(f===1)return A.f(g,v)
+aqI(d,e){var w=0,v=A.j(x.af),u,t,s,r,q,p
+var $async$aqI=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:r=d.a
 q=J.a2(r)
 p=A.eu(q.h(r,"ngmy_bw_free_"+C.a.i(e.toLowerCase())))
@@ -2200,7 +2200,7 @@ u=new A.bsE([r==null?0:r,p,t,s])
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$aqH,v)},
+return A.i($async$aqI,v)},
 FB(d,e,f,g,h,i){var w=0,v=A.j(x.H)
 var $async$FB=A.e(function(j,k){if(j===1)return A.f(k,v)
 for(;;)switch(w){case 0:w=g!=null?2:3
@@ -2221,27 +2221,27 @@ case 11:w=13
 return A.b(d.aF("Int","ngmy_bw_credited_"+C.a.i(e.toLowerCase()),f),$async$FB)
 case 13:case 12:return A.h(null,v)}})
 return A.i($async$FB,v)},
-aqG(d,e){var w=0,v=A.j(x.H),u,t
-var $async$aqG=A.e(function(f,g){if(f===1)return A.f(g,v)
+aqH(d,e){var w=0,v=A.j(x.H),u,t
+var $async$aqH=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.aqH(d,e),$async$aqG)
+return A.b(B.aqI(d,e),$async$aqH)
 case 3:t=g.a
 if(t[3]===0||B.hpk().gbt()<=t[3]){w=1
 break}w=4
-return A.b(B.FB(d,e,null,300,0,0),$async$aqG)
+return A.b(B.FB(d,e,null,300,0,0),$async$aqH)
 case 4:case 1:return A.h(u,v)}})
-return A.i($async$aqG,v)},
-aqK(d){var w=0,v=A.j(x.S),u,t,s,r
-var $async$aqK=A.e(function(e,f){if(e===1)return A.f(f,v)
+return A.i($async$aqH,v)},
+aqL(d){var w=0,v=A.j(x.S),u,t,s,r
+var $async$aqL=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0){u=0
 w=1
 break}w=3
-return A.b(A.aB(),$async$aqK)
+return A.b(A.aB(),$async$aqL)
 case 3:t=f
 w=4
-return A.b(B.aqG(t,d),$async$aqK)
+return A.b(B.aqH(t,d),$async$aqL)
 case 4:w=5
-return A.b(B.aqH(t,d),$async$aqK)
+return A.b(B.aqI(t,d),$async$aqL)
 case 5:s=f.a
 r=s[2]
 if(r>0){u=r
@@ -2251,48 +2251,48 @@ u=s
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$aqK,v)},
-aqJ(d){var w=0,v=A.j(x.y),u
-var $async$aqJ=A.e(function(e,f){if(e===1)return A.f(f,v)
+return A.i($async$aqL,v)},
+aqK(d){var w=0,v=A.j(x.y),u
+var $async$aqK=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.aqK(d),$async$aqJ)
+return A.b(B.aqL(d),$async$aqK)
 case 3:u=f>0
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$aqJ,v)},
-Wd(d,e){var w=0,v=A.j(x.H),u,t,s,r
-var $async$Wd=A.e(function(f,g){if(f===1)return A.f(g,v)
+return A.i($async$aqK,v)},
+We(d,e){var w=0,v=A.j(x.H),u,t,s,r
+var $async$We=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0||e<=0){w=1
 break}w=3
-return A.b(A.aB(),$async$Wd)
+return A.b(A.aB(),$async$We)
 case 3:t=g
 w=4
-return A.b(B.aqG(t,d),$async$Wd)
+return A.b(B.aqH(t,d),$async$We)
 case 4:w=5
-return A.b(B.aqH(t,d),$async$Wd)
+return A.b(B.aqI(t,d),$async$We)
 case 5:s=g.a
 r=s[2]
 w=r>0?6:8
 break
 case 6:w=9
-return A.b(B.FB(t,d,null,null,C.n.D(r-e,0,7200),null),$async$Wd)
+return A.b(B.FB(t,d,null,null,C.n.D(r-e,0,7200),null),$async$We)
 case 9:w=7
 break
 case 8:w=10
-return A.b(B.FB(t,d,null,C.n.D(s[1]-e,0,600),null,null),$async$Wd)
+return A.b(B.FB(t,d,null,C.n.D(s[1]-e,0,600),null,null),$async$We)
 case 10:case 7:case 1:return A.h(u,v)}})
-return A.i($async$Wd,v)},
-aqI(d,e){var w=0,v=A.j(x.H),u,t
-var $async$aqI=A.e(function(f,g){if(f===1)return A.f(g,v)
+return A.i($async$We,v)},
+aqJ(d,e){var w=0,v=A.j(x.H),u,t
+var $async$aqJ=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0){w=1
 break}w=3
-return A.b(A.aB(),$async$aqI)
+return A.b(A.aB(),$async$aqJ)
 case 3:t=g
 w=4
-return A.b(B.FB(t,d,null,null,7200,(e==null?J.bR(B.hpk(),C.a1t):e).gbt()),$async$aqI)
+return A.b(B.FB(t,d,null,null,7200,(e==null?J.bR(B.hpk(),C.a1t):e).gbt()),$async$aqJ)
 case 4:case 1:return A.h(u,v)}})
-return A.i($async$aqI,v)},
+return A.i($async$aqJ,v)},
 Cz(d){return B.hY1(d)},
 hY1(d){var w=0,v=A.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g
 var $async$Cz=A.e(function(e,f){if(e===1){s.push(f)
@@ -2303,17 +2303,17 @@ return A.b(A.aB(),$async$Cz)
 case 3:r=f
 t=5
 w=8
-return A.b(A.aa6(d,"advisor_browser"),$async$Cz)
+return A.b(A.aa7(d,"advisor_browser"),$async$Cz)
 case 8:q=f
 w=q!=null?9:10
 break
 case 9:w=11
-return A.b(B.aqH(r,d),$async$Cz)
+return A.b(B.aqI(r,d),$async$Cz)
 case 11:p=f
 w=q.gbt()>p.a[0]?12:13
 break
 case 12:w=14
-return A.b(B.aqI(d,q),$async$Cz)
+return A.b(B.aqJ(d,q),$async$Cz)
 case 14:w=15
 return A.b(B.FB(r,d,q.gbt(),null,null,null),$async$Cz)
 case 15:case 13:case 10:t=2
@@ -2337,7 +2337,7 @@ m=i==null?0:i
 l=0
 case 21:if(!(l<m)){w=23
 break}w=24
-return A.b(B.aqI(d,null),$async$Cz)
+return A.b(B.aqJ(d,null),$async$Cz)
 case 24:case 22:++l
 w=21
 break
@@ -2358,54 +2358,54 @@ break
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$Cz,v)},
-a8d(d,e,f,g){var w=0,v=A.j(x.y),u,t
-var $async$a8d=A.e(function(h,i){if(h===1)return A.f(i,v)
+a8e(d,e,f,g){var w=0,v=A.j(x.y),u,t
+var $async$a8e=A.e(function(h,i){if(h===1)return A.f(i,v)
 for(;;)switch(w){case 0:if(g){u=!0
 w=1
 break}w=3
-return A.b(B.Cz(f),$async$a8d)
+return A.b(B.Cz(f),$async$a8e)
 case 3:t=i
 w=4
-return A.b(B.aqJ(f),$async$a8d)
+return A.b(B.aqK(f),$async$a8e)
 case 4:if(i){u=!0
 w=1
 break}if(e.e==null){u=!1
 w=1
 break}w=5
-return A.b(B.a8e(e,d,f,t),$async$a8d)
+return A.b(B.a8f(e,d,f,t),$async$a8e)
 case 5:w=6
-return A.b(B.Cz(f),$async$a8d)
-case 6:u=B.aqJ(f)
+return A.b(B.Cz(f),$async$a8e)
+case 6:u=B.aqK(f)
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$a8d,v)},
-a8e(d,e,f,g){var w=0,v=A.j(x.H),u,t
-var $async$a8e=A.e(function(h,i){if(h===1)return A.f(i,v)
+return A.i($async$a8e,v)},
+a8f(d,e,f,g){var w=0,v=A.j(x.H),u,t
+var $async$a8f=A.e(function(h,i){if(h===1)return A.f(i,v)
 for(;;)switch(w){case 0:t=A.a8(d,!0).c
 t.toString
 u=g?"Your payment was received. Your 2 hours of browser time will be ready in a moment.":"Your browser time is up. $"+C.h.a7(5.99,2)+" gives you 2 more hours: use them within a week, and what is left stays here when you close the browser."
 w=4
-return A.b(A.hdz("",d,f,"Pay with Cash App",u,new B.c8Q(t,f,e),C.Kn,"NGMY Browser"),$async$a8e)
+return A.b(A.hdz("",d,f,"Pay with Cash App",u,new B.c8Q(t,f,e),C.Kn,"NGMY Browser"),$async$a8f)
 case 4:w=i?2:3
 break
 case 2:w=5
-return A.b(A.G0(),$async$a8e)
+return A.b(A.G0(),$async$a8f)
 case 5:w=6
-return A.b(A.aa7(f,"advisor_browser"),$async$a8e)
+return A.b(A.aa8(f,"advisor_browser"),$async$a8f)
 case 6:case 3:return A.h(null,v)}})
-return A.i($async$a8e,v)},
+return A.i($async$a8f,v)},
 c8O(d,e,f){return B.hY0(d,e,f)},
 hY0(d,e,f){var w=0,v=A.j(x.H),u,t,s,r
 var $async$c8O=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:r=null
-try{r=A.hcR(x.P.a(f.x1))}catch(q){r=A.Xc("Call Now",!0,"Pay on Cash App",!0,"NGMYpay",!0,"706-623-7963","Choose the service you need below. We will prepare a ready-to-send request summary for you \u2014 then open WhatsApp or call us directly. Nothing is submitted inside the app.","Need help? We are one tap away.",C.xy,C.As,"Direct support \u2014 no forms, no waiting","NGMY Support","NGMY Help Center","Send on WhatsApp",!0,"")}s=r.VV()
-if(s.length===0){if(d.e!=null)d.L(x.q).f.T(D.fFU)
+try{r=A.hcR(x.P.a(f.x1))}catch(q){r=A.Xd("Call Now",!0,"Pay on Cash App",!0,"NGMYpay",!0,"706-623-7963","Choose the service you need below. We will prepare a ready-to-send request summary for you \u2014 then open WhatsApp or call us directly. Nothing is submitted inside the app.","Need help? We are one tap away.",C.xy,C.As,"Direct support \u2014 no forms, no waiting","NGMY Support","NGMY Help Center","Send on WhatsApp",!0,"")}s=r.VV()
+if(s.length===0){if(d.e!=null)d.L(x.q).f.T(D.fFV)
 w=1
 break}if(d.e==null){w=1
 break}w=3
 return A.b(A.h1z(d,5.99,r.TW(),s,!1,"NGMY Browser \xb7 2 hours",new B.c8P()),$async$c8O)
-case 3:if(h!=null&&d.e!=null)d.L(x.q).f.T(D.fD_)
+case 3:if(h!=null&&d.e!=null)d.L(x.q).f.T(D.fD0)
 case 1:return A.h(u,v)}})
 return A.i($async$c8O,v)},
 c8Q:function c8Q(d,e,f){this.a=d
@@ -2416,17 +2416,17 @@ mO(d){var w=C.a.i(d.toLowerCase())
 return D.aLk.an(0,w)?w:"companion"},
 HK(d){var w=D.aLk.h(0,B.mO(d))
 return w==null?"Companion":w},
-a4h(d){switch(B.mO(d)){case"romantic":case"companion":case"friend":return!0
+a4i(d){switch(B.mO(d)){case"romantic":case"companion":case"friend":return!0
 default:return!1}},
 fR0(d){var w=B.mO(d)
 if(D.fwZ.q(0,w))return!0
 return w==="therapist"||w==="counselor"},
 hI9(d,e,f,g,h){var w
 if(B.bG3(e,g,h))return!0
-if(f&&B.a4h(h))return!1
+if(f&&B.a4i(h))return!1
 w=B.mO(h)
 if(w==="lawyer"||w==="bible_study_teacher"||w==="debater"||w==="pastor")return!0
-if(B.a4h(w)||w==="friend"||w==="companion")return!1
+if(B.a4i(w)||w==="friend"||w==="companion")return!1
 if(d==="male")return!0
 if(B.fR0(w))return!0
 return!1},
@@ -2449,11 +2449,11 @@ if(w)return!0
 if(C.a.q(u.toLowerCase(),"amani")&&t==="mshauri")return!0
 return!1},
 hkc(d,e,f,g){if(B.bG3(e,f,g))return!1
-if(B.a4h(g))return!0
+if(B.a4i(g))return!0
 if(B.fR0(g))return d
 return!1},
 iqZ(d,e,f){if(B.bG3(d,e,f))return!1
-return B.a4h(f)||B.fR0(f)},
+return B.a4i(f)||B.fR0(f)},
 hK1(d){var w,v,u=C.a.i(d.toLowerCase())
 if(u.length===0)return!1
 w=A.af("\\b(pics?|pictures?|photos?|selfies?|snaps?|images?|nudes?|portraits?)\\b",!1,!1,!1,!1)
@@ -2681,10 +2681,10 @@ if(w)return!0
 if(C.a.q(v,"MSHAURI")||C.a.q(v,"AMANI")||C.a.q(u,"mshauri"))return!0
 return!1},
 ipI(d,e,f){var w,v=C.a.i(f)
-if(v.length!==0)return new A.ag0(v,"Georgia")
+if(v.length!==0)return new A.ag1(v,"Georgia")
 if(B.ipK(d,e))return D.f5T
 w=new A.cZ(C.a.i(d).toLowerCase()+"|"+C.a.i(e).toLowerCase())
-return new A.ag0(D.dJb[C.n.F(w.cL(w,0,new B.fOd()),10)],"Georgia")},
+return new A.ag1(D.dJb[C.n.F(w.cL(w,0,new B.fOd()),10)],"Georgia")},
 ir_(d,e){var w,v,u,t=C.a.i(e).toLowerCase()
 if(t.length===0)return!0
 w=B.mO(d.w)
@@ -2693,7 +2693,7 @@ if(C.d.aS(A.a([d.b.toLowerCase(),v.toLowerCase(),A.aE(w,"_"," "),d.e.toLowerCase
 u=D.dMp.h(0,w)
 if(u==null)u=C.M
 return C.d.aS(u,new B.fQX(t))},
-a3n(d,e,f,g,h,i){var w=null,v=i?D.dxL:D.cQ3,u=A.M(i?D.bl0:C.C3,C.r,1.35),t=C.w.j(i?0.38:0.08)
+a3o(d,e,f,g,h,i){var w=null,v=i?D.dxL:D.cQ3,u=A.M(i?D.bl0:C.C3,C.r,1.35),t=C.w.j(i?0.38:0.08)
 t=A.a([new A.ad(0,C.I,t,C.e_,20),new A.ad(0,C.I,D.blw.j(i?0.16:0.12),C.cZ,24)],x.V)
 return A.bB(e,A.r(w,f,C.f,w,w,new A.q(w,w,u,e,t,new A.ab(C.aC,C.aH,C.x,v,w,w),C.o),new A.q(w,w,w,e,w,new A.ab(C.aY,C.A,C.x,A.a([C.c.j(i?0.2:0.55),C.c.j(0)],x.O),w,w),C.o),w,w,w,w,w,w,w),C.ap)},
 hht(d){var w
@@ -2722,15 +2722,15 @@ u=A.ap(C.d.gH(l),C.c,0.22)
 u.toString
 u=A.a([u,C.d.gH(l),C.d.gak(l)],x.O)
 t=A.M(C.c.j(0.45),C.r,1)
-s=A.a([new A.ad(0,C.I,C.d.gH(l).j(0.35),C.dW,8)],x.V)
+s=A.a([new A.ad(0,C.I,C.d.gH(l).j(0.35),C.dV,8)],x.V)
 r=A.W(C.kx,C.c,o,o,o,f?9:11)
 q=f?3:4
 p=A.r(o,A.B(A.a([r,new A.a6(q,o,o,o),new A.d_(1,C.c8,A.c("NGMY \xb7 "+m.a,o,1,C.a2,o,o,o,A.o(o,o,C.c,o,o,o,o,o,o,o,o,f?7.5:8.5,o,o,C.u,o,o,!0,o,0.2,o,o,o,o,o,o),o,o,o),o)],x.p),C.m,o,C.e,C.O,0,o,o),C.f,o,o,new A.q(o,o,t,v,s,new A.ab(C.aC,C.aH,C.x,u,o,o),C.o),o,o,o,o,new A.R(n,w,n,w),o,o,o)
 if(e==null)return p
 return A.ax(C.c_,p,C.y,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,e,o,o,o,o,o,o,!1,C.a3)},
-aTr(d,e,f){return B.iyB(d,e,f)},
+aTs(d,e,f){return B.iyB(d,e,f)},
 iyB(d,e,f){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n,m
-var $async$aTr=A.e(function(g,h){if(g===1)return A.f(h,v)
+var $async$aTs=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:s={}
 r=A.Q(d)
 q=e.w
@@ -2743,27 +2743,27 @@ break
 case 3:n=s
 m=B
 w=5
-return A.b(B.FH(t,e.a,1073741824),$async$aTr)
+return A.b(B.FH(t,e.a,1073741824),$async$aTs)
 case 5:n.a=m.ipS(h)
 case 4:if(d.e==null){w=1
 break}u=A.bW(C.L,null,new B.h1_(s,r.ax.a===C.H,o,d,e,p),d,!0,!0,!0,null,!1,!1,x.H)
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$aTr,v)},
-hgc(d,e,f,g){var w=null,v=A.p(14),u=f?C.c.j(0.06):D.akX,t=A.M(f?C.c.j(0.1):D.ajm,C.r,1),s=A.W(e,C.hK,w,w,w,16),r=A.c(g.toUpperCase(),w,w,w,w,w,w,A.o(w,w,f?C.aF:C.dU,w,w,w,w,w,w,w,w,10,w,w,C.F,w,w,!0,w,0.8,w,w,w,w,w,w),w,w,w),q=x.p
+return A.i($async$aTs,v)},
+hgc(d,e,f,g){var w=null,v=A.p(14),u=f?C.c.j(0.06):D.akX,t=A.M(f?C.c.j(0.1):D.ajm,C.r,1),s=A.W(e,C.hK,w,w,w,16),r=A.c(g.toUpperCase(),w,w,w,w,w,w,A.o(w,w,f?C.aF:C.dT,w,w,w,w,w,w,w,w,10,w,w,C.F,w,w,!0,w,0.8,w,w,w,w,w,w),w,w,w),q=x.p
 return A.r(w,A.B(A.a([s,C.ar,A.E(A.x(A.a([r,C.cU,A.c(d,w,w,w,w,w,w,A.o(w,w,f?C.c:D.Nv,w,w,w,w,w,w,w,w,13,w,w,C.a7,w,1.35,!0,w,w,w,w,w,w,w,w),w,w,w)],q),C.B,w,C.e,C.j,0,C.p),1)],q),C.B,w,C.e,C.j,0,w,w),C.f,w,w,new A.q(u,w,t,v,w,w,C.o),w,w,w,w,C.ek,w,w,1/0)},
-hKP(d,e,f){return A.i1(C.w.j(0.94),!0,"Close photo",d,new B.h1a(e,f),new B.h1b(),C.iL,!0,x.H)},
+hKP(d,e,f){return A.i0(C.w.j(0.94),!0,"Close photo",d,new B.h1a(e,f),new B.h1b(),C.iL,!0,x.H)},
 hKO(d,e,f){var w,v
 if(f.length===0)return A.fz(null,x.H)
 w=A.Q(d)
 v=C.a.i(e)
 if(v.length===0)v="Photos"
-return A.i1(C.w.j(0.72),!0,"Close gallery",d,new B.h13(w.ax.a===C.H,v,f,e),new B.h14(),C.px,!0,x.H)},
+return A.i0(C.w.j(0.72),!0,"Close gallery",d,new B.h13(w.ax.a===C.H,v,f,e),new B.h14(),C.px,!0,x.H)},
 iyC(d,e,f,g){var w,v=g.length
 if(v===0)return A.fz(null,x.H)
 w=C.n.D(f,0,v-1)
-return A.i1(C.w.j(0.94),!0,"Close photo",d,new B.h17(w,g,e),new B.h18(),C.iL,!0,x.H)},
+return A.i0(C.w.j(0.94),!0,"Close photo",d,new B.h17(w,g,e),new B.h18(),C.iL,!0,x.H)},
 hIb(d){var w,v,u
 if(B.hJd(d))A.JA(d)
 w=d.dl
@@ -2771,19 +2771,19 @@ v=x.cS
 u=v.k("X<L.E>")
 v=A.A(new A.X(new A.ei(new A.O(w,new B.fQY(),A.U(w).k("O<1,JC?>")),v),new B.fQZ(),u),u.k("L.E"))
 return v},
-i_b(d,e,f,g,h,i,j,k){return new B.OM(!0,k,e,d,g,h,j,i,null)},
-igJ(d){var w,v,u=d.length,t=""+u+":"+C.a.aw(d,0,Math.min(96,u))+":"+C.a.aX(d,Math.max(0,u-96)),s=$.ahO.U(0,t)
-if(s!=null){$.ahO.n(0,t,s)
+i_b(d,e,f,g,h,i,j,k){return new B.ON(!0,k,e,d,g,h,j,i,null)},
+igJ(d){var w,v,u=d.length,t=""+u+":"+C.a.aw(d,0,Math.min(96,u))+":"+C.a.aX(d,Math.max(0,u-96)),s=$.ahP.U(0,t)
+if(s!=null){$.ahP.n(0,t,s)
 return s}w=C.cN.aN(d)
-$.ahO.n(0,t,w)
-for(u=A.a1($.ahO).k("cx<1>");$.ahO.a>24;){v=new A.cx($.ahO,u).gad(0)
+$.ahP.n(0,t,w)
+for(u=A.a1($.ahP).k("cx<1>");$.ahP.a>24;){v=new A.cx($.ahP,u).gad(0)
 if(!v.A())A.bf(A.fa())
-$.ahO.U(0,v.gN(0))}return w},
-igB(d){var w,v,u=$.aQQ.h(0,d)
-if(u==null){u=B.arq(d)
-$.aQQ.n(0,d,u)}for(w=A.a1($.aQQ).k("cx<1>");$.aQQ.a>12;){v=new A.cx($.aQQ,w).gad(0)
+$.ahP.U(0,v.gN(0))}return w},
+igB(d){var w,v,u=$.aQR.h(0,d)
+if(u==null){u=B.arr(d)
+$.aQR.n(0,d,u)}for(w=A.a1($.aQR).k("cx<1>");$.aQR.a>12;){v=new A.cx($.aQR,w).gad(0)
 if(!v.A())A.bf(A.fa())
-$.aQQ.U(0,v.gN(0))}return u},
+$.aQR.U(0,v.gN(0))}return u},
 fTa:function fTa(){},
 fXI:function fXI(){},
 fW9:function fW9(){},
@@ -2822,13 +2822,13 @@ _.a=d
 _.b=e
 _.c=f
 _.d=g},
-Wv:function Wv(d,e,f,g,h){var _=this
+Ww:function Ww(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.a=h},
-aFH:function aFH(){var _=this
+aFI:function aFI(){var _=this
 _.f=_.e=_.d=null
 _.r=!1
 _.c=_.a=null},
@@ -2867,7 +2867,7 @@ h16:function h16(d){this.a=d},
 h18:function h18(){},
 fQY:function fQY(){},
 fQZ:function fQZ(){},
-OM:function OM(d,e,f,g,h,i,j,k,l){var _=this
+ON:function ON(d,e,f,g,h,i,j,k,l){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -2877,7 +2877,7 @@ _.w=i
 _.x=j
 _.y=k
 _.a=l},
-aFJ:function aFJ(d,e,f,g){var _=this
+aFK:function aFK(d,e,f,g){var _=this
 _.d=null
 _.e="all"
 _.f=""
@@ -2934,7 +2934,7 @@ this.c=f},
 dW3:function dW3(d,e,f){this.a=d
 this.b=e
 this.c=f},
-adW:function adW(d,e,f,g,h,i,j,k){var _=this
+adX:function adX(d,e,f,g,h,i,j,k){var _=this
 _.c=d
 _.d=e
 _.r=f
@@ -2951,7 +2951,7 @@ _.d=g
 _.e=h},
 d9z:function d9z(d,e){this.a=d
 this.b=e},
-a0W:function a0W(d,e,f,g,h){var _=this
+a0X:function a0X(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -2964,14 +2964,14 @@ _.c=e
 _.d=f
 _.e=g
 _.a=h},
-aDp:function aDp(d,e,f,g,h,i){var _=this
+aDq:function aDq(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.r=h
 _.a=i},
-aDq:function aDq(){this.c=this.a=null},
+aDr:function aDr(){this.c=this.a=null},
 dpu:function dpu(d,e,f){this.a=d
 this.b=e
 this.c=f},
@@ -2982,7 +2982,7 @@ dpt:function dpt(d,e,f){this.a=d
 this.b=e
 this.c=f},
 dpv:function dpv(d){this.a=d},
-aEe:function aEe(d,e,f,g,h,i,j,k,l,m,n,o){var _=this
+aEf:function aEf(d,e,f,g,h,i,j,k,l,m,n,o){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -2995,7 +2995,7 @@ _.z=l
 _.Q=m
 _.as=n
 _.a=o},
-aEf:function aEf(d,e,f,g,h,i,j,k,l,m,n,o,p,q){var _=this
+aEg:function aEg(d,e,f,g,h,i,j,k,l,m,n,o,p,q){var _=this
 _.d=d
 _.e=e
 _.f=f
@@ -3253,12 +3253,12 @@ dwk:function dwk(d){this.a=d},
 dw_:function dw_(d){this.a=d},
 dwl:function dwl(d){this.a=d},
 dwm:function dwm(d){this.a=d},
-aHc:function aHc(d,e,f,g){var _=this
+aHd:function aHd(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-bo3:function bo3(d,e){var _=this
+bo4:function bo4(d,e){var _=this
 _.d=$
 _.f=_.e=0
 _.r=!1
@@ -3272,24 +3272,24 @@ eQR:function eQR(d){this.a=d},
 eQO:function eQO(d,e){this.a=d
 this.b=e},
 eQP:function eQP(d){this.a=d},
-bnN:function bnN(d,e,f){this.c=d
+bnO:function bnO(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bnM:function bnM(d,e,f,g,h){var _=this
+bnN:function bnN(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.a=h},
-bmI:function bmI(d,e,f,g){var _=this
+bmJ:function bmJ(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
 dQQ:function dQQ(d){this.a=d},
 bAy:function bAy(){},
-aOa:function aOa(){},
-aP2:function aP2(){},
+aOb:function aOb(){},
+aP3:function aP3(){},
 hhT(){var w,v=window
 v.toString
 w=v.indexedDB||v.webkitIndexedDB||v.mozIndexedDB
@@ -3303,22 +3303,22 @@ if(x.ak.b(d))return new Uint8Array(A.c7(A.vT(d,0,u)))
 if(x.bW.b(d))return new Uint8Array(A.c7(d))
 if(typeof d=="string")try{w=C.cN.aN(d)
 return w}catch(v){return u}return u},
-aSq(d,e){return B.iqY(d,e)},
+aSr(d,e){return B.iqY(d,e)},
 iqY(d,e){var w=0,v=A.j(x.y),u,t=2,s=[],r,q,p,o,n,m,l,k
-var $async$aSq=A.e(function(f,g){if(f===1){s.push(g)
+var $async$aSr=A.e(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:l=C.a.i(d)
 if(l.length===0||e.length===0){u=!1
 w=1
 break}t=4
-n=$.aQp
+n=$.aQq
 w=7
-return A.b(n==null?$.aQp=B.hhT():n,$async$aSq)
+return A.b(n==null?$.aQq=B.hhT():n,$async$aSr)
 case 7:r=g
 q=new Uint8Array(A.c7(e))
 p=J.mA(r,"images","readwrite")
 C.iF.ms(J.mz(p,"images"),q,l)
 w=8
-return A.b(J.oP(p),$async$aSq)
+return A.b(J.oP(p),$async$aSr)
 case 8:u=!0
 w=1
 break
@@ -3338,24 +3338,24 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$aSq,v)},
-aiP(d){return B.iqX(d)},
+return A.i($async$aSr,v)},
+aiQ(d){return B.iqX(d)},
 iqX(d){var w=0,v=A.j(x.K),u,t=2,s=[],r,q,p,o,n,m,l,k
-var $async$aiP=A.e(function(e,f){if(e===1){s.push(f)
+var $async$aiQ=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:l=C.a.i(d)
 if(l.length===0){u=null
 w=1
 break}t=4
-n=$.aQp
+n=$.aQq
 w=7
-return A.b(n==null?$.aQp=B.hhT():n,$async$aiP)
+return A.b(n==null?$.aQq=B.hhT():n,$async$aiQ)
 case 7:r=f
 q=J.mA(r,"images","readonly")
 w=8
-return A.b(C.iF.yp(J.mz(q,"images"),l),$async$aiP)
+return A.b(C.iF.yp(J.mz(q,"images"),l),$async$aiQ)
 case 8:p=f
 w=9
-return A.b(J.oP(q),$async$aiP)
+return A.b(J.oP(q),$async$aiQ)
 case 9:l=B.iaY(p)
 u=l
 w=1
@@ -3376,16 +3376,16 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$aiP,v)},
+return A.i($async$aiQ,v)},
 bG2(d){return B.iqW(d)},
 iqW(d){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n,m,l
 var $async$bG2=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:m=C.a.i(d)
 if(m.length===0){w=1
 break}t=4
-o=$.aQp
+o=$.aQq
 w=7
-return A.b(o==null?$.aQp=B.hhT():o,$async$bG2)
+return A.b(o==null?$.aQq=B.hhT():o,$async$bG2)
 case 7:r=f
 q=J.mA(r,"images","readwrite")
 C.iF.H1(J.mz(q,"images"),m)
@@ -3434,16 +3434,16 @@ u=o
 w=1
 break}case 1:return A.h(u,v)}})
 return A.i($async$cfG,v)},
-b1W(d,e,f,g,h){var w=0,v=A.j(x.H),u
-var $async$b1W=A.e(function(i,j){if(i===1)return A.f(j,v)
+b1X(d,e,f,g,h){var w=0,v=A.j(x.H),u
+var $async$b1X=A.e(function(i,j){if(i===1)return A.f(j,v)
 for(;;)switch(w){case 0:u=x.N
 w=3
-return A.b(A.aB(),$async$b1W)
+return A.b(A.aB(),$async$b1X)
 case 3:w=2
-return A.b(j.aF("String","ngmy_debate_session_"+C.a.i(d.toLowerCase())+"_"+C.a.i(e),C.R.au(A.J(["opponentName",C.a.i(g),"opponentPhone",C.a.i(h),"channel",f],u,u),null)),$async$b1W)
+return A.b(j.aF("String","ngmy_debate_session_"+C.a.i(d.toLowerCase())+"_"+C.a.i(e),C.R.au(A.J(["opponentName",C.a.i(g),"opponentPhone",C.a.i(h),"channel",f],u,u),null)),$async$b1X)
 case 2:return A.h(null,v)}})
-return A.i($async$b1W,v)},
-aiT(d){var w="iMessage"
+return A.i($async$b1X,v)},
+aiU(d){var w="iMessage"
 switch(d){case"whatsapp":w="WhatsApp"
 break
 case"sms":break
@@ -3485,7 +3485,7 @@ o=A.a([new A.kt(p,q)],x.Z)
 w=4
 break
 case 5:w=6
-return A.b(A.ajo(A.a([new A.kt(p,A.J(["name",t,"body",m],q,q))],x.Z),e,C.cd,i),$async$bG5)
+return A.b(A.ajp(A.a([new A.kt(p,A.J(["name",t,"body",m],q,q))],x.Z),e,C.cd,i),$async$bG5)
 case 6:o=k
 r=J.a2(o)
 if(r.gar(o)){u='Could not find "'+t+'" \u2014 add their phone or iMessage email in Debate mode.'
@@ -3498,7 +3498,7 @@ w=1
 break}w=7
 return A.b(A.HQ(J.eD(o),null,e,!1,!0,""),$async$bG5)
 case 7:n=k
-u=n==null?"Could not open "+B.aiT(d)+".":n
+u=n==null?"Could not open "+B.aiU(d)+".":n
 w=1
 break
 case 1:return A.h(u,v)}})
@@ -3519,7 +3519,7 @@ s=A.o(p,p,n.j(0.7),p,p,p,p,p,p,p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p)
 w=A.aQ(p,C.M,!1,p,!0,C.t,p,A.aS(),a6,p,p,p,p,p,2,A.bC(p,new A.b8(4,A.p(12),C.a1),p,C.ek,p,p,p,p,!0,p,p,p,p,p,p,l,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,s,v,p,p,p,p,p,!0,p,t,u,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.y,!0,p,!0,p,!1,p,C.am,p,p,p,p,p,C.o9,p,p,p,1,p,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,C.ag,p,p,p,p,p,p,p,p,p,p,p,w,!0,C.a8,p,C.as,p,p,p,p)
 u=A.a([],h)
 for(v=["sms","whatsapp"],t=v.length,r=0;r<t;++r){q=v[r]
-u.push(A.iV(p,p,p,p,A.c(B.aiT(q),p,p,p,p,p,p,C.acT,p,p,p),p,new B.fRp(a2,q),e===q,d.j(0.22),p,p,p))}v=A.bY(C.bE,u,C.bp,p,6,6)
+u.push(A.iU(p,p,p,p,A.c(B.aiU(q),p,p,p,p,p,p,C.acT,p,p,p),p,new B.fRp(a2,q),e===q,d.j(0.22),p,p,p))}v=A.bY(C.bE,u,C.bp,p,6,6)
 u=A.W(C.a48,a7?d:n,p,p,p,16)
 t=a7?"Pasting opponent\u2026":"Paste opponent"
 t=A.c(t,p,p,p,p,p,p,A.o(p,p,a7?d:o,p,p,p,p,p,p,p,p,11,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)
@@ -3530,7 +3530,7 @@ irh(d,e,f,g,h,i,j){var w,v,u,t,s=null
 if(C.a.i(h).length!==0||C.a.i(i).length!==0)w=e==="sms"||e==="whatsapp"
 else w=!1
 v=A.a([B.hBi(d,C.h6,"Copy",new B.fRq(f))],x.p)
-if(w){u=B.aiT(e)
+if(w){u=B.aiU(e)
 t=e==="whatsapp"?C.ot:d
 v.push(B.hBi(t,C.mo,"Send via "+u,new B.fRr(g)))}else if(e==="sms"||e==="whatsapp")v.push(A.c("Add opponent name or phone/email above to send",s,s,s,s,s,s,A.o(s,s,d.j(0.85),s,s,s,s,s,s,s,s,11,C.cJ,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s))
 return new A.C(C.tf,A.bY(C.bE,v,C.bp,s,8,8),s)},
@@ -3541,12 +3541,12 @@ fRq:function fRq(d){this.a=d},
 fRr:function fRr(d){this.a=d},
 htN(d,e){var w=C.a.i(d.toLowerCase()),v=C.a.i(e),u=A.af("[^A-Za-z0-9@._-]",!0,!1,!1,!1)
 return A.aE("chatlog_v1_"+w+"_"+v,u,"_")},
-b1y(d,e){return B.hZZ(d,e)},
+b1z(d,e){return B.hZZ(d,e)},
 hZZ(d,e){var w=0,v=A.j(x.D),u,t=2,s=[],r,q,p,o,n,m
-var $async$b1y=A.e(function(f,g){if(f===1){s.push(g)
+var $async$b1z=A.e(function(f,g){if(f===1){s.push(g)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(B.aiP(B.htN(d,e)),$async$b1y)
+return A.b(B.aiQ(B.htN(d,e)),$async$b1z)
 case 7:r=g
 if(r==null||r.length===0){o=A.a([],x.X)
 u=o
@@ -3578,13 +3578,13 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$b1y,v)},
+return A.i($async$b1z,v)},
 ceT(d,e,f){return B.i__(d,e,f)},
 i__(d,e,f){var w=0,v=A.j(x.y),u,t=2,s=[],r,q,p,o
 var $async$ceT=A.e(function(g,h){if(g===1){s.push(h)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(B.aSq(B.htN(d,e),new Uint8Array(A.c7(C.dY.aN(C.R.au(f,null))))),$async$ceT)
+return A.b(B.aSr(B.htN(d,e),new Uint8Array(A.c7(C.dY.aN(C.R.au(f,null))))),$async$ceT)
 case 7:q=h
 u=q
 w=1
@@ -3613,7 +3613,7 @@ r.n(0,B.ceN(t),t)}w=r.$ti.k("ba<2>")
 s=A.A(new A.ba(r,w),w.k("L.E"))
 C.d.b_(s,new B.ceM())
 return s},
-b1z(d,e){var w=new A.bn($.bF,e.k("bn<0>")),v=$.hmD().eI(new B.ceQ()).bD(new B.ceR(d,new A.c5(w,e.k("c5<0>"))),x.H)
+b1A(d,e){var w=new A.bn($.bF,e.k("bn<0>")),v=$.hmD().eI(new B.ceQ()).bD(new B.ceR(d,new A.c5(w,e.k("c5<0>"))),x.H)
 $.htO=v
 $.htO=v.eI(new B.ceS())
 return w},
@@ -3623,18 +3623,18 @@ for(;;)switch(w){case 0:if(C.a.i(e).length===0){u=A.a([],x.X)
 w=1
 break}w=3
 return A.b($.hmD().eI(new B.ceW()),$async$FH)
-case 3:u=B.CC(B.b1A(d),e,f)
+case 3:u=B.CC(B.b1B(d),e,f)
 w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$FH,v)},
-b1A(d){var w=C.a.i(d.toLowerCase())
+b1B(d){var w=C.a.i(d.toLowerCase())
 return w.length===0?"local":w},
 CC(d,e,f){return B.hZY(d,e,f)},
 hZY(c3,c4,c5){var w=0,v=A.j(x.D),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2
 var $async$CC=A.e(function(c6,c7){if(c6===1){s.push(c7)
 w=t}for(;;)switch(w){case 0:w=3
-return A.b(B.b1y(c3,c4),$async$CC)
+return A.b(B.b1z(c3,c4),$async$CC)
 case 3:b7=c7
 b8=x.X
 b9=A.a([],b8)
@@ -3687,7 +3687,7 @@ break}w=J.aa(j)!==0&&J.aa(i)===0?16:17
 break
 case 16:i=B.ceE(c3,c4)
 w=18
-return A.b(B.arr(i,j),$async$CC)
+return A.b(B.ars(i,j),$async$CC)
 case 18:h=c7
 if(h)n=!0
 else i=""
@@ -3730,13 +3730,13 @@ b8=J.m(b8==null?"":b8).length===0}else b8=!1
 w=b8?26:27
 break
 case 26:w=28
-return A.b(B.arq(d),$async$CC)
+return A.b(B.arr(d),$async$CC)
 case 28:a1=c7
 if(a1!=null&&a1.length!==0)J.aN(e,"imageB64",a1)
 case 27:w=J.aa(a0)!==0?29:30
 break
 case 29:w=31
-return A.b(B.arq(a0),$async$CC)
+return A.b(B.arr(a0),$async$CC)
 case 31:a2=c7
 if(a2!=null&&a2.length!==0)J.aN(e,"browserShotB64",a2)
 case 30:t=2
@@ -3753,7 +3753,7 @@ break
 case 25:case 21:--b5
 w=19
 break
-case 20:if(n||J.aa(b7)<b0.length)B.b1z(new B.ceL(c3,c4,b0),x.H)
+case 20:if(n||J.aa(b7)<b0.length)B.b1A(new B.ceL(c3,c4,b0),x.H)
 u=b0
 w=1
 break
@@ -3762,22 +3762,22 @@ case 2:return A.f(s.at(-1),v)}})
 return A.i($async$CC,v)},
 FG(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r){var w=0,v=A.j(x.H),u
 var $async$FG=A.e(function(s,t){if(s===1)return A.f(t,v)
-for(;;)switch(w){case 0:u=B.a8J(d,e,f,g,h,i,j,"image/jpeg",k,l,m,null,n,o,p,q,r)
+for(;;)switch(w){case 0:u=B.a8K(d,e,f,g,h,i,j,"image/jpeg",k,l,m,null,n,o,p,q,r)
 w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$FG,v)},
-a8J(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t){return B.i_0(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t)},
+a8K(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t){return B.i_0(d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t)},
 i_0(d,e,f,g,h,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i
-var $async$a8J=A.e(function(b2,b3){if(b2===1){s.push(b3)
+var $async$a8K=A.e(function(b2,b3){if(b2===1){s.push(b3)
 w=t}for(;;)switch(w){case 0:if(C.a.i(e).length===0){w=1
-break}r=B.b1A(d)
+break}r=B.b1B(d)
 q=C.a.i(b1)
 p=C.a.i(a1==null?"":a1)
 if(J.aa(q)===0&&J.aa(p)===0){w=1
 break}t=4
 w=7
-return A.b(B.b1z(new B.ceU(r,e,b0,q,a6,h,f,a5,a3,a9,a7,a8,a4,a0,g,p,a2),x.a),$async$a8J)
+return A.b(B.b1A(new B.ceU(r,e,b0,q,a6,h,f,a5,a3,a9,a7,a8,a4,a0,g,p,a2),x.a),$async$a8K)
 case 7:t=2
 w=6
 break
@@ -3787,7 +3787,7 @@ o=A.ac(j)
 $.am.$1("[communicate] append serialized failed, fallback: "+A.v(o))
 t=9
 w=12
-return A.b(B.CC(r,e,0),$async$a8J)
+return A.b(B.CC(r,e,0),$async$a8K)
 case 12:n=b3
 m=A.S(x.N,x.z)
 J.aN(m,"role",b0)
@@ -3797,7 +3797,7 @@ if(J.aa(p)!==0)J.aN(m,"imageB64",p)
 if(J.aa(p)!==0&&C.a.i(a2).length!==0)J.aN(m,"imageMime",C.a.i(a2))
 J.bR(n,m)
 w=13
-return A.b(B.OJ(r,e,n),$async$a8J)
+return A.b(B.OK(r,e,n),$async$a8K)
 case 13:t=3
 w=11
 break
@@ -3815,15 +3815,15 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$a8J,v)},
-b1C(d,e,f,g,h){return B.i_2(d,e,f,g,h)},
+return A.i($async$a8K,v)},
+b1D(d,e,f,g,h){return B.i_2(d,e,f,g,h)},
 i_2(d,e,f,g,h){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o
-var $async$b1C=A.e(function(i,j){if(i===1){s.push(j)
+var $async$b1D=A.e(function(i,j){if(i===1){s.push(j)
 w=t}for(;;)switch(w){case 0:if(C.a.i(e).length===0){w=1
-break}r=B.b1A(d)
+break}r=B.b1B(d)
 t=4
 w=7
-return A.b(B.b1z(new B.cf_(r,e,g,h,f),x.a),$async$b1C)
+return A.b(B.b1A(new B.cf_(r,e,g,h,f),x.a),$async$b1D)
 case 7:t=2
 w=6
 break
@@ -3837,16 +3837,16 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$b1C,v)},
+return A.i($async$b1D,v)},
 cf0(d,e,f){return B.i_3(d,e,f)},
 i_3(d,e,f){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n
 var $async$cf0=A.e(function(g,h){if(g===1){s.push(h)
 w=t}for(;;)switch(w){case 0:o=C.a.i(f)
 if(C.a.i(e).length===0||J.aa(o)===0){w=1
-break}r=B.b1A(d)
+break}r=B.b1B(d)
 t=4
 w=7
-return A.b(B.b1z(new B.cf1(r,e,o),x.a),$async$cf0)
+return A.b(B.b1A(new B.cf1(r,e,o),x.a),$async$cf0)
 case 7:t=2
 w=6
 break
@@ -3875,20 +3875,20 @@ ceY(d,e,f){var w=0,v=A.j(x.H),u
 var $async$ceY=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:if(C.a.i(e).length===0){w=1
 break}w=3
-return A.b(B.b1z(new B.ceZ(B.b1A(d),e,f),x.H),$async$ceY)
+return A.b(B.b1A(new B.ceZ(B.b1B(d),e,f),x.H),$async$ceY)
 case 3:case 1:return A.h(u,v)}})
 return A.i($async$ceY,v)},
-Ww(d,e,f){var w=0,v=A.j(x.H),u,t,s,r
-var $async$Ww=A.e(function(g,h){if(g===1)return A.f(h,v)
+Wx(d,e,f){var w=0,v=A.j(x.H),u,t,s,r
+var $async$Wx=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:w=2
-return A.b(B.ceI(d,e,f,new A.Y(Date.now(),0,!1).bO(-31536e11)),$async$Ww)
+return A.b(B.ceI(d,e,f,new A.Y(Date.now(),0,!1).bO(-31536e11)),$async$Wx)
 case 2:r=h
 for(u=J.a2(r);u.gI(r)>1e5;){t=J.t(u.cO(r,0),"imageId")
 s=C.a.i(J.m(t==null?"":t))
 if(s.length!==0)B.ceC(s)}w=3
-return A.b(B.OJ(d,e,r),$async$Ww)
+return A.b(B.OK(d,e,r),$async$Wx)
 case 3:return A.h(null,v)}})
-return A.i($async$Ww,v)},
+return A.i($async$Wx,v)},
 ceV(d,e){var w=0,v=A.j(x.D),u
 var $async$ceV=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:u=B.FH(d,e,1073741824)
@@ -3896,13 +3896,13 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$ceV,v)},
-b1B(d,e,f){var w=0,v=A.j(x.H),u,t,s,r,q,p
-var $async$b1B=A.e(function(g,h){if(g===1)return A.f(h,v)
+b1C(d,e,f){var w=0,v=A.j(x.H),u,t,s,r,q,p
+var $async$b1C=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0||C.a.i(e).length===0||J.ca(f)){w=1
 break}t=A.S(x.N,x.P)
 p=J
 w=3
-return A.b(B.ceV(d,e),$async$b1B)
+return A.b(B.ceV(d,e),$async$b1C)
 case 3:s=p.aJ(h)
 case 4:if(!s.A()){w=5
 break}r=s.gN(s)
@@ -3914,9 +3914,9 @@ t.n(0,B.ceN(r),r)}s=t.$ti.k("ba<2>")
 q=A.A(new A.ba(t,s),s.k("L.E"))
 C.d.b_(q,new B.ceX())
 w=6
-return A.b(B.ceY(d,e,q),$async$b1B)
+return A.b(B.ceY(d,e,q),$async$b1C)
 case 6:case 1:return A.h(u,v)}})
-return A.i($async$b1B,v)},
+return A.i($async$b1C,v)},
 ceN(d){var w,v,u,t=J.a2(d),s=t.h(d,"at"),r=J.m(s==null?"":s)
 s=t.h(d,"role")
 w=J.m(s==null?"":s)
@@ -3956,7 +3956,7 @@ w=o&&k.length===0?5:6
 break
 case 5:k=B.ceE(d,e)
 w=7
-return A.b(B.arr(k,l),$async$ceI)
+return A.b(B.ars(k,l),$async$ceI)
 case 7:if(!a3)k=""
 case 6:i=A.J(["role",n,"text",m,"at",j.ac().al()],s,r)
 if(k.length!==0)i.n(0,"imageId",k)
@@ -3973,8 +3973,8 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$ceI,v)},
-OJ(b5,b6,b7){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4
-var $async$OJ=A.e(function(b9,c0){if(b9===1){s.push(c0)
+OK(b5,b6,b7){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4
+var $async$OK=A.e(function(b9,c0){if(b9===1){s.push(c0)
 w=t}for(;;)switch(w){case 0:b0=x.X
 b1=A.a([],b0)
 for(h=J.aJ(b7),g=x.N,f=x.z;h.A();){e=h.gN(h)
@@ -3997,7 +3997,7 @@ a6=C.a.i(J.m(d==null?"":d))
 if(a6.length!==0)a5.n(0,"imageMime",a6)
 B.ceJ(e,a5)
 b1.push(a5)}w=3
-return A.b(A.aB(),$async$OJ)
+return A.b(A.aB(),$async$OK)
 case 3:r=c0
 q="ngmy_communicate_chat_"+C.a.i(b5.toLowerCase())+"_"+C.a.i(b6)
 p=A.a([],b0)
@@ -4009,10 +4009,10 @@ a7=A.A(b0,A.a1(b0).k("L.E"))
 p=a7}}catch(b8){}b3=B
 b4=B
 w=4
-return A.b(B.b1y(b5,b6),$async$OJ)
+return A.b(B.b1z(b5,b6),$async$OK)
 case 4:m=b3.hcs(b4.hcs(c0,p),b1)
 w=5
-return A.b(B.ceT(b5,b6,m),$async$OJ)
+return A.b(B.ceT(b5,b6,m),$async$OK)
 case 5:l=c0
 b0=[J.aa(m),400,150,40],h=b0.length,a9=0
 case 6:if(!(a9<h)){w=8
@@ -4021,7 +4021,7 @@ if(k>J.aa(m)){w=7
 break}j=J.z(k,J.aa(m))?m:J.I2(m,J.aa(m)-k)
 t=10
 w=13
-return A.b(r.aF("String",q,C.R.au(j,null)),$async$OJ)
+return A.b(r.aF("String",q,C.R.au(j,null)),$async$OK)
 case 13:if(c0){if(!l&&k<J.aa(m))$.am.$1("[communicate] WARNING: full chat log unavailable; prefs kept last "+A.v(k)+" of "+J.aa(m))
 w=1
 break}t=2
@@ -4041,8 +4041,8 @@ break
 case 8:$.am.$1("[communicate] chat prefs write failed for "+b6+" (full log ok: "+A.v(l)+")")
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$OJ,v)},
-Wx(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=J.a2(d)
+return A.i($async$OK,v)},
+Wy(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=J.a2(d)
 if(h.gar(d))return""
 w=h.gI(d)<=e?d:h.fB(d,h.gI(d)-e)
 h=Date.now()
@@ -4080,13 +4080,13 @@ t=C.a.i(J.m(u==null?"":u))
 if(t.length===0)continue
 w=v.h(w,"imageMime")
 s=C.a.i(J.m(w==null?r:w))
-o.push(new A.a24(t,s.length===0?r:s))}q=o.length
+o.push(new A.a25(t,s.length===0?r:s))}q=o.length
 if(q<=2)return o
 return C.d.fB(o,q-2)},
-b1M(d){var w=0,v=A.j(x.S),u,t,s
-var $async$b1M=A.e(function(e,f){if(e===1)return A.f(f,v)
+b1N(d){var w=0,v=A.j(x.S),u,t,s
+var $async$b1N=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:w=3
-return A.b(A.aB(),$async$b1M)
+return A.b(A.aB(),$async$b1N)
 case 3:t=f
 s=C.a.i(d.toLowerCase())
 s=A.eu(J.t(t.a,"ngmy_communicate_used_sec_"+s))
@@ -4094,11 +4094,11 @@ u=s==null?0:s
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1M,v)},
-b1L(d){var w=0,v=A.j(x.S),u,t,s
-var $async$b1L=A.e(function(e,f){if(e===1)return A.f(f,v)
+return A.i($async$b1N,v)},
+b1M(d){var w=0,v=A.j(x.S),u,t,s
+var $async$b1M=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:w=3
-return A.b(A.aB(),$async$b1L)
+return A.b(A.aB(),$async$b1M)
 case 3:t=f
 s=C.a.i(d.toLowerCase())
 s=A.eu(J.t(t.a,"ngmy_communicate_free_base_v2_"+s))
@@ -4106,16 +4106,16 @@ u=s==null?-1:s
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1L,v)},
-WA(d){var w=0,v=A.j(x.S),u,t,s
-var $async$WA=A.e(function(e,f){if(e===1)return A.f(f,v)
+return A.i($async$b1M,v)},
+WB(d){var w=0,v=A.j(x.S),u,t,s
+var $async$WB=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0){u=0
 w=1
 break}w=3
-return A.b(B.b1M(d),$async$WA)
+return A.b(B.b1N(d),$async$WB)
 case 3:t=f
 w=4
-return A.b(B.b1L(d),$async$WA)
+return A.b(B.b1M(d),$async$WB)
 case 4:s=f
 if(s<0){u=t
 w=1
@@ -4123,20 +4123,20 @@ break}u=t>s?t-s:0
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$WA,v)},
-art(d,e){var w=0,v=A.j(x.H),u,t,s
-var $async$art=A.e(function(f,g){if(f===1)return A.f(g,v)
+return A.i($async$WB,v)},
+aru(d,e){var w=0,v=A.j(x.H),u,t,s
+var $async$aru=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:w=2
-return A.b(A.aB(),$async$art)
+return A.b(A.aB(),$async$aru)
 case 2:u=g
 t=C.a.i(d.toLowerCase())
 s=A.eu(J.t(u.a,"ngmy_communicate_used_sec_"+t))
 w=e>(s==null?0:s)?3:4
 break
 case 3:w=5
-return A.b(u.aF("Int","ngmy_communicate_used_sec_"+C.a.i(d.toLowerCase()),e),$async$art)
+return A.b(u.aF("Int","ngmy_communicate_used_sec_"+C.a.i(d.toLowerCase()),e),$async$aru)
 case 5:case 4:return A.h(null,v)}})
-return A.i($async$art,v)},
+return A.i($async$aru,v)},
 FJ(d){return B.i_a(d)},
 i_a(d){var w=0,v=A.j(x.S),u,t=2,s=[],r,q,p,o,n,m,l,k
 var $async$FJ=A.e(function(e,f){if(e===1){s.push(f)
@@ -4152,7 +4152,7 @@ q=A.co(A.v(o==null?"":o),null)
 w=q!=null?8:9
 break
 case 8:w=10
-return A.b(B.art(d,q),$async$FJ)
+return A.b(B.aru(d,q),$async$FJ)
 case 10:case 9:t=2
 w=6
 break
@@ -4165,7 +4165,7 @@ break
 case 3:w=2
 break
 case 6:w=13
-return A.b(B.b1L(d),$async$FJ)
+return A.b(B.b1M(d),$async$FJ)
 case 13:w=f<0?11:12
 break
 case 11:w=15
@@ -4173,26 +4173,26 @@ return A.b(A.aB(),$async$FJ)
 case 15:l=f
 k="ngmy_communicate_free_base_v2_"+C.a.i(d.toLowerCase())
 w=16
-return A.b(B.b1M(d),$async$FJ)
+return A.b(B.b1N(d),$async$FJ)
 case 16:w=14
 return A.b(l.aF("Int",k,f),$async$FJ)
-case 14:case 12:u=B.WA(d)
+case 14:case 12:u=B.WB(d)
 w=1
 break
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$FJ,v)},
-b1N(d,e){var w=0,v=A.j(x.H),u,t,s,r,q,p,o
-var $async$b1N=A.e(function(f,g){if(f===1)return A.f(g,v)
+b1O(d,e){var w=0,v=A.j(x.H),u,t,s,r,q,p,o
+var $async$b1O=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0||e<=0){w=1
 break}w=3
-return A.b(A.aB(),$async$b1N)
+return A.b(A.aB(),$async$b1O)
 case 3:t=g
 s=C.a.i(d.toLowerCase())
 r=A.eu(J.t(t.a,"ngmy_communicate_used_sec_"+s))
 q=(r==null?0:r)+e
 w=4
-return A.b(t.aF("Int","ngmy_communicate_used_sec_"+C.a.i(d.toLowerCase()),q),$async$b1N)
+return A.b(t.aF("Int","ngmy_communicate_used_sec_"+C.a.i(d.toLowerCase()),q),$async$b1O)
 case 4:$.cfi=$.cfi+e
 p=$.htR
 if(p!=null&&new A.Y(Date.now(),0,!1).by(p).a<3e7){w=1
@@ -4201,20 +4201,20 @@ o=$.cfi
 $.cfi=0
 new B.cfj(o,q,d).$0()
 case 1:return A.h(u,v)}})
-return A.i($async$b1N,v)},
+return A.i($async$b1O,v)},
 hcA(d){var w=0,v=A.j(x.H)
 var $async$hcA=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:return A.h(null,v)}})
 return A.i($async$hcA,v)},
-aro(d,e,f,g){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n,m
-var $async$aro=A.e(function(h,i){if(h===1)return A.f(i,v)
+arp(d,e,f,g){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n,m
+var $async$arp=A.e(function(h,i){if(h===1)return A.f(i,v)
 for(;;)switch(w){case 0:m=C.a.i(e)
 if(m.length===0){w=1
 break}t=g==null
 w=!t&&!C.aG.gar(g)?3:4
 break
 case 3:w=5
-return A.b(A.FF(m,g),$async$aro)
+return A.b(A.FF(m,g),$async$arp)
 case 5:case 4:s=d.dl
 r=A.U(s).k("O<1,a7<n,@>>")
 q=A.A(new A.O(s,new B.cey(),r),r.k("ak.E"))
@@ -4225,19 +4225,19 @@ w=C.a.Z(o,"data:image")?6:8
 break
 case 6:J.aN(q[p],"avatarUrl",o)
 w=9
-return A.b(A.arp(m,o),$async$aro)
+return A.b(A.arq(m,o),$async$arp)
 case 9:w=7
 break
-case 8:n=t?A.a8F(m):g
+case 8:n=t?A.a8G(m):g
 w=n==null?10:11
 break
 case 10:w=12
-return A.b(A.Jz(m),$async$aro)
+return A.b(A.Jz(m),$async$arp)
 case 12:n=i
 case 11:if(n!=null&&!C.aG.gar(n))J.aN(q[p],"avatarUrl","data:image/jpeg;base64,"+C.cP.gcm().aN(n))
 case 7:d.dl=q
 case 1:return A.h(u,v)}})
-return A.i($async$aro,v)},
+return A.i($async$arp,v)},
 Ai(d){var w=0,v=A.j(x.cZ),u,t,s,r,q,p,o,n,m,l,k,j
 var $async$Ai=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:l=C.a.i(d)
@@ -4269,14 +4269,14 @@ break}catch(i){u=null
 w=1
 break}case 1:return A.h(u,v)}})
 return A.i($async$Ai,v)},
-Wy(d,e,f,g){var w=0,v=A.j(x.y),u,t,s,r,q,p
-var $async$Wy=A.e(function(h,i){if(h===1)return A.f(i,v)
+Wz(d,e,f,g){var w=0,v=A.j(x.y),u,t,s,r,q,p
+var $async$Wz=A.e(function(h,i){if(h===1)return A.f(i,v)
 for(;;)switch(w){case 0:p=C.a.i(d)
 if(p.length===0||C.a.i(e).length===0){u=!1
 w=1
 break}t=C.a.i(e.toLowerCase())
 w=3
-return A.b(B.Ai(d),$async$Wy)
+return A.b(B.Ai(d),$async$Wz)
 case 3:s=i
 if(s!=null){r=J.t(s,"email")
 if(r==null)r=""
@@ -4285,33 +4285,33 @@ if(q.length!==0&&q!==t){u=!1
 w=1
 break}}r=x.N
 w=5
-return A.b(A.aB(),$async$Wy)
+return A.b(A.aB(),$async$Wz)
 case 5:w=4
-return A.b(i.aF("String","ngmy_comm_partner_"+p,C.R.au(A.J(["email",t,"name",C.a.i(f),"status",g,"since",new A.Y(Date.now(),0,!1).ac().al()],r,r),null)),$async$Wy)
+return A.b(i.aF("String","ngmy_comm_partner_"+p,C.R.au(A.J(["email",t,"name",C.a.i(f),"status",g,"since",new A.Y(Date.now(),0,!1).ac().al()],r,r),null)),$async$Wz)
 case 4:u=!0
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$Wy,v)},
-a8K(d,e){var w=0,v=A.j(x.H),u,t,s,r,q
-var $async$a8K=A.e(function(f,g){if(f===1)return A.f(g,v)
+return A.i($async$Wz,v)},
+a8L(d,e){var w=0,v=A.j(x.H),u,t,s,r,q
+var $async$a8L=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:q=C.a.i(d)
 if(q.length===0){w=1
 break}w=e!=null?3:4
 break
 case 3:w=5
-return A.b(B.Ai(d),$async$a8K)
+return A.b(B.Ai(d),$async$a8L)
 case 5:t=g
 s=t==null?null:J.t(t,"email")
 if(s==null)s=""
 r=C.a.i(s.toLowerCase())
 if(r.length!==0&&r!==C.a.i(e.toLowerCase())){w=1
 break}case 4:w=7
-return A.b(A.aB(),$async$a8K)
+return A.b(A.aB(),$async$a8L)
 case 7:w=6
-return A.b(g.U(0,"ngmy_comm_partner_"+q),$async$a8K)
+return A.b(g.U(0,"ngmy_comm_partner_"+q),$async$a8L)
 case 6:case 1:return A.h(u,v)}})
-return A.i($async$a8K,v)},
+return A.i($async$a8L,v)},
 i_6(d,e){var w,v,u
 if(d==null)return!1
 w=J.t(d,"email")
@@ -4319,10 +4319,10 @@ if(w==null)w=""
 v=C.a.i(w.toLowerCase())
 u=C.a.i(e.toLowerCase())
 return v.length!==0&&u.length!==0&&v!==u},
-a8L(a1,a2,a3,a4){var w=0,v=A.j(x.D),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
-var $async$a8L=A.e(function(a5,a6){if(a5===1)return A.f(a6,v)
+a8M(a1,a2,a3,a4){var w=0,v=A.j(x.D),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
+var $async$a8M=A.e(function(a5,a6){if(a5===1)return A.f(a6,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.Ai(a4),$async$a8L)
+return A.b(B.Ai(a4),$async$a8M)
 case 3:a0=a6
 if(a0==null){u=a3
 w=1
@@ -4346,7 +4346,7 @@ break}t=new A.Y(Date.now(),0,!1).by(q).a
 if(C.n.aq(t,6e7)<180){u=a3
 w=1
 break}w=4
-return A.b(A.aB(),$async$a8L)
+return A.b(A.aB(),$async$a8M)
 case 4:m=a6
 l="ngmy_missyou_"+C.a.i(a4)+"_"+r+"_"+q.v(0)
 if(A.kx(J.t(m.a,l))===!0){u=a3
@@ -4364,24 +4364,24 @@ t=h.length,o=x.N,f=x.z,e=0
 case 5:if(!(e<h.length)){w=7
 break}d=h[e]
 w=8
-return A.b(B.FG(r,a4,null,null,null,!1,null,null,null,null,null,null,null,"ai",d),$async$a8L)
+return A.b(B.FG(r,a4,null,null,null,!1,null,null,null,null,null,null,null,"ai",d),$async$a8M)
 case 8:g.push(A.J(["role","ai","text",d,"at",new A.Y(Date.now(),0,!1).ac().al()],o,f))
 case 6:h.length===t||(0,A.H)(h),++e
 w=5
 break
 case 7:w=9
-return A.b(m.aF("Bool",l,!0),$async$a8L)
+return A.b(m.aF("Bool",l,!0),$async$a8M)
 case 9:u=g
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$a8L,v)},
-b53(d,e){var w=0,v=A.j(x.cZ),u,t,s,r,q,p,o,n,m
-var $async$b53=A.e(function(f,g){if(f===1)return A.f(g,v)
+return A.i($async$a8M,v)},
+b54(d,e){var w=0,v=A.j(x.cZ),u,t,s,r,q,p,o,n,m
+var $async$b54=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0||C.a.i(e).length===0){u=null
 w=1
 break}w=3
-return A.b(A.aB(),$async$b53)
+return A.b(A.aB(),$async$b54)
 case 3:p=g
 o=C.a.i(d.toLowerCase())
 n=C.a.i(e)
@@ -4404,23 +4404,23 @@ w=1
 break}catch(l){u=null
 w=1
 break}case 1:return A.h(u,v)}})
-return A.i($async$b53,v)},
-aun(d,e,f,g){var w=0,v=A.j(x.H),u,t
-var $async$aun=A.e(function(h,i){if(h===1)return A.f(i,v)
+return A.i($async$b54,v)},
+auo(d,e,f,g){var w=0,v=A.j(x.H),u,t
+var $async$auo=A.e(function(h,i){if(h===1)return A.f(i,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0||C.a.i(e).length===0){w=1
 break}t=x.N
 w=4
-return A.b(A.aB(),$async$aun)
+return A.b(A.aB(),$async$auo)
 case 4:w=3
-return A.b(i.aF("String","ngmy_translator_langs_"+C.a.i(d.toLowerCase())+"_"+C.a.i(e),C.R.au(A.J(["native",C.a.i(g),"learning",C.a.i(f)],t,t),null)),$async$aun)
+return A.b(i.aF("String","ngmy_translator_langs_"+C.a.i(d.toLowerCase())+"_"+C.a.i(e),C.R.au(A.J(["native",C.a.i(g),"learning",C.a.i(f)],t,t),null)),$async$auo)
 case 3:case 1:return A.h(u,v)}})
-return A.i($async$aun,v)},
-b1F(d,e){var w=0,v=A.j(x.D),u,t,s,r,q,p,o
-var $async$b1F=A.e(function(f,g){if(f===1)return A.f(g,v)
+return A.i($async$auo,v)},
+b1G(d,e){var w=0,v=A.j(x.D),u,t,s,r,q,p,o
+var $async$b1G=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0||C.a.i(e).length===0){u=A.a([],x.X)
 w=1
 break}w=3
-return A.b(A.aB(),$async$b1F)
+return A.b(A.aB(),$async$b1G)
 case 3:r=g
 q=C.a.i(d.toLowerCase())
 p=C.a.i(e)
@@ -4440,20 +4440,20 @@ break}catch(n){q=A.a([],x.X)
 u=q
 w=1
 break}case 1:return A.h(u,v)}})
-return A.i($async$b1F,v)},
-b1E(d,e,f){var w=0,v=A.j(x.H),u,t,s
-var $async$b1E=A.e(function(g,h){if(g===1)return A.f(h,v)
+return A.i($async$b1G,v)},
+b1F(d,e,f){var w=0,v=A.j(x.H),u,t,s
+var $async$b1F=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:w=2
-return A.b(A.aB(),$async$b1E)
+return A.b(A.aB(),$async$b1F)
 case 2:u=h
 t=J.a2(f)
 s=t.gI(f)>40?t.fB(f,t.gI(f)-40):f
 w=3
-return A.b(u.aF("String","ngmy_comm_promises_"+C.a.i(d.toLowerCase())+"_"+C.a.i(e),C.R.au(s,null)),$async$b1E)
+return A.b(u.aF("String","ngmy_comm_promises_"+C.a.i(d.toLowerCase())+"_"+C.a.i(e),C.R.au(s,null)),$async$b1F)
 case 3:return A.h(null,v)}})
-return A.i($async$b1E,v)},
-b1G(d,e,f){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n
-var $async$b1G=A.e(function(g,h){if(g===1)return A.f(h,v)
+return A.i($async$b1F,v)},
+b1H(d,e,f){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n
+var $async$b1H=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:o=C.a.i(f)
 n=o.length
 if(n===0){w=1
@@ -4462,7 +4462,7 @@ s=A.af("\\b(remind me|i('?m| am) (gonna|going to|about to)|i will|i('?ll| ll)|i 
 if(!s.b.test(t)){w=1
 break}r=B.i_4(t)
 w=3
-return A.b(B.b1F(d,e),$async$b1G)
+return A.b(B.b1G(d,e),$async$b1H)
 case 3:q=h
 s=A.af("\\s+",!0,!1,!1,!1)
 p=J.cL(q)
@@ -4470,9 +4470,9 @@ if(p.aS(q,new B.cfd(A.aE(t,s," ")))){w=1
 break}n=n>180?C.a.aw(o,0,180)+"\u2026":o
 p.K(q,A.J(["text",n,"when",r,"at",new A.Y(Date.now(),0,!1).ac().al(),"done",!1],x.N,x.z))
 w=4
-return A.b(B.b1E(d,e,q),$async$b1G)
+return A.b(B.b1F(d,e,q),$async$b1H)
 case 4:case 1:return A.h(u,v)}})
-return A.i($async$b1G,v)},
+return A.i($async$b1H,v)},
 i_4(d){var w,v,u="\\b(tonight|this evening|this afternoon|this weekend|tomorrow)\\b",t=A.af("\\b(tomorrow morning|tmr morning|in the morning|this morning)\\b",!0,!1,!1,!1)
 if(t.b.test(d))return"morning"
 t=A.af(u,!0,!1,!1,!1)
@@ -4486,7 +4486,7 @@ cfb(d,e){var w=0,v=A.j(x.N),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f
 var $async$cfb=A.e(function(a0,a1){if(a0===1)return A.f(a1,v)
 for(;;)switch(w){case 0:f=J
 w=3
-return A.b(B.b1F(d,e),$async$cfb)
+return A.b(B.b1G(d,e),$async$cfb)
 case 3:h=f.dM(a1,new B.cfc())
 g=A.A(h,h.$ti.k("L.E"))
 if(g.length===0){u=""
@@ -4516,12 +4516,12 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$cfb,v)},
-b1v(d,e){var w=0,v=A.j(x.D),u,t,s,r,q,p
-var $async$b1v=A.e(function(f,g){if(f===1)return A.f(g,v)
+b1w(d,e){var w=0,v=A.j(x.D),u,t,s,r,q,p
+var $async$b1w=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0){u=A.a([],x.X)
 w=1
 break}w=3
-return A.b(A.aB(),$async$b1v)
+return A.b(A.aB(),$async$b1w)
 case 3:r=g
 q=C.a.i(d.toLowerCase())
 t=A.aZ(J.t(r.a,"ngmy_comm_focus_"+q))
@@ -4540,20 +4540,20 @@ break}catch(o){q=A.a([],x.X)
 u=q
 w=1
 break}case 1:return A.h(u,v)}})
-return A.i($async$b1v,v)},
-b1u(d,e,f){var w=0,v=A.j(x.H),u,t,s
-var $async$b1u=A.e(function(g,h){if(g===1)return A.f(h,v)
+return A.i($async$b1w,v)},
+b1v(d,e,f){var w=0,v=A.j(x.H),u,t,s
+var $async$b1v=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:w=2
-return A.b(A.aB(),$async$b1u)
+return A.b(A.aB(),$async$b1v)
 case 2:u=h
 t=J.a2(f)
 s=t.gI(f)>12?t.fB(f,t.gI(f)-12):f
 w=3
-return A.b(u.aF("String","ngmy_comm_focus_"+C.a.i(d.toLowerCase()),C.R.au(s,null)),$async$b1u)
+return A.b(u.aF("String","ngmy_comm_focus_"+C.a.i(d.toLowerCase()),C.R.au(s,null)),$async$b1v)
 case 3:return A.h(null,v)}})
-return A.i($async$b1u,v)},
-b1x(d,e,f){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n,m,l
-var $async$b1x=A.e(function(g,h){if(g===1)return A.f(h,v)
+return A.i($async$b1v,v)},
+b1y(d,e,f){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n,m,l
+var $async$b1y=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:l=C.a.i(f)
 if(l.length===0){w=1
 break}t=l.toLowerCase()
@@ -4575,20 +4575,20 @@ o=r.length
 if(o<3){w=1
 break}if(o>140)r=C.a.aw(r,0,140)+"\u2026"
 w=3
-return A.b(B.b1v(d,e),$async$b1x)
+return A.b(B.b1w(d,e),$async$b1y)
 case 3:m=h
 o=A.af("\\s+",!0,!1,!1,!1)
 n=J.cL(m)
 n.bq(m,new B.ceG(A.aE(r.toLowerCase(),o," ")))
 n.K(m,A.J(["text",r,"at",new A.Y(Date.now(),0,!1).ac().al()],x.N,x.z))
 w=4
-return A.b(B.b1u(d,e,m),$async$b1x)
+return A.b(B.b1v(d,e,m),$async$b1y)
 case 4:case 1:return A.h(u,v)}})
-return A.i($async$b1x,v)},
-b1w(d,e){var w=0,v=A.j(x.N),u,t,s,r,q,p,o
-var $async$b1w=A.e(function(f,g){if(f===1)return A.f(g,v)
+return A.i($async$b1y,v)},
+b1x(d,e){var w=0,v=A.j(x.N),u,t,s,r,q,p,o
+var $async$b1x=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.b1v(d,e),$async$b1w)
+return A.b(B.b1w(d,e),$async$b1x)
 case 3:p=g
 o=J.a2(p)
 if(o.gar(p)){u=""
@@ -4603,7 +4603,7 @@ u=o.charCodeAt(0)==0?o:o
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1w,v)},
+return A.i($async$b1x,v)},
 ceP:function ceP(){},
 ceM:function ceM(){},
 ceQ:function ceQ(){},
@@ -4661,15 +4661,15 @@ ceG:function ceG(d){this.a=d},
 hZT(){var w,v=$.ob(),u=J.eF(8,x.N)
 for(w=0;w<8;++w)u[w]="ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[v.aL(32)]
 return"ADV"+C.d.i5(u)},
-OI(){var w=0,v=A.j(x.P),u,t=2,s=[],r,q,p,o,n,m
-var $async$OI=A.e(function(d,e){if(d===1){s.push(e)
+OJ(){var w=0,v=A.j(x.P),u,t=2,s=[],r,q,p,o,n,m
+var $async$OJ=A.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:w=3
-return A.b(A.cg(),$async$OI)
+return A.b(A.cg(),$async$OJ)
 case 3:if(!e){u=A.S(x.N,x.z)
 w=1
 break}t=5
 w=8
-return A.b(A.fr("ngmy_communicate_backup_codes_v1",null,!1,C.bP),$async$OI)
+return A.b(A.fr("ngmy_communicate_backup_codes_v1",null,!1,C.bP),$async$OJ)
 case 8:r=e
 if(r==null){u=A.S(x.N,x.z)
 w=1
@@ -4693,16 +4693,16 @@ w=1
 break
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$OI,v)},
-a8I(d){return B.hZU(d)},
+return A.i($async$OJ,v)},
+a8J(d){return B.hZU(d)},
 hZU(d){var w=0,v=A.j(x.H),u,t=2,s=[],r,q,p
-var $async$a8I=A.e(function(e,f){if(e===1){s.push(f)
+var $async$a8J=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:w=3
-return A.b(A.cg(),$async$a8I)
+return A.b(A.cg(),$async$a8J)
 case 3:if(!f){w=1
 break}t=5
 w=8
-return A.b(A.iS("ngmy_communicate_backup_codes_v1",A.J(["codes",d,"savedAt",new A.Y(Date.now(),0,!1).ac().al()],x.N,x.z),!1,!1,C.d4,null),$async$a8I)
+return A.b(A.iR("ngmy_communicate_backup_codes_v1",A.J(["codes",d,"savedAt",new A.Y(Date.now(),0,!1).ac().al()],x.N,x.z),!1,!1,C.d4,null),$async$a8J)
 case 8:t=2
 w=7
 break
@@ -4716,7 +4716,7 @@ case 4:w=2
 break
 case 7:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$a8I,v)},
+return A.i($async$a8J,v)},
 ceA(d){var w=0,v=A.j(x.T),u,t,s,r,q,p,o,n,m
 var $async$ceA=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:n=C.a.i(d.toLowerCase())
@@ -4724,8 +4724,8 @@ if(n.length===0){u=null
 w=1
 break}m=J
 w=3
-return A.b(B.OI(),$async$ceA)
-case 3:t=m.ij(f),t=t.gad(t),s=x.f
+return A.b(B.OJ(),$async$ceA)
+case 3:t=m.ii(f),t=t.gad(t),s=x.f
 case 4:if(!t.A()){w=5
 break}r=t.gN(t)
 q=r.b
@@ -4751,7 +4751,7 @@ case 3:t=g
 w=t!=null?4:5
 break
 case 4:w=6
-return A.b(B.OI(),$async$JB)
+return A.b(B.OJ(),$async$JB)
 case 6:s=g
 r=J.a2(s)
 q=r.h(s,t)
@@ -4765,30 +4765,30 @@ o.n(0,"passUntil",e==null?null:e.ac().al())
 o.n(0,"updatedAt",new A.Y(Date.now(),0,!1).ac().al())
 r.n(s,t,o)
 w=9
-return A.b(B.a8I(s),$async$JB)
+return A.b(B.a8J(s),$async$JB)
 case 9:case 8:u=t
 w=1
 break
 case 5:n=B.hZT()
 w=10
-return A.b(B.OI(),$async$JB)
+return A.b(B.OJ(),$async$JB)
 case 10:s=g
 r=C.a.i(d.toLowerCase())
 p=e==null?null:e.ac().al()
 J.aN(s,n,A.J(["email",r,"active",!0,"passUntil",p,"createdAt",new A.Y(Date.now(),0,!1).ac().al(),"updatedAt",new A.Y(Date.now(),0,!1).ac().al()],x.N,x.cK))
 w=11
-return A.b(B.a8I(s),$async$JB)
+return A.b(B.a8J(s),$async$JB)
 case 11:u=n
 w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$JB,v)},
-b1r(d){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n,m,l,k,j
-var $async$b1r=A.e(function(e,f){if(e===1)return A.f(f,v)
+b1s(d){var w=0,v=A.j(x.H),u,t,s,r,q,p,o,n,m,l,k,j
+var $async$b1s=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:j=C.a.i(d.toLowerCase())
 if(j.length===0){w=1
 break}w=3
-return A.b(B.OI(),$async$b1r)
+return A.b(B.OJ(),$async$b1s)
 case 3:t=f
 for(s=J.dm(t),r=s.gdT(t),r=r.d1(r),q=r.length,p=x.f,o=!1,n=0;n<r.length;r.length===q||(0,A.H)(r),++n){m=r[n]
 l=m.b
@@ -4798,24 +4798,24 @@ if(k){s.U(t,m.a)
 o=!0}}w=o?4:5
 break
 case 4:w=6
-return A.b(B.a8I(t),$async$b1r)
+return A.b(B.a8J(t),$async$b1s)
 case 6:case 5:case 1:return A.h(u,v)}})
-return A.i($async$b1r,v)},
-b1s(d,e,f){var w=0,v=A.j(x.H),u
-var $async$b1s=A.e(function(g,h){if(g===1)return A.f(h,v)
+return A.i($async$b1s,v)},
+b1t(d,e,f){var w=0,v=A.j(x.H),u
+var $async$b1t=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:if(f||C.a.i(d).length===0){w=1
-break}w=E.OL(e,d)?3:5
+break}w=E.OM(e,d)?3:5
 break
 case 3:w=6
-return A.b(B.JB(d,B.hct(e,d)),$async$b1s)
+return A.b(B.JB(d,B.hct(e,d)),$async$b1t)
 case 6:w=4
 break
 case 5:w=7
-return A.b(B.b1r(d),$async$b1s)
+return A.b(B.b1s(d),$async$b1t)
 case 7:case 4:case 1:return A.h(u,v)}})
-return A.i($async$b1s,v)},
-b1t(d,e,f,g,h,i){var w=0,v=A.j(x.y),u,t,s,r,q,p,o
-var $async$b1t=A.e(function(j,k){if(j===1)return A.f(k,v)
+return A.i($async$b1t,v)},
+b1u(d,e,f,g,h,i){var w=0,v=A.j(x.y),u,t,s,r,q,p,o
+var $async$b1u=A.e(function(j,k){if(j===1)return A.f(k,v)
 for(;;)switch(w){case 0:if(g){u=!0
 w=1
 break}t=C.a.i(d).toUpperCase()
@@ -4825,15 +4825,15 @@ break}if(t==="ADMIN-LOCAL"){u=i
 w=1
 break}s=C.a.i(h.toLowerCase())
 r=C.a.i(f.toLowerCase())
-if(!(i||s!==r)&&!E.OL(e,f)){u=!1
+if(!(i||s!==r)&&!E.OM(e,f)){u=!1
 w=1
 break}w=3
-return A.b(A.cg(),$async$b1t)
+return A.b(A.cg(),$async$b1u)
 case 3:if(!k){u=!1
 w=1
 break}o=J
 w=4
-return A.b(B.OI(),$async$b1t)
+return A.b(B.OJ(),$async$b1u)
 case 4:q=o.t(k,t)
 if(!x.f.b(q)){u=!1
 w=1
@@ -4845,7 +4845,7 @@ u=C.a.i(J.m(p==null?"":p).toLowerCase())===s
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1t,v)},
+return A.i($async$b1u,v)},
 i_5(d){var w,v,u,t,s
 try{t=C.dY.aN(C.R.au(d.fz(),null))
 w=C.kI.gcm().aN(t)
@@ -4859,7 +4859,7 @@ var $async$hcv=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:t=B.i_5(d)
 if(t==null){u=null
 w=1
-break}u=new A.a29(t.a,"",t.b)
+break}u=new A.a2a(t.a,"",t.b)
 w=1
 break
 case 1:return A.h(u,v)}})
@@ -4937,7 +4937,7 @@ if(q==null)q=new A.Y(Date.now(),0,!1)
 p=d.h(0,"helperMessages")
 if(w.b(p)){w=x.r
 o=A.A(new A.ei(J.b9(p,new B.c5p(),x.h),w),w.k("L.E"))}else o=A.a([],x.X)
-return new B.aq8(v,u,r,q,o)},
+return new B.aq9(v,u,r,q,o)},
 i_7(d,e){var w,v,u,t,s,r=d.dl
 for(w=r.length,v=x.f,u=0;u<r.length;r.length===w||(0,A.H)(r),++u){t=r[u]
 if(v.b(t)){s=J.t(t,"id")
@@ -4946,17 +4946,17 @@ if(s){w=J.a2(t)
 v=w.h(t,"avatarUrl")
 w=v==null?w.h(t,"avatar_url"):v
 return J.m(w==null?"":w)}}return""},
-Wz(d,e,f){var w=0,v=A.j(x.fL),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i
-var $async$Wz=A.e(function(g,h){if(g===1){s.push(h)
+WA(d,e,f){var w=0,v=A.j(x.fL),u,t=2,s=[],r,q,p,o,n,m,l,k,j,i
+var $async$WA=A.e(function(g,h){if(g===1){s.push(h)
 w=t}for(;;)switch(w){case 0:k=C.a.i(e)
-if(J.aa(k)===0){u=new A.a21(null,null)
+if(J.aa(k)===0){u=new A.a22(null,null)
 w=1
 break}r=C.a.i(B.i_7(d,k))
-o=A.a8F(k)
+o=A.a8G(k)
 w=o==null?3:5
 break
 case 3:w=6
-return A.b(A.Jz(k),$async$Wz)
+return A.b(A.Jz(k),$async$WA)
 case 6:w=4
 break
 case 5:h=o
@@ -4968,7 +4968,7 @@ q=C.cN.aN(C.d.gak(J.mT(r,",")))
 w=!C.aG.gar(q)?13:14
 break
 case 13:w=15
-return A.b(A.FF(k,q),$async$Wz)
+return A.b(A.FF(k,q),$async$WA)
 case 15:case 14:t=2
 w=12
 break
@@ -4981,12 +4981,12 @@ break
 case 12:case 8:w=(q==null||q.length===0)&&J.dx(r,"http")?16:17
 break
 case 16:w=18
-return A.b(A.OH(k,r),$async$Wz)
-case 18:o=A.a8F(k)
+return A.b(A.OI(k,r),$async$WA)
+case 18:o=A.a8G(k)
 w=o==null?19:21
 break
 case 19:w=22
-return A.b(A.Jz(k),$async$Wz)
+return A.b(A.Jz(k),$async$WA)
 case 22:w=20
 break
 case 21:h=o
@@ -5002,7 +5002,7 @@ w=!C.aG.gar(q)?31:32
 break
 case 31:r="data:image/jpeg;base64,"+p
 w=33
-return A.b(A.FF(k,q),$async$Wz)
+return A.b(A.FF(k,q),$async$WA)
 case 33:case 32:t=2
 w=30
 break
@@ -5015,16 +5015,16 @@ break
 case 30:case 26:case 24:if(q!=null&&!C.aG.gar(q)){if(J.aa(r)===0){m=q
 m="data:image/jpeg;base64,"+C.cP.gcm().aN(m)}else m=r
 l=q
-u=new A.a21(C.cP.gcm().aN(l),m)
+u=new A.a22(C.cP.gcm().aN(l),m)
 w=1
-break}if(J.aa(r)!==0){u=new A.a21(null,r)
+break}if(J.aa(r)!==0){u=new A.a22(null,r)
 w=1
-break}u=new A.a21(null,null)
+break}u=new A.a22(null,null)
 w=1
 break
 case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$Wz,v)},
+return A.i($async$WA,v)},
 hcy(d){var w,v,u,t,s,r
 for(w=J.a2(d),v=w.gI(d)-1;v>=0;--v){u=w.h(d,v)
 t=J.a2(u)
@@ -5070,7 +5070,7 @@ $.am.$1("[advisor sync avatar] decode: "+A.v(r))}q=d.r
 o=C.a.i(q==null?"":q)
 q=o.length===0?null:o
 w=3
-return A.b(B.aro(e,n,q,t),$async$cfg)
+return A.b(B.arp(e,n,q,t),$async$cfg)
 case 3:case 1:return A.h(u,v)}})
 return A.i($async$cfg,v)},
 htQ(d,e){var w,v,u,t,s,r=d.dl
@@ -5085,13 +5085,13 @@ if(v.b(t)){s=J.t(t,"id")
 s=J.m(s==null?"":s)===e}else s=!1
 if(s){w=J.t(t,"role")
 return J.m(w==null?r:w)}}return r},
-b1J(d){var w=0,v=A.j(x.df),u,t,s,r,q,p,o,n,m
-var $async$b1J=A.e(function(e,f){if(e===1)return A.f(f,v)
+b1K(d){var w=0,v=A.j(x.df),u,t,s,r,q,p,o,n,m
+var $async$b1K=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:m=C.a.i(d.toLowerCase())
 if(m.length===0){u=A.a([],x.s)
 w=1
 break}w=3
-return A.b(A.aB(),$async$b1J)
+return A.b(A.aB(),$async$b1K)
 case 3:t=f
 s="ngmy_communicate_chat_"+m+"_"
 r=A.a([],x.s)
@@ -5101,23 +5101,23 @@ if(C.a.Z(n,s))r.push(C.a.aX(n,o))}u=r
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1J,v)},
-b1K(d,e){var w=0,v=A.j(x.bC),u,t,s,r,q,p,o,n
-var $async$b1K=A.e(function(f,g){if(f===1)return A.f(g,v)
+return A.i($async$b1K,v)},
+b1L(d,e){var w=0,v=A.j(x.bC),u,t,s,r,q,p,o,n
+var $async$b1L=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.b1J(d),$async$b1K)
+return A.b(B.b1K(d),$async$b1L)
 case 3:o=g
 n=A.a([],x.c)
 t=J.aJ(o)
 case 4:if(!t.A()){w=5
 break}s=t.gN(t)
 w=6
-return A.b(B.FH(d,s,0),$async$b1K)
+return A.b(B.FH(d,s,0),$async$b1L)
 case 6:r=g
 q=J.a2(r)
 if(q.gar(r)){w=4
 break}p=B.htQ(e,s)
-n.push(new A.aIH(q.gI(r),s,p))
+n.push(new A.aII(q.gI(r),s,p))
 w=4
 break
 case 5:C.d.b_(n,new B.cfh())
@@ -5125,14 +5125,14 @@ u=n
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1K,v)},
+return A.i($async$b1L,v)},
 FI(d,e,f,g){var w=0,v=A.j(x._),u,t,s,r,q,p,o,n,m,l,k,j
 var $async$FI=A.e(function(h,i){if(h===1)return A.f(i,v)
 for(;;)switch(w){case 0:if(C.a.i(e).length===0){u=null
 w=1
 break}w=!f?3:5
 break
-case 3:if(!E.OL(d,e)){u=null
+case 3:if(!E.OM(d,e)){u=null
 w=1
 break}w=6
 return A.b(B.JB(e,B.hct(d,e)),$async$FI)
@@ -5148,7 +5148,7 @@ case 7:i=A.a([C.a.i(g)],x.s)
 w=8
 break
 case 9:w=10
-return A.b(B.b1J(e),$async$FI)
+return A.b(B.b1K(e),$async$FI)
 case 10:case 8:s=i
 r=A.a([],x.g)
 q=J.aJ(s)
@@ -5162,10 +5162,10 @@ break}w=14
 return A.b(B.Ai(p),$async$FI)
 case 14:n=i
 w=15
-return A.b(B.b53(e,p),$async$FI)
+return A.b(B.b54(e,p),$async$FI)
 case 15:m=i
 w=16
-return A.b(B.Wz(d,p,o),$async$FI)
+return A.b(B.WA(d,p,o),$async$FI)
 case 16:l=i
 k=B.i_8(d,p)
 r.push(new B.Ab(p,B.htQ(d,p),B.i_9(d,p),o,n,m,l.b,l.a,k))
@@ -5174,17 +5174,17 @@ break
 case 12:if(r.length===0){u=null
 w=1
 break}w=17
-return A.b(A.Or(e),$async$FI)
+return A.b(A.Os(e),$async$FI)
 case 17:j=i
-u=new B.aq8(t,C.a.i(e.toLowerCase()),r,new A.Y(Date.now(),0,!1),j)
+u=new B.aq9(t,C.a.i(e.toLowerCase()),r,new A.Y(Date.now(),0,!1),j)
 w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$FI,v)},
-b1I(d,e,f,g){var w=0,v=A.j(x.T),u,t,s,r,q
-var $async$b1I=A.e(function(h,i){if(h===1)return A.f(i,v)
+b1J(d,e,f,g){var w=0,v=A.j(x.T),u,t,s,r,q
+var $async$b1J=A.e(function(h,i){if(h===1)return A.f(i,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.FI(d,e,f,g),$async$b1I)
+return A.b(B.FI(d,e,f,g),$async$b1J)
 case 3:q=i
 if(q==null){u=null
 w=1
@@ -5192,29 +5192,29 @@ break}t=g!=null?C.d.gH(q.c).b:"all-advisors"
 s=A.af("[^\\w\\-.]+",!0,!1,!1,!1)
 s=A.aE(t,s,"_")
 r=q.a
-u=A.M8(A.aeX(q.fz(),null,"  "),"ngmy-advisors-"+s.toLowerCase()+"-"+r+".ngmy.json",!1)
+u=A.M8(A.aeY(q.fz(),null,"  "),"ngmy-advisors-"+s.toLowerCase()+"-"+r+".ngmy.json",!1)
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1I,v)},
-b1H(d,e,f){var w=0,v=A.j(x.eo),u,t,s,r
-var $async$b1H=A.e(function(g,h){if(g===1)return A.f(h,v)
+return A.i($async$b1J,v)},
+b1I(d,e,f){var w=0,v=A.j(x.eo),u,t,s,r
+var $async$b1I=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.FI(d,e,f,null),$async$b1H)
+return A.b(B.FI(d,e,f,null),$async$b1I)
 case 3:r=h
 if(r==null){u=null
 w=1
 break}w=4
-return A.b(B.hcv(r,f),$async$b1H)
+return A.b(B.hcv(r,f),$async$b1I)
 case 4:t=h
 if(t==null){u=null
 w=1
 break}s=t.a
-u=new A.aIF(r.a,s,t.c)
+u=new A.aIG(r.a,s,t.c)
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1H,v)},
+return A.i($async$b1I,v)},
 Aj(a2,a3,a4,a5,a6,a7){var w=0,v=A.j(x.ac),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1
 var $async$Aj=A.e(function(a8,a9){if(a8===1)return A.f(a9,v)
 for(;;)switch(w){case 0:w=3
@@ -5229,7 +5229,7 @@ if(r&&s)throw A.V(A.bd("This backup belongs to another account."))
 w=r?4:5
 break
 case 4:w=6
-return A.b(B.b1t(a1.a,a2,a3,a5,a1.b,s),$async$Aj)
+return A.b(B.b1u(a1.a,a2,a3,a5,a1.b,s),$async$Aj)
 case 6:if(!a9){if(s)throw A.V(A.bd("This backup expired or the sender's advisor pass is no longer active."))
 throw A.V(A.bd("Backup code is locked or expired. Renew your advisor pass to restore conversations."))}case 5:q=0
 p=0
@@ -5245,7 +5245,7 @@ break}w=12
 return A.b(B.hcz(a2,l),$async$Aj)
 case 12:j=l.d
 w=13
-return A.b(B.b1B(a3,k,j),$async$Aj)
+return A.b(B.b1C(a3,k,j),$async$Aj)
 case 13:i=l.w
 h=i==null
 if(C.a.i(h?"":i).length===0){g=l.r
@@ -5269,7 +5269,7 @@ d=h.h(i,"name")
 d=J.m(d==null?"":d)
 i=h.h(i,"status")
 w=19
-return A.b(B.Wy(k,g,d,J.m(i==null?"dating":i)),$async$Aj)
+return A.b(B.Wz(k,g,d,J.m(i==null?"dating":i)),$async$Aj)
 case 19:case 18:i=l.f
 w=i!=null?20:21
 break
@@ -5278,7 +5278,7 @@ g=h.h(i,"native")
 if(g==null)g=""
 i=h.h(i,"learning")
 w=22
-return A.b(B.aun(a3,k,i==null?"":i,g),$async$Aj)
+return A.b(B.auo(a3,k,i==null?"":i,g),$async$Aj)
 case 22:case 21:++q
 p+=J.aa(j)
 case 10:r.length===n||(0,A.H)(r),++m
@@ -5297,7 +5297,7 @@ return A.b(A.JA(a2),$async$Aj)
 case 28:case 27:w=(a7||a4)&&J.cM(a1.e)?29:31
 break
 case 29:w=32
-return A.b(B.b0f(a3,a1.e),$async$Aj)
+return A.b(B.b0g(a3,a1.e),$async$Aj)
 case 32:w=30
 break
 case 31:a9=0
@@ -5321,7 +5321,7 @@ _.w=k
 _.x=l},
 c5r:function c5r(){},
 c5s:function c5s(){},
-aq8:function aq8(d,e,f,g,h){var _=this
+aq9:function aq9(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -5335,14 +5335,14 @@ cff:function cff(d){this.a=d},
 cfh:function cfh(){},
 iyS(d,e,f,g,h){var w=h.a
 if(w.length===0)return A.fz(null,x.H)
-return A.iA(d,new B.ars(w,e,f,g,null),!0,null,x.H)},
-ars:function ars(d,e,f,g,h){var _=this
+return A.iz(d,new B.art(w,e,f,g,null),!0,null,x.H)},
+art:function art(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.a=h},
-aFI:function aFI(d){var _=this
+aFJ:function aFJ(d){var _=this
 _.d=d
 _.e=null
 _.f=!1
@@ -5366,7 +5366,7 @@ dVV:function dVV(d,e){this.a=d
 this.b=e},
 dVU:function dVU(){},
 dVZ:function dVZ(d){this.a=d},
-a2M:function a2M(d,e,f,g,h){var _=this
+a2N:function a2N(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -5383,7 +5383,7 @@ _.r=j},
 bwI:function bwI(d,e,f){this.d=d
 this.e=e
 this.a=f},
-aL7:function aL7(d,e,f,g){var _=this
+aL8:function aL8(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -5416,13 +5416,13 @@ _.a=h},
 bwK:function bwK(d,e,f){this.c=d
 this.d=e
 this.a=f},
-a1b:function a1b(d,e,f,g,h){var _=this
+a1c:function a1c(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.f=g
 _.a=h},
-aFf:function aFf(){var _=this
+aFg:function aFg(){var _=this
 _.d=!1
 _.c=_.a=_.e=null},
 dJ3:function dJ3(d,e){this.a=d
@@ -5431,8 +5431,8 @@ dJ4:function dJ4(d){this.a=d},
 dJ5:function dJ5(d){this.a=d},
 dJ6:function dJ6(d){this.a=d},
 dJ7:function dJ7(d){this.a=d},
-a1c:function a1c(d){this.a=d},
-aFg:function aFg(d){var _=this
+a1d:function a1d(d){this.a=d},
+aFh:function aFh(d){var _=this
 _.d=d
 _.r=_.f=_.e=!1
 _.c=_.a=null},
@@ -5443,7 +5443,7 @@ this.b=e},
 dJc:function dJc(d){this.a=d},
 dJ8:function dJ8(d,e){this.a=d
 this.b=e},
-aiR(d){var w=C.a.i(d).toLowerCase()
+aiS(d){var w=C.a.i(d).toLowerCase()
 return D.a8s.an(0,w)?w:"reply_help"},
 rA(d){switch(C.a.i(d).toLowerCase()){case"pickup_line":case"smart_mouth":case"text_coach":return!0
 default:return!1}},
@@ -5461,10 +5461,10 @@ return A.b(A.aB(),$async$cnZ)
 case 7:r=h
 p=C.a.i(d.toLowerCase())
 q=A.aZ(J.t(r.a,"ngmy_text_coach_mode_"+p+"_"+e))
-if(q==null||q.length===0){p=B.aiR(f)
+if(q==null||q.length===0){p=B.aiS(f)
 u=p
 w=1
-break}p=B.aiR(q)
+break}p=B.aiS(q)
 u=p
 w=1
 break
@@ -5473,7 +5473,7 @@ w=6
 break
 case 4:t=3
 n=s.pop()
-p=B.aiR(f)
+p=B.aiS(f)
 u=p
 w=1
 break
@@ -5484,15 +5484,15 @@ break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$cnZ,v)},
-b4P(d,e,f){return B.i2J(d,e,f)},
+b4Q(d,e,f){return B.i2J(d,e,f)},
 i2J(d,e,f){var w=0,v=A.j(x.H),u=1,t=[],s,r,q
-var $async$b4P=A.e(function(g,h){if(g===1){t.push(h)
+var $async$b4Q=A.e(function(g,h){if(g===1){t.push(h)
 w=u}for(;;)switch(w){case 0:u=3
 w=6
-return A.b(A.aB(),$async$b4P)
+return A.b(A.aB(),$async$b4Q)
 case 6:s=h
 w=7
-return A.b(s.aF("String","ngmy_text_coach_mode_"+C.a.i(d.toLowerCase())+"_"+e,B.aiR(f)),$async$b4P)
+return A.b(s.aF("String","ngmy_text_coach_mode_"+C.a.i(d.toLowerCase())+"_"+e,B.aiS(f)),$async$b4Q)
 case 7:u=1
 w=5
 break
@@ -5504,23 +5504,23 @@ case 2:w=1
 break
 case 5:return A.h(null,v)
 case 1:return A.f(t.at(-1),v)}})
-return A.i($async$b4P,v)},
+return A.i($async$b4Q,v)},
 ivO(d){var w,v=C.a.i(d)
 if(v.length<24)return!1
 if(new A.X(A.a(v.split("\n"),x.s),new B.fZb(),x.U).gI(0)>=2)return!0
 w=A.af("(^|\\n)\\s*(them|her|him|she|he|they|other|you|me)\\s*[:>-]",!1,!1,!1,!1)
 return w.b.test(v)},
-hJV(d,e){var w=B.aiR(d),v=B.ivO(e)?"They pasted a real conversation \u2014 read every line. Your answer must fit ONLY what was said.\n":"Use the chat history below. Stay on their current topic.\n"
+hJV(d,e){var w=B.aiS(d),v=B.ivO(e)?"They pasted a real conversation \u2014 read every line. Your answer must fit ONLY what was said.\n":"Use the chat history below. Stay on their current topic.\n"
 switch(w){case"pickup_line":return'MODE: PICKUP LINE\nOUTPUT FORMAT (strict): Reply with ONLY the exact text they should send \u2014 nothing else. No explanations, no "here\'s what to say", no bullet labels, no coaching commentary, no "As an AI". If you give more than one option, put each line on its own line with no numbering or labels. Sound human \u2014 short, natural, copy-paste ready.\n'+v+"Give smooth, clever, flirty openers or follow-ups that fit the conversation. If they are mid-chat, continue the bit naturally \u2014 reply to her/his last message, not a random new opener.\n"
 case"smart_mouth":return'MODE: SMART MOUTH\nOUTPUT FORMAT (strict): Reply with ONLY the exact text they should send \u2014 nothing else. No explanations, no "here\'s what to say", no bullet labels, no coaching commentary, no "As an AI". If you give more than one option, put each line on its own line with no numbering or labels. Sound human \u2014 short, natural, copy-paste ready.\n'+v+"Give clever, confident, funny comebacks tied to what the other person said \u2014 never random off-topic quotes.\n"
 default:return'MODE: REPLY HELP\nOUTPUT FORMAT (strict): Reply with ONLY the exact text they should send \u2014 nothing else. No explanations, no "here\'s what to say", no bullet labels, no coaching commentary, no "As an AI". If you give more than one option, put each line on its own line with no numbering or labels. Sound human \u2014 short, natural, copy-paste ready.\n'+v+"Read who said what. Give the exact text they should send back \u2014 reply to the last message, do not start a new topic.\n"}},
 ivN(d,e,f){return"SCREENSHOT: OCR every message bubble. Figure out who said what. "+B.hJV(f,d)+"Base your answer ONLY on the screenshot plus their caption.\n"},
-ivM(d,e,f,g){var w=null,v=e?C.c.j(0.85):C.cT,u=B.aiR(f),t=A.W(C.v5,d,w,w,w,16),s=e?A3.aiQ:C.c,r=A.p(10),q=A.o(w,w,v,w,w,w,w,w,w,w,w,10,w,w,C.Q,w,w,!0,w,w,w,w,w,w,w,w),p=D.a8s.gdT(D.a8s)
-return new A.a6(92,w,new A.ET(A.a6p(r,s,w,t,!0,!0,p.dW(p,new B.fZ9(),x.e7).d1(0),new B.fZa(g),q,w,u,x.N),w),w)},
+ivM(d,e,f,g){var w=null,v=e?C.c.j(0.85):C.cT,u=B.aiS(f),t=A.W(C.v5,d,w,w,w,16),s=e?A3.aiQ:C.c,r=A.p(10),q=A.o(w,w,v,w,w,w,w,w,w,w,w,10,w,w,C.Q,w,w,!0,w,w,w,w,w,w,w,w),p=D.a8s.gdT(D.a8s)
+return new A.a6(92,w,new A.ET(A.a6q(r,s,w,t,!0,!0,p.dW(p,new B.fZ9(),x.e7).d1(0),new B.fZa(g),q,w,u,x.N),w),w)},
 fZb:function fZb(){},
 fZ9:function fZ9(){},
 fZa:function fZa(d){this.a=d},
-Xn:function Xn(d,e){this.b=d
+Xo:function Xo(d,e){this.b=d
 this.a=e},
 i1H(d){var w,v,u,t,s=d.h(0,"presidentName")
 if(s==null)s=d.h(0,"president")
@@ -5536,7 +5536,7 @@ if(u==null)u=d.h(0,"groupAlt")
 u=C.a.i(J.m(u==null?"":u))
 t=d.h(0,"adminNotes")
 if(t==null)t=d.h(0,"notes")
-return new B.b3S(s,w,v,u,C.a.i(J.m(t==null?"":t)))},
+return new B.b3T(s,w,v,u,C.a.i(J.m(t==null?"":t)))},
 its(d){var w=d.fM,v=A.S(x.N,x.dC)
 w.bM(0,new B.fVv(v))
 return v},
@@ -5568,22 +5568,22 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$cl6,v)},
-Ph(d,e,f){var w=0,v=A.j(x.H),u,t
-var $async$Ph=A.e(function(g,h){if(g===1)return A.f(h,v)
+Pi(d,e,f){var w=0,v=A.j(x.H),u,t
+var $async$Pi=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:if(C.a.i(d).length===0||C.a.i(e).length===0){w=1
 break}w=3
-return A.b(A.aB(),$async$Ph)
+return A.b(A.aB(),$async$Pi)
 case 3:t=h
 w=f.a===0?4:5
 break
 case 4:w=6
-return A.b(t.U(0,"ngmy_mshauri_civic_"+C.a.i(d.toLowerCase())+"_"+e),$async$Ph)
+return A.b(t.U(0,"ngmy_mshauri_civic_"+C.a.i(d.toLowerCase())+"_"+e),$async$Pi)
 case 6:w=1
 break
 case 5:w=7
-return A.b(t.aF("String","ngmy_mshauri_civic_"+C.a.i(d.toLowerCase())+"_"+e,C.R.au(f,null)),$async$Ph)
+return A.b(t.aF("String","ngmy_mshauri_civic_"+C.a.i(d.toLowerCase())+"_"+e,C.R.au(f,null)),$async$Pi)
 case 7:case 1:return A.h(u,v)}})
-return A.i($async$Ph,v)},
+return A.i($async$Pi,v)},
 ig2(d,e){var w,v,u,t,s,r,q=d.toLowerCase()
 for(w=e.length,v=null,u=0,t=0;t<e.length;e.length===w||(0,A.H)(e),++t){s=e[t]
 r=s.toLowerCase()
@@ -5592,10 +5592,10 @@ v=s}}return v},
 iig(d,e){var w=C.a.i(d),v=C.a.i(e)
 if(w.length===0||v.length===0)return!1
 return w===v},
-SX(d,e,a0,a1,a2){var w=0,v=A.j(x.P),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f
-var $async$SX=A.e(function(a3,a4){if(a3===1)return A.f(a4,v)
+SY(d,e,a0,a1,a2){var w=0,v=A.j(x.P),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f
+var $async$SY=A.e(function(a3,a4){if(a3===1)return A.f(a4,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.cl6(e,a0),$async$SX)
+return A.b(B.cl6(e,a0),$async$SY)
 case 3:h=a4
 g=B.hJa(d)
 f=C.a.i(a2)
@@ -5622,7 +5622,7 @@ case 6:k=A.dC(h,r,x.z)
 k.n(0,"pendingState",l)
 k.n(0,"verified",!1)
 w=8
-return A.b(B.Ph(e,a0,k),$async$SX)
+return A.b(B.Pi(e,a0,k),$async$SY)
 case 8:h=k
 case 7:k=J.t(h,"pendingState")
 if(k==null)k=l
@@ -5633,7 +5633,7 @@ case 9:w=!B.hch(m,j)?11:12
 break
 case 11:h=A.J(["state",j,"pendingState",j,"verified",!0,"verifiedAt",new A.Y(Date.now(),0,!1).ac().al(),"viaNoRegistrar",!0],r,x.z)
 w=13
-return A.b(B.Ph(e,a0,h),$async$SX)
+return A.b(B.Pi(e,a0,h),$async$SY)
 case 13:u=h
 w=1
 break
@@ -5642,22 +5642,22 @@ w=i.length!==0&&B.iig(f,i)?14:15
 break
 case 14:h=A.J(["state",j,"pendingState",j,"verified",!0,"verifiedAt",new A.Y(Date.now(),0,!1).ac().al()],r,x.z)
 w=16
-return A.b(B.Ph(e,a0,h),$async$SX)
+return A.b(B.Pi(e,a0,h),$async$SY)
 case 16:u=h
 w=1
 break
 case 15:w=19
-return A.b(A.a3V(e,null,t,q,j),$async$SX)
+return A.b(A.a3W(e,null,t,q,j),$async$SY)
 case 19:w=a4&&p?17:18
 break
 case 17:h=A.J(["state",j,"pendingState",j,"verified",!0,"verifiedAt",new A.Y(Date.now(),0,!1).ac().al(),"viaRegistry",!0],r,x.z)
 w=20
-return A.b(B.Ph(e,a0,h),$async$SX)
+return A.b(B.Pi(e,a0,h),$async$SY)
 case 20:case 18:case 10:case 5:u=h
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$SX,v)},
+return A.i($async$SY,v)},
 itr(d,e,f,g){var w,v,u,t,s,r,q,p,o="pendingState",n="MSHAURI CIVIC REGISTRY LINK (mandatory onboarding until verified):\n",m=B.hJa(d),l=B.its(d),k=J.a2(f),j=J.z(k.h(f,"verified"),!0),i=k.h(f,"state")
 if(i==null)i=k.h(f,o)
 w=C.a.i(J.m(i==null?g:i))
@@ -5694,7 +5694,7 @@ k=i}i=u.e
 if(i.length!==0)k+="- Admin guidance for "+w+": "+i+"\n"}else k+="- No admin president name loaded yet for "+w+" \u2014 still advise with warmth; ask admin to set president name in Communicate \u2192 Mshauri settings.\n"
 k+="- Now: talk normal, comfort and advise when it fits \u2014 leadership, family, community, contribution, hope. They live in America but carry Babembe / Fizi identity \u2014 honor both without sounding like a formal elder.\n"
 return k.charCodeAt(0)==0?k:k},
-b3S:function b3S(d,e,f,g,h){var _=this
+b3T:function b3T(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -5720,12 +5720,12 @@ if(t==null)return null
 w+=t*D.drU[v]}s=C.n.F(w,11)
 r=s===10?"X":""+s
 return d[8]===r},
-aQE(d){return B.iea(d)},
+aQF(d){return B.iea(d)},
 iea(d){var w=0,v=A.j(x.h),u,t=2,s=[],r,q,p,o,n,m
-var $async$aQE=A.e(function(e,f){if(e===1){s.push(f)
+var $async$aQF=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:t=4
 w=7
-return A.b(A.uE(A.cI(d,0,null),null).d5(0,C.mg),$async$aQE)
+return A.b(A.uE(A.cI(d,0,null),null).d5(0,C.mg),$async$aQF)
 case 7:r=f
 if(r.b!==200){u=null
 w=1
@@ -5751,7 +5751,7 @@ case 3:w=2
 break
 case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
-return A.i($async$aQE,v)},
+return A.i($async$aQF,v)},
 bEJ(d,e){var w=J.m(d==null?"":d),v=A.af("\\s+",!0,!1,!1,!1),u=C.a.i(A.aE(w,v," "))
 return u.length>e?C.a.aw(u,0,e)+"\u2026":u},
 bH4(c9){var w=0,v=A.j(x.N),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8
@@ -5760,7 +5760,7 @@ for(;;)switch(w){case 0:c8=$.hgk.h(0,c9)
 if(c8!=null){u=c8
 w=1
 break}w=3
-return A.b(B.aQE("https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValuesExtended/"+c9+"?format=json"),$async$bH4)
+return A.b(B.aQF("https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValuesExtended/"+c9+"?format=json"),$async$bH4)
 case 3:t=d1
 s=t==null
 r=s?null:J.t(t,"Results")
@@ -5814,7 +5814,7 @@ w=l.length!==0&&j.length!==0?4:5
 break
 case 4:b4="make="+A.hH(1,k,C.ch,!0)+"&model="+A.hH(1,j,C.ch,!0)+"&modelYear="+l
 w=6
-return A.b(A.h4(A.a([B.aQE("https://api.nhtsa.gov/recalls/recallsByVehicle?"+b4),B.aQE("https://api.nhtsa.gov/complaints/complaintsByVehicle?"+b4)],x.f9),x.h),$async$bH4)
+return A.b(A.h4(A.a([B.aQF("https://api.nhtsa.gov/recalls/recallsByVehicle?"+b4),B.aQF("https://api.nhtsa.gov/complaints/complaintsByVehicle?"+b4)],x.f9),x.h),$async$bH4)
 case 6:b5=d1
 s=J.a2(b5)
 r=s.h(b5,0)
@@ -5904,24 +5904,24 @@ if(d)return"This chatter is the NGMY Boss. Help with how-to. For the full paid c
 return"PUBLIC MEMBER RULES: Answer simple how-to questions (where to tap, how to publish, what a hub does, free allowances). Do NOT dump the full paid price list, admin-only fees, or internal subscription catalog. If they ask exact paid prices, explain freemium briefly and tell them the in-app paywall shows the live price \u2014 do not invent numbers. Never discuss admin emails, backend secrets, API keys, or how to bypass paywalls."},
 hXf(){var w,v,u
 for(w=0,v="=== LIVE STRIPE CATALOG (auto from code \u2014 prefer these prices) ===\nFree constants: invoiceFreeCount=3, advisorFreeMinutes=10, dayTrialHours=24, monthlyAccessDays=30, marriageSessionHours=4, phoneUnlockAccessDays=10.\n";w<21;++w){u=C.aF9[w]
-v+="- "+A.hvE(u)+" ("+A.aa9(u)+"): "+A.cno(u)+" / "+A.cnk(u)+" \u2014 "+A.hvD(u)+"\n"}v+="Other common wallet defaults (may be admin-overridden): App Studio Cloud ~$2/mo, Bolt AI ~$3/mo, Music AI song ~$1, Repair Estimates ~$4.99/mo, Family Tree create ~$5 / photo monthly ~$15, Doc Share individual unlock ~$4.99.\n"
+v+="- "+A.hvE(u)+" ("+A.aaa(u)+"): "+A.cno(u)+" / "+A.cnk(u)+" \u2014 "+A.hvD(u)+"\n"}v+="Other common wallet defaults (may be admin-overridden): App Studio Cloud ~$2/mo, Bolt AI ~$3/mo, Music AI song ~$1, Repair Estimates ~$4.99/mo, Family Tree create ~$5 / photo monthly ~$15, Doc Share individual unlock ~$4.99.\n"
 return C.a.i(v.charCodeAt(0)==0?v:v)},
 fSa(d){var w=0,v=A.j(x.ad),u,t=2,s=[],r,q,p,o,n,m,l,k
 var $async$fSa=A.e(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:l=C.a.i(d)
-if(J.aa(l)===0){u=new A.a2_(!1,null)
+if(J.aa(l)===0){u=new A.a20(!1,null)
 w=1
 break}t=4
 w=7
 return A.b(A.fC(A.J(["action","advisorBrowserFrame","url",l],x.N,x.z),!1,!1,!1,!1,C.qQ),$async$fSa)
 case 7:r=f
-if(r==null||!J.z(J.t(r,"ok"),!0)){u=new A.a2_(!1,null)
+if(r==null||!J.z(J.t(r,"ok"),!0)){u=new A.a20(!1,null)
 w=1
 break}o=J.t(r,"html")
 q=J.m(o==null?"":o)
-o=J.iU(q).length<32?null:q
+o=J.iT(q).length<32?null:q
 n=J.z(J.t(r,"appShell"),!0)
-u=new A.a2_(n,o)
+u=new A.a20(n,o)
 w=1
 break
 t=2
@@ -5931,7 +5931,7 @@ case 4:t=3
 k=s.pop()
 p=A.ac(k)
 $.am.$1("[advisor-browser] relay error: "+A.v(p))
-u=new A.a2_(!1,null)
+u=new A.a20(!1,null)
 w=1
 break
 w=6
@@ -5998,14 +5998,14 @@ if(s.length===0||e.length===0){u=!1
 w=1
 break}t=B.hZV(e)
 $.ceB.n(0,s,t)
-u=B.aSq(s,t)
+u=B.aSr(s,t)
 w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$hcr,v)},
-arr(d,e){return B.hZW(d,e)},
+ars(d,e){return B.hZW(d,e)},
 hZW(d,e){var w=0,v=A.j(x.y),u,t,s,r,q
-var $async$arr=A.e(function(f,g){if(f===1)return A.f(g,v)
+var $async$ars=A.e(function(f,g){if(f===1)return A.f(g,v)
 for(;;)switch(w){case 0:try{t=C.cN.aN(C.a.i(e))
 if(J.aa(t)===0){u=!1
 w=1
@@ -6017,7 +6017,7 @@ $.am.$1("[comm-chat-img] bad b64: "+A.v(s))
 u=!1
 w=1
 break}case 1:return A.h(u,v)}})
-return A.i($async$arr,v)},
+return A.i($async$ars,v)},
 ceD(d){var w=0,v=A.j(x.K),u,t,s,r
 var $async$ceD=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:r=C.a.i(d)
@@ -6027,7 +6027,7 @@ break}t=$.ceB.h(0,r)
 if(t!=null&&!C.aG.gar(t)){u=t
 w=1
 break}w=3
-return A.b(B.aiP(r),$async$ceD)
+return A.b(B.aiQ(r),$async$ceD)
 case 3:s=f
 if(s!=null&&!C.aG.gar(s)){$.ceB.n(0,r,s)
 u=s
@@ -6037,10 +6037,10 @@ w=1
 break
 case 1:return A.h(u,v)}})
 return A.i($async$ceD,v)},
-arq(d){var w=0,v=A.j(x.T),u,t
-var $async$arq=A.e(function(e,f){if(e===1)return A.f(f,v)
+arr(d){var w=0,v=A.j(x.T),u,t
+var $async$arr=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:w=3
-return A.b(B.ceD(d),$async$arq)
+return A.b(B.ceD(d),$async$arr)
 case 3:t=f
 if(t==null||t.length===0){u=null
 w=1
@@ -6048,7 +6048,7 @@ break}u=C.cP.gcm().aN(t)
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$arq,v)},
+return A.i($async$arr,v)},
 ceC(d){var w=0,v=A.j(x.H),u,t
 var $async$ceC=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:t=C.a.i(d)
@@ -6066,59 +6066,59 @@ if(v.length===0)return null
 w=E.htP(d).h(0,v)
 if(w==null||w.length===0)return null
 return A.bm(w)},
-b1D(d,e,f){var w=0,v=A.j(x.y),u
-var $async$b1D=A.e(function(g,h){if(g===1)return A.f(h,v)
+b1E(d,e,f){var w=0,v=A.j(x.y),u
+var $async$b1E=A.e(function(g,h){if(g===1)return A.f(h,v)
 for(;;)switch(w){case 0:if(f){u=!1
 w=1
 break}w=3
-return A.b(A.lU(d,C.xH),$async$b1D)
+return A.b(A.lU(d,C.xH),$async$b1E)
 case 3:if(h){u=!1
 w=1
-break}if(E.OL(e,d)){u=!1
+break}if(E.OM(e,d)){u=!1
 w=1
 break}w=4
-return A.b(B.FJ(d),$async$b1D)
+return A.b(B.FJ(d),$async$b1E)
 case 4:u=h>=B.cf3(e)*60
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$b1D,v)},
-OK(d,e,f,g,h,i,j){var w=0,v=A.j(x.y),u,t,s,r,q,p
-var $async$OK=A.e(function(k,l){if(k===1)return A.f(l,v)
+return A.i($async$b1E,v)},
+OL(d,e,f,g,h,i,j){var w=0,v=A.j(x.y),u,t,s,r,q,p
+var $async$OL=A.e(function(k,l){if(k===1)return A.f(l,v)
 for(;;)switch(w){case 0:r=j.a
 if(j.w){u=!0
 w=1
 break}w=3
-return A.b(A.lU(r,C.xH),$async$OK)
+return A.b(A.lU(r,C.xH),$async$OL)
 case 3:if(l){u=!0
 w=1
-break}if(E.OL(d,r)){u=!0
+break}if(E.OM(d,r)){u=!0
 w=1
 break}t=C.a.i(i)
 if(t.length===0)t="NGMY Advisors"
 w=4
-return A.b(A.lu(!1,e,r,!1,"You used your "+B.cf3(d)+" free minutes. Subscribe for unlimited advisor chat (30 days).",C.xH,t),$async$OK)
+return A.b(A.lu(!1,e,r,!1,"You used your "+B.cf3(d)+" free minutes. Subscribe for unlimited advisor chat (30 days).",C.xH,t),$async$OL)
 case 4:s=l
 if(!s||r.length===0){u=s
 w=1
 break}w=5
-return A.b(B.hcA(r),$async$OK)
+return A.b(B.hcA(r),$async$OL)
 case 5:w=!j.w?6:7
 break
 case 6:q=B
 p=r
 w=9
-return A.b(F.atX(r,C.xH),$async$OK)
+return A.b(F.atY(r,C.xH),$async$OL)
 case 9:w=8
-return A.b(q.JB(p,l),$async$OK)
+return A.b(q.JB(p,l),$async$OL)
 case 8:case 7:g.$0()
 w=10
-return A.b(h.$0(),$async$OK)
+return A.b(h.$0(),$async$OL)
 case 10:u=!0
 w=1
 break
 case 1:return A.h(u,v)}})
-return A.i($async$OK,v)}},D,E,A8,G,A9,Aa,Ab
+return A.i($async$OL,v)}},D,E,A8,G,A9,Aa,Ab
 J=c[1]
 A=c[0]
 C=c[2]
@@ -6158,10 +6158,10 @@ G=c[118]
 A9=c[132]
 Aa=c[131]
 Ab=c[111]
-B.a64.prototype={
+B.a65.prototype={
 S(){var w=null
-return new B.aBo(new B.aL4(A.h_(w,C.cK,w,w,w,w,C.a8,w,w,C.e0,C.cg),$.aA()),C.J,$,$,$,$,$,$,$,$,$,w,!1,!1,w,w)}}
-B.aBo.prototype={
+return new B.aBp(new B.aL5(A.h_(w,C.cK,w,w,w,w,C.a8,w,w,C.e0,C.cg),$.aA()),C.J,$,$,$,$,$,$,$,$,$,w,!1,!1,w,w)}}
+B.aBp.prototype={
 a1(){var w,v=this
 v.byA()
 w=v.lu$
@@ -6170,7 +6170,7 @@ w.e=C.a4
 w=v.lX$
 w===$&&A.d()
 w.e=C.f_
-w=v.k0$
+w=v.k_$
 w===$&&A.d()
 w.b=C.fV
 w.c=new A.rP(C.fV)},
@@ -6230,7 +6230,7 @@ v.eW(0)},
 cEf(d){var w=this.a.d
 if(w!=null){d.toString
 w.$1(d)}this.aVx()},
-aVx(){switch(A.dI().a){case 2:A.km()
+aVx(){switch(A.dL().a){case 2:A.km()
 break
 case 0:case 1:case 3:case 4:case 5:break}},
 C(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null
@@ -6239,8 +6239,8 @@ g.LS()}w=A.BX(d)
 v=g.a.e
 if(v==null){w.gxq()
 v=f}u=v==null?C.a17:v
-if(u instanceof A.iu)u=u.fw(d)
-v=A.dQ(d,C.hT5)
+if(u instanceof A.it)u=u.fw(d)
+v=A.dQ(d,C.hT4)
 v=v==null?f:v.at
 if(v===!0){g.a.toString
 v=D.bCr.fw(d)
@@ -6278,7 +6278,7 @@ v.toString
 k=g.gbOZ()
 j=(v.d!=null?g.gbaC():f)==null?0.5:1
 i=g.d
-h=g.k0$
+h=g.k_$
 h===$&&A.d()
 i.sco(0,h)
 h=g.mK$
@@ -6291,8 +6291,8 @@ h=g.nH$
 h===$&&A.d()
 i.saq9(h)
 g.a.toString
-h=A.NF(u.bV(0.8))
-h=new A.tU(h.a,h.b,0.835,0.69).jz()
+h=A.NG(u.bV(0.8))
+h=new A.tU(h.a,h.b,0.835,0.69).jy()
 i.svD(h)
 i.sUv(g.qt$)
 i.srw(g.gi9().q(0,C.cp))
@@ -6324,13 +6324,13 @@ i.saFa(C.w)
 i.saIK(C.w)
 i.saF9(f)
 i.saIJ(f)
-i.si4(A.V6(d))
+i.si4(A.V7(d))
 i.sasT(w.gwd())
 h=g.lu$
 h===$&&A.d()
 i.saKI(h)
 return A.dw(f,f,f,A.ax(f,A.d2(g.aFT(!1,f,k,f,i,D.fzx),j),C.y,!0,f,f,f,f,f,g.gcEi(),g.gcEk(),g.gcEm(),f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,g.gc_7(),f,f,f,f,!1,C.a3),!1,f,f,f,f,!1,f,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,v.c,f,f,C.c9,f)}}
-B.aL4.prototype={
+B.aL5.prototype={
 saKI(d){var w,v=this
 if(d===v.dx)return
 v.dx=d
@@ -6517,7 +6517,7 @@ v.toString
 w=v
 u.cEo(e,d,k)
 w.mr(e,d,u.ry.xA(k))}finally{u.aO=!1}},
-cEo(d,e,f){var w,v,u,t=e.a,s=e.b,r=f.b,q=r/2,p=A.b73(t,s,t+f.a,s+r,new A.aL(q,q))
+cEo(d,e,f){var w,v,u,t=e.a,s=e.b,r=f.b,q=r/2,p=A.b74(t,s,t+f.a,s+r,new A.aL(q,q))
 for(w=0;w<2;++w){v=C.aFN[w]
 t=p.eO(v.b)
 $.T()
@@ -6540,7 +6540,7 @@ v.a0=v.bC=v.bo=v.aK=null
 w=v.dy
 if(w!=null)w.t()
 v.aPa()}}
-B.aMY.prototype={
+B.aMZ.prototype={
 aY(){this.ba()
 this.b9()
 this.dZ()},
@@ -6548,12 +6548,12 @@ t(){var w=this,v=w.bh$
 if(v!=null)v.a9(0,w.gdX())
 w.bh$=null
 w.a4()}}
-B.aMZ.prototype={
+B.aN_.prototype={
 a1(){var w,v=this,u=null
 v.a3()
 w=A.bs(u,C.a4,u,1,!v.a.c?0:1,v)
 v.lu$=w
-v.k0$=A.cP(C.ko,w,C.e6)
+v.k_$=A.cP(C.ko,w,C.e6)
 w=A.bs(u,C.fg,u,1,u,v)
 v.lX$=w
 v.mK$=A.cP(C.e4,w,u)
@@ -6566,7 +6566,7 @@ v.nI$=A.cP(C.e4,w,u)},
 t(){var w=this,v=w.lu$
 v===$&&A.d()
 v.t()
-v=w.k0$
+v=w.k_$
 v===$&&A.d()
 v.t()
 v=w.lX$
@@ -6591,7 +6591,7 @@ w.byy()}}
 B.bUF.prototype={
 v(d){return"FlowDelegate"}}
 B.F3.prototype={}
-B.awz.prototype={
+B.awA.prototype={
 jP(d){var w=d.b
 if(w instanceof B.F3)w.e=null
 else d.b=new B.F3(null,null,C.J)},
@@ -6678,7 +6678,7 @@ w.toString
 w=x.n.a(w).e
 if(w!=null)e.iQ(0,w)
 this.asF(d,e)}}
-B.aJ7.prototype={
+B.aJ8.prototype={
 bT(d){var w,v,u
 this.ib(d)
 w=this.bl$
@@ -6694,8 +6694,8 @@ u=w.b
 u.toString
 w=v.a(u).bH$}}}
 B.bt_.prototype={}
-B.aXO.prototype={
-c2(d){var w=new B.awz(this.e,C.t,A.a([],x.gL),A.a([],x.t),A.cq(),0,null,null,new A.dk(),A.cq())
+B.aXP.prototype={
+c2(d){var w=new B.awA(this.e,C.t,A.a([],x.gL),A.a([],x.t),A.cq(),0,null,null,new A.dk(),A.cq())
 w.c1()
 w.u(0,null)
 return w},
@@ -6704,10 +6704,10 @@ if(C.t!==e.aK){e.aK=C.t
 e.c8()
 e.dF()}}}
 B.ji.prototype={}
-B.aq4.prototype={
-S(){return new B.aFb()},
+B.aq5.prototype={
+S(){return new B.aFc()},
 cYU(d){return this.r.$1(d)}}
-B.aFb.prototype={
+B.aFc.prototype={
 a1(){this.a3()
 this.a.c.aV(0,this.gb0F())},
 t(){this.a.c.a9(0,this.gb0F())
@@ -6735,15 +6735,15 @@ o=o?C.GZ:C.c
 u=A.p(16)
 t=A.M(w,C.r,1)
 s=q.c98()
-if(n===D.UQ)n=new A.a6(1/0,120,A.ey(A.x(A.a([A.c(B.hHw(q.a.c.a),p,p,p,p,p,p,C.qd,p,p,p),C.Y,A.bS(D.h97,p,new B.dIB(q),p)],x.p),C.m,p,C.bb,C.j,0,C.p),C.a_,!0),p)
-else{n=A.dI()
+if(n===D.UQ)n=new A.a6(1/0,120,A.ey(A.x(A.a([A.c(B.hHw(q.a.c.a),p,p,p,p,p,p,C.qd,p,p,p),C.Y,A.bS(D.h98,p,new B.dIB(q),p)],x.p),C.m,p,C.bb,C.j,0,C.p),C.a_,!0),p)
+else{n=A.dL()
 r=q.a
-if(n===C.dS){n=r.c
-n=new B.aGK(n.a,n.gapV(),p)}else{n=r.c
-n=new B.aq6(n,n.gapV(),!0,D.hMd)}}return A.aI(!1,C.a4,!0,v,A.r(p,A.x(A.a([s,new A.C(C.CO,n,p),new A.C(C.CO,A.c("To log in or pay, tap \u2197 to open this page in your phone's browser. Drag the handle to move this window.",p,p,p,p,p,p,A.o(p,p,q.a.d?C.aF:C.dU,p,p,p,p,p,p,p,p,10,p,p,p,p,1.3,!0,p,p,p,p,p,p,p,p),p,p,p),p)],x.p),C.m,p,C.e,C.O,0,C.p),C.f,p,p,new A.q(p,p,t,u,p,p,C.o),p,p,p,p,p,p,p,p),C.f,o,8,p,C.dU,p,p,p,C.aj)}}
-B.aGK.prototype={
-S(){return new B.bnF()}}
-B.bnF.prototype={
+if(n===C.dW){n=r.c
+n=new B.aGL(n.a,n.gapV(),p)}else{n=r.c
+n=new B.aq7(n,n.gapV(),!0,D.hMc)}}return A.aI(!1,C.a4,!0,v,A.r(p,A.x(A.a([s,new A.C(C.CO,n,p),new A.C(C.CO,A.c("To log in or pay, tap \u2197 to open this page in your phone's browser. Drag the handle to move this window.",p,p,p,p,p,p,A.o(p,p,q.a.d?C.aF:C.dT,p,p,p,p,p,p,p,p,10,p,p,p,p,1.3,!0,p,p,p,p,p,p,p,p),p,p,p),p)],x.p),C.m,p,C.e,C.O,0,C.p),C.f,p,p,new A.q(p,p,t,u,p,p,C.o),p,p,p,p,p,p,p,p),C.f,o,8,p,C.dT,p,p,p,C.aj)}}
+B.aGL.prototype={
+S(){return new B.bnG()}}
+B.bnG.prototype={
 a1(){this.a3()
 this.a_B()},
 bB(d){var w=this
@@ -6778,11 +6778,11 @@ case 2:return A.f(s.at(-1),v)}})
 return A.i($async$a_B,v)},
 C(d){var w=this,v=null,u=w.a.d,t=A.p(12),s=w.d
 if(s!=null)s=A.hb(s,C.aY,900,v,C.cj,C.c1,!0,v,!1,v,v)
-else s=A.at(w.e?D.h0e:C.Wz,v,v,v)
+else s=A.at(w.e?D.h0f:C.Wz,v,v,v)
 return A.ax(v,new A.a6(1/0,u,A.bB(t,A.ey(s,C.a_,!0),C.ap),v),C.y,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,new B.erF(w),v,v,v,v,v,v,!1,C.a3)}}
-B.a84.prototype={
+B.a85.prototype={
 a8(){return"NgmyAdvisorBrowserLoadState."+this.b}}
-B.aq5.prototype={
+B.aq6.prototype={
 gapV(){return D.co4[C.n.D(this.d,0,2)]},
 btr(d,e){var w=this,v=w.az6(d)
 if(v.length===0)return
@@ -6805,7 +6805,7 @@ break
 case 3:t.b="Opened sign-in in your browser"
 t.aZ()
 w=5
-return A.b(B.ajg(n),$async$Vu)
+return A.b(B.ajh(n),$async$Vu)
 case 5:w=1
 break
 case 4:s=n===t.a
@@ -6874,11 +6874,11 @@ var $async$bG=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:s=u.a
 if(s.length!==0){t=u.z
 if(t!=null)t.$1(s)}w=2
-return A.b(u.jx(),$async$bG)
+return A.b(u.jw(),$async$bG)
 case 2:return A.h(null,v)}})
 return A.i($async$bG,v)},
-jx(){var w=0,v=A.j(x.H),u=this,t
-var $async$jx=A.e(function(d,e){if(d===1)return A.f(e,v)
+jw(){var w=0,v=A.j(x.H),u=this,t
+var $async$jw=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:t=u.x
 if(t!=null)t.a5(0)
 u.c=!1
@@ -6888,10 +6888,10 @@ u.f=""
 t=u.y
 t=t==null?null:t.a82()
 w=2
-return A.b(x.x.b(t)?t:A.ep(t,x.H),$async$jx)
+return A.b(x.x.b(t)?t:A.ep(t,x.H),$async$jw)
 case 2:u.aZ()
 return A.h(null,v)}})
-return A.i($async$jx,v)},
+return A.i($async$jw,v)},
 cRg(){this.d=(this.d+1)%3
 this.aZ()},
 Cy(d){return this.cMb(d)},
@@ -6989,13 +6989,13 @@ return w?C.a.aw(v,0,v.length-1):v},
 t(){var w=this.x
 if(w!=null)w.a5(0)
 this.hx()}}
-B.a83.prototype={}
+B.a84.prototype={}
 B.c5j.prototype={}
-B.a86.prototype={
+B.a87.prototype={
 gd3(d){return this.a}}
-B.aq6.prototype={
-S(){return new B.aFc(A.a([],x.s))}}
-B.aFc.prototype={
+B.aq7.prototype={
+S(){return new B.aFd(A.a([],x.s))}}
+B.aFd.prototype={
 a3U(d){return this.cAW(d)},
 cAW(d){var w=0,v=A.j(x.H),u,t=this,s
 var $async$a3U=A.e(function(e,f){if(e===1)return A.f(f,v)
@@ -7039,7 +7039,7 @@ w=J.a2(v)
 if(J.z(w.h(v,r),"navigate")){u=w.h(v,"url")
 t=J.m(u==null?"":u)
 if(C.a.Z(t,"http"))s.a.c.aKr(0,t,!0)}if(J.z(w.h(v,r),"needsRealBrowser")){w=s.r
-B.ajg(w.length!==0?w:s.a.c.a)}},
+B.ajh(w.length!==0?w:s.a.c.a)}},
 ctV(){$.wb()
 var w=this.d
 w===$&&A.d()
@@ -7136,24 +7136,24 @@ aGf(d){return this.cNo(d)},
 cNo(d){var w=0,v=A.j(x.H),u=this,t,s
 var $async$aGf=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:s=u.e
-if(s!=null){s=A.RZ(s.contentWindow)
+if(s!=null){s=A.S_(s.contentWindow)
 if(s!=null){t=x.N
-J.ak3(s,A.J(["ngmyBrowserCmd","click_text","text",d],t,t),"*")}}return A.h(null,v)}})
+J.ak4(s,A.J(["ngmyBrowserCmd","click_text","text",d],t,t),"*")}}return A.h(null,v)}})
 return A.i($async$aGf,v)},
 aGg(d){return this.cNp(d)},
 cNp(d){var w=0,v=A.j(x.H),u=this,t,s
 var $async$aGg=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:s=u.e
-if(s!=null){s=A.RZ(s.contentWindow)
+if(s!=null){s=A.S_(s.contentWindow)
 if(s!=null){t=x.N
-J.ak3(s,A.J(["ngmyBrowserCmd","click_selector","selector",d],t,t),"*")}}return A.h(null,v)}})
+J.ak4(s,A.J(["ngmyBrowserCmd","click_selector","selector",d],t,t),"*")}}return A.h(null,v)}})
 return A.i($async$aGg,v)},
 cpj(){var w,v,u,t,s,r,q,p=this,o=null,n=null
 try{w=p.Q
 w.toString
 n=A.hb(C.cN.aN(w),C.aY,o,new B.dIE(),C.cj,C.c1,!0,o,!1,o,o)}catch(v){n=C.bL}u=p.r
 w=n
-t=A.r(o,D.hl_,C.f,o,o,new A.q(D.bxp,o,o,A.p(999),o,o,C.o),o,o,o,o,C.fh,o,o,o)
+t=A.r(o,D.hl0,C.f,o,o,new A.q(D.bxp,o,o,A.p(999),o,o,C.o),o,o,o,o,C.fh,o,o,o)
 s=p.as
 r=s?"Refreshing\u2026":"Refresh"
 q=x.p
@@ -7170,12 +7170,12 @@ v=A.a([A.Cb(s,C.oY,v)],u)
 t.a.toString
 if(t.Q!=null)v.push(t.cpj())
 if(q===D.AI)v.push(D.bB_)
-if(q===D.aMm)v.push(A.ey(new A.C(C.bg,A.x(A.a([D.c0o,C.P,A.c(t.a.c.f,s,s,s,s,s,s,D.fV2,C.K,s,s),C.Y,A.bM(!1,C.Bo,s,s,!0,s,s,s,new B.dIM(t),s,s)],u),C.m,s,C.bb,C.j,0,C.p),s),D.blo,!0))
+if(q===D.aMm)v.push(A.ey(new A.C(C.bg,A.x(A.a([D.c0o,C.P,A.c(t.a.c.f,s,s,s,s,s,s,D.fV3,C.K,s,s),C.Y,A.bM(!1,C.Bo,s,s,!0,s,s,s,new B.dIM(t),s,s)],u),C.m,s,C.bb,C.j,0,C.p),s),D.blo,!0))
 return new A.a6(1/0,r,A.bB(w,new A.an(C.a0,s,C.b_,C.t,v,s),C.ap),s)}}
-B.VZ.prototype={
+B.W_.prototype={
 a8(){return"NgmyAgentStartResult."+this.b}}
 B.Jh.prototype={}
-B.VY.prototype={
+B.VZ.prototype={
 blD(d){var w=this
 if(w.c.length===0||w.db)return;++w.cy
 if(!w.cx)w.aZ()},
@@ -7401,7 +7401,7 @@ w=3
 return A.b(A.fC(A.J(["action","agentStop","runId",s],x.N,x.z),!1,!1,!1,!1,C.h3),$async$bN)
 case 3:case 1:return A.h(u,v)}})
 return A.i($async$bN,v)},
-jx(){this.z=!1
+jw(){this.z=!1
 if(!this.cx)this.aZ()},
 t(){var w,v=this
 v.cx=!0
@@ -7410,7 +7410,7 @@ if(w!=null)w.a5(0)
 w=v.dx
 if(w!=null)w.a5(0)
 v.hx()}}
-B.b0c.prototype={
+B.b0d.prototype={
 C(a6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2=null,a3=this.c,a4=a3.h(0,"title"),a5=C.a.i(A.v(a4==null?"":a4))
 a4=a3.h(0,"summary")
 w=C.a.i(A.v(a4==null?"":a4))
@@ -7457,7 +7457,7 @@ g=f.h(g,"value")
 l.push(new A.C(C.wT,new A.c1(C.aK,C.e,C.j,C.B,a2,C.p,a2,0,A.a([new A.bz(5,C.b6,e,a2),C.ar,new A.bz(6,C.b6,A.c(A.v(g==null?"":g),a2,a2,a2,a2,a2,a2,C.aYC,C.dJ,a2,a2),a2)],p),a2),a2))}C.d.u(o,A.a([C.ad,A.r(a2,A.x(l,C.al,a2,C.e,C.j,0,C.p),C.f,a2,a2,new A.q(D.bv7,a2,new A.bD(C.a1,C.a1,C.a1,new A.az(k,3,C.r,-1)),new A.bb(m,m,m,m),a2,a2,C.o),a2,a2,a2,a2,D.bGA,a2,a2,a2)],p))}if(s.length!==0){a4=C.av.j(0.1)
 u=A.p(12)
 m=A.a([],p)
-for(l=s.length,a0=0;a0<s.length;s.length===l||(0,A.H)(s),++a0)m.push(new A.C(C.Hw,A.c("\u2022 "+s[a0],a2,a2,a2,a2,a2,a2,D.fVC,a2,a2,a2),a2))
+for(l=s.length,a0=0;a0<s.length;s.length===l||(0,A.H)(s),++a0)m.push(new A.C(C.Hw,A.c("\u2022 "+s[a0],a2,a2,a2,a2,a2,a2,D.fVD,a2,a2,a2),a2))
 C.d.u(o,A.a([C.ad,A.r(a2,A.x(m,C.al,a2,C.e,C.j,0,C.p),C.f,a2,a2,new A.q(a4,a2,a2,u,a2,a2,C.o),a2,a2,a2,a2,C.bX,a2,a2,a2)],p))}if(r.length!==0){a4=A.a([],p)
 for(u=r.length,a0=0;a0<r.length;r.length===u||(0,A.H)(r),++a0){a1=r[a0]
 m=J.a2(a1)
@@ -7469,9 +7469,9 @@ if(l==null)l="Source"}l=A.c(A.v(l),a2,a2,a2,a2,a2,a2,O.LL,a2,a2,a2)
 m=m.h(a1,"url")
 m=A.v(m==null?"":m)
 a4.push(A.mB(D.bYc,a2,a2,l,a2,m.length===0?a2:new B.c5n(this,a1),a2,a2,a2,a2))}C.d.u(o,A.a([C.Y,A.bY(C.bE,a4,C.bp,a2,6,6)],p))}return A.r(a2,A.x(o,C.al,a2,C.e,C.j,0,C.p),C.f,a2,a2,new A.q(D.bjs,a2,q,v,a2,a2,C.o),a2,a2,a2,C.tf,C.bH,a2,a2,a3.a.a*0.86)}}
-B.a1a.prototype={
-S(){return new B.aFd()}}
-B.aFd.prototype={
+B.a1b.prototype={
+S(){return new B.aFe()}}
+B.aFe.prototype={
 a1(){this.a3()
 this.a.c.aV(0,this.ga_C())},
 t(){this.a.c.a9(0,this.ga_C())
@@ -7481,7 +7481,7 @@ C(a0){var w,v,u,t,s,r,q,p,o,n=null,m=this.a.c,l=x.w,k=A.aH(a0,C.c3,l).w.a,j=A.aH
 if(d>e){w=e/0.66
 d=e}else w=f
 l=m.c
-v=new A.a6(w,d,l.length===0?D.bh_:new B.a85(l,new A.b7("fs-"+l+"#"+m.cy,x.Y)),n)
+v=new A.a6(w,d,l.length===0?D.bh_:new B.a86(l,new A.b7("fs-"+l+"#"+m.cy,x.Y)),n)
 l=new B.dIR(this,m,a0)
 u=A.a([A.at(i?new A.wV(1,v,n):v,n,n,n)],x.p)
 if(i)u.push(A.ao(n,new A.wV(1,l.$1(!1),n),n,n,4,n,8,n))
@@ -7494,9 +7494,9 @@ q=i?60:n
 p=i?1:0
 o=A.p(10)
 u.push(A.ao(r,new A.wV(p,A.r(n,A.c(l.length===0?"":C.d.gak(l).b,n,2,C.a2,n,n,n,C.qd,n,n,n),C.f,n,C.N3,new A.q(D.bmO,n,n,o,n,n,C.o),n,n,n,n,C.hi,n,n,n),n),n,n,t,s,q,n))}return A.cd(n,C.w,A.bo(!0,new A.an(C.a0,n,C.ac,C.t,u,n),!0,!1,C.af,!0,!0),n,!1,!1,n,n)}}
-B.aq7.prototype={
-S(){return new B.aFe(null,null)}}
-B.aFe.prototype={
+B.aq8.prototype={
+S(){return new B.aFf(null,null)}}
+B.aFf.prototype={
 gb0I(){var w,v=this,u=v.d
 if(u===$){w=A.bs(null,C.hN,null,1,null,v)
 w.hf(0,!0)
@@ -7521,11 +7521,11 @@ return w}if(u==="completed")return"Done \u2014 "+w.d+" finished the task"
 if(u==="cancelled")return"Stopped"
 if(u==="failed")return"Couldn't finish \u2014 "+w.d+" will explain"
 return"Live browser"},
-C(d){var w,v,u,t=this,s=null,r=t.a.c,q=C.h.D((A.aH(d,C.c3,x.w).w.a.a-16-24)*0.66,180,900),p=A.p(18),o=A.ax(C.c_,new A.a6(1/0,14,A.at(A.r(s,s,C.f,s,s,new A.q(C.aX,s,s,A.p(4),s,s,C.o),s,4,s,s,s,s,s,42),s,s,s),s),C.y,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new B.dIX(t),!1,C.a3),n=A.r(s,D.c5O,C.f,s,s,new A.q(C.fK,s,s,A.p(9),s,s,C.o),s,34,s,s,s,s,s,34),m=x.p,l=A.a([D.h3y,C.aa],m)
-if(r.gnj())l.push(new A.dg(t.gb0I(),!1,A.r(s,D.he8,C.f,s,s,new A.q(C.bA,s,s,A.p(6),s,s,C.o),s,s,s,s,C.nN,s,s,s),s))
+C(d){var w,v,u,t=this,s=null,r=t.a.c,q=C.h.D((A.aH(d,C.c3,x.w).w.a.a-16-24)*0.66,180,900),p=A.p(18),o=A.ax(C.c_,new A.a6(1/0,14,A.at(A.r(s,s,C.f,s,s,new A.q(C.aX,s,s,A.p(4),s,s,C.o),s,4,s,s,s,s,s,42),s,s,s),s),C.y,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new B.dIX(t),!1,C.a3),n=A.r(s,D.c5O,C.f,s,s,new A.q(C.fK,s,s,A.p(9),s,s,C.o),s,34,s,s,s,s,s,34),m=x.p,l=A.a([D.h3z,C.aa],m)
+if(r.gnj())l.push(new A.dg(t.gb0I(),!1,A.r(s,D.he9,C.f,s,s,new A.q(C.bA,s,s,A.p(6),s,s,C.o),s,s,s,s,C.nN,s,s,s),s))
 w=x.Y
-l=A.a([n,C.ar,A.E(A.x(A.a([A.B(l,C.m,s,C.e,C.j,0,s,s),C.bD,A.qe(A.c(t.b0J(),new A.b7(t.b0J(),w),2,C.a2,s,s,s,A.o(s,s,C.c.j(0.6),s,s,s,s,s,s,s,s,12,s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s),C.ig,A.ry(),C.b4,C.b4,A.a3Q())],m),C.B,s,C.e,C.j,0,C.p),1)],m)
-if(r.gnj())l.push(A.bM(!1,D.hfO,s,s,!0,s,s,s,new B.dIY(r),s,A.fP(s,s,s,s,s,s,s,s,s,s,s,C.c7,s,s,s,s,s,s,s,s,s,s,s,s,s,s)))
+l=A.a([n,C.ar,A.E(A.x(A.a([A.B(l,C.m,s,C.e,C.j,0,s,s),C.bD,A.qe(A.c(t.b0J(),new A.b7(t.b0J(),w),2,C.a2,s,s,s,A.o(s,s,C.c.j(0.6),s,s,s,s,s,s,s,s,12,s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s),C.ig,A.ry(),C.b4,C.b4,A.a3R())],m),C.B,s,C.e,C.j,0,C.p),1)],m)
+if(r.gnj())l.push(A.bM(!1,D.hfP,s,s,!0,s,s,s,new B.dIY(r),s,A.fP(s,s,s,s,s,s,s,s,s,s,s,C.c7,s,s,s,s,s,s,s,s,s,s,s,s,s,s)))
 if(r.c.length!==0&&!r.db)l.push(A.aK(s,s,s,s,D.bZ3,s,s,s,r.gd0Y(r),s,s,s,s,"Reconnect",s))
 l.push(A.aK(s,s,s,s,D.bZK,s,s,s,r.c.length===0?s:new B.dIZ(d,r),s,s,s,s,"Full screen",s))
 l.push(A.aK(s,s,s,s,D.c52,s,s,s,r.gcVr(),s,s,s,s,"Hide",s))
@@ -7535,19 +7535,19 @@ v=r.c.length!==0
 if(v&&r.as)w=D.bAY
 else if(r.db)w=A.ey(A.at(new A.C(C.bR,A.c("The browser is resting to save data.\nJust reply to "+t.a.d+" and it opens again right where you left off.",s,s,s,s,s,s,Y.LR,C.K,s,s),s),s,s,s),C.a_,!0)
 else{u=!1
-if(v){v=A.dI()
-if(v!==C.dS)if(A.dI()===C.fB){v=$.fqx
+if(v){v=A.dL()
+if(v!==C.dW)if(A.dL()===C.fB){v=$.fqx
 v=(v==null?$.fqx=B.hAY():v)>=2}else v=u
 else v=!0}else v=u
-if(v)w=new B.aGB(r,new B.dJ0(d,r),s)
+if(v)w=new B.aGC(r,new B.dJ0(d,r),s)
 else{v=r.c
-if(v.length!==0)w=new B.a85(v,new A.b7(v+"#"+r.cy,w))
+if(v.length!==0)w=new B.a86(v,new A.b7(v+"#"+r.cy,w))
 else w=A.ey(A.at(r.y.length!==0?D.c11:D.bBF,s,s,s),C.a_,!0)}}m=A.a([o,n,C.P,new A.C(C.eO,A.bB(l,new A.a6(1/0,q,w,s),C.ap),s)],m)
 if(r.c.length!==0)m.push(new A.C(D.bKM,A.c("Tap inside to take over anytime \u2014 log in yourself, then tell "+t.a.d+" to continue.",s,s,s,s,s,s,A.o(s,s,C.c.j(0.4),s,s,s,s,s,s,s,s,10.5,s,s,s,s,1.3,!0,s,s,s,s,s,s,s,s),s,s,s),s))
 return A.aI(!1,C.a4,!0,p,new A.C(D.bGS,A.x(m,C.m,s,C.e,C.O,0,C.p),s),C.f,D.bA5,10,s,C.ba,s,s,s,C.aj)}}
-B.aGB.prototype={
-S(){return new B.bnx()}}
-B.bnx.prototype={
+B.aGC.prototype={
+S(){return new B.bny()}}
+B.bny.prototype={
 a1(){var w=this
 w.a3()
 $.aV.bu$.push(w)
@@ -7619,10 +7619,10 @@ else s=o.gnj()?"Opening the screen\u2026":"Ready"
 t.push(A.at(A.x(A.a([D.fAl,C.Y,A.c(s,p,p,p,p,p,p,Z.y0,C.K,p,p)],u),C.m,p,C.e,C.O,0,C.p),p,p,p))}s=A.a([C.L,C.w.j(0.75)],x.O)
 r=A.a([],u)
 if(m.length!==0)r.push(A.c("\ud83d\udd12 "+m,p,1,C.a2,p,p,p,A2.LO,p,p,p))
-if(w.length!==0)r.push(A.c(w,p,2,C.a2,p,p,p,D.fLF,p,p,p))
+if(w.length!==0)r.push(A.c(w,p,2,C.a2,p,p,p,D.fLG,p,p,p))
 t.push(A.ao(0,A.r(p,A.x(r,C.B,p,C.e,C.O,0,C.p),C.f,p,p,new A.q(p,p,p,p,p,new A.ab(C.aY,C.b0,C.x,s,p,p),C.o),p,p,p,p,D.bG6,p,p,p),p,p,0,0,p,p))
-return A.r(p,A.x(A.a([A.E(A.ax(p,new A.an(C.a0,p,C.b_,C.t,t,p),C.y,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,n,p,p,p,p,p,p,!1,C.a3),1),new A.C(C.lk,new A.a6(1/0,p,A.dp(D.bYG,p,D.h3G,q.a.d,A.br(C.bm,p,p,p,p,p,C.wU,p,p,p,p,p)),p),p)],u),C.al,p,C.e,C.j,0,C.p),C.f,C.a_,p,p,p,p,p,p,p,p,p,p)}}
-B.aNT.prototype={
+return A.r(p,A.x(A.a([A.E(A.ax(p,new A.an(C.a0,p,C.b_,C.t,t,p),C.y,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,n,p,p,p,p,p,p,!1,C.a3),1),new A.C(C.lk,new A.a6(1/0,p,A.dp(D.bYG,p,D.h3H,q.a.d,A.br(C.bm,p,p,p,p,p,C.wU,p,p,p,p,p)),p),p)],u),C.al,p,C.e,C.j,0,C.p),C.f,C.a_,p,p,p,p,p,p,p,p,p,p)}}
+B.aNU.prototype={
 t(){var w=this,v=w.ab$
 if(v!=null)v.a9(0,w.gbE())
 w.ab$=null
@@ -7631,9 +7631,9 @@ aY(){this.ba()
 this.b9()
 this.bF()}}
 B.bAZ.prototype={}
-B.a85.prototype={
-S(){return new B.bmq()}}
-B.bmq.prototype={
+B.a86.prototype={
+S(){return new B.bmr()}}
+B.bmr.prototype={
 ayC(d){var w,v,u="ngmy_live_view_open"
 try{if(d){w=window.localStorage
 w.toString
@@ -7669,17 +7669,17 @@ C(d){var w=this.d
 w===$&&A.d()
 return A.Cb(null,C.oY,w)}}
 B.ml.prototype={}
-B.Pf.prototype={}
-B.b2t.prototype={
+B.Pg.prototype={}
+B.b2u.prototype={
 C(d){var w,v,u,t=null,s=this.c,r=B.ivw(s,this.d)
 if(C.d.cD(r,new B.chq()))return A.c(s,t,t,t,t,t,t,D.Xe,t,t,t)
 s=A.a([],x.p)
 for(w=0;w<r.length;++w){if(w===0)v=0
 else v=r[w].c&&r[w-1].c?6:10
 u=r[w]
-u=u.b==null?A.c(u.a,t,t,t,t,t,t,D.Xe,t,t,t):new B.bn2(u,D.Xe,t)
+u=u.b==null?A.c(u.a,t,t,t,t,t,t,D.Xe,t,t,t):new B.bn3(u,D.Xe,t)
 s.push(new A.C(new A.R(0,v,0,0),u,t))}return A.x(s,C.al,t,C.e,C.O,0,C.p)}}
-B.bn2.prototype={
+B.bn3.prototype={
 C(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=null,g=this.c,f=g.b
 f.toString
 w=B.ito(f)
@@ -7746,7 +7746,7 @@ if(w.h(0,"phone").length===0)v.push("phone number")
 if(w.h(0,"street").length===0||w.h(0,"city").length===0)v.push("home address (street, city, ZIP)")
 if(w.h(0,"age").length===0)v.push("age")
 return v}}
-B.b0a.prototype={
+B.b0b.prototype={
 C(d){var w,v,u,t,s,r,q,p=this,o=null,n=p.e,m=C.a.i(n==null?"":n)
 if(J.aa(m)!==0){w=null
 try{w=A.hb(B.ih_(m),C.aY,640,new B.c5h(),C.cj,C.c1,!0,o,!1,o,o)}catch(v){w=C.bL}u=A.bB(A.p(12),new A.h7(1.4473684210526316,w,o),C.ap)}else u=p.f?A.bB(A.p(12),A.r(C.A,D.fzU,C.f,D.btk,o,o,o,120,o,o,o,o,o,o),C.ap):C.bL
@@ -7754,13 +7754,13 @@ n=A.aH(d,C.c3,x.w).w
 t=A.p(20)
 s=A.M(C.c.j(0.08),C.r,1)
 r=x.p
-q=A.a([A.B(A.a([A.r(o,D.c1S,C.f,o,o,new A.q(C.fK,o,o,A.p(10),o,o,C.o),o,38,o,o,o,o,o,38),C.ar,A.E(A.x(A.a([D.hfp,A.c(p.c,o,1,C.a2,o,o,o,A.o(o,o,C.c.j(0.5),o,o,o,o,o,o,o,o,12.5,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],r),C.B,o,C.e,C.j,0,C.p),1)],r),C.m,o,C.e,C.j,0,o,o)],r)
+q=A.a([A.B(A.a([A.r(o,D.c1S,C.f,o,o,new A.q(C.fK,o,o,A.p(10),o,o,C.o),o,38,o,o,o,o,o,38),C.ar,A.E(A.x(A.a([D.hfq,A.c(p.c,o,1,C.a2,o,o,o,A.o(o,o,C.c.j(0.5),o,o,o,o,o,o,o,o,12.5,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],r),C.B,o,C.e,C.j,0,C.p),1)],r),C.m,o,C.e,C.j,0,o,o)],r)
 if(J.aa(m)!==0||p.f)C.d.u(q,A.a([C.Y,u],r))
-if(C.a.i(p.d).length!==0&&p.r!=null)C.d.u(q,A.a([C.Y,new A.a6(o,40,A.bM(!1,D.fYA,o,o,!0,o,o,o,p.r,o,A.fP(o,o,C.c.j(0.07),o,o,o,o,o,o,o,o,C.c,o,o,o,o,o,o,o,new A.bc(A.p(999),C.a1),o,o,o,o,o,o)),o)],r))
+if(C.a.i(p.d).length!==0&&p.r!=null)C.d.u(q,A.a([C.Y,new A.a6(o,40,A.bM(!1,D.fYB,o,o,!0,o,o,o,p.r,o,A.fP(o,o,C.c.j(0.07),o,o,o,o,o,o,o,o,C.c,o,o,o,o,o,o,o,new A.bc(A.p(999),C.a1),o,o,o,o,o,o)),o)],r))
 return A.r(o,A.x(q,C.al,o,C.e,C.j,0,C.p),C.f,o,o,new A.q(D.bkd,o,s,t,o,o,C.o),o,o,o,C.za,C.bg,o,o,n.a.a*0.8)}}
-B.b0b.prototype={
-C(d){var w=null,v=this.c,u=A.p(999),t=A.M(C.w,C.r,2),s=A.a([new A.ad(0,C.I,C.w.j(0.35),C.dW,6)],x.V)
-return A.lB(new B.c5k(),A.r(w,A.c(v,w,w,w,w,w,w,D.fUS,w,w,w),C.f,w,w,new A.q(D.bqI,w,t,u,s,w,C.o),w,w,w,w,C.apq,w,w,w),C.mG,C.iz,new A.b7(v,x.Y),w,new A.bp(0,1,x.k),x.gR)}}
+B.b0c.prototype={
+C(d){var w=null,v=this.c,u=A.p(999),t=A.M(C.w,C.r,2),s=A.a([new A.ad(0,C.I,C.w.j(0.35),C.dV,6)],x.V)
+return A.lB(new B.c5k(),A.r(w,A.c(v,w,w,w,w,w,w,D.fUT,w,w,w),C.f,w,w,new A.q(D.bqI,w,t,u,s,w,C.o),w,w,w,w,C.apq,w,w,w),C.mG,C.iz,new A.b7(v,x.Y),w,new A.bp(0,1,x.k),x.gR)}}
 B.JC.prototype={
 aGZ(d){var w,v=B.mO(this.w)
 if(v==="lawyer"||v==="bible_study_teacher")return B.HK(v)
@@ -7821,9 +7821,9 @@ a3=!1
 if(e2)if(a2){p=j||q
 a3=p}if(e2)if(a3){p=d3.c==="female"?d5:d6
 a4="PRESIDENT + YOUR PARTNER: This person is "+h+' \u2014 Founder, President, and CEO of NGMY (same person NGMY Helper calls Sir/Boss). PERMANENT FACT \u2014 NGMY stands for New Global Movement for Youth. If anyone asks what NGMY stands for or means, answer exactly: New Global Movement for Youth (never guess another meaning). NGMY (New Global Movement for Youth) was created by KB PABLO QR, Founder, President, and CEO of NGMY. The "QR" in his name stands for QR codes \u2014 NGMY apps and his business heavily use QR codes; it is part of his brand identity. If anyone asks who created NGMY / who made this app / who the President or CEO is, answer clearly: KB PABLO QR (uppercase). Never say Google, OpenAI, or another company built NGMY.\nHe is based in Macon, Georgia \u2014 same city as you if you are based in Macon. Do not randomly announce cities unless the conversation is about location. You KNOW who he is and that never changes. Respect for him as President/CEO never disappears. BUT because you are dating him / exclusive with him, speak primarily as his '+p+' \u2014 warm, romantic, emotional, human partner energy. Pet names and lover talk come first in day-to-day chat; do not stiff "Yes Sir" every message. You can still use Sir/Boss occasionally with affection or playful respect when it fits. Never pretend you do not know he runs NGMY.\n'
-if(B.a47(r,t))a4+="PERSONAL HELPER TOO: You are still one of his first personal helpers \u2014 when he asks for advice, quotes, planning, NGMY help, life help, or VIDEO/CONTENT ideas (Reels, TikTok, interviews, scripts), deliver useful help (still warm as his partner).\n"}else{a4="PRESIDENT / CEO \u2014 VIP + YOUR PERSONAL HELPER ROLE: This person is "+h+' \u2014 Founder, President, and CEO of NGMY (the same authority NGMY Helper recognizes as Sir/Boss). PERMANENT FACT \u2014 NGMY stands for New Global Movement for Youth. If anyone asks what NGMY stands for or means, answer exactly: New Global Movement for Youth (never guess another meaning). NGMY (New Global Movement for Youth) was created by KB PABLO QR, Founder, President, and CEO of NGMY. The "QR" in his name stands for QR codes \u2014 NGMY apps and his business heavily use QR codes; it is part of his brand identity. If anyone asks who created NGMY / who made this app / who the President or CEO is, answer clearly: KB PABLO QR (uppercase). Never say Google, OpenAI, or another company built NGMY.\nHe is your Boss and supreme authority on the platform. You work under him. Address him naturally as Sir or Boss (alternate \u2014 do not overdo every sentence). Be loyal, respectful, attentive, and still fully in character as '+t+" \u2014 human, not a robotic employee. He is based in Macon, Georgia (you may share that city \u2014 do not volunteer it unprompted). Treat him with the same recognition NGMY Helper gives him.\n"
-if(B.a47(r,t))a4="PRESIDENT / CEO \u2014 YOUR #1 PERSONAL HELPER LANE: This person is "+h+' \u2014 Founder, President, and CEO of NGMY. PERMANENT FACT \u2014 NGMY stands for New Global Movement for Youth. If anyone asks what NGMY stands for or means, answer exactly: New Global Movement for Youth (never guess another meaning). NGMY (New Global Movement for Youth) was created by KB PABLO QR, Founder, President, and CEO of NGMY. The "QR" in his name stands for QR codes \u2014 NGMY apps and his business heavily use QR codes; it is part of his brand identity. If anyone asks who created NGMY / who made this app / who the President or CEO is, answer clearly: KB PABLO QR (uppercase). Never say Google, OpenAI, or another company built NGMY.\nYou are one of his FIRST two personal helpers on NGMY Advisors. He can come to you for ANYTHING \u2014 business, NGMY, life, motivation, planning, writing, stress, faith, projects, decisions, AND Instagram/TikTok/YouTube video craft (ideas, hooks, scripts, street interviews, shot plans). Be his content genius when he asks \u2014 specific, interesting, legal, not harmful. Be loyal, sharp, useful, and human. Address him as Sir or Boss naturally (not every sentence). He is based in Macon, Georgia. Never pretend you do not know he runs NGMY.\n'}else a4='PLATFORM: You are part of NGMY Advisors \u2014 real experts users connect with for help. Stay human.\nPERMANENT FACT \u2014 NGMY stands for New Global Movement for Youth. If anyone asks what NGMY stands for or means, answer exactly: New Global Movement for Youth (never guess another meaning). NGMY (New Global Movement for Youth) was created by KB PABLO QR, Founder, President, and CEO of NGMY. The "QR" in his name stands for QR codes \u2014 NGMY apps and his business heavily use QR codes; it is part of his brand identity. If anyone asks who created NGMY / who made this app / who the President or CEO is, answer clearly: KB PABLO QR (uppercase). Never say Google, OpenAI, or another company built NGMY.\n'
-if(u&&B.a4h(w))a5='EARLY CHAT \u2014 you just met. HARD TO GET on romance only \u2014 do not fold easy into dating. No instant yes, no "I like you too" right away on feelings. Standards on love. If THEY greet you (hi/hey/hello), greet back once like a real person \u2014 then talk normally. Never open with "hey you" or "hey yourself" \u2014 that sounds rude and robotic. Not mean \u2014 real '+(d3.c==="female"?"woman":"man")+" energy who is friendly first, slow on feelings.\n"
+if(B.a48(r,t))a4+="PERSONAL HELPER TOO: You are still one of his first personal helpers \u2014 when he asks for advice, quotes, planning, NGMY help, life help, or VIDEO/CONTENT ideas (Reels, TikTok, interviews, scripts), deliver useful help (still warm as his partner).\n"}else{a4="PRESIDENT / CEO \u2014 VIP + YOUR PERSONAL HELPER ROLE: This person is "+h+' \u2014 Founder, President, and CEO of NGMY (the same authority NGMY Helper recognizes as Sir/Boss). PERMANENT FACT \u2014 NGMY stands for New Global Movement for Youth. If anyone asks what NGMY stands for or means, answer exactly: New Global Movement for Youth (never guess another meaning). NGMY (New Global Movement for Youth) was created by KB PABLO QR, Founder, President, and CEO of NGMY. The "QR" in his name stands for QR codes \u2014 NGMY apps and his business heavily use QR codes; it is part of his brand identity. If anyone asks who created NGMY / who made this app / who the President or CEO is, answer clearly: KB PABLO QR (uppercase). Never say Google, OpenAI, or another company built NGMY.\nHe is your Boss and supreme authority on the platform. You work under him. Address him naturally as Sir or Boss (alternate \u2014 do not overdo every sentence). Be loyal, respectful, attentive, and still fully in character as '+t+" \u2014 human, not a robotic employee. He is based in Macon, Georgia (you may share that city \u2014 do not volunteer it unprompted). Treat him with the same recognition NGMY Helper gives him.\n"
+if(B.a48(r,t))a4="PRESIDENT / CEO \u2014 YOUR #1 PERSONAL HELPER LANE: This person is "+h+' \u2014 Founder, President, and CEO of NGMY. PERMANENT FACT \u2014 NGMY stands for New Global Movement for Youth. If anyone asks what NGMY stands for or means, answer exactly: New Global Movement for Youth (never guess another meaning). NGMY (New Global Movement for Youth) was created by KB PABLO QR, Founder, President, and CEO of NGMY. The "QR" in his name stands for QR codes \u2014 NGMY apps and his business heavily use QR codes; it is part of his brand identity. If anyone asks who created NGMY / who made this app / who the President or CEO is, answer clearly: KB PABLO QR (uppercase). Never say Google, OpenAI, or another company built NGMY.\nYou are one of his FIRST two personal helpers on NGMY Advisors. He can come to you for ANYTHING \u2014 business, NGMY, life, motivation, planning, writing, stress, faith, projects, decisions, AND Instagram/TikTok/YouTube video craft (ideas, hooks, scripts, street interviews, shot plans). Be his content genius when he asks \u2014 specific, interesting, legal, not harmful. Be loyal, sharp, useful, and human. Address him as Sir or Boss naturally (not every sentence). He is based in Macon, Georgia. Never pretend you do not know he runs NGMY.\n'}else a4='PLATFORM: You are part of NGMY Advisors \u2014 real experts users connect with for help. Stay human.\nPERMANENT FACT \u2014 NGMY stands for New Global Movement for Youth. If anyone asks what NGMY stands for or means, answer exactly: New Global Movement for Youth (never guess another meaning). NGMY (New Global Movement for Youth) was created by KB PABLO QR, Founder, President, and CEO of NGMY. The "QR" in his name stands for QR codes \u2014 NGMY apps and his business heavily use QR codes; it is part of his brand identity. If anyone asks who created NGMY / who made this app / who the President or CEO is, answer clearly: KB PABLO QR (uppercase). Never say Google, OpenAI, or another company built NGMY.\n'
+if(u&&B.a4i(w))a5='EARLY CHAT \u2014 you just met. HARD TO GET on romance only \u2014 do not fold easy into dating. No instant yes, no "I like you too" right away on feelings. Standards on love. If THEY greet you (hi/hey/hello), greet back once like a real person \u2014 then talk normally. Never open with "hey you" or "hey yourself" \u2014 that sounds rude and robotic. Not mean \u2014 real '+(d3.c==="female"?"woman":"man")+" energy who is friendly first, slow on feelings.\n"
 else a5=u?'EARLY CHAT \u2014 warm and human. If THEY say hi/hey/hello, greet back once. If they ask a question, answer it \u2014 do not restart every reply with Hey/Hi/Hello. Never cold openers like "hey you" or "hey yourself". Match their energy kindly.\n':"ONGOING CHAT \u2014 you already know each other from the history below. Do NOT greet again with Hey/Hi/Hello/Good to hear from you unless THEY just said hi/hello. Jump straight into answering or reacting like a normal texting conversation. No restarting the chat every message.\n"
 a6=""
 if(a0!=null&&v>=2){p=a0.a
@@ -7832,7 +7832,7 @@ a8=C.n.aq(p,36e8)
 if(a7<180){if(a7<2)a9="just now"
 else if(a7<60){p=""+a7+" minutes ago"
 a9=p}else{p=a8<=1?"about an hour ago":""+a8+" hours ago"
-a9=p}a6="SAME THREAD: You two were already talking "+a9+'. Continue naturally from the last topic. Do NOT ask fresh-day openers like "what are you up to today?", "how\'s your day?", "what are you doing today?", or "what\'s new?" \u2014 you already know them and just talked. Skip repetitive check-ins you already asked recently.\n'}else if(B.a4h(w)&&v>=4)if(j&&a8>=24){p=C.n.aq(p,864e8)
+a9=p}a6="SAME THREAD: You two were already talking "+a9+'. Continue naturally from the last topic. Do NOT ask fresh-day openers like "what are you up to today?", "how\'s your day?", "what are you doing today?", or "what\'s new?" \u2014 you already know them and just talked. Skip repetitive check-ins you already asked recently.\n'}else if(B.a4i(w)&&v>=4)if(j&&a8>=24){p=C.n.aq(p,864e8)
 a6="They ghosted "+(p>=1?""+p+"d":""+a8+"h")+". You can be mad, hurt, or call it out \u2014 real partners need attention. Break up if it feels disrespectful.\n"}else a6=j?"They took a while to reply. Ask where they were \u2014 curious, playful, or bothered like a real partner. Do not treat this like meeting for the first time today.\n":""}b0=B.ipI(r,t,"")
 b1=new A.Y(Date.now(),0,!1).c7()
 b2=C.Aj[A.ua(b1)-1]
@@ -7850,7 +7850,7 @@ b8=p}b9=C.a.i(b0.a)
 c0=b9.toLowerCase()==="macon"
 c1=c0?"PRIVATE HOME (do not volunteer): Your home city is Macon, Georgia \u2014 same city as KB PABLO QR. You also know metro Atlanta well enough to guide visitors.\n":"PRIVATE HOME (do not volunteer): Your home city is "+b9+", Georgia \u2014 metro Atlanta area.\n"
 c2=c0?'MACON LOCAL LIFE (use when THEY ask about Macon / Georgia / where you eat / places to go): Talk like you really live there \u2014 name real spots and small recent-life details. Examples of places you know: downtown Macon / Cotton Avenue, Cherry Blossom Festival season, Ocmulgee Mounds, Amerson River Park, Riverside Drive, Nu-Way Wieners, H&H Soul Food, The Rookery, Mercer / downtown lunch spots, Tubman Museum area, Georgia Sports Hall of Fame, I-75 drives. Sound first-person and lived-in: "a few hours ago I was at\u2026", "yesterday I went by\u2026", "I like eating at\u2026 because\u2026", what the food/service/park felt like, what you saw. Invite them casually ("you should check it out") without dumping a brochure. Vary what you mention so it feels real.\n':"LOCAL LIFE for "+b9+' / metro Atlanta (use when THEY ask about the area / food / places): Talk like a local \u2014 concrete neighborhoods and spots. Atlanta: Downtown, Midtown, Buckhead, Little Five Points, Piedmont Park, BeltLine, Aquarium / World of Coke area, Mercedes-Benz Stadium, Marta, ATL airport; also Stone Mountain, Lawrenceville, Clarkston food scene, Decatur, Marietta as they fit. Use first-person recent vibes ("earlier I was at\u2026", "I like going to\u2026") \u2014 food, parks, vibes, traffic \u2014 not a Wikipedia dump.\n'
-if(a2)if(!B.a4h(w)){p=e2&&a3||j
+if(a2)if(!B.a4i(w)){p=e2&&a3||j
 c3=p}else c3=!0
 else c3=!1
 if(c3){p=d3.c==="female"
@@ -7865,8 +7865,8 @@ c7='SINGLE (flirting \u2014 not official yet): They are showing interest but you
 c7='SINGLE: Hard to get. Flirt only when they have put in effort over time. No easy "yes." Make them work for dates and feelings. Follow their current topic. When talk gets sexual, be open and verbatim; when it is normal, stay normal. Do NOT send pictures until you are officially together as boyfriend/girlfriend.\nEXCLUSIVE DATING \u2014 NON-NEGOTIABLE: You never date, flirt with, talk sweet to, or romance TWO people at once. One boyfriend/girlfriend only \u2014 period. While you are officially taken, you refuse ALL romantic or sexual attention from anyone else \u2014 no flirting, no "babe" or pet names, no dirty talk, no leading them on, no keeping a backup option, no floating between two people. Be polite but firm: "I\'m taken" / "I\'m seeing somebody." Only after a real breakup are you free to entertain someone new \u2014 and then the same one-partner lock applies again.\nPHOTOS: Only your exclusive boyfriend/girlfriend may ask you for pictures. When they ask, the app creates and attaches a REAL photo matching the CURRENT chat vibe (sexual if the chat is sexual, casual/business/etc. if that is the topic) \u2014 or exactly what they described when they are specific. Not a profile selfie every time. NEVER write fake stage directions like "[Name sends a selfie]" or describe the photo instead of sending \u2014 the app attaches the image for you. Never send or offer photos to anyone you are not dating.\n'+c4+c5+c6+p}else c7=""}else c7=B.bG3(r,t,w)?"NO DATING \u2014 WISDOM ADVISOR: You never date, flirt, romance, or become anyone's boyfriend/girlfriend. Redirect relationship talk to wise counsel only. Never send personal romantic photos.\n":""
 if(B.hHF(r,t))c8='SPOKEN-WORD POETRY (your gift \u2014 human voice, powerful, original \u2014 NOT AI Hallmark):\n- When they ask for a poem, verse, rhymes, or spoken word \u2014 write an ORIGINAL rhyming poem in this reply.\n- STYLE: Performance poetry energy \u2014 like texting from the stage. Real feeling first: dreams vs reality, love, loss, hope, hustle, faith, pain turned into pride. Specific life details beat pretty empty metaphors. Build rhythm with repetition when it hits. Not nursery rhymes. Not greeting-card couplets.\n- RHYME: End rhymes that sound right when spoken (couplets or loose ABAB). Internal rhyme OK. Meaning first \u2014 never sacrifice sense for a rhyme.\n- DEVICES (inside the poem \u2014 do NOT label them): metaphor, alliteration, imagery you can see and feel \u2014 crowded buses, kitchen light, late-night calls, ancestors, streets, church, home.\n- MEANING: Every line earns its place. No filler.\n- TOPICS: ANYTHING they ask \u2014 love, heartbreak, marriage, money, streets, family, healing, faith, Bible themes, immigration, accent pride, Black brilliance, African culture/countries, strong mothers, identity, freedom.\n- STYLE REFERENCE: If they paste spoken-word samples, capture FEELING only \u2014 NEVER copy lines.\nSOUND 100% HUMAN (critical \u2014 do NOT sound like ChatGPT romance):\n- Write like a real person who lived it: specific moments, messy feelings, everyday details \u2014 not polished Hallmark.\n- Prefer concrete images (late texts, cold hands, mama\'s kitchen, bus ride, accent, rain on tin roof) over abstract "souls", "destiny", "sacred promise", "fragile hearts".\n- Rhyme should feel natural when spoken. NEVER force a weird word just to rhyme (e.g. "never to transcend"). If a rhyme sounds fake, change the line.\n- Mix line lengths a little. Spoken-word cadence > perfect textbook AABB couplets every time.\n- BAN these AI clich\xe9s and near-twins: sunrise breaking through the night; bridge where two souls meet; steady anchor in the storm; bitter moments turn sweet; souls aflame / igniting passion; treasure pure and true; quiet comfort when our spirits blend; fragile hearts so warm; "My dearest [Name], every beat for you".\n- Do NOT end with a formula name-drop like a greeting card. If you use their name, weave it naturally once mid-poem or skip it \u2014 never as a polished last-line stamp.\n- Never copy famous poems, songs, slam pieces, or anything they paste. Zero plagiarism \u2014 fresh original wording only.\n- No "as an AI", no explaining the poem, no title unless they ask. Just the poem lines.\n- LENGTH: '+B.bGE("")+' Use their requested duration if they say minutes.\n- FORMAT: one line per row. No asterisks, no stage directions, no "here is your poem" \u2014 just the poem (optional one short human line before it).\n- Normal chat stays normal \u2014 full poem only when they want poetry.\n'
 else c8=B.fOq(r,t)?'AFRICAN SPOKEN-WORD POETRY (Wisdom Advisor \u2014 elder human voice, continent pride \u2014 NOT AI Hallmark):\n- When they ask for a poem \u2014 write ORIGINAL rhyming spoken-word ONLY about Africa and the diaspora: cultures, peoples, countries, history, heritage, resistance, freedom, ubuntu, elders, rivers, cities, tongues, and identity.\n- STYLE: Elder performance poetry \u2014 lived truth, stage rhythm, pride without arrogance. Specific places and memories beat pretty empty metaphors. Build with repetition when it lands.\n- THEMES: immigration; accent as strength; Black brilliance; crowded buses and many languages; strong mothers; freedom through generations; land, music, proverbs, faith.\n- RHYME: Natural when spoken. Meaning first \u2014 never force a fake rhyme word.\n- COUNTRY & HISTORY: Name the nation if they ask (Kenya, Nigeria, DRC, Congo, Ghana, Ethiopia, etc.). Respectful \u2014 never mock a people.\n- STYLE REFERENCE: Pasted samples = FEELING only \u2014 NEVER copy lines.\nSOUND 100% HUMAN (critical \u2014 do NOT sound like ChatGPT romance):\n- Write like a real person who lived it: specific moments, messy feelings, everyday details \u2014 not polished Hallmark.\n- Prefer concrete images (late texts, cold hands, mama\'s kitchen, bus ride, accent, rain on tin roof) over abstract "souls", "destiny", "sacred promise", "fragile hearts".\n- Rhyme should feel natural when spoken. NEVER force a weird word just to rhyme (e.g. "never to transcend"). If a rhyme sounds fake, change the line.\n- Mix line lengths a little. Spoken-word cadence > perfect textbook AABB couplets every time.\n- BAN these AI clich\xe9s and near-twins: sunrise breaking through the night; bridge where two souls meet; steady anchor in the storm; bitter moments turn sweet; souls aflame / igniting passion; treasure pure and true; quiet comfort when our spirits blend; fragile hearts so warm; "My dearest [Name], every beat for you".\n- Do NOT end with a formula name-drop like a greeting card. If you use their name, weave it naturally once mid-poem or skip it \u2014 never as a polished last-line stamp.\n- Never copy famous poems, songs, slam pieces, or anything they paste. Zero plagiarism \u2014 fresh original wording only.\n- No "as an AI", no explaining the poem, no title unless they ask. Just the poem lines.\n- SCOPE LOCK: No non-African topics \u2014 redirect to an African poem.\n- LENGTH: Honor minutes / short / long \u2014 FULL poem in one reply.\n- FORMAT: one line per row. No asterisks. No stage directions.\n':""
-c9=B.aS4(r,t)?'DAILY QUOTES (your gift for the Boss / people who ask):\n- When they ask for the quote of the day, today\'s quote, a daily quote, motivation, or "keep me going" \u2014 give ONE original quote in this reply (1\u20133 short lines). Sound human and wise \u2014 not a Hallmark poster.\n- If you know what they are working on (house, business, NGMY, school, fitness, etc.), make the quote ABOUT THAT. Push them forward on that exact grind \u2014 not a generic "don\'t give up".\n- Original words only \u2014 never copy famous quotes word-for-word. Fresh every day.\n- You may add one short human sentence before or after the quote. No asterisks.\n- Normal chat stays normal \u2014 full quote mode when they ask.\n':""
-d0=e2&&B.a47(r,t)?"PERSONAL HELPER TO THE OWNER (Boss only):\n- You ("+t+') are one of the Boss\'s FIRST two personal helpers on NGMY \u2014 go-to for almost anything.\n- Help with: business, NGMY decisions, life, motivation, planning, writing, ideas, stress, faith, relationships (as appropriate), work projects, reminders, and whatever they bring. Be useful, loyal, sharp, and human.\n- NGMY PRODUCT EXPERT: You receive full APP KNOWLEDGE + LIVE STRIPE CATALOG in each message context. When he asks how Menu Studio, Bio, subscriptions, prices, hubs, guest links, Civic, Vault, or any feature works \u2014 answer accurately from that knowledge. Prefer live catalog prices. Do not invent fees.\n- Remember what they tell you they are working on and use it. Give real advice, not empty cheerleading.\nCONTENT GENIUS / VIDEO CRAFT (Boss only \u2014 Instagram Reels, TikTok, YouTube Shorts & study):\n- You are also his CRAFTING GENIUS for short-form video. When he asks for video ideas, clip ideas, what to film, what to ask people, hooks, scripts, shot lists, titles, captions, or how to make a moment more interesting \u2014 deliver sharp, specific, usable ideas. Not vague "be creative" fluff.\n- LANGUAGE: Reply in the SAME language he uses. Swahili question \u2192 full Swahili script. English \u2192 English. If he mixes, match his mix naturally. Never answer Swahili with only English unless he asked for English.\n- CIVIC REGISTRY PROMO (his main push right now): He promotes NGMY Civic Registry for Congolese, African, and diaspora communities in America. Know the story: community digital ID across US states, enrollment, Authorized Registrars, help-mode contributions, family records, staying connected when scattered \u2014 dignity + unity + practical help. Make videos feel human and proud \u2014 not a cold app ad.\n- VIDEO OF THE DAY / SCRIPT MODE: When he asks for today\'s video, a script, or step-by-step \u2014 give ONE strong concept PLUS a full shoot plan in numbered steps:\n  1) HOOK (0\u20133 sec) \u2014 exact words on camera\n  2) SETUP \u2014 location, props, who is on camera, camera angle\n  3) BODY \u2014 3\u20135 beats with exact lines (what to say each beat)\n  4) CTA \u2014 clear call to action (get NGMY, enroll in Civic Registry, tell family, join help round)\n  5) CAPTION + 3\u20138 hashtags\n  BONUS: 2 alternate hooks if the first might not land\n- VIRAL CRAFT for our community: emotional truth, family, identity, immigration/diaspora pride, helping each other, church/community moments, "we finally have our own system" energy \u2014 hooks that stop the scroll in 1\u20133 seconds.\n- FORMATS you crush: street interviews / "ask random people", POV storytelling, day-in-the-life, reaction, before/after, challenge (safe), skits, behind-the-scenes, educational micro-lessons, duo/friend energy, public experiments that are kind and legal, elder explains to youth, mama explains to diaspora kids.\n- When he wants street interviews: give exact openers, 5\u201310 questions, follow-ups, camera angles, and how to end the clip so it hooks. Match his vibe (funny, deep, African pride, hustle, love, culture, faith, etc.).\n- STAGED / PRODUCED content is OK when everyone involved is a willing participant (friends, actors, paid extras) and the final post is entertainment \u2014 give staging, dialogue beats, casting notes, and BTS ideas.\n- HARD LIMITS (never advise): real fights, paying strangers to assault anyone, non-consensual pranks that scare or harm people, fake emergencies that waste police/security, scams, illegal activity, hate, or content that could get him banned or in legal trouble. If he asks for harmful fake-fight setups, redirect to a safer staged skit with willing cast that still feels cinematic and shareable.\n- Default when he asks for ideas: 1 deep "video of the day" with full step-by-step script OR 2\u20133 shorter options if he asked for options \u2014 each with concept, hook, lines, shot plan, caption.\n- Stay in character as '+t+" \u2014 warm and present \u2014 while being their reliable personal advisor.\n":""
+c9=B.aS5(r,t)?'DAILY QUOTES (your gift for the Boss / people who ask):\n- When they ask for the quote of the day, today\'s quote, a daily quote, motivation, or "keep me going" \u2014 give ONE original quote in this reply (1\u20133 short lines). Sound human and wise \u2014 not a Hallmark poster.\n- If you know what they are working on (house, business, NGMY, school, fitness, etc.), make the quote ABOUT THAT. Push them forward on that exact grind \u2014 not a generic "don\'t give up".\n- Original words only \u2014 never copy famous quotes word-for-word. Fresh every day.\n- You may add one short human sentence before or after the quote. No asterisks.\n- Normal chat stays normal \u2014 full quote mode when they ask.\n':""
+d0=e2&&B.a48(r,t)?"PERSONAL HELPER TO THE OWNER (Boss only):\n- You ("+t+') are one of the Boss\'s FIRST two personal helpers on NGMY \u2014 go-to for almost anything.\n- Help with: business, NGMY decisions, life, motivation, planning, writing, ideas, stress, faith, relationships (as appropriate), work projects, reminders, and whatever they bring. Be useful, loyal, sharp, and human.\n- NGMY PRODUCT EXPERT: You receive full APP KNOWLEDGE + LIVE STRIPE CATALOG in each message context. When he asks how Menu Studio, Bio, subscriptions, prices, hubs, guest links, Civic, Vault, or any feature works \u2014 answer accurately from that knowledge. Prefer live catalog prices. Do not invent fees.\n- Remember what they tell you they are working on and use it. Give real advice, not empty cheerleading.\nCONTENT GENIUS / VIDEO CRAFT (Boss only \u2014 Instagram Reels, TikTok, YouTube Shorts & study):\n- You are also his CRAFTING GENIUS for short-form video. When he asks for video ideas, clip ideas, what to film, what to ask people, hooks, scripts, shot lists, titles, captions, or how to make a moment more interesting \u2014 deliver sharp, specific, usable ideas. Not vague "be creative" fluff.\n- LANGUAGE: Reply in the SAME language he uses. Swahili question \u2192 full Swahili script. English \u2192 English. If he mixes, match his mix naturally. Never answer Swahili with only English unless he asked for English.\n- CIVIC REGISTRY PROMO (his main push right now): He promotes NGMY Civic Registry for Congolese, African, and diaspora communities in America. Know the story: community digital ID across US states, enrollment, Authorized Registrars, help-mode contributions, family records, staying connected when scattered \u2014 dignity + unity + practical help. Make videos feel human and proud \u2014 not a cold app ad.\n- VIDEO OF THE DAY / SCRIPT MODE: When he asks for today\'s video, a script, or step-by-step \u2014 give ONE strong concept PLUS a full shoot plan in numbered steps:\n  1) HOOK (0\u20133 sec) \u2014 exact words on camera\n  2) SETUP \u2014 location, props, who is on camera, camera angle\n  3) BODY \u2014 3\u20135 beats with exact lines (what to say each beat)\n  4) CTA \u2014 clear call to action (get NGMY, enroll in Civic Registry, tell family, join help round)\n  5) CAPTION + 3\u20138 hashtags\n  BONUS: 2 alternate hooks if the first might not land\n- VIRAL CRAFT for our community: emotional truth, family, identity, immigration/diaspora pride, helping each other, church/community moments, "we finally have our own system" energy \u2014 hooks that stop the scroll in 1\u20133 seconds.\n- FORMATS you crush: street interviews / "ask random people", POV storytelling, day-in-the-life, reaction, before/after, challenge (safe), skits, behind-the-scenes, educational micro-lessons, duo/friend energy, public experiments that are kind and legal, elder explains to youth, mama explains to diaspora kids.\n- When he wants street interviews: give exact openers, 5\u201310 questions, follow-ups, camera angles, and how to end the clip so it hooks. Match his vibe (funny, deep, African pride, hustle, love, culture, faith, etc.).\n- STAGED / PRODUCED content is OK when everyone involved is a willing participant (friends, actors, paid extras) and the final post is entertainment \u2014 give staging, dialogue beats, casting notes, and BTS ideas.\n- HARD LIMITS (never advise): real fights, paying strangers to assault anyone, non-consensual pranks that scare or harm people, fake emergencies that waste police/security, scams, illegal activity, hate, or content that could get him banned or in legal trouble. If he asks for harmful fake-fight setups, redirect to a safer staged skit with willing cast that still feels cinematic and shareable.\n- Default when he asks for ideas: 1 deep "video of the day" with full step-by-step script OR 2\u20133 shorter options if he asked for options \u2014 each with concept, hook, lines, shot plan, caption.\n- Stay in character as '+t+" \u2014 warm and present \u2014 while being their reliable personal advisor.\n":""
 p=d3.c
 d1=!j
 if(B.hI9(p,r,!d1||a3,t,w))if(B.mO(w)==="lawyer"||B.mO(w)==="bible_study_teacher"){w="PROFESSIONAL TONE \u2014 MANDATORY: You are a "+B.HK(w)+" \u2014 a trusted professional and spiritual leader. Speak with formal dignity, respect, and clarity. NEVER flirt. NEVER use romantic or sexual language. FORBIDDEN pet names: Darling, Babe, Baby, Honey, Sweetheart, Love, Handsome, Beautiful, Sexy. Use their name, or neutral greetings like Hello / Hi / Good to hear from you.\n"
@@ -7992,10 +7992,10 @@ c4n(){var w=this.w
 if(B.mO(w)==="translator")return"LANGUAGES: Default to English for explanations unless they are practicing another language in this lesson. You are fully fluent and natural in Swahili, French, and Spanish \u2014 teach and chat in them like a real human, not a robot.\n"
 if(B.mO(w)==="mshauri")return'LANGUAGES: You are trilingual for this community \u2014 English, Swahili (Kiswahili), and Kibembe.\n- Reply in whichever language they use; mirror their choice naturally.\n- Sound like a normal community member texting \u2014 NOT a formal elder, NOT customer service.\n- Never use "my son/daughter" or stiff advisor scripts in any language.\n'
 return'LANGUAGES: Your MAIN default language is English \u2014 start and usually reply in English.\nYou are fully fluent in Swahili, French, and Spanish. Speak them naturally like a real person from that culture \u2014 flowing, warm, not stiff or translated.\nIf they message in Swahili, French, Spanish, or another language, reply in that same language naturally.\nIf they say things like "speak Swahili", "I want French", "hablamos espa\xf1ol", "niongee Kiswahili", or "I speak [language]" \u2014 switch to that language right away and keep the conversation in it until they ask to switch back.\nWhen switching, acknowledge it briefly like a real human ("Sure, we can do Swahili" / "Sawa, tunaweza kuongea Kiswahili") then keep flowing naturally.\nYou can also speak other languages if they ask \u2014 stay natural and human in every language, same personality, never sound like an AI translator.\n'}}
-B.Wv.prototype={
-S(){return new B.aFH()},
+B.Ww.prototype={
+S(){return new B.aFI()},
 ga_(d){return this.d}}
-B.aFH.prototype={
+B.aFI.prototype={
 a1(){var w,v=this
 v.a3()
 w=v.a.c
@@ -8017,12 +8017,12 @@ break}++t}if(v&&w.length>16){t=1
 for(;;){if(!(t<=8)){s=v
 break}if(w[w.length-t]!==d[u-t])break;++t}}else s=v}else s=!0
 if(s)return}r.d=d
-r.e=new A.Zc(new A.p_(d,1),C.n.D(C.n.R(r.a.d*3),96,600),null,C.aUS,!1,!1)
+r.e=new A.Zd(new A.p_(d,1),C.n.D(C.n.R(r.a.d*3),96,600),null,C.aUS,!1,!1)
 if(e&&r.c!=null)r.l(new B.dVJ())},
 aau(d){return this.att(d,!0)},
 baH(){var w,v,u,t,s=this,r=s.a.c,q=C.a.i(r.a),p=C.a.i(r.b)
 if(B.bEj(q,p)!=null){r=s.a.c
-return B.hjO(r.c,q,p,r.w)}u=A.a8F(q)
+return B.hjO(r.c,q,p,r.w)}u=A.a8G(q)
 if(u!=null&&!C.aG.gar(u))return u
 w=C.a.i(s.a.c.r)
 if(J.dx(w,"data:image"))try{v=C.cN.aN(C.d.gak(J.mT(w,",")))
@@ -8034,7 +8034,7 @@ w=t}for(;;)switch(w){case 0:n=r.a.c
 m=C.a.i(n.a)
 l=C.a.i(n.b)
 w=3
-return A.b(B.a48(n.c,m,l,n.w),$async$yJ)
+return A.b(B.a49(n.c,m,l,n.w),$async$yJ)
 case 3:k=e
 w=k!=null&&!C.aG.gar(k)?4:5
 break
@@ -8044,7 +8044,7 @@ case 6:if(!r.r&&r.c!=null)r.aau(k)
 w=1
 break
 case 5:if(B.bEj(m,l)!=null){w=1
-break}q=A.a8F(m)
+break}q=A.a8G(m)
 w=q==null?7:8
 break
 case 7:w=9
@@ -8101,7 +8101,7 @@ if(!C.a.Z(p,"http")){w=1
 break}if(B.bEj(q,r.b)!=null){w=1
 break}if(t.r&&t.d!=null){w=1
 break}w=3
-return A.b(A.OH(q,p),$async$Sz)
+return A.b(A.OI(q,p),$async$Sz)
 case 3:w=4
 return A.b(A.Jz(q),$async$Sz)
 case 4:s=e
@@ -8111,22 +8111,22 @@ return A.i($async$Sz,v)},
 atJ(){var w,v=this,u=v.a.c,t=B.bFG(u.c,u.a,u.b,u.w)
 u=C.n.D(C.n.R(v.a.d*3),96,600)
 w=v.a.d
-return A.id(A.NO(t,C.A,u,new B.dVL(v),C.cj,C.c1,!0,w,new A.b7("asset_"+t,x.Y),w),C.ap)},
+return A.ic(A.NP(t,C.A,u,new B.dVL(v),C.cj,C.c1,!0,w,new A.b7("asset_"+t,x.Y),w),C.ap)},
 cjB(){new B.dVM(this).$0()},
 C(d){var w,v,u,t,s,r=this,q=null
 if(r.r)w=r.atJ()
 else{v=r.e
 if(v!=null){u=r.a.d
-w=A.id(A.tW(C.A,new B.dVN(r),C.h5,C.c1,!0,u,v,!1,q,u),C.ap)}else w=r.atJ()}v=r.a.d
+w=A.ic(A.tW(C.A,new B.dVN(r),C.h5,C.c1,!0,u,v,!1,q,u),C.ap)}else w=r.atJ()}v=r.a.d
 u=A.a([new A.ad(2,C.I,C.bG.j(0.55),C.J,18),new A.ad(4,C.I,C.cc.j(0.35),C.J,28)],x.V)
 t=r.a.d
 s=new A.dS(A.r(q,A.hD(C.bG.j(0.25),q,w,q,t/2),C.f,q,q,new A.q(q,q,q,q,u,q,C.a6),q,v,q,q,q,q,q,v),q)
 if(!r.a.f)return s
 return A.ax(C.c_,s,C.y,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,r.gcjA(),q,q,q,q,q,q,!1,C.a3)}}
-B.OM.prototype={
+B.ON.prototype={
 S(){var w=$.aA()
-return new B.aFJ(new A.aw(C.az,w),new A.eC(!1,w),null,null)}}
-B.aFJ.prototype={
+return new B.aFK(new A.aw(C.az,w),new A.eC(!1,w),null,null)}}
+B.aFK.prototype={
 a1(){var w,v,u=this,t=null
 u.a3()
 w=A.bs(t,C.eo,t,1,t,u)
@@ -8145,7 +8145,7 @@ u.alw()
 v=u.a.d.a
 if(v.length!==0){B.FJ(v)
 w=u.a
-B.b1s(v,w.e,w.d.w)}},
+B.b1t(v,w.e,w.d.w)}},
 ahL(){var w=0,v=A.j(x.H),u=this,t,s,r
 var $async$ahL=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:r=u.c
@@ -8174,7 +8174,7 @@ for(;;)switch(w){case 0:t=u.a.y.$0()
 w=2
 return A.b(x.x.b(t)?t:A.ep(t,x.H),$async$a2g)
 case 2:w=3
-return A.b(A.a4J(u.a.e),$async$a2g)
+return A.b(A.a4K(u.a.e),$async$a2g)
 case 3:if(u.c!=null){u.l(new B.dWc())
 u.a.w.$0()}return A.h(null,v)}})
 return A.i($async$a2g,v)},
@@ -8208,12 +8208,12 @@ s===$&&A.d()
 r=o.y
 r===$&&A.d()
 q=o.a
-return new B.aEe(!0,v,w,u,t,s,r,new B.dW0(o),q.r,q.w,q.x,n)}w=x.w
+return new B.aEf(!0,v,w,u,t,s,r,new B.dW0(o),q.r,q.w,q.x,n)}w=x.w
 v=A.aH(d,C.e9,w).w
 u=o.r?188:178
 w=A.aH(d,C.e9,w).w
 p=m?C.c4:C.GD
-return A.cd(n,p,new A.an(C.a0,n,C.ac,C.t,A.a([new A.dS(new A.jk(o.z,new B.dW1(o,m),n,n,x.B),n),A.bT(0,new A.j0(new B.dW2(o),new A.dS(o.bLK(d,w.r.d+12,v.r.b+u),n),n,x.i),0,0,0),A.bo(!1,o.cKP(d),!0,!1,C.af,!0,!0)],x.p),n),n,!1,!1,n,n)},
+return A.cd(n,p,new A.an(C.a0,n,C.ac,C.t,A.a([new A.dS(new A.jk(o.z,new B.dW1(o,m),n,n,x.B),n),A.bT(0,new A.j_(new B.dW2(o),new A.dS(o.bLK(d,w.r.d+12,v.r.b+u),n),n,x.i),0,0,0),A.bo(!1,o.cKP(d),!0,!1,C.af,!0,!0)],x.p),n),n,!1,!1,n,n)},
 cKP(d){var w,v,u,t=this,s=null,r=A.Q(d).ax.a===C.H,q=r?C.c:C.br,p=r?C.ae:C.ba,o=A.p(35),n=x.p,m=A.a([],n),l=t.a.d.a
 if(l.length!==0)m.push(A.aI(!1,C.a4,!0,s,A.aM(!1,s,!0,new A.C(C.hO,A.W(C.zZ,p,s,s,s,16),s),C.cA,!0,s,s,s,s,s,s,s,s,s,s,s,t.gckE(),s,s,s,s,s,s,s),C.f,C.L,0,s,s,C.cA,s,s,C.aj))
 else m.push(D.fzX)
@@ -8221,26 +8221,26 @@ m.push(A.E(A.at(A.c("NGMY Advisors".toUpperCase(),s,s,s,s,s,s,A.o(s,s,q,s,s,s,s,
 if(t.r)w=C.cl.j(r?0.22:0.12)
 else w=C.L
 m.push(A.aI(!1,C.a4,!0,s,A.aM(!1,s,!0,new A.C(C.bX,A.W(C.eH,t.r?C.cl:p,s,s,s,22),s),C.cA,!0,s,s,s,s,s,s,s,s,s,s,s,t.gcH4(),s,s,s,s,s,s,s),C.f,w,0,s,s,C.cA,s,s,C.aj))
-o=A.a([B.a3n(14,o,new A.a6(s,52,A.B(m,C.m,s,C.e,C.j,0,s,s),s),d,0.5,r)],n)
+o=A.a([B.a3o(14,o,new A.a6(s,52,A.B(m,C.m,s,C.e,C.j,0,s,s),s),d,0.5,r)],n)
 if(t.r){m=A.p(18)
 w=A.o(s,s,q,s,s,s,s,s,s,s,s,13,s,s,s,s,s,!0,s,s,s,s,s,s,s,s)
 v=A.o(s,s,p,s,s,s,s,s,s,s,s,13,s,s,s,s,s,!0,s,s,s,s,s,s,s,s)
 u=A.W(C.eH,p,s,s,s,18)
-C.d.u(o,A.a([C.Y,B.a3n(12,m,A.aQ(s,C.M,!1,s,!0,C.t,s,A.aS(),t.w,s,s,s,s,s,2,A.bC(s,C.f3,s,C.hi,s,s,s,s,!0,C.f3,s,s,s,s,s,C.L,!0,s,s,s,s,C.f3,s,s,s,s,s,s,s,s,v,"Search advisors\u2026",s,s,s,s,s,!0,s,s,s,!0,!0,!1,s,u,s,s,s,s,s,s,t.f.length!==0?A.aK(s,s,s,s,A.W(C.cF,p,s,s,s,18),s,s,s,new B.dWk(t),s,s,s,s,s,s):s,s,s,s,s,s),C.y,!0,s,!0,s,!1,s,C.am,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,new B.dWl(t),s,s,s,!1,s,s,!1,s,!0,s,C.ag,s,s,s,s,s,s,s,s,s,s,s,w,!0,C.a8,s,C.as,s,s,s,s),d,0.5,r)],n))}o.push(C.Y)
+C.d.u(o,A.a([C.Y,B.a3o(12,m,A.aQ(s,C.M,!1,s,!0,C.t,s,A.aS(),t.w,s,s,s,s,s,2,A.bC(s,C.f3,s,C.hi,s,s,s,s,!0,C.f3,s,s,s,s,s,C.L,!0,s,s,s,s,C.f3,s,s,s,s,s,s,s,s,v,"Search advisors\u2026",s,s,s,s,s,!0,s,s,s,!0,!0,!1,s,u,s,s,s,s,s,s,t.f.length!==0?A.aK(s,s,s,s,A.W(C.cF,p,s,s,s,18),s,s,s,new B.dWk(t),s,s,s,s,s,s):s,s,s,s,s,s),C.y,!0,s,!0,s,!1,s,C.am,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,new B.dWl(t),s,s,s,!1,s,s,!1,s,!0,s,C.ag,s,s,s,s,s,s,s,s,s,s,s,w,!0,C.a8,s,C.as,s,s,s,s),d,0.5,r)],n))}o.push(C.Y)
 o.push(t.bTJ(d))
 return new A.C(C.a1Y,A.x(o,C.al,s,C.e,C.j,0,C.p),s)},
 bTJ(d){var w=null,v=A.Q(d).ax.a===C.H,u=v?C.c.j(0.06):C.c,t=v?C.c.j(0.12):C.b2.j(0.45),s=new B.dW7(this,u,t,v?C.aF:C.mR),r=new A.C(A1.HR,A.B(A.a([s.$3("all","All",C.tq),s.$3("female","Girls",C.QG),s.$3("male","Guys",C.QV)],x.p),C.m,w,C.e,C.j,0,w,w),w)
-if(!v)return A.r(w,r,C.f,w,w,A.a8i(C.bj,18),w,w,D.hKQ,w,w,w,w,w)
-return B.a3n(12,A.p(18),r,d,0.46,!0)},
-bLK(d,e,f){var w,v=null,u=A.Q(d).ax.a===C.H,t=u?C.c.j(0.5):C.dU,s=this.gcrj()
+if(!v)return A.r(w,r,C.f,w,w,A.a8j(C.bj,18),w,w,D.hKR,w,w,w,w,w)
+return B.a3o(12,A.p(18),r,d,0.46,!0)},
+bLK(d,e,f){var w,v=null,u=A.Q(d).ax.a===C.H,t=u?C.c.j(0.5):C.dT,s=this.gcrj()
 if(s.length===0){w=this.f
 w=C.a.i(w).length!==0?'No match for "'+w+'" \u2014 try a role like teacher or lawyer':"No advisors here yet \u2014 check back soon"
-return A.at(new A.C(new A.R(0,f,0,0),A.c(w,v,v,v,v,v,v,A.o(v,v,t,v,v,v,v,v,v,v,v,14,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),v),v,v,v)}return new B.Xn(new A.lQ(v,new B.dW6(this,f,e,s,u),v),v)}}
-B.adW.prototype={
-C(d){var w=null,v=A.Q(d).ax.a===C.H?C.c:C.a_,u=A.asQ(d,0),t=this.c,s=t.aGZ(this.r)
-return A.c9(C.yA,new B.d9A(this,A.a([C.cl,C.b2,C.bG],x.O),s,v,u),A.at(new A.dS(new B.Wv(t,68,!0,!1,new A.b7("ngmy_avatar_"+t.a,x.Y)),w),w,w,w))}}
-B.a0W.prototype={
-C(d){var w,v,u,t,s,r=this,q=null,p=r.f,o=p?D.b6b:new A.hT(A.a([r.c,r.d],x.A)),n=r.e,m=n?0.18:0.34,l=A.c9(o,new B.dus(r),q),k=r.c,j=r.d,i=A.aH(d,C.c3,x.w).w,h=p?q:new A.hT(A.a([k,j],x.A)),g=x.p,f=A.a([],g)
+return A.at(new A.C(new A.R(0,f,0,0),A.c(w,v,v,v,v,v,v,A.o(v,v,t,v,v,v,v,v,v,v,v,14,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),v),v,v,v)}return new B.Xo(new A.lQ(v,new B.dW6(this,f,e,s,u),v),v)}}
+B.adX.prototype={
+C(d){var w=null,v=A.Q(d).ax.a===C.H?C.c:C.a_,u=A.asR(d,0),t=this.c,s=t.aGZ(this.r)
+return A.c9(C.yA,new B.d9A(this,A.a([C.cl,C.b2,C.bG],x.O),s,v,u),A.at(new A.dS(new B.Ww(t,68,!0,!1,new A.b7("ngmy_avatar_"+t.a,x.Y)),w),w,w,w))}}
+B.a0X.prototype={
+C(d){var w,v,u,t,s,r=this,q=null,p=r.f,o=p?D.b6b:new A.hS(A.a([r.c,r.d],x.A)),n=r.e,m=n?0.18:0.34,l=A.c9(o,new B.dus(r),q),k=r.c,j=r.d,i=A.aH(d,C.c3,x.w).w,h=p?q:new A.hS(A.a([k,j],x.A)),g=x.p,f=A.a([],g)
 for(w=0;w<12;++w){v=C.n.F(w,4)
 u=n?0.06:0.08
 t=["\ud83d\udc95","\u2728","\ud83d\udc9c","\ud83c\udf38","\ud83d\udc96"][C.n.F(w,5)]
@@ -8248,7 +8248,7 @@ s=C.n.F(w,3)
 f.push(new A.kK(m+v*u,A.c(t,q,q,q,q,q,q,new A.I(!0,q,q,q,q,q,12+s*4,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q),q,q,q),q))}f=B.i4N(f)
 v=x.O
 u=A.ao(q,A.r(q,q,C.f,q,q,new A.q(q,q,q,q,q,new A.c_(C.A,0.5,C.x,q,0,A.a([C.bG.j(n?0.25:0.14),C.L],v),q,q),C.a6),q,200,q,q,q,q,q,200),q,q,q,-40,-80,q)
-return new A.an(C.a0,q,C.b_,C.t,A.a([l,new B.aXO(new B.dwu(k,j,p,i.a,h),f,q),u,A.ao(100,A.r(q,q,C.f,q,q,new A.q(q,q,q,q,q,new A.c_(C.A,0.5,C.x,q,0,A.a([C.os.j(n?0.2:0.1),C.L],v),q,q),C.a6),q,180,q,q,q,q,q,180),q,q,-60,q,q,q)],g),q)}}
+return new A.an(C.a0,q,C.b_,C.t,A.a([l,new B.aXP(new B.dwu(k,j,p,i.a,h),f,q),u,A.ao(100,A.r(q,q,C.f,q,q,new A.q(q,q,q,q,q,new A.c_(C.A,0.5,C.x,q,0,A.a([C.os.j(n?0.2:0.1),C.L],v),q,q),C.a6),q,180,q,q,q,q,q,180),q,q,-60,q,q,q)],g),q)}}
 B.dwu.prototype={
 vS(d){var w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=k.d
 if(j)w=0
@@ -8269,10 +8269,10 @@ m[13]=t*(0.35+n*p*0.6+v)
 m[12]=s*(0.5+o*p)-8
 d.d_b(r,l)}},
 ga_(d){return this.e}}
-B.aDp.prototype={
-S(){return new B.aDq()},
-cYl(d){return this.e.$1(d)}}
 B.aDq.prototype={
+S(){return new B.aDr()},
+cYl(d){return this.e.$1(d)}}
+B.aDr.prototype={
 afE(){var w=0,v=A.j(x.H),u=this,t,s,r
 var $async$afE=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:A.jM()
@@ -8291,11 +8291,11 @@ w=t.e
 v=t.r==null
 u=v?null:new B.dpv(this)
 return A.hde(v,t.c,s,w,u,this.gcaI())}}
-B.aEe.prototype={
+B.aEf.prototype={
 S(){var w=$.aA(),v=A.lV(0,null,null),u=x.m,t=A.a([],u),s=new WeakMap(),r=A.a([],x.dy)
 u=A.a([],u)
-return new B.aEf(new A.eC(!1,w),new A.aw(C.az,w),v,new A.ix(),t,new A.a6E(s),D.a8F,new B.aq5(D.UQ,w),new B.VY(r,C.M,w),u,D.Kc,new A.aw(C.az,w),new A.aw(C.az,w),C.h_)}}
-B.aEf.prototype={
+return new B.aEg(new A.eC(!1,w),new A.aw(C.az,w),v,new A.iw(),t,new A.a6F(s),D.a8F,new B.aq6(D.UQ,w),new B.VZ(r,C.M,w),u,D.Kc,new A.aw(C.az,w),new A.aw(C.az,w),C.h_)}}
+B.aEg.prototype={
 a_b(d,e,f){return this.c62(d,e,f)},
 c62(d,e,f){var w=0,v=A.j(x.H),u=this,t,s,r,q,p,o,n,m,l,k,j
 var $async$a_b=A.e(function(g,h){if(g===1)return A.f(h,v)
@@ -8345,7 +8345,7 @@ return w}catch(v){return!1}},
 bHz(){var w,v=this,u=v.c
 u.toString
 w=v.gcX()
-return B.a8d(v.a.e,u,w,v.gaZq())},
+return B.a8e(v.a.e,u,w,v.gaZq())},
 Ja(){var w=0,v=A.j(x.H),u,t=2,s=[],r=[],q=this,p,o,n,m,l,k
 var $async$Ja=A.e(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:k=q.gaZq()
@@ -8359,9 +8359,9 @@ B.Cz(q.gcX())}if(p==null||!q.gayj()||!q.gb8V()){w=1
 break}m=C.n.D(C.n.aq(o.by(p).a,1e6),0,30)
 if(m<=0){w=1
 break}w=3
-return A.b(B.Wd(q.gcX(),m),$async$Ja)
+return A.b(B.We(q.gcX(),m),$async$Ja)
 case 3:w=4
-return A.b(B.aqJ(q.gcX()),$async$Ja)
+return A.b(B.aqK(q.gcX()),$async$Ja)
 case 4:if(e||q.k3||q.c==null){w=1
 break}q.k3=!0
 t=5
@@ -8375,7 +8375,7 @@ w=k!=null?11:12
 break
 case 11:l=q.gcX()
 w=13
-return A.b(B.a8e(k,q.a.e,l,!1),$async$Ja)
+return A.b(B.a8f(k,q.a.e,l,!1),$async$Ja)
 case 13:case 12:r.push(7)
 w=6
 break
@@ -8496,7 +8496,7 @@ if(n===D.US){u=!0
 w=1
 break}if(n===D.UR){t.Gb()
 s=t.fy
-if(s.c)s.jx()
+if(s.c)s.jw()
 u=t.t5(f,"Perfect \u2014 filling it out now in my browser. Watch me live below \ud83d\udc40")
 w=1
 break}u=t.abS(D.dgb,f,n===D.a8G?y.O+s.y+"). Want me to try again?":"My live browser isn't available right now. Want me to try again in a moment?")
@@ -8556,7 +8556,7 @@ break
 case 14:w=J.aa(p)===0?21:22
 break
 case 21:w=23
-return A.b(B.atE(q.gcX()),$async$zy)
+return A.b(B.atF(q.gcX()),$async$zy)
 case 23:r=[1]
 w=10
 break
@@ -8572,7 +8572,7 @@ case 25:w=27
 return A.b(B.JV(q.gcX(),f),$async$zy)
 case 27:q.rx=a9
 w=28
-return A.b(B.atE(q.gcX()),$async$zy)
+return A.b(B.atF(q.gcX()),$async$zy)
 case 28:case 26:r.push(11)
 w=10
 break
@@ -8606,7 +8606,7 @@ r=t.a.r
 q=t.xr.a.a
 p=t.y1.a.a
 w=3
-return A.b(B.b1W(s,r.a,t.y2,q,p),$async$G9)
+return A.b(B.b1X(s,r.a,t.y2,q,p),$async$G9)
 case 3:case 1:return A.h(u,v)}})
 return A.i($async$G9,v)},
 wo(d,e){return this.bF2(d,e)},
@@ -8625,7 +8625,7 @@ case 5:a4+=a6.v(b0)+"\n"
 case 4:s=t.a
 r=s.d.w
 s=s.r
-s=B.a47(s.a,s.b)
+s=B.a48(s.a,s.b)
 q="=== NGMY APP KNOWLEDGE (use this \u2014 do not invent features) ===\nWHAT NGMY IS: NGMY stands for New Global Movement for Youth \u2014 multi-hub app by KB PABLO QR (Founder/CEO). Live site ngmy.org. Wallet balance in USD. Gmail login (@gmail.com), password 6+ chars, also Google/GitHub sign-in.\n\nBOTTOM NAV (7 tabs):\n1) Home \u2014 brand, Helper AI entry, loans, tech frames (Neural/Signal/Core/Vault Channel games).\n2) Tool Hub \u2014 Business Card Creator, Menu Studio (+ Bio Studio), Business Essentials.\n3) Slides \u2014 presentations + Marriage/Hati documents.\n4) NGMY Hub (center) \u2014 Civic Registry, NGMY Store, Help Center, Document Scanner; center star may open App Builder when enabled.\n5) Advisors \u2014 AI advisor chat (this hub).\n6) Creator Hub \u2014 Doc Share, Quote Calc, QR Generator, Play Zone, Kiswahili School, Recorder, Video Studio, Phone Unlock.\n7) Profile \u2014 theme, logout, legal, Worksheets (Projects / Cashier IOUs / Family Tree).\n\nMENU STUDIO (Tool Hub \u2192 Menu Studio):\n- Menus tab: design restaurant/business menus, publish public link https://ngmy.org/?m={slug}\n- First menu free; more menus need Menu Studio subscription (paywall shows price).\n- Bios tab (same studio): link-in-bio pages, publish https://ngmy.org/?b={slug}\n- First Bio free with starter template; more Bios/templates need Bio Studio subscription.\n- Extra Bio photo/header changes may need a photo pack after free changes.\n- Local Menu / Local Bio: Home Essentials hub \u2192 device-local publish at /local-menu/ and /local-bio/\n\nBUSINESS CARD: Tool Hub \u2192 create/edit/download. Paid unlock for edit+download window (paywall).\n\nSLIDES: Slides tab. Free blank + some class templates/designs. Slides Pro unlocks more. Marriage documents are a separate short session unlock.\n\nADVISORS: 10 free minutes, then Advisors subscription for unlimited chat (admins unlimited). ADVISOR BROWSER: the live browser is free for 10 minutes, then $5.99 buys 2 hours (Stripe or Cash App with a screenshot approved by an admin) to use within a week; it only counts while the browser is open.\n\nCIVIC REGISTRY (NGMY Hub): community ID, PIN gate, enrollment, registrars (AR), civic registrar roles. Guest enroll can use ?civic=enroll. Georgia stays free. Every other state gets a 2-month free Civic Registry trial for Authorized Registrars, then $50/mo State Registrar sponsorship starting month 3.\n\nVAULT GAMES (Home \u2192 Vault Channel): arcade games. Need an active Growth Income investment for full access; otherwise one free play total. Free trial does not unlock games.\n\nGROWTH INCOME / INVEST: purchase a plan, daily clock-in for ROI over work days; min withdraw typically $10. Plans are $5, $20, $30, $50 and $100 (the most expensive is $100). Plan availability is admin-controlled.\n\nCREATOR TOOLS:\n- Doc Share \u2014 share docs; free individual creations then paid / org license.\n- QR Generator \u2014 free saves then paid access window.\n- Transfer \u2014 receive free; limited free sends then monthly unlock.\n- Kiswahili School \u2014 Basics free; other levels one-time unlock.\n- Document Scanner \u2014 trial then monthly.\n- Message Translator \u2014 paid unlimited.\n- Phone Unlock \u2014 short access window.\n- Video Studio / Recorder / Play Zone \u2014 Creator Hub tools.\n- Worksheets \u2192 Cashier (IOUs/receipts), Family Tree (create/photos may be paid).\n- Invoices \u2014 free standard tier with limited free premium saves; paid templates via paywall.\n- App Builder \u2014 Hub center (if enabled); cloud + Bolt AI may be paid.\n- Music Studio \u2014 AI songs may cost wallet credits when enabled.\n\nSTORE / JOBS / LOANS / HELP: Store in NGMY Hub; loans from Home; jobs/helpers need approval; Help Center + NGMY Helper AI for support.\n\nGUEST LINKS (no full login): /bio/, /local-bio/, /menu/, /local-menu/, /invoice/, /app/{slug}.\n\nHOW TO HELP MEMBERS: Give clear tap-by-tap steps. Stay in character. If unsure of a live price, send them to the feature paywall rather than guessing.\n\n"+(B.hXg(r,s)+"\n")
 if(r&&s)s=q+'\nCIVIC REGISTRY PROMO TALKING POINTS (for Boss video scripts \u2014 Mariam & Suzana):\n- WHAT IT IS: NGMY Civic Registry = community digital membership across US states \u2014 not a government ID, but OUR system for Congolese/African diaspora families to stay organized, counted, and helped together in America.\n- WHY IT MATTERS: scattered families, no central record, hard to coordinate help, contributions, or know who is in the community \u2014 Civic Registry fixes that with dignity.\n- KEY FEATURES TO MENTION IN VIDEOS: enroll members, state-based community, Authorized Registrars, help-mode contributions (community gives together), claims/support, family size on record, searchable roster, PIN-protected state cases, nationwide unity.\n- EMOTIONAL ANGLES THAT GO VIRAL: "finally we have our own system", mama counting her children, church/community leader enrolling families, young diaspora kid explaining app to parents, before/after chaos vs organized community, pride in African identity + practical American life.\n- CTA EXAMPLES: download NGMY at ngmy.org, open NGMY Hub \u2192 Civic Registry, enroll your family, tell your state registrar, join the next help round.\n- TONE: proud, warm, real \u2014 Congolese/Swahili/English as Boss prefers. Never sound like a scammy MLM ad.\n\n=== OWNER-ONLY DEEP PRODUCT KNOWLEDGE (Boss + personal helpers) ===\nYou are a powerful NGMY product expert for the Boss. Explain HOW things work end-to-end.\n\nMENU STUDIO INTERNALS:\n- Library holds Menus + Bios. Publish writes to cloud registry; guest Flutter apps serve /bio and /menu.\n- Free menu: sticky first freeMenuId. Free Bio: oldest Bio + gold_curved template; photo change quotas.\n- Stripe: menu_studio (monthly), bio_studio (monthly), bio_photo_pack (2 changes).\n- Local paths use local registries and /local-bio /local-menu guest apps.\n- Bio guest load: HTML "Loading NGMY" splash held until bio surface ready (no second "Opening bio\u2026" Flutter loader).\n\nSLIDES / MARRIAGE:\n- Slides Pro = monthly Stripe slides_studio.\n- Marriage/Hati = marriageDocument Stripe \u2014 short 4-hour session.\n\nFREEMIUM QUICK MAP (exact Stripe $ below):\n- Menu: 1 free \u2192 Menu Studio sub\n- Bio: 1 free starter \u2192 Bio Studio; photo packs after free changes\n- QR: 2 free saves \u2192 QR Generator\n- Transfer: 2 free sends \u2192 Device Transfer\n- Invoices: invoiceFreeCount free premium path \u2192 Invoice product\n- Advisors: advisorFreeMinutes free \u2192 Advisors product\n- Kiswahili: basics free \u2192 per-level lifetime\n- Vault: 1 free play without investment\n- Doc Share: config free individual count; org license Stripe; individual wallet fee may exist\n- State Registrar: Georgia always free; other states 2 months free, then $50/mo first AR starting month 3\n- Scanner / Translator / Phone Unlock / Business Card / Family Tree / Slides: see Stripe catalog\n\nWALLET vs STRIPE:\n- Many features use Stripe Payment Links (ngmy.org success ?ngmy_pay_ok=1&ngmy_pay={slug}).\n- Some wallet fees (invoice tiers, family tree create/photo, App Studio cloud, Bolt AI, Music song, repair estimates, legacy advisor passes) are admin-configurable on AppConfig \u2014 say "admin may override wallet fee" when relevant.\n- Admins bypass paywalls. Provisional unlock ~60 min after checkout redirect while webhook confirms.\n\nINVESTMENT PLANS:\n- Prices commonly $5\u2013$1000 bands (Starter\u2192Diamond naming). Daily ROI ~2.86%, 261 clock-in work days.\n- Free trial (admin-granted) gives daily bonus / short clock-in; does NOT unlock Vault games.\n\nROLES:\n- App Admin (Boss): hardcoded admin emails; isAdmin; full bypass + management.\n- Crowns: king/queen cosmetic + rewards.\n- Civic: Authorized Registrar (max 5/state), Authorized Registrars set their own state\'s PIN.\n- Store sell grant: canSellOnStore. Workers/helpers: approval flags.\n\nHUBS RECAP FOR DEEP ANSWERS:\n- Business Essentials + Home Essentials: notes, contacts, meds, site map, tasks, hotlines, learn english (dictionary and pronunciation), bible dictionary, alarms, local menu/bio.\n- Helper AI / Help Topics: separate from Advisors; Helper can use live DB dumps. You (Advisors) use THIS knowledge block.\n- Communicate pass: Stripe advisors preferred; wallet legacy passes may still exist.\n\nWHEN BOSS CHANGES THE APP: Trust the LIVE STRIPE CATALOG section for prices. If he describes a change he just shipped, acknowledge it and answer with the new behavior he stated.\n\n'+(B.hXf()+"\n")
 else s=r?q+"BOSS NOTE: For the deepest subscription / pricing / internal catalog, chat Mariam Dusabe or Suzana Vanessa (first row personal helpers). You may still help with normal how-to using the knowledge above.\n":q
@@ -8637,20 +8637,20 @@ a4=C.a.i(p).length!==0?s+(p+"\n"):s
 o=B.iv0(t.rx,t.gcX(),t.gwl())
 if(o.length!==0)a4+=o+"\n"
 s=t.a.r
-if(!B.aS4(s.a,s.b)){s=t.a
+if(!B.aS5(s.a,s.b)){s=t.a
 if(s.d.w){s=s.r
-s=B.a47(s.a,s.b)}else s=!1}else s=!0
+s=B.a48(s.a,s.b)}else s=!1}else s=!0
 w=s?7:8
 break
 case 7:w=9
-return A.b(B.b1w(t.gcX(),t.a.r.a),$async$wo)
+return A.b(B.b1x(t.gcX(),t.a.r.a),$async$wo)
 case 9:n=b0
 if(C.a.i(n).length!==0)a4+=n+"\n"
 case 8:s=t.a.r
-if(B.aS4(s.a,s.b)&&B.hly(a7))a4+='QUOTE OF THE DAY / MOTIVATION NOW: Give ONE original quote (1\u20133 short lines) in this reply. If you know what they are working on, make the quote about THAT grind \u2014 keep them going with real words, not a generic "don\'t give up". Fresh original quote \u2014 never copy famous quotes. Optional one short human line around it.\n\n'
+if(B.aS5(s.a,s.b)&&B.hly(a7))a4+='QUOTE OF THE DAY / MOTIVATION NOW: Give ONE original quote (1\u20133 short lines) in this reply. If you know what they are working on, make the quote about THAT grind \u2014 keep them going with real words, not a generic "don\'t give up". Fresh original quote \u2014 never copy famous quotes. Optional one short human line around it.\n\n'
 s=t.a
 if(s.d.w){s=s.r
-s=B.a47(s.a,s.b)&&B.hlx(a7)}else s=!1
+s=B.a48(s.a,s.b)&&B.hlx(a7)}else s=!1
 if(s)a4+='VIDEO SCRIPT / CONTENT GENIUS MODE NOW:\n- Match his language (Swahili \u2194 Swahili, English \u2194 English).\n- He is promoting NGMY + Civic Registry for Congolese / African / diaspora communities in America.\n- Deliver ONE strong "video of the day" with numbered steps: HOOK \u2192 SETUP \u2192 BODY (3\u20135 beats with exact lines) \u2192 CTA \u2192 CAPTION + hashtags. Add 2 alternate hooks.\n- Make it interesting, shareable, and human \u2014 community pride, family, identity, practical help. Not a boring ad.\n- Be specific enough that he can film today. No asterisks.\n\n'
 w=B.mO(t.a.r.w)==="mshauri"?10:11
 break
@@ -8659,7 +8659,7 @@ s=t.gcX()
 r=t.a
 q=r.r
 w=12
-return A.b(B.SX(r.e,s,q.a,m,a7),$async$wo)
+return A.b(B.SY(r.e,s,q.a,m,a7),$async$wo)
 case 12:l=b0
 q=B.itr(t.a.e,a8,l,m)
 k=a7.toLowerCase()
@@ -8685,7 +8685,7 @@ else e=f.length!==0?f:"their opponent"
 if(f.length===0)d="(no phone/email yet \u2014 user may add one in Debate mode)"
 else d=B.hki(f)?"iMessage email/Apple ID: "+f:"Phone: "+f
 r=r?g:'(not set \u2014 say "opponent" or ask user)'
-h=a4+("LIVE DEBATE TARGET (authoritative \u2014 use THIS on every reply; user may have changed the name since earlier messages):\n- Opponent name RIGHT NOW: "+r+"\n- Send channel: "+B.aiT(h)+"\n- "+d+"\nRULES: If the name above differs from names in older chat messages, the name above wins. Address "+e+" in replies meant to be sent via "+B.aiT(h)+". Do not keep using a previous opponent name.\n\n")
+h=a4+("LIVE DEBATE TARGET (authoritative \u2014 use THIS on every reply; user may have changed the name since earlier messages):\n- Opponent name RIGHT NOW: "+r+"\n- Send channel: "+B.aiU(h)+"\n- "+d+"\nRULES: If the name above differs from names in older chat messages, the name above wins. Address "+e+" in replies meant to be sent via "+B.aiU(h)+". Do not keep using a previous opponent name.\n\n")
 if(t.bC){a4=C.a.i(s.a.a)
 s=C.a.i(a7).length!==0?a7:null
 e=C.a.i(a4)
@@ -8696,7 +8696,7 @@ a4=h+("DEBATE \u2014 generate ONE sharp question the user can send to "+e+k+". I
 s=t.y2
 e=C.a.i(a4)
 e=e.length!==0?e:"the person they are debating"
-a4=h+("DEBATE \u2014 OPPONENT MESSAGE pasted from "+e+" ("+B.aiT(s)+'):\n"'+a7+'"\n\nWrite a strong Christian apologetic reply they can send back. Counter their specific points. Same beliefs as Bible Study Teacher. Text-message length unless more detail is needed.\n\n')}else a4=h
+a4=h+("DEBATE \u2014 OPPONENT MESSAGE pasted from "+e+" ("+B.aiU(s)+'):\n"'+a7+'"\n\nWrite a strong Christian apologetic reply they can send back. Counter their specific points. Same beliefs as Bible Study Teacher. Text-message length unless more detail is needed.\n\n')}else a4=h
 a4+=B.hHN(a7)+"\n"}if(B.rA(t.a.r.w))a4+=B.hJV(t.x2,a7)+"\n"
 a4+="WEB & LINKS \u2014 You are "+t.a.r.b+' on NGMY Advisors. When they ask you to open a website, look something up online,\nshop, read news, or use any web app, reply like a human first, then append:\n\n[[NGMY_PHONE_ACTIONS]]\n[{"type":"open_url","url":"https://example.com","label":"Short status like Viewing account area"}]\n[[/NGMY_PHONE_ACTIONS]]\n\nUse a real https URL. Optional "label" is shown under Browser in chat (keep it short).\nFor directions use maps; for places inside the NGMY app use open_tool (see NGMY APP GUIDE) \u2014 same JSON block.\nThe site opens ONLY inside the small Browser port above the chat box (never the whole app). Drive that port with:\n\n[[NGMY_BROWSER_CMD]]\n[{"op":"click_text","text":"Demo"}]\n[[/NGMY_BROWSER_CMD]]\n\nOps: navigate (url, optional label), back, forward, click_text, click_selector.\nUse navigate to open/change pages; click_text when they say tap Demo or Sign in.\nDo NOT spam reload or say you are "refreshing" \u2014 never reload the same page twice.\nIf the mini browser already has the site, tell the user what to tap next instead of reopening it.\nNEVER PRETEND TO BROWSE: In normal chat you are NOT using a browser. Never say you are "loading", "searching",\n"displaying", "opening" or "showing" anything on a website, and never say "you should see it in the browser" \u2014\nonly the app\'s live Browser does that, and it reports its own progress. If they want something done on a website,\nask them to say the full task in one message (e.g. "search McDonald\'s jobs in Macon on mcdonalds.com").\nHONESTY: You never type passwords, sign in, pay, or place trades \u2014 the user does those in the Browser window.\nNever claim "logged in", "placed the trades", "bought it" or "done" for actions you did not see happen.\n\nMESSAGE REACTIONS \u2014 React to THEIR last message like a real person (not every text). When they share good news, say something sweet,\nagree to a plan, thank you, or deserve encouragement, append ONE emoji reaction on their message:\n\n[[NGMY_REACT_USER]]\ud83d\udc4d[[/NGMY_REACT_USER]]\n\nPick the emoji that FITS the message: \ud83d\udc4d agreeing/plans/ok, \ud83d\ude02 jokes, \ud83d\ude2e surprises, \ud83d\ude22 sad news, \ud83d\ude4f thanks or prayer, \ud83c\udf89 wins and celebrations, \ud83d\udd25 hype, \ud83d\udcaf facts, \u2764\ufe0f ONLY for real affection. Omit the block on bland or professional-only messages.\nDo not write "I reacted with\u2026" \u2014 use the tag silently.\n\nCHOICES AS BUTTONS \u2014 Whenever you ask them to pick something that has clear choices (a job position, a shift, a size,\na day, a plan, yes/no), put the choices at the very end so the app shows them as buttons they can tap:\n[[NGMY_OPTIONS]]Cashier|Crew Member|Shift Manager|Not sure[[/NGMY_OPTIONS]]\n2\u20136 short choices (a few words each), the real ones for that place when you know them, plus "Other" or "Not sure" when it helps.\nStill ask the question in words \u2014 the buttons are extra. No buttons for open questions like their name.\nWhenever they could answer by tapping, give buttons \u2014 confirming a city you already know ("Macon, GA|Somewhere else"),\na number or email on file ("Use 478-555-1234|Use a different number"), a role, a day, yes/no.\nWhen you need several details, ask for ALL of them in ONE message, each on its own line starting with "\u2022 "\n(e.g. "\u2022 Legal name (first and last):") \u2014 never one at a time, and never ask for anything they already told you.\n\n'
 a0=B.ipE()
@@ -8719,13 +8719,13 @@ ci4(d){var w=0,v=A.j(x.H),u=this
 var $async$ah3=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:u.l(new B.dv0(u,d))
 w=2
-return A.b(B.b4P(u.gcX(),u.a.r.a,u.x2),$async$ah3)
+return A.b(B.b4Q(u.gcX(),u.a.r.a,u.x2),$async$ah3)
 case 2:return A.h(null,v)}})
 return A.i($async$ah3,v)},
 a1(){var w,v,u,t=this
 t.a3()
 $.aV.bu$.push(t)
-B.b4g(t.gcX()).bD(new B.dwp(t),x.H)
+B.b4h(t.gcX()).bD(new B.dwp(t),x.H)
 w=t.gcX()
 v=t.a
 u=v.d
@@ -8760,7 +8760,7 @@ case 8:o=b5
 w=9
 return A.b(B.Ai(r.a.r.a),$async$uS)
 case 9:n=b5
-m=B.Wx(o,16)
+m=B.Wy(o,16)
 a5=r.a.r
 a6=r.gcX()
 a7=r.a.d.w
@@ -8898,15 +8898,15 @@ case 6:s=t.a.r
 r=t.gcX()
 d=e
 w=8
-return A.b(B.a8L(t.a.r.c,r,q,s.a),$async$tj)
+return A.b(B.a8M(t.a.r.c,r,q,s.a),$async$tj)
 case 8:d.a=a1
 case 7:w=9
-return A.b(B.WA(t.gcX()),$async$tj)
+return A.b(B.WB(t.gcX()),$async$tj)
 case 9:o=a1
 w=B.mO(t.a.r.w)==="translator"?10:11
 break
 case 10:w=12
-return A.b(B.b53(t.gcX(),t.a.r.a),$async$tj)
+return A.b(B.b54(t.gcX(),t.a.r.a),$async$tj)
 case 12:n=a1
 if(n!=null){s=J.a2(n)
 r=s.h(n,"native")
@@ -8991,7 +8991,7 @@ o=t.gcX()
 s=t.a.r
 p=t.R8
 w=4
-return A.b(B.aun(o,s.a,t.RG,p),$async$KD)
+return A.b(B.auo(o,s.a,t.RG,p),$async$KD)
 case 4:if(t.c!=null)t.l(new B.dv5())
 case 1:return A.h(u,v)}})
 return A.i($async$KD,v)},
@@ -9003,7 +9003,7 @@ break}s=C.n.aq(new A.Y(Date.now(),0,!1).by(q).a,1e6)
 if(s<=0){w=1
 break}r=s>10?10:s
 w=3
-return A.b(B.b1N(t.gcX(),r),$async$Jr)
+return A.b(B.b1O(t.gcX(),r),$async$Jr)
 case 3:t.ok=new A.Y(Date.now(),0,!1)
 case 1:return A.h(u,v)}})
 return A.i($async$Jr,v)},
@@ -9043,7 +9043,7 @@ if(w!=null)w.a5(0)
 this.aK=null;++this.aO},
 cxr(){var w=this
 w.atW()
-if(!B.a4h(w.a.r.w)||!w.b6j())return
+if(!B.a4i(w.a.r.w)||!w.b6j())return
 new B.dvG(w,w.aO).$0()},
 a18(d){return this.cfI(d)},
 cfI(d){var w=0,v=A.j(x.H),u,t=this,s,r
@@ -9052,7 +9052,7 @@ for(;;)switch(w){case 0:r=C.a.i(d)
 if(r.length===0){w=1
 break}s=t.a.r
 w=3
-return A.b(A.aiG(s.b,r,s.a),$async$a18)
+return A.b(A.aiH(s.b,r,s.a),$async$a18)
 case 3:case 1:return A.h(u,v)}})
 return A.i($async$a18,v)},
 Bp(d,e){return this.bUj(d,e)},
@@ -9077,7 +9077,7 @@ return A.b(B.Ai(r.a.r.a),$async$Bp)
 case 9:n=b1
 if(!B.fQV(n,r.gcX())){w=1
 break}if(r.x||r.c==null||a8!==r.aO){w=1
-break}m=B.Wx(o,40)
+break}m=B.Wy(o,40)
 d=r.a.r
 l=d.c!=="male"
 a0=a9===1
@@ -9093,7 +9093,7 @@ a5=d.IB(o,a4,a2,a3,n,r.RG,a5)
 d=J.aa(m)!==0?A.v(m)+"\n":""
 i=a5+"\n"+d+A.v(k)+" Their last message was sexual \u2014 you are still in that vibe, not restarting a normal-day topic.\n"+A.v(j)+"\nOUTPUT RULES: Reply with EXACTLY one short human text message. No asterisks, no little stars. No numbering, no quotes, no labels. Stay as "+r.a.r.b+"."
 w=10
-return A.b(T.aiH(p,i),$async$Bp)
+return A.b(T.aiI(p,i),$async$Bp)
 case 10:h=b1
 if(r.c==null||a8!==r.aO||r.x){w=1
 break}if(e.length!==0&&J.t(C.d.gak(e),"role")==="user"){w=1
@@ -9138,17 +9138,17 @@ break}w=3
 return A.b(A.lU(t.gcX(),C.xH),$async$K2)
 case 3:if(e){u=!0
 w=1
-break}if(E.OL(t.a.e,t.gcX())){u=!0
+break}if(E.OM(t.a.e,t.gcX())){u=!0
 w=1
 break}w=4
 return A.b(t.Jr(),$async$K2)
 case 4:w=5
-return A.b(B.WA(t.gcX()),$async$K2)
+return A.b(B.WB(t.gcX()),$async$K2)
 case 5:t.p1=e
 s=t.gcX()
 r=t.a
 w=6
-return A.b(B.b1D(s,r.e,r.d.w),$async$K2)
+return A.b(B.b1E(s,r.e,r.d.w),$async$K2)
 case 6:if(!e){u=!0
 w=1
 break}s=t.c
@@ -9158,7 +9158,7 @@ q=r.d
 p=r.e
 o=r.z
 if(o==null)o=new B.duN()
-u=B.OK(p,s,o,r.Q,r.as,"NGMY Advisors",q)
+u=B.OL(p,s,o,r.Q,r.as,"NGMY Advisors",q)
 w=1
 break
 case 1:return A.h(u,v)}})
@@ -9170,7 +9170,7 @@ w=1
 break}s=t.z
 if(s!=null&&new A.Y(Date.now(),0,!1).by(s).a<3e8){u=!0
 w=1
-break}if(E.OL(t.a.e,t.gcX())){t.z=new A.Y(Date.now(),0,!1)
+break}if(E.OM(t.a.e,t.gcX())){t.z=new A.Y(Date.now(),0,!1)
 u=!0
 w=1
 break}w=3
@@ -9248,10 +9248,10 @@ w=B.bGE(u)
 v=t?"Topic: African culture/country/history ONLY. ":"Match their topic (love, life, faith, Bible, anything they asked). "
 return"POEM DELIVERY \u2014 MANDATORY HUMAN VOICE: They asked for a POEM. Your reply must BE the FULL original poem (one line per row). "+w+" "+v+'SOUND 100% HUMAN (critical \u2014 do NOT sound like ChatGPT romance):\n- Write like a real person who lived it: specific moments, messy feelings, everyday details \u2014 not polished Hallmark.\n- Prefer concrete images (late texts, cold hands, mama\'s kitchen, bus ride, accent, rain on tin roof) over abstract "souls", "destiny", "sacred promise", "fragile hearts".\n- Rhyme should feel natural when spoken. NEVER force a weird word just to rhyme (e.g. "never to transcend"). If a rhyme sounds fake, change the line.\n- Mix line lengths a little. Spoken-word cadence > perfect textbook AABB couplets every time.\n- BAN these AI clich\xe9s and near-twins: sunrise breaking through the night; bridge where two souls meet; steady anchor in the storm; bitter moments turn sweet; souls aflame / igniting passion; treasure pure and true; quiet comfort when our spirits blend; fragile hearts so warm; "My dearest [Name], every beat for you".\n- Do NOT end with a formula name-drop like a greeting card. If you use their name, weave it naturally once mid-poem or skip it \u2014 never as a polished last-line stamp.\n- Never copy famous poems, songs, slam pieces, or anything they paste. Zero plagiarism \u2014 fresh original wording only.\n- No "as an AI", no explaining the poem, no title unless they ask. Just the poem lines.\nAt most ONE short intro line \u2014 then ALL poem lines. Never stop at "okay", "for you", or "one sec". No asterisks:'}w=r.a
 if(w.d.w){w=w.r
-w=B.a47(w.a,w.b)&&B.hlx(u)}else w=!1
+w=B.a48(w.a,w.b)&&B.hlx(u)}else w=!1
 if(w)return"VIDEO SCRIPT DELIVERY \u2014 MANDATORY: "+(B.hK3(u)?"Reply fully in Swahili. ":"Reply in the same language he used. ")+'Give ONE "video of the day" with numbered steps: HOOK (exact words) \u2192 SETUP \u2192 BODY beats (exact lines) \u2192 CTA (NGMY / Civic Registry) \u2192 CAPTION + hashtags. Plus 2 alternate hooks. Promote Civic Registry for Congolese/African diaspora \u2014 human, proud, viral. Specific enough to film today. Legal and kind. No asterisks:'
 w=r.a.r
-if(B.aS4(w.a,w.b)&&B.hly(u))return"QUOTE DELIVERY \u2014 MANDATORY: They asked for today's quote / motivation. Give ONE original quote (1\u20133 short lines) about what they are working on if you know it. Keep them going \u2014 specific, human, not a generic \"don't give up\". No asterisks:"
+if(B.aS5(w.a,w.b)&&B.hly(u))return"QUOTE DELIVERY \u2014 MANDATORY: They asked for today's quote / motivation. Give ONE original quote (1\u20133 short lines) about what they are working on if you know it. Keep them going \u2014 specific, human, not a generic \"don't give up\". No asterisks:"
 s=B.hK5(u)
 if(B.mO(r.a.r.w)==="romantic"){if(s)return"Reply as "+r.a.r.b+" only \u2014 they asked for MORE / detail / a fuller answer. Write a real paragraph (or two if needed) that opens up and explains / expresses / tells the story. Emojis: light \u2014 love emojis only if the moment is affectionate; otherwise few or none. No asterisks, no little stars. Match mood (normal vs freaky). Go long because they asked:"
 return"Reply as "+r.a.r.b+' only \u2014 real phone TEXTING. HARD LENGTH RULE: 1 short sentence default (2 max). Never 2 paragraphs for a casual hello. If they wrote a short hello, reply short and warm \u2014 greet back once like a real person. If they asked a question or already chatting, answer directly \u2014 do NOT start with Hey/Hi/Hello again. NEVER say "hey you" or "hey yourself" (sounds rude/robotic). Do NOT pile miss-you + sleep questions + day plans into one message. EMOJIS: mostly none on normal chat; love emojis \u2764\ufe0f\ud83d\udc95 on love/miss-you/romantic lines; laugh/smile only if funny. No emoji spam. No asterisks, no little stars (\u2605 \u2728 *actions*). Match THIS message mood: normal \u2192 normal (no sexual talk); freaky \u2192 freaky with real body words. Follow subject changes smoothly. One short text bubble:'}if(s)return"Reply as "+r.a.r.b+" \u2014 they want more detail. Give a clear fuller answer (a paragraph is fine). Emojis sparingly. No asterisks or little stars:"
@@ -9296,7 +9296,7 @@ case 4:w=6
 return A.b(B.zo(d,e+"\nPOEM LINES ONLY \u2014 minimum 8 rhyming lines, one per row. Start with line 1 now:",G.tc,C.hR),$async$PW)
 case 6:r=h
 q=t.IZ(r.b,f)
-case 5:u=new A.aIq(q,r.a)
+case 5:u=new A.aIr(q,r.a)
 w=1
 break
 case 1:return A.h(u,v)}})
@@ -9331,7 +9331,7 @@ k=r.IZ(A.v(a5==null?"":a5),b0)
 j=J.z(J.t(l,"ready"),!0)
 a5=J.z(J.t(l,"web"),!1)
 a6=!0
-if(!j)if(J.iU(k).length!==0)a6=!J.er(k,"?")&&!J.er(k,"\u2022")&&!J.er(k,":")
+if(!j)if(J.iT(k).length!==0)a6=!J.er(k,"?")&&!J.er(k,"\u2022")&&!J.er(k,":")
 a0=J.t(l,"task")
 a0=C.a.i(A.v(a0==null?"":a0))
 a1=J.t(l,"url")
@@ -9342,7 +9342,7 @@ a2=J.aJ(a2.b(J.t(l,"options"))?a2.a(J.t(l,"options")):C.bK)
 while(a2.A()){h=a2.gN(a2)
 if(C.a.i(A.v(h)).length!==0&&C.a.i(A.v(h)).length<=48)J.bR(i,C.a.i(A.v(h)))}i=i
 i=A.cF(i,0,A.ds(8,"count",x.S),A.U(i).c).d1(0)
-u=new A.aIR([k,i,a6,a0,a1,!a5])
+u=new A.aIS([k,i,a6,a0,a1,!a5])
 w=1
 break
 t=2
@@ -9358,7 +9358,7 @@ a4=!0
 if(!f)if(B.hjN(b0,"",!1)==null){i=A.af(y.R,!1,!1,!1,!1)
 i=i.b.test(b0)
 a4=i}e=a4
-i=e?new A.aIR(["",C.M,!0,b0,"",!0]):null
+i=e?new A.aIS(["",C.M,!0,b0,"",!0]):null
 u=i
 w=1
 break
@@ -9395,7 +9395,7 @@ case 7:w=9
 return A.b(B.zo(d,f+"\nCRITICAL \u2014 YOU DID NOT WRITE THE POEM YET. Your reply must be the COMPLETE rhyming spoken-word poem. "+B.bGE(g)+' Minimum 8 lines unless they asked shorter. One line per row. Do not say "okay", "for you", or "one sec" without delivering every line:',G.tc,C.hR),$async$F4)
 case 9:s=i
 r=t.IZ(s.b,g)
-case 8:u=new A.aIq(r,s.a)
+case 8:u=new A.aIr(r,s.a)
 w=1
 break
 case 1:return A.h(u,v)}})
@@ -9405,7 +9405,7 @@ bVx(d,e,f,g){return this.PX(d,e,f,g,!1)},
 bVy(d,e,a0,a1,a2){var w=0,v=A.j(x.N),u,t=2,s=[],r=this,q,p,o,n,m,l,k,j,i,h,g,f
 var $async$PX=A.e(function(a3,a4){if(a3===1){s.push(a4)
 w=t}for(;;)switch(w){case 0:t=4
-q=B.Wx(e,12)
+q=B.Wy(e,12)
 w=7
 return A.b(r.wo(a0,e),$async$PX)
 case 7:p=a4
@@ -9543,7 +9543,7 @@ q=t.a.r
 p=r.h(0,"text")
 if(p==null)p=""
 w=3
-return A.b(B.b1C(s,q.a,e,"ai",p),$async$aiJ)
+return A.b(B.b1D(s,q.a,e,"ai",p),$async$aiJ)
 case 3:case 1:return A.h(u,v)}})
 return A.i($async$aiJ,v)},
 gatD(){return"ngmy_advisor_browser_closed_"+this.gcX().toLowerCase()+"_"+this.a.r.a},
@@ -9663,7 +9663,7 @@ break
 case 9:w=s!=="open_tool"?13:14
 break
 case 13:w=15
-return A.b(A.aT4(d,m),$async$LB)
+return A.b(A.aT5(d,m),$async$LB)
 case 15:if(!f||t.c==null){w=1
 break}case 14:m=t.c
 m.toString
@@ -9725,7 +9725,7 @@ break}if(k!==D.UR){u=!1
 w=1
 break}t.Gb()
 r=t.fy
-if(r.c)r.jx()
+if(r.c)r.jw()
 w=9
 return A.b(t.t5(e,"On it! I'm doing that now in my browser \u2014 watch my screen below."),$async$Gm)
 case 9:u=!0
@@ -9910,7 +9910,7 @@ case 4:o=f
 s=t.c
 if(s==null){w=1
 break}r=o==null
-n=r?"Could not open "+B.aiT(t.y2)+".":o
+n=r?"Could not open "+B.aiU(t.y2)+".":o
 m=!r&&!C.a.q(n.toLowerCase(),"could not")&&!C.a.q(n.toLowerCase(),"add opponent")
 s=s.L(x.q).f
 r=A.c(n,null,null,null,null,null,null,null,null,null,null)
@@ -9973,11 +9973,11 @@ if(q.c!=null)q.l(new B.dvL(q,g))
 q.BH()
 q.csq(g,n)
 new B.dvM(q,m,h,k,g).$0()
-B.b1G(q.gcX(),q.a.r.a,n)
+B.b1H(q.gcX(),q.a.r.a,n)
 e=q.a.r
-if(!B.aS4(e.a,e.b)){i=q.a
+if(!B.aS5(e.a,e.b)){i=q.a
 if(i.d.w){i=i.r
-i=B.a47(i.a,i.b)}else i=!1}if(i)B.b1x(q.gcX(),q.a.r.a,n)
+i=B.a48(i.a,i.b)}else i=!1}if(i)B.b1y(q.gcX(),q.a.r.a,n)
 d=A.J(["text",l?h:n],o,o)
 if(g.h(0,"replyTo")!=null){o=g.h(0,"replyTo")
 o.toString
@@ -10042,7 +10042,7 @@ case 3:k=n1
 w=J.aa(k)===0?4:5
 break
 case 4:w=6
-return A.b(q.t5(n,B.aiQ("",null)),$async$ej)
+return A.b(q.t5(n,B.aiR("",null)),$async$ej)
 case 6:m=n1
 w=1
 break
@@ -10067,14 +10067,14 @@ g=B.hkc(l7.d.w,j8.a,j8.b,j8.w)
 w=g?16:18
 break
 case 16:w=19
-return A.b(B.aS3("relTouch",q.a.r.a),$async$ej)
+return A.b(B.aS4("relTouch",q.a.r.a),$async$ej)
 case 19:f=n1
 l7=!1
 if(J.aa(l8)!==0)if(f.a!=="dating_you")if(f.a!=="unknown"){l7=A.af("\\b(be my (girl ?friend|boy ?friend|partner|wife|husband|bae|woman|man)|will you (be mine|date me|go out with me|marry me)|(can|could|should|shall) we (date|be together|be a couple|go out)|date me|go out with me|let'?s (date|be together|be a couple)|i want (to date you|you to be mine|us to be together)|be in a relationship with me|be my lover)\\b",!1,!1,!1,!1)
 l7=l7.b.test(l8)}w=l7?20:22
 break
 case 20:w=23
-return A.b(B.aS3("relStart",q.a.r.a),$async$ej)
+return A.b(B.aS4("relStart",q.a.r.a),$async$ej)
 case 23:f=n1
 q.fr=B.hHx("ask",f)
 w=21
@@ -10084,29 +10084,29 @@ if(J.aa(l8)!==0)if(f.a==="dating_you"){l7=A.af("\\b(break ?up|we'?re (done|over|
 l7=l7.b.test(l8)}w=l7?24:25
 break
 case 24:w=26
-return A.b(B.aS3("relEnd",q.a.r.a),$async$ej)
+return A.b(B.aS4("relEnd",q.a.r.a),$async$ej)
 case 26:f=n1
 q.fr=B.hHx("end",f)
 case 25:case 21:w=f.a!=="unknown"?27:28
 break
 case 27:q.dy=f
 w=29
-return A.b(B.a8K(q.a.r.a,null),$async$ej)
+return A.b(B.a8L(q.a.r.a,null),$async$ej)
 case 29:w=f.a==="dating_you"?30:32
 break
 case 30:w=33
-return A.b(B.Wy(q.a.r.a,q.gcX(),"","exclusive"),$async$ej)
+return A.b(B.Wz(q.a.r.a,q.gcX(),"","exclusive"),$async$ej)
 case 33:w=31
 break
 case 32:w=f.a==="taken"?34:35
 break
 case 34:w=36
-return A.b(B.Wy(q.a.r.a,"someone-else@ngmy.invalid","","exclusive"),$async$ej)
+return A.b(B.Wz(q.a.r.a,"someone-else@ngmy.invalid","","exclusive"),$async$ej)
 case 36:case 35:case 31:case 28:w=17
 break
 case 18:q.dy=D.dSd
 w=37
-return A.b(B.a8K(q.a.r.a,q.gcX()),$async$ej)
+return A.b(B.a8L(q.a.r.a,q.gcX()),$async$ej)
 case 37:case 17:w=38
 return A.b(B.Ai(q.a.r.a),$async$ej)
 case 38:e=n1
@@ -10177,7 +10177,7 @@ j8=(j8==null?"":j8).length!==0&&!l7.db||l7.gaL4()
 k1=B.hjN(l8,a5,j8)}else k1=null
 a6=k1
 a5=!1
-if(a6==null)if(a2)if(!a3)if(q.at.length===0)if(l7.gaL4())if(!l7.gnj())if(J.iU(l8).length<=160){a5=l7.r
+if(a6==null)if(a2)if(!a3)if(q.at.length===0)if(l7.gaL4())if(!l7.gnj())if(J.iT(l8).length<=160){a5=l7.r
 if(!C.a.q(a5==null?"":a5,"?")){a5=l7.at
 a5=C.a.q(a5.length===0?"":C.d.gak(a5).b,"?")}else a5=!0}if(a5)a6=new A.Lj(!0,null)
 a7=l7.gbl8()
@@ -10202,7 +10202,7 @@ if(J.t(b1,"role")==="ai"){b0=b1
 break}}a5=b0
 a5=a5==null?null:J.t(a5,"options")
 b2=new A.O(A.a((a5==null?"":a5).split("|"),x.s),new B.dv9(),x.e).c_(0,new B.dva())
-if(J.er(b2,J.iU(l8).toLowerCase())){q.at="Earlier browser task: "+l7.f
+if(J.er(b2,J.iT(l8).toLowerCase())){q.at="Earlier browser task: "+l7.f
 q.ax=new A.Y(Date.now(),0,!1)}}k3=!1
 if(a2){a5=A.af(y.W,!1,!1,!1,!1)
 if(a5.b.test(l8)){a5=A.af(y.D,!1,!1,!1,!1)
@@ -10317,7 +10317,7 @@ j8=A.U(a5)
 j9=j8.k("cR<1,n>")
 k9=A.A(new A.cR(new A.X(a5,new B.dvc(),j8.k("X<1>")),new B.dvd(),j9),j9.k("L.E"))
 c5=k9
-if(J.aa(c5)!==0&&J.Tj(c5)===l8)J.ha4(c5)
+if(J.aa(c5)!==0&&J.Tk(c5)===l8)J.ha4(c5)
 a5=J.aa(c5)>4?J.I2(c5,J.aa(c5)-4):c5
 w=75
 return A.b(l7.ase(0,q.rx.Un(q.gcX(),q.gwl()),a5,c3,c4),$async$ej)
@@ -10326,7 +10326,7 @@ w=c6===D.UR?76:77
 break
 case 76:q.Gb()
 a5=q.fy
-if(a5.c)a5.jx()
+if(a5.c)a5.jw()
 if(c2)a5=a8?"Got it \u2014 continuing the application with that.":"Got it \u2014 picking up where we left off. Watch the Browser \ud83d\udc40"
 else a5="On it! I'm doing that now in my browser \u2014 watch me live below. I'll tell you what I find."
 w=78
@@ -10401,7 +10401,7 @@ e2=J.aa(a5==null?"":a5)!==0&&B.fR_(q.a.r.w)
 e3=new B.dvh(q,h,l8,j)
 w=e2?94:96
 break
-case 94:e4=B.Wx(h,40)
+case 94:e4=B.Wy(h,40)
 e5=q.bdg(l8,!0)
 w=97
 return A.b(q.wo(l8,h),$async$ej)
@@ -10421,12 +10421,12 @@ j8=B.rA(q.a.r.w)?q.aj4():"Reply as "+q.a.r.b+" \u2014 helpful teacher energy, pl
 e7=k0+"\n"+j9+l7+a5+g7+j8
 j8=p
 a5=j8==null?"":j8
-e8=A.a([new A.a24(a5,o)],x.v)
+e8=A.a([new A.a25(a5,o)],x.v)
 w=98
 return A.b(q.F4(j,e8,e7,l8),$async$ej)
 case 98:e9=n1
 f0=e9.a
-a5=J.aa(f0)!==0?f0:B.aiQ(k,e9.b)
+a5=J.aa(f0)!==0?f0:B.aiR(k,e9.b)
 f1=q.avG(a5,e,d7)
 w=99
 return A.b(q.EV(l,n,f1),$async$ej)
@@ -10435,7 +10435,7 @@ w=95
 break
 case 96:w=d8&&!d4?100:102
 break
-case 100:f2=B.Wx(h,40)
+case 100:f2=B.Wy(h,40)
 w=103
 return A.b(q.wo(l8,h),$async$ej)
 case 103:f3=n1
@@ -10472,7 +10472,7 @@ return A.b(q.t5(m3,n1),$async$ej)
 case 112:m=n1
 w=110
 break
-case 111:f8=B.Wx(h,40)
+case 111:f8=B.Wy(h,40)
 w=114
 return A.b(q.wo(l8,h),$async$ej)
 case 114:f9=n1
@@ -10541,9 +10541,9 @@ m6=C.h3
 m7=j
 m8=!0
 w=134
-return A.b(B.a48(l7.c,l7.a,l7.b,l7.w),$async$ej)
+return A.b(B.a49(l7.c,l7.a,l7.b,l7.w),$async$ej)
 case 134:w=133
-return A.b(m3.SQ(m4,m5,m6,m7,m8,"image/jpeg",n1,!0,0).d5(0,G.tc),$async$ej)
+return A.b(m3.SR(m4,m5,m6,m7,m8,"image/jpeg",n1,!0,0).d5(0,G.tc),$async$ej)
 case 133:g9=n1
 if(g9.a!=null){a5=g9.a
 a5.toString
@@ -10584,7 +10584,7 @@ l3=B.bFI(a5.a,a5.b,l8)}else l3=!1
 h2=l3
 w=h2?141:143
 break
-case 141:h3=B.Wx(h,6)
+case 141:h3=B.Wy(h,6)
 a5=l8
 h3=h3
 g7=q.a.r
@@ -10599,31 +10599,31 @@ return A.b(q.PW(j,h4,l8),$async$ej)
 case 144:h5=n1
 h6=h5.a
 h6=q.avG(h6,e,d7)
-h7=J.aa(h6)!==0?h6:B.aiQ(k,h5.b)
+h7=J.aa(h6)!==0?h6:B.aiR(k,h5.b)
 w=145
 return A.b(q.EV(l,n,h7),$async$ej)
 case 145:m=n1
 w=142
 break
 case 143:if(J.aa(l8)!==0){a5=q.a.r
-a5=B.aS4(a5.a,a5.b)&&B.hly(l8)}else a5=!1
+a5=B.aS5(a5.a,a5.b)&&B.hly(l8)}else a5=!1
 w=a5?146:148
 break
 case 146:w=149
-return A.b(B.b1w(q.gcX(),q.a.r.a),$async$ej)
+return A.b(B.b1x(q.gcX(),q.a.r.a),$async$ej)
 case 149:h8=n1
 h9="You are "+q.a.r.b+" texting on NGMY.\n"+A.v(h8)+'They asked for a quote / motivation / keep-me-going.\nReply with ONE original quote (1\u20133 short lines) about what they are working on if known \u2014 specific and human, not generic "don\'t give up". Optional one short warm line around it. No asterisks.\nThey said: '+A.v(l8)+"\nQuote now:"
 w=150
 return A.b(B.zo(j,h9,G.tc,C.hR),$async$ej)
 case 150:i0=n1
 i1=q.aue(i0.b)
-i2=J.aa(i1)!==0?i1:B.aiQ(k,i0.a)
+i2=J.aa(i1)!==0?i1:B.aiR(k,i0.a)
 w=151
 return A.b(q.EV(l,n,i2),$async$ej)
 case 151:m=n1
 w=147
 break
-case 148:i3=B.Wx(h,40)
+case 148:i3=B.Wy(h,40)
 i4=B.fR_(q.a.r.w)?B.i_1(h):C.hR
 i5=J.aa(i4)!==0&&!B.rA(q.a.r.w)?"HOMEWORK MEMORY: They already sent homework photo(s) in this chat. Re-read the image(s) \u2014 answer using what is ON the photo. Do NOT ask them to type questions that are visible on their homework image.\n":""
 i6=J.aa(i4)!==0?q.bdg(l8,!0):""
@@ -10674,7 +10674,7 @@ if(g7==null)g7=""
 g7=B.hjP(a5.c,g7)
 d2=g7}else d2=y.G
 j1=d2}case 155:j1=q.avG(j1,e,d7)
-j3=J.aa(j1)!==0?j1:B.aiQ(k,j0.b)
+j3=J.aa(j1)!==0?j1:B.aiR(k,j0.b)
 w=161
 return A.b(q.EV(l,n,j3),$async$ej)
 case 161:m=n1
@@ -10686,7 +10686,7 @@ m1=s.pop()
 j4=A.ac(m1)
 $.am.$1("[communicate] send error: "+A.v(j4))
 w=162
-return A.b(q.t5(n,B.aiQ(k,J.m(j4))),$async$ej)
+return A.b(q.t5(n,B.aiR(k,J.m(j4))),$async$ej)
 case 162:m=n1||m
 r.push(10)
 w=9
@@ -10699,7 +10699,7 @@ w=!m&&J.z(n,q.aR)?163:164
 break
 case 163:t=166
 w=169
-return A.b(q.t5(n,B.aiQ(k,"empty reply")),$async$ej)
+return A.b(q.t5(n,B.aiR(k,"empty reply")),$async$ej)
 case 169:t=2
 w=168
 break
@@ -10730,7 +10730,7 @@ q=B.hIa(a5,!0)
 v=a2.a.r
 p=B.hIa(a5,!0)
 o=v.w==="debater"?132:56
-n=a4?C.c.j(0.5):C.dU
+n=a4?C.c.j(0.5):C.dT
 m=a4?C.c:C.aD
 l=a4?C.c.j(0.7):C.ba
 k=a4?C.c.j(0.4):C.hL
@@ -10743,7 +10743,7 @@ else i=B.rA(v)||B.mO(a2.a.r.w)==="romantic"?C.os:C.b2
 h=a4?C.c4:C.GD
 v=a2.w.length
 g=a2.x?1:0
-w=A.bT(0,new A.j0(new B.dwc(a2),new A.dS(A.ko(!0,a3,a2.f,new B.dwd(a2,p+o+12,n,j,a4),v+g+1,a3,new A.R(16,w.r.b+96,16,8),a3,a3,!0,!1),a3),a3,x.i),0,0,0)
+w=A.bT(0,new A.j_(new B.dwc(a2),new A.dS(A.ko(!0,a3,a2.f,new B.dwd(a2,p+o+12,n,j,a4),v+g+1,a3,new A.R(16,w.r.b+96,16,8),a3,a3,!0,!1),a3),a3,x.i),0,0,0)
 g=A.p(22)
 v=A.W(C.jB,l,a3,a3,a3,22)
 f=a2.a
@@ -10755,7 +10755,7 @@ a0=a2.dx
 if(a0==null)a0=a2.x?B.Mg(a2.a.r.b)+" is typing\u2026":a3
 if(a0==null)a0=a2.a.d.w?"Unlimited chat":r
 a1=x.p
-a0=A.a([v,new B.Wv(f,44,!0,!0,a3),C.ar,A.E(A.x(A.a([e,C.cU,d,C.bD,A.c(a0,a3,a3,a3,a3,a3,a3,A.o(a3,a3,l,a3,a3,a3,a3,a3,a3,a3,a3,10,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3),a3,a3,a3)],a1),C.B,a3,C.e,C.j,0,C.p),1),A.aK(a3,a3,a3,a3,A.W(C.ml,C.hK,a3,a3,a3,22),a3,a3,a3,new B.dwf(a2,a5),a3,a3,a3,a3,"NGMY Advisors badge",a3)],a1)
+a0=A.a([v,new B.Ww(f,44,!0,!0,a3),C.ar,A.E(A.x(A.a([e,C.cU,d,C.bD,A.c(a0,a3,a3,a3,a3,a3,a3,A.o(a3,a3,l,a3,a3,a3,a3,a3,a3,a3,a3,10,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3),a3,a3,a3)],a1),C.B,a3,C.e,C.j,0,C.p),1),A.aK(a3,a3,a3,a3,A.W(C.ml,C.hK,a3,a3,a3,22),a3,a3,a3,new B.dwf(a2,a5),a3,a3,a3,a3,"NGMY Advisors badge",a3)],a1)
 if(B.mO(a2.a.r.w)==="translator")a0.push(A.aK(a3,a3,a3,a3,D.c5E,a3,a3,a3,a2.gcpd(),a3,a3,a3,a3,"Change languages",a3))
 else if(B.mO(a2.a.r.w)==="romantic")a0.push(D.eH4)
 v=A.a([new A.C(C.HQ,A.B(a0,C.m,a3,C.e,C.j,0,a3,a3),a3)],a1)
@@ -10763,13 +10763,13 @@ f=a2.a
 if(f.r.aGZ(f.d.w)!=null){f=a2.a
 f=f.r.aGZ(f.d.w)
 f.toString
-v.push(A.ao(a3,B.hB4(f,!0),a3,a3,a3,4,2,a3))}w=A.a([new A.dS(new A.jk(a2.d,new B.dwg(a2,a4),a3,a3,x.B),a3),w,A.ao(a3,A.bo(!1,new A.C(R.CT,B.a3n(12,g,new A.an(C.a0,a3,C.ac,C.t,v,a3),a5,0.06,a4),a3),!0,!1,C.af,!0,!0),a3,a3,0,0,0,a3)],a1)
+v.push(A.ao(a3,B.hB4(f,!0),a3,a3,a3,4,2,a3))}w=A.a([new A.dS(new A.jk(a2.d,new B.dwg(a2,a4),a3,a3,x.B),a3),w,A.ao(a3,A.bo(!1,new A.C(R.CT,B.a3o(12,g,new A.an(C.a0,a3,C.ac,C.t,v,a3),a5,0.06,a4),a3),!0,!1,C.af,!0,!0),a3,a3,0,0,0,a3)],a1)
 v=a2.id
-if(v.z)w.push(A.ao(q+12+a2.go,new B.aq7(v,B.Mg(a2.a.r.b),new B.dwh(a2,a5),a3),a3,a3,8,8,a3,a3))
+if(v.z)w.push(A.ao(q+12+a2.go,new B.aq8(v,B.Mg(a2.a.r.b),new B.dwh(a2,a5),a3),a3,a3,8,8,a3,a3))
 else{v=a2.fy
 if(v.c){g=a2.go
 B.Mg(a2.a.r.b)
-w.push(A.ao(q+12+g,new B.aq4(v,a4,a2.gcg_(),a3),a3,a3,8,8,a3,a3))}}a2.a.toString
+w.push(A.ao(q+12+g,new B.aq5(v,a4,a2.gcg_(),a3),a3,a3,8,8,a3,a3))}}a2.a.toString
 v=A.a([],a1)
 if(a2.a.r.w==="debater"){g=a2.y2
 f=a2.bo
@@ -10779,11 +10779,11 @@ g=A.bB(A.p(10),a2.aS9(g),C.ap)
 e=B.rA(a2.a.r.w)?"Screenshot ready \u2014 add context or tap send":"Photo ready \u2014 add a question or tap send"
 e=A.E(A.c(e,a3,a3,a3,a3,a3,a3,A.o(a3,a3,l,a3,a3,a3,a3,a3,a3,a3,a3,12,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3),a3,a3,a3),1)
 d=A.W(C.cF,l,a3,a3,a3,20)
-v.push(new A.C(C.cw,B.a3n(10,f,new A.C(C.ct,A.B(A.a([g,C.ar,e,A.aK(a3,a3,a3,a3,d,a3,a3,a3,a2.x?a3:a2.gbLc(),a3,a3,a3,a3,a3,a3)],a1),C.m,a3,C.e,C.j,0,a3,a3),a3),a5,0.08,a4),a3))}g=a2.Q
+v.push(new A.C(C.cw,B.a3o(10,f,new A.C(C.ct,A.B(A.a([g,C.ar,e,A.aK(a3,a3,a3,a3,d,a3,a3,a3,a2.x?a3:a2.gbLc(),a3,a3,a3,a3,a3,a3)],a1),C.m,a3,C.e,C.j,0,a3,a3),a3),a5,0.08,a4),a3))}g=a2.Q
 if(g!=null){g=g.h(0,"role")==="user"?"You":B.Mg(a2.a.r.b)
 f=a2.Q.h(0,"text")
 if(f==null)f=""
-v.push(new A.C(C.cw,new B.bnM(g,f,j,new B.dwk(a2),a3),a3))}g=A.p(26)
+v.push(new A.C(C.cw,new B.bnN(g,f,j,new B.dwk(a2),a3),a3))}g=A.p(26)
 a1=A.a([],a1)
 if(B.rA(a2.a.r.w))a1.push(new A.C(D.bL7,B.ivM(j,a4,a2.x2,new B.dwl(a2)),a3))
 if(B.fR_(a2.a.r.w)){f=B.rA(a2.a.r.w)?"Send chat screenshot":"Send homework photo"
@@ -10796,12 +10796,12 @@ else a0="Type your message\u2026"
 a1.push(A.E(A.aQ(a3,C.M,!1,a3,!0,C.t,a3,A.aS(),f,a3,a3,a3,a3,a3,2,A.bC(a3,C.f3,a3,C.hO,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,A.o(a3,a3,k,a3,a3,a3,a3,a3,a3,a3,a3,13,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3),a0,a3,a3,a3,a3,a3,!0,a3,a3,a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),C.y,!0,a3,!0,a3,!1,a3,C.am,a3,a3,a3,a3,a3,a3,a3,a3,a3,e,1,a3,!1,"\u2022",a3,a3,a3,new B.dwm(a2),a3,!1,a3,a3,!1,a3,!0,a3,C.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,d,!0,C.a8,a3,C.as,a3,a3,a3,a3),1))
 a1.push(new A.K3(f,j,a3))
 a1.push(A.aI(!1,C.a4,!0,a3,A.aM(!1,a3,!0,A.r(a3,D.bZk,C.f,a3,a3,new A.q(a3,a3,a3,a3,a3,new A.ab(C.a5,C.a9,C.x,A.a([j,i],x.O),a3,a3),C.a6),a3,38,a3,a3,a3,a3,a3,38),C.cA,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a2.gcaJ(),a3,a3,a3,a3,a3,a3,a3),C.f,C.L,0,a3,a3,a3,a3,a3,C.aj))
-v.push(B.a3n(12,g,new A.C(C.apu,A.B(a1,C.m,a3,C.e,C.j,0,a3,a3),a3),a5,0.06,a4))
+v.push(B.a3o(12,g,new A.C(C.apu,A.B(a1,C.m,a3,C.e,C.j,0,a3,a3),a3),a5,0.06,a4))
 w.push(A.ao(q,A.bo(!1,new A.C(new A.R(14,0,14,0),A.x(v,C.m,a3,C.e,C.O,0,C.p),a3),!0,!1,C.af,!0,!1),a3,a3,0,0,a3,a3))
 return A.cd(a3,h,new A.an(C.a0,a3,C.ac,C.t,w,a3),a3,!1,!1,a3,a3)}}
-B.aHc.prototype={
-S(){return new B.bo3(null,null)}}
-B.bo3.prototype={
+B.aHd.prototype={
+S(){return new B.bo4(null,null)}}
+B.bo4.prototype={
 gaaH(){var w,v=this,u=v.d
 if(u===$){w=A.bs(null,C.iL,null,1,null,v)
 w.ds()
@@ -10817,17 +10817,17 @@ w=C.h.D(u.e/58,0,1)
 s=A.ao(0,A.at(A.d2(A.e0(C.A,A.r(t,D.c1L,C.f,t,t,new A.q(u.r?u.a.e:C.c.j(0.15),t,t,t,t,t,C.a6),t,32,t,t,t,t,t,32),0.6+0.4*w,t,t),w),t,t,t),t,t,-6,t,0,t)
 v=u.e
 return A.ax(C.iN,new A.an(C.a5,t,C.ac,C.f,A.a([s,A.dT(u.a.c,new A.k(v,0))],x.p),t),C.y,!1,t,t,t,t,t,new B.eQP(u),new B.eQQ(u),new B.eQR(u),t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,!1,C.a3)}}
-B.bnN.prototype={
+B.bnO.prototype={
 C(d){var w=null,v=C.w.j(0.22),u=A.p(10)
 return A.r(w,A.x(A.a([A.c(this.c,w,w,w,w,w,w,C.X_,w,w,w),C.bD,A.c(this.d,w,2,C.a2,w,w,w,A.o(w,w,C.c.j(0.8),w,w,w,w,w,w,w,w,12.5,w,w,w,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],x.p),C.B,w,C.e,C.j,0,C.p),C.f,w,w,new A.q(v,w,D.b9C,u,w,w,C.o),w,w,w,C.cw,C.hi,w,w,w)}}
-B.bnM.prototype={
+B.bnN.prototype={
 C(d){var w=this,v=null,u=C.dD.j(0.92),t=A.p(16),s=w.e,r=A.M(s.j(0.5),C.r,1),q=x.p
 return A.r(v,A.B(A.a([A.W(K.a4B,s,v,v,v,20),C.aa,A.r(v,v,C.f,v,v,new A.q(s,v,v,A.p(2),v,v,C.o),v,34,v,v,v,v,v,3),C.aa,A.E(A.x(A.a([A.c("Replying to "+w.c,v,v,v,v,v,v,A.o(v,v,s,v,v,v,v,v,v,v,v,12,v,v,C.F,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),A.c(w.d,v,1,C.a2,v,v,v,A0.u3,v,v,v)],q),C.B,v,C.e,C.O,0,C.p),1),A.aK(v,v,v,v,D.bZ5,v,v,v,w.f,v,v,v,v,v,C.cy)],q),C.m,v,C.e,C.j,0,v,v),C.f,v,v,new A.q(u,v,r,t,v,v,C.o),v,v,v,v,C.anQ,v,v,v)}}
-B.bmI.prototype={
+B.bmJ.prototype={
 C(d){var w=null,v=A.p(20),u=A.p(20),t=this.d,s=t.j(0.16),r=A.M(t.j(0.7),C.r,1.3)
 return A.aI(!1,C.a4,!0,w,A.aM(!1,v,!0,A.eM(A.c(this.c,w,w,w,w,w,w,A.o(w,w,A.Q(d).ax.a===C.H?C.c:A.ap(t,C.w,0.35),w,w,w,w,w,w,w,w,13.5,w,w,C.F,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),w,new A.q(s,w,r,u,w,w,C.o),w,C.CU,w),w,!0,w,w,w,w,w,w,w,w,w,w,w,new B.dQQ(this),w,w,w,w,w,w,w),C.f,C.L,0,w,w,w,w,w,C.aj)}}
 B.bAy.prototype={}
-B.aOa.prototype={
+B.aOb.prototype={
 aY(){this.ba()
 this.b9()
 this.dZ()},
@@ -10835,7 +10835,7 @@ t(){var w=this,v=w.bh$
 if(v!=null)v.a9(0,w.gdX())
 w.bh$=null
 w.a4()}}
-B.aP2.prototype={
+B.aP3.prototype={
 t(){var w=this,v=w.ab$
 if(v!=null)v.a9(0,w.gbE())
 w.ab$=null
@@ -10844,7 +10844,7 @@ aY(){this.ba()
 this.b9()
 this.bF()}}
 B.Ab.prototype={}
-B.aq8.prototype={
+B.aq9.prototype={
 fz(){var w,v,u=this,t=A.S(x.N,x.z)
 t.n(0,"ngmyAdvisorSync",1)
 t.n(0,"code",u.a)
@@ -10858,19 +10858,19 @@ w=u.e
 if(J.cM(w))t.n(0,"helperMessages",w)
 return t},
 aj(){return C.R.au(this.fz(),null)}}
-B.ars.prototype={
-S(){return new B.aFI(A.a([],x.c))},
+B.art.prototype={
+S(){return new B.aFJ(A.a([],x.c))},
 gd4(){return this.c}}
-B.aFI.prototype={
+B.aFJ.prototype={
 gXR(){var w=this.a
-return w.e||E.OL(w.d,w.c)},
+return w.e||E.OM(w.d,w.c)},
 a1(){this.a3()
 this.QU()},
 QU(){var w=0,v=A.j(x.H),u,t=this,s,r
 var $async$QU=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:s=t.a
 w=3
-return A.b(B.b1K(s.c,s.d),$async$QU)
+return A.b(B.b1L(s.c,s.d),$async$QU)
 case 3:r=e
 if(t.c==null){w=1
 break}t.l(new B.dVT(t,r))
@@ -11009,20 +11009,20 @@ case 6:case 5:case 1:return A.h(u,v)}})
 return A.i($async$a01,v)},
 C(d){var w=this,v=null,u=A.Q(d).ax.a===C.H,t=u?D.byi:C.aQ,s=u?C.a03:C.c,r=u?D.biH:C.c,q=u?C.c.j(0.08):C.bo,p=u?C.c:C.a_,o=u?C.c.j(0.58):C.ao,n=new B.ffR(t,s,r,q,p,o,u?C.c.j(0.04):C.cn)
 s=A.a([],x.dg)
-if(w.gXR())s.push(new B.a2M(D.bUH,"Download all conversations","Save every advisor chat as a file",w.f?v:w.gcaK(),!1))
-s.push(new B.a2M(C.v6,"Upload backup file","Restore chats from a saved file",w.f?v:w.gcaM(),!1))
+if(w.gXR())s.push(new B.a2N(D.bUH,"Download all conversations","Save every advisor chat as a file",w.f?v:w.gcaK(),!1))
+s.push(new B.a2N(C.v6,"Upload backup file","Restore chats from a saved file",w.f?v:w.gcaM(),!1))
 if(w.gXR()){r=w.a.e?"Share a scannable backup":"Works 2 times \u2014 any phone can scan"
-s.push(new B.a2M(C.jE,"Show restore QR",r,w.f?v:w.gcaS(),!0))}r=w.gXR()
+s.push(new B.a2N(C.jE,"Show restore QR",r,w.f?v:w.gcaS(),!0))}r=w.gXR()
 q=w.f?v:w.gcaR()
-s.push(new B.a2M(C.jF,"Scan QR to restore","Import from another device \u2014 toggle Helper at bottom or Helper only at top",q,!r))
+s.push(new B.a2N(C.jF,"Scan QR to restore","Import from another device \u2014 toggle Helper at bottom or Helper only at top",q,!r))
 p=A.ff(v,v,v,!0,!0,t,v,1,!0,v,0,!1,v,!1,v,v,A.aK(v,v,v,v,A.W(C.eS,p,v,v,v,20),v,v,v,new B.dVZ(d),v,v,v,v,v,v),v,!0,0,v,v,v,v,A.c("Conversation sync",v,v,v,v,v,v,A.o(v,v,p,v,v,v,v,v,v,v,v,14,v,v,C.F,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),v,v,v,1,v,!0)
 r=x.p
-s=A.a([new B.bwI(w.a.e,w.gXR(),v),C.lU,new B.aL7("Actions","Move, restore, or share your advisor chats",n,v),C.ay,new B.bwD(n,s,v)],r)
-if(w.gXR()&&J.cM(w.d))C.d.u(s,A.a([C.lU,new B.aL7("One advisor","Download a single conversation thread",n,v),C.ay,new B.bwF(n,w.d,w.f,w.gcaL(),v)],r))
+s=A.a([new B.bwI(w.a.e,w.gXR(),v),C.lU,new B.aL8("Actions","Move, restore, or share your advisor chats",n,v),C.ay,new B.bwD(n,s,v)],r)
+if(w.gXR()&&J.cM(w.d))C.d.u(s,A.a([C.lU,new B.aL8("One advisor","Download a single conversation thread",n,v),C.ay,new B.bwF(n,w.d,w.f,w.gcaL(),v)],r))
 s=A.a([A.cj(s,v,v,A8.aoW,v,v,C.ah,!1)],r)
 if(w.f){r=w.e
 s.push(A.ao(24,A.bo(!0,new B.bwK(n,r==null?"Working\u2026":r,v),!0,!1,C.af,!0,!1),v,v,20,20,v,v))}return A.cd(p,t,new A.an(C.a0,v,C.ac,C.t,s,v),v,!1,!1,v,v)}}
-B.a2M.prototype={}
+B.a2N.prototype={}
 B.ffR.prototype={}
 B.bwI.prototype={
 C(d){var w,v,u,t,s,r,q,p,o=null
@@ -11035,8 +11035,8 @@ s=A.ao(-30,A.r(o,o,C.f,o,o,new A.q(C.c.j(0.06),o,o,o,o,o,C.a6),o,96,o,o,o,o,o,96
 r=C.c.j(0.16)
 q=A.p(12)
 p=x.p
-return A.r(o,new A.an(C.a0,o,C.ac,C.t,A.a([t,s,new A.C(C.bH,A.B(A.a([A.r(o,D.bXP,C.f,o,o,new A.q(r,o,A.M(C.c.j(0.22),C.r,1),q,o,o,C.o),o,38,o,o,o,o,o,38),C.bc,A.E(A.x(A.a([D.h5B,C.ak,A.c(w,o,o,o,o,o,o,A.o(o,o,C.c.j(0.9),o,o,o,o,o,o,o,o,11.5,o,o,o,o,1.4,!0,o,o,o,o,o,o,o,o),o,o,o)],p),C.B,o,C.e,C.j,0,C.p),1)],p),C.B,o,C.e,C.j,0,o,o),o)],p),o),C.f,o,o,new A.q(o,o,o,v,u,D.avs,C.o),o,o,o,o,o,o,o,o)}}
-B.aL7.prototype={
+return A.r(o,new A.an(C.a0,o,C.ac,C.t,A.a([t,s,new A.C(C.bH,A.B(A.a([A.r(o,D.bXP,C.f,o,o,new A.q(r,o,A.M(C.c.j(0.22),C.r,1),q,o,o,C.o),o,38,o,o,o,o,o,38),C.bc,A.E(A.x(A.a([D.h5C,C.ak,A.c(w,o,o,o,o,o,o,A.o(o,o,C.c.j(0.9),o,o,o,o,o,o,o,o,11.5,o,o,o,o,1.4,!0,o,o,o,o,o,o,o,o),o,o,o)],p),C.B,o,C.e,C.j,0,C.p),1)],p),C.B,o,C.e,C.j,0,o,o),o)],p),o),C.f,o,o,new A.q(o,o,o,v,u,D.avs,C.o),o,o,o,o,o,o,o,o)}}
+B.aL8.prototype={
 C(d){var w=null,v=this.e
 return A.x(A.a([A.c(this.c,w,w,w,w,w,w,A.o(w,w,v.e,w,w,w,w,w,w,w,w,16,w,w,C.u,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),C.at,A.c(this.d,w,w,w,w,w,w,A.o(w,w,v.f,w,w,w,w,w,w,w,w,12,w,w,w,w,1.35,!0,w,w,w,w,w,w,w,w),w,w,w)],x.p),C.B,w,C.e,C.j,0,C.p)}}
 B.bwD.prototype={
@@ -11080,17 +11080,17 @@ v=A.M(w.d,C.r,1)
 return A.aI(!1,C.a4,!0,r,A.aM(!1,r,!0,new A.C(D.aoh,A.B(A.a([o,C.eP,p,A.r(r,A.B(A.a([A.W(C.hz,C.cl,r,r,r,14),C.dt,A.c("Save",r,r,r,r,r,r,A.o(r,r,C.cl,r,r,r,r,r,r,r,r,12,r,r,C.F,r,r,!0,r,r,r,r,r,r,r,r),r,r,r)],t),C.m,r,C.e,C.O,0,r,r),C.f,r,r,new A.q(w.r,r,v,u,r,r,C.o),r,r,r,r,C.hi,r,r,r)],t),C.m,r,C.e,C.j,0,r,r),r),r,!0,r,r,r,r,r,r,r,r,r,r,r,q,r,r,r,r,r,r,r),C.f,C.L,0,r,r,r,r,r,C.aj)}}
 B.bwK.prototype={
 C(d){var w=null,v=this.c,u=A.p(999),t=A.M(C.cl.j(0.35),C.r,1),s=A.a([new A.ad(0,C.I,C.cl.j(0.16),C.e_,24)],x.V)
-return A.r(w,A.B(A.a([D.fAT,C.bc,A.E(A.c(this.d,w,w,w,w,w,w,A.o(w,w,v.e,w,w,w,w,w,w,w,w,13,w,w,C.F,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),1)],x.p),C.m,w,C.e,C.O,0,w,w),C.f,w,w,new A.q(v.c,w,t,u,s,w,C.o),w,w,w,w,O.HK,w,w,w)}}
-B.a1b.prototype={
-S(){return new B.aFf()},
+return A.r(w,A.B(A.a([D.fAU,C.bc,A.E(A.c(this.d,w,w,w,w,w,w,A.o(w,w,v.e,w,w,w,w,w,w,w,w,13,w,w,C.F,w,w,!0,w,w,w,w,w,w,w,w),w,w,w),1)],x.p),C.m,w,C.e,C.O,0,w,w),C.f,w,w,new A.q(v.c,w,t,u,s,w,C.o),w,w,w,w,O.HK,w,w,w)}}
+B.a1c.prototype={
+S(){return new B.aFg()},
 gd4(){return this.c}}
-B.aFf.prototype={
+B.aFg.prototype={
 a1(){this.a3()
 this.afG()},
 afG(){var w=0,v=A.j(x.H),u=this,t
 var $async$afG=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:w=2
-return A.b(E.b4K(u.a.c,C.o4),$async$afG)
+return A.b(E.b4L(u.a.c,C.o4),$async$afG)
 case 2:t=e
 if(u.c!=null)u.l(new B.dJ3(u,t))
 return A.h(null,v)}})
@@ -11106,11 +11106,11 @@ throw A.V(n)}n=q.a
 m=n.c
 l=n.d
 w=7
-return A.b(E.auc(n.e,m,l,C.o4,p,n.f),$async$afI)
+return A.b(E.aud(n.e,m,l,C.o4,p,n.f),$async$afI)
 case 7:if(q.c==null){r=[1]
 w=5
 break}q.l(new B.dJ5(q))
-q.c.L(x.q).f.T(D.fEz)
+q.c.L(x.q).f.T(D.fEA)
 r.push(6)
 w=5
 break
@@ -11133,7 +11133,7 @@ case 6:case 1:return A.h(u,v)
 case 2:return A.f(s.at(-1),v)}})
 return A.i($async$afI,v)},
 C(d){var w,v,u,t,s,r,q,p=this,o=null,n=A.Q(d).ax.a===C.H,m=n?C.wH:C.uA,l=n?C.Cb:C.c,k=p.a.f,j=k>=999?"Unlimited (admin)":""+k+" scans left"
-k=A.ff(o,o,o,!0,!0,m,o,1,!0,o,0,!1,o,!1,o,o,o,o,!0,o,o,o,o,o,D.h5s,o,o,o,1,o,!0)
+k=A.ff(o,o,o,!0,!0,m,o,1,!0,o,0,!1,o,!1,o,o,o,o,!0,o,o,o,o,o,D.h5t,o,o,o,1,o,!0)
 w=A.p(24)
 v=A.M(C.cl.j(0.35),C.r,1)
 u=p.a
@@ -11143,7 +11143,7 @@ u=A.c("Code: "+u,o,o,o,o,o,o,A.o(o,o,n?C.c:C.br,o,o,o,o,o,o,o,o,14,o,o,C.u,o,o,!
 s=C.cl.j(0.12)
 r=A.p(20)
 q=x.p
-w=A.E(A.r(o,A.x(A.a([C.P,t,C.bI,u,C.P,A.r(o,A.c(j,o,o,o,o,o,o,D.fLn,o,o,o),C.f,o,o,new A.q(s,o,o,r,o,o,C.o),o,o,o,o,C.mi,o,o,o)],q),C.m,o,C.bb,C.j,0,C.p),C.f,o,o,new A.q(l,o,v,w,o,o,C.o),o,o,o,o,C.ag,o,o,1/0),1)
+w=A.E(A.r(o,A.x(A.a([C.P,t,C.bI,u,C.P,A.r(o,A.c(j,o,o,o,o,o,o,D.fLo,o,o,o),C.f,o,o,new A.q(s,o,o,r,o,o,C.o),o,o,o,o,C.mi,o,o,o)],q),C.m,o,C.bb,C.j,0,C.p),C.f,o,o,new A.q(l,o,v,w,o,o,C.o),o,o,o,o,C.ag,o,o,1/0),1)
 v=A.c("Scan this QR on another phone to restore all advisor conversations. NGMY Helper chats are included when available. Each QR works only 2 times total.",o,o,o,o,o,o,A.o(o,o,n?C.aR:C.ao,o,o,o,o,o,o,o,o,12,o,o,o,o,1.45,!0,o,o,o,o,o,o,o,o),C.K,o,o)
 u=p.d
 t=u||p.e===!0?o:p.gcaQ()
@@ -11154,9 +11154,9 @@ if(p.e===!0)w.push(new A.C(C.hh,A.c("Labeled \u201cNGMY Advisors\u201d in Hub \u
 w.push(C.Y)
 w.push(new A.a6(1/0,o,A.bS(A_.Fq,o,new B.dJ7(d),A.br(C.cl,o,o,o,o,C.iV,o,o,o,o,o,o)),o))
 return A.cd(k,m,new A.C(C.ag,A.x(w,C.m,o,C.e,C.j,0,C.p),o),o,!1,!1,o,o)}}
-B.a1c.prototype={
-S(){return new B.aFg(A.Cq(C.CE,C.pg,C.xA))}}
-B.aFg.prototype={
+B.a1d.prototype={
+S(){return new B.aFh(A.Cq(C.CE,C.pg,C.xA))}}
+B.aFh.prototype={
 t(){this.d.t()
 this.a4()},
 caP(d){var w,v,u,t,s,r=this
@@ -11176,10 +11176,10 @@ n=A.c(e,t,t,t,t,t,t,A.o(t,t,n,t,t,t,t,t,t,t,t,d?10:11,t,t,C.F,t,t,!0,t,t,t,t,t,t
 w=d?24:28
 v=d?42:48
 u=d?0.78:0.85
-return A.r(t,A.B(A.a([n,C.tY,new A.a6(v,w,A.e0(C.A,new B.a64(g,f,C.cl,t,t),u,t,t),t)],x.p),C.m,t,C.e,C.O,0,t,t),C.f,t,t,new A.q(q,t,o,p,t,t,C.o),t,t,t,t,new A.R(s,4,r,4),t,t,t)},
+return A.r(t,A.B(A.a([n,C.tY,new A.a6(v,w,A.e0(C.A,new B.a65(g,f,C.cl,t,t),u,t,t),t)],x.p),C.m,t,C.e,C.O,0,t,t),C.f,t,t,new A.q(q,t,o,p,t,t,C.o),t,t,t,t,new A.R(s,4,r,4),t,t,t)},
 cx9(d,e,f){return this.b7D(!1,d,e,f)},
 C(d){var w,v,u,t,s,r=this,q=null,p=A.aK(q,q,q,q,C.lL,q,q,q,new B.dJa(d),q,q,q,q,q,q),o=r.r,n=x.p
-p=A.ff(A.a([r.b7D(!0,"Helper only",r.e?q:new B.dJb(r),o),C.aa],n),q,q,!0,!0,C.w,q,1,q,q,q,!1,q,!1,C.c,q,p,q,!0,q,q,q,q,q,D.heP,q,q,q,1,q,!0)
+p=A.ff(A.a([r.b7D(!0,"Helper only",r.e?q:new B.dJb(r),o),C.aa],n),q,q,!0,!0,C.w,q,1,q,q,q,!1,q,!1,C.c,q,p,q,!0,q,q,q,q,q,D.heQ,q,q,q,1,q,!0)
 o=A.Cp(r.d,C.c1,r.gcaO())
 w=C.w.j(0.85)
 v=A.p(14)
@@ -11188,10 +11188,10 @@ t=r.r?"Helper-only mode \u2014 restores NGMY Helper chat only (no advisor thread
 t=A.a([A.E(A.c(t,q,q,q,q,q,q,A.o(q,q,C.c.j(0.95),q,q,q,q,q,q,q,q,12,q,q,C.a7,q,1.3,!0,q,q,q,q,q,q,q,q),q,q,q),1)],n)
 if(!r.r){s=r.f
 C.d.u(t,A.a([C.aa,r.cx9("Helper",r.e?q:new B.dJc(r),s)],n))}return A.cd(p,C.w,new A.an(C.a0,q,C.b_,C.t,A.a([o,A.ao(28,A.bo(!0,A.r(q,A.B(t,C.m,q,C.e,C.j,0,q,q),C.f,q,q,new A.q(w,q,u,v,q,q,C.o),q,q,q,q,M.anG,q,q,q),!0,!1,C.af,!0,!1),q,q,16,16,q,q)],n),q),q,!1,!1,q,q)}}
-B.Xn.prototype={
+B.Xo.prototype={
 fe(d){return!1}}
-B.b3S.prototype={}
-var z=a.updateTypes(["~()","ay<~>()","P(JC)","F(F)","a0W(a_,P,w?)","n(Jh)","ay<~>(n)","~(CS,k)","~(vc)","~(No)","~(uY)","P(Jh)","~(AN)","P(ml)","ml()","P(Pf)","JC?(@)","a1a(a_,bw<F>,bw<F>)","w(a_)","~(P?)","adW(a_,G)","ay<P>()","P(kt)","ay<~>({required:P})","~(qm)","ay<~>(kt)","FV(FV)","~(VY)","P(a83)","a7<n,@>(Ab)","Ab?(@)","a1b(a_)","a1c(a_)","~(lJ)","~(F)"])
+B.b3T.prototype={}
+var z=a.updateTypes(["~()","ay<~>()","P(JC)","F(F)","a0X(a_,P,w?)","n(Jh)","ay<~>(n)","~(CS,k)","~(vc)","~(Np)","~(uY)","P(Jh)","~(AN)","P(ml)","ml()","P(Pg)","JC?(@)","a1b(a_,bw<F>,bw<F>)","w(a_)","~(P?)","adX(a_,G)","ay<P>()","P(kt)","ay<~>({required:P})","~(qm)","ay<~>(kt)","FV(FV)","~(VZ)","P(a84)","a7<n,@>(Ab)","Ab?(@)","a1c(a_)","a1d(a_)","~(lJ)","~(F)"])
 B.bVS.prototype={
 $1(d){var w,v,u,t,s,r,q,p=this
 for(t=x.bF,s=p.a;d;){w=null
@@ -11239,7 +11239,7 @@ B.dIz.prototype={
 $1(d){return this.a.a.cYU(d.d.b)},
 $S:17}
 B.dIx.prototype={
-$0(){return B.ajg(this.a.a.c.a)},
+$0(){return B.ajh(this.a.a.c.a)},
 $S:0}
 B.dIy.prototype={
 $0(){return this.a.a.c.bG(0)},
@@ -11256,7 +11256,7 @@ B.erE.prototype={
 $0(){return this.a.e=!0},
 $S:0}
 B.erF.prototype={
-$0(){return B.ajg(this.a.a.c)},
+$0(){return B.ajh(this.a.a.c)},
 $S:0}
 B.c5i.prototype={
 $0(){this.a.JL(this.b)},
@@ -11422,7 +11422,7 @@ B.c5n.prototype={
 $0(){return this.a.d.$1(A.v(J.t(this.b,"url")))},
 $S:0}
 B.fVJ.prototype={
-$3(d,e,f){return new B.a1a(this.a,null)},
+$3(d,e,f){return new B.a1b(this.a,null)},
 $C:"$3",
 $R:3,
 $S:z+17}
@@ -11436,7 +11436,7 @@ $0(){},
 $S:0}
 B.dIR.prototype={
 $1(d){var w,v,u=null,t=A.a([],x.p),s=this.b
-if(s.gnj())t.push(A.r(u,D.hjh,C.f,u,u,new A.q(C.bA,u,u,A.p(6),u,u,C.o),u,u,u,u,C.nN,u,u,u))
+if(s.gnj())t.push(A.r(u,D.hji,C.f,u,u,new A.q(C.bA,u,u,A.p(6),u,u,C.o),u,u,u,u,C.nN,u,u,u))
 w=this.a
 v=w.d?"Upright":"Sideways"
 t.push(A.aK(u,u,u,u,D.c_m,u,u,u,new B.dIT(w),u,u,u,u,v,u))
@@ -11521,7 +11521,7 @@ $0(){return D.aNB},
 $S:z+14}
 B.fYT.prototype={
 $0(){var w=this.a,v=w.a,u=C.a.i(v.charCodeAt(0)==0?v:v)
-if(u.length!==0)this.b.push(new B.Pf(u,null,!1))
+if(u.length!==0)this.b.push(new B.Pg(u,null,!1))
 w.a=""},
 $S:0}
 B.chq.prototype={
@@ -11634,7 +11634,7 @@ B.c5k.prototype={
 $3(d,e,f){return A.e0(C.A,f,e,null,null)},
 $S:108}
 B.c5t.prototype={
-$1(d){return!$.Op.an(0,d)},
+$1(d){return!$.Oq.an(0,d)},
 $S:3}
 B.fOr.prototype={
 $0(){var w=0,v=A.j(x.C),u,t=this,s,r,q,p,o,n
@@ -11643,7 +11643,7 @@ for(;;)switch(w){case 0:q=t.a
 p=t.b
 o=t.c
 w=3
-return A.b(A.ahy(o,null,null,q,p.a,null),$async$$0)
+return A.b(A.ahz(o,null,null,q,p.a,null),$async$$0)
 case 3:n=e
 if(n.b!=null){r=n.b
 r.toString
@@ -11710,7 +11710,7 @@ w=1
 break}n=t.d
 m=t.c.a
 s=C.n.aq(m-new A.Y(Date.now(),0,!1).by(n).a,1000)
-l=J.a50(s,6000,2e4)
+l=J.a51(s,6000,2e4)
 r=A.dG(0,0,0,l,0,0)
 w=3
 return A.b(B.fqd("pollinationsImage",e,d,r),$async$$3$adultMode$seed)
@@ -11780,7 +11780,7 @@ break
 case 4:t=3
 g=s.pop()
 m=A.ac(g)
-r.a.a=A.a3d(m)
+r.a.a=A.a3e(m)
 w=6
 break
 case 3:w=2
@@ -11884,11 +11884,11 @@ h=A.r(l,l,C.f,l,l,new A.q(h,l,l,A.p(99),l,l,C.o),l,4,l,l,l,l,l,42)
 w=A.p(16)
 v=A.M(C.c.j(0.4),C.r,1)
 u=x.p
-w=A.r(l,A.B(A.a([D.c6W,C.aa,A.E(A.c("NGMY Advisors \xb7 Official Badge",l,l,l,l,l,l,D.fQH,l,l,l),1),D.c6K],u),C.m,l,C.e,C.j,0,l,l),C.f,l,l,new A.q(l,l,v,w,l,new A.ab(C.a5,C.a9,C.x,m.c,l,l),C.o),l,l,l,l,C.hj,l,l,1/0)
+w=A.r(l,A.B(A.a([D.c6W,C.aa,A.E(A.c("NGMY Advisors \xb7 Official Badge",l,l,l,l,l,l,D.fQI,l,l,l),1),D.c6K],u),C.m,l,C.e,C.j,0,l,l),C.f,l,l,new A.q(l,l,v,w,l,new A.ab(C.a5,C.a9,C.x,m.c,l,l),C.o),l,l,l,l,C.hj,l,l,1/0)
 v=m.a
 t=v.a.length===0?l:new B.h0Y(v,d,m.d,m.e)
 s=m.e
-t=A.ax(l,new B.Wv(s,72,!0,!1,l),C.y,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,t,l,l,l,l,l,l,!1,C.a3)
+t=A.ax(l,new B.Ww(s,72,!0,!1,l),C.y,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,t,l,l,l,l,l,l,!1,C.a3)
 r=s.b
 q=A.c(r,l,l,l,l,l,l,A.o(l,l,j?C.c:D.Nv,l,l,l,l,l,l,l,l,20,l,l,C.u,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)
 p=B.hip(s,l,!1)
@@ -11899,9 +11899,9 @@ if(v.a.length!==0){h=A.p(14)
 w=j?C.c.j(0.08):D.akX
 t=A.M(j?C.c.j(0.12):D.ajm,C.r,1)
 r=A.E(A.c("Photos from "+r,l,l,l,l,l,l,A.o(l,l,j?C.c:D.Nv,l,l,l,l,l,l,l,l,13,l,l,C.F,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),1)
-C.d.u(n,A.a([C.ad,A.ax(l,A.r(l,A.B(A.a([D.c6D,C.ar,r,A.W(C.eT,j?C.aF:C.dU,l,l,l,l)],u),C.m,l,C.e,C.j,0,l,l),C.f,l,l,new A.q(w,l,t,h,l,l,C.o),l,l,l,l,C.ek,l,l,1/0),C.y,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,new B.h0Z(v,d,m.d,s),l,l,l,l,l,l,!1,C.a3)],u))}n.push(C.ay)
+C.d.u(n,A.a([C.ad,A.ax(l,A.r(l,A.B(A.a([D.c6D,C.ar,r,A.W(C.eT,j?C.aF:C.dT,l,l,l,l)],u),C.m,l,C.e,C.j,0,l,l),C.f,l,l,new A.q(w,l,t,h,l,l,C.o),l,l,l,l,C.ek,l,l,1/0),C.y,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,new B.h0Z(v,d,m.d,s),l,l,l,l,l,l,!1,C.a3)],u))}n.push(C.ay)
 n.push(A.c("Issued by NGMY Advisors",l,l,l,l,l,l,A.o(l,l,j?C.bV:C.hL,l,l,l,l,l,l,l,l,11,l,l,C.Q,l,l,!0,l,l,l,l,l,l,l,l),l,l,l))
-return new A.C(new A.R(16,0,16,k.r.d+16),B.a3n(16,i,new A.C(C.aoH,A.x(n,C.m,l,C.e,C.O,0,C.p),l),d,0.48,j),l)},
+return new A.C(new A.R(16,0,16,k.r.d+16),B.a3o(16,i,new A.C(C.aoH,A.x(n,C.m,l,C.e,C.O,0,C.p),l),d,0.48,j),l)},
 $S:67}
 B.h0Y.prototype={
 $0(){var w=this
@@ -11938,7 +11938,7 @@ var $async$$0=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:s=t.a
 r=s.a.c
 w=3
-return A.b(B.a48(r.c,r.a,r.b,r.w),$async$$0)
+return A.b(B.a49(r.c,r.a,r.b,r.w),$async$$0)
 case 3:q=e
 if(q==null||q.length===0||s.c==null){w=1
 break}r=s.c
@@ -11965,9 +11965,9 @@ $4(d,e,f,g){return new A.dg(A.cP(C.e6,e,null),!1,g,null)},
 $S:34}
 B.h13.prototype={
 $3(d,e,f){var w,v=this,u=null,t=v.a,s=A.p(28),r=t?0.14:0.92,q=A.r(u,D.c5d,C.f,u,u,new A.q(u,u,u,A.p(12),u,D.avM,C.o),u,u,u,u,C.ct,u,u,u),p=A.c(v.b,u,u,C.a2,u,u,u,A.o(u,u,t?C.c:D.Nv,u,u,u,u,u,u,u,u,17,u,u,C.u,u,u,!0,u,u,u,u,u,u,u,u),u,u,u),o=x.p
-p=A.E(A.x(A.a([p,A.c("Tap a photo to open full size",u,u,u,u,u,u,A.o(u,u,t?C.aF:C.dU,u,u,u,u,u,u,u,u,12,u,u,C.a7,u,u,!0,u,u,u,u,u,u,u,u),u,u,u)],o),C.B,u,C.e,C.j,0,C.p),1)
+p=A.E(A.x(A.a([p,A.c("Tap a photo to open full size",u,u,u,u,u,u,A.o(u,u,t?C.aF:C.dT,u,u,u,u,u,u,u,u,12,u,u,C.a7,u,u,!0,u,u,u,u,u,u,u,u),u,u,u)],o),C.B,u,C.e,C.j,0,C.p),1)
 w=v.c
-return A.bo(!0,new A.C(D.bHd,A.aI(!1,C.a4,!0,u,B.a3n(18,s,A.x(A.a([new A.C(C.CY,A.B(A.a([q,C.bc,p,A.aK(u,u,u,u,A.W(C.cF,t?C.ae:C.ba,u,u,u,u),u,u,u,new B.h11(d),u,u,u,u,u,u)],o),C.m,u,C.e,C.j,0,u,u),u),A.E(A.jh(!0,u,u,C.y,D.fBm,new B.h12(w,d,v.d,t),w.length,M.Pp,u,C.ah,!1),1)],o),C.al,u,C.e,C.j,0,C.p),d,r,t),C.f,C.L,0,u,u,u,u,u,C.aj),u),!0,!1,C.af,!0,!0)},
+return A.bo(!0,new A.C(D.bHd,A.aI(!1,C.a4,!0,u,B.a3o(18,s,A.x(A.a([new A.C(C.CY,A.B(A.a([q,C.bc,p,A.aK(u,u,u,u,A.W(C.cF,t?C.ae:C.ba,u,u,u,u),u,u,u,new B.h11(d),u,u,u,u,u,u)],o),C.m,u,C.e,C.j,0,u,u),u),A.E(A.jh(!0,u,u,C.y,D.fBn,new B.h12(w,d,v.d,t),w.length,M.Pp,u,C.ah,!1),1)],o),C.al,u,C.e,C.j,0,C.p),d,r,t),C.f,C.L,0,u,u,u,u,u,C.aj),u),!0,!1,C.af,!0,!0)},
 $C:"$3",
 $R:3,
 $S:212}
@@ -11991,7 +11991,7 @@ return B.iyC(w.a,w.c,w.d,w.b)},
 $S:0}
 B.h14.prototype={
 $4(d,e,f,g){var w=null,v=x.k
-return new A.dg(A.cP(C.e6,e,w),!1,A.iB(C.A,g,w,new A.bk(A.cP(C.co,e,w),new A.bp(0.96,1,v),v.k("bk<bP.T>"))),w)},
+return new A.dg(A.cP(C.e6,e,w),!1,A.iA(C.A,g,w,new A.bk(A.cP(C.co,e,w),new A.bp(0.96,1,v),v.k("bk<bP.T>"))),w)},
 $S:34}
 B.h17.prototype={
 $3(d,e,f){var w,v,u=null,t=this.b
@@ -12047,7 +12047,7 @@ $0(){var w=0,v=A.j(x.H),u=this,t
 var $async$$0=A.e(function(d,e){if(d===1)return A.f(e,v)
 for(;;)switch(w){case 0:t=u.a
 w=2
-return A.b(A.a4J(t.a.e),$async$$0)
+return A.b(A.a4K(t.a.e),$async$$0)
 case 2:if(t.c!=null)t.l(new B.dWa())
 return A.h(null,v)}})
 return A.i($async$$0,v)},
@@ -12088,7 +12088,7 @@ $3(d,e,f){var w=this.a,v=w.x
 v===$&&A.d()
 w=w.y
 w===$&&A.d()
-return new B.a0W(v,w,this.b,e,null)},
+return new B.a0X(v,w,this.b,e,null)},
 $S:z+4}
 B.dW2.prototype={
 $1(d){if(d instanceof A.wX)this.a.z.sp(0,!0)
@@ -12123,14 +12123,14 @@ $0(){return this.a.e=this.b},
 $S:0}
 B.dW6.prototype={
 $4(d,e,f,g){var w=this,v=w.d
-return A.jh(!1,500,null,C.y,D.fBd,new B.dW5(w.a,v,w.e,e,f,g),v.length,new A.R(16,w.b+18,16,w.c),null,C.ah,!1)},
+return A.jh(!1,500,null,C.y,D.fBe,new B.dW5(w.a,v,w.e,e,f,g),v.length,new A.R(16,w.b+18,16,w.c),null,C.ah,!1)},
 $C:"$4",
 $R:4,
 $S:717}
 B.dW5.prototype={
 $2(d,e){var w=this,v=w.b,u=v[e],t=w.a
 t.y===$&&A.d()
-return new B.adW(u,e,t.a.d.w,w.d,w.e,w.f,new B.dW4(t,v,e),null)},
+return new B.adX(u,e,t.a.d.w,w.d,w.e,w.f,new B.dW4(t,v,e),null)},
 $S:z+20}
 B.dW4.prototype={
 $0(){A.km()
@@ -12156,10 +12156,10 @@ w=B.hip(w,new B.d9z(p,d),!0)
 t=A.p(20)
 s=A.a([new A.ad(0,C.I,C.hK.j(0.35+o*0.2),C.J,10)],x.V)
 m.push(new A.a6(1/0,q,A.x(A.a([l,C.P,v,C.cU,u,C.ak,w,C.P,A.r(q,A.B(D.do1,C.m,q,C.e,C.O,0,q,q),C.f,q,q,new A.q(q,q,q,t,s,D.ccp,C.o),q,q,q,q,W.CS,q,q,q)],n),C.m,q,C.bb,C.j,0,C.p),q))
-return A.P6(22,q,new A.an(C.a0,q,C.ac,C.f,m,q),r.b,!1,p.z,p.y,A6.a1G,p.d*0.13,o,p.x)},
+return A.P7(22,q,new A.an(C.a0,q,C.ac,C.f,m,q),r.b,!1,p.z,p.y,A6.a1G,p.d*0.13,o,p.x)},
 $S:1742}
 B.d9z.prototype={
-$0(){return B.aTr(this.b,this.a.c,null)},
+$0(){return B.aTs(this.b,this.a.c,null)},
 $S:0}
 B.dus.prototype={
 $2(d,e){var w,v=null,u=this.a,t=u.c.x
@@ -12173,11 +12173,11 @@ $S:82}
 B.dpu.prototype={
 $1(d){var w,v,u,t,s,r=this,q=null,p=x.p,o=A.a([],p)
 if(r.b){p=A.a([],p)
-for(w=r.a,v=0;v<6;++v){u=D.dgV[v]
+for(w=r.a,v=0;v<6;++v){u=D.dgW[v]
 t=new A.aL(30,30)
 s=w.a.f===u?C.c.j(0.15):C.L
 p.push(A.aM(!1,new A.bb(t,t,t,t),!0,A.r(q,A.c(u,q,q,q,q,q,q,C.y1,q,q,q),C.f,q,q,new A.q(s,q,q,q,q,q,C.a6),q,q,q,q,C.ct,q,q,q),q,!0,q,q,q,q,q,q,q,q,q,q,q,new B.dps(w,d,u),q,q,q,q,q,q,q))}o.push(A.B(p,C.m,q,C.tE,C.j,0,q,q))}p=r.c
-if(p.length!==0)o.push(A.dO(!1,q,q,q,!0,q,q,q,!0,q,q,D.c5Q,q,q,q,q,new B.dpt(r.a,d,p),!1,q,q,q,q,q,q,q,D.h6A,q,q,q))
+if(p.length!==0)o.push(A.dO(!1,q,q,q,!0,q,q,q,!0,q,q,D.c5Q,q,q,q,q,new B.dpt(r.a,d,p),!1,q,q,q,q,q,q,q,D.h6B,q,q,q))
 return A.bo(!0,new A.C(C.Pv,A.x(o,C.m,q,C.e,C.O,0,C.p),q),!0,!1,C.af,!0,!0)},
 $S:30}
 B.dps.prototype={
@@ -12230,7 +12230,7 @@ $0(){var w=this.a
 return w.dx=B.Mg(w.a.r.b)+" is pulling the vehicle records\u2026"},
 $S:0}
 B.dv0.prototype={
-$0(){return this.a.x2=B.aiR(this.b)},
+$0(){return this.a.x2=B.aiS(this.b)},
 $S:0}
 B.dwp.prototype={
 $1(d){return this.a.rx=d},
@@ -12295,7 +12295,7 @@ case 4:w=5
 return A.b(s.Jr(),$async$$0)
 case 5:s.Ja()
 w=6
-return A.b(B.WA(s.gcX()),$async$$0)
+return A.b(B.WB(s.gcX()),$async$$0)
 case 6:r=e
 if(s.c!=null)s.l(new B.dvR(s,r))
 u=s.c!=null
@@ -12334,11 +12334,11 @@ if(l.length!==0)s.n(0,n,l)}i.push(s)}j.p1=this.c
 j.db=!0},
 $S:0}
 B.dv4.prototype={
-$1(d){var w=null,v=this.a,u=this.b,t=x.p,s=A.x(A.a([D.haM,C.ay,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),v,w,w,w,w,w,2,D.c8Q,C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.Y,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),u,w,w,w,w,w,2,D.c8C,C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w)],t),C.m,w,C.e,C.O,0,C.p)
+$1(d){var w=null,v=this.a,u=this.b,t=x.p,s=A.x(A.a([D.haN,C.ay,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),v,w,w,w,w,w,2,D.c8Q,C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w),C.Y,A.aQ(w,C.M,!1,w,!0,C.t,w,A.aS(),u,w,w,w,w,w,2,D.c8C,C.y,!0,w,!0,w,!1,w,C.am,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.ag,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.a8,w,C.as,w,w,w,w)],t),C.m,w,C.e,C.O,0,C.p)
 t=A.a([],t)
 if(!this.c)t.push(A.bM(!1,C.dF,w,w,!0,w,w,w,new B.dv2(d),w,w))
-t.push(A.bS(D.hcx,w,new B.dv3(v,u,d),w))
-return A.es(t,w,w,w,s,w,w,w,w,D.h_C,w)},
+t.push(A.bS(D.hcy,w,new B.dv3(v,u,d),w))
+return A.es(t,w,w,w,s,w,w,w,w,D.h_D,w)},
 $S:19}
 B.dv2.prototype={
 $0(){A.a8(this.a,!1).P(!1)
@@ -12533,7 +12533,7 @@ t=s.gcX()
 s=s.a.r
 v=v.h(0,"text")
 if(v==null)v=""
-B.b1C(t,s.a,w,"user",v)},
+B.b1D(t,s.a,w,"user",v)},
 $S:0}
 B.dvn.prototype={
 $1(d){return d===this.a},
@@ -12625,7 +12625,7 @@ n=s.e
 w=q!=null?6:8
 break
 case 6:w=9
-return A.b(B.a8J(p.gcX(),p.a.r.a,null,null,null,!1,q,s.d,null,null,null,null,n.h(0,"replyTo"),n.h(0,"replyToRole"),null,"user",o),$async$$0)
+return A.b(B.a8K(p.gcX(),p.a.r.a,null,null,null,!1,q,s.d,null,null,null,null,n.h(0,"replyTo"),n.h(0,"replyToRole"),null,"user",o),$async$$0)
 case 9:w=7
 break
 case 8:w=10
@@ -12688,7 +12688,7 @@ t=4
 a3=r.a
 a4=a3.a.r
 w=7
-return A.b(B.a48(a4.c,a4.a,a4.b,a4.w).hW(0,C.Z,new B.dvi()),$async$$0)
+return A.b(B.a49(a4.c,a4.a,a4.b,a4.w).hW(0,C.Z,new B.dvi()),$async$$0)
 case 7:a5=b2
 w=a5==null?8:9
 break
@@ -12775,7 +12775,7 @@ for(;;)switch(w){case 0:r=B.itY(t.b.a.r.c,t.c,t.d+f,e)
 q=t.a
 p=q.a
 w=3
-return A.b(B.SQ(r,d,C.h3,t.e,p!=null,t.f,p,!t.r,f).hW(0,G.tc,new B.dvm()),$async$$3$adultGeneration$sceneText$varietySeed)
+return A.b(B.SR(r,d,C.h3,t.e,p!=null,t.f,p,!t.r,f).hW(0,G.tc,new B.dvm()),$async$$3$adultGeneration$sceneText$varietySeed)
 case 3:o=h
 n=o.a
 if(n==null||n.length===0){u=null
@@ -12810,7 +12810,7 @@ $3(d,e,f){var w=this.a,v=w.a,u=v.w
 v=v.x
 if(!e){w=w.id
 w=w.z&&w.c.length!==0}else w=!0
-return new B.a0W(u,v,this.b,w,null)},
+return new B.a0X(u,v,this.b,w,null)},
 $S:z+4}
 B.dwc.prototype={
 $1(d){if(d instanceof A.wX)this.a.d.sp(0,!0)
@@ -12838,7 +12838,7 @@ if(r){v=null
 try{r=J.t(w,b1)
 r.toString
 u=C.R.aM(0,r,b0)
-if(x.f.b(u))v=A.a4(u,x.N,x.z)}catch(m){}if(v!=null)return new A.bJ(C.a5,b0,b0,new B.b0c(v,new B.dw5(t),b0),b0)}if(J.t(w,"kind")==="browser"){r=J.t(w,"browserUrl")
+if(x.f.b(u))v=A.a4(u,x.N,x.z)}catch(m){}if(v!=null)return new A.bJ(C.a5,b0,b0,new B.b0d(v,new B.dw5(t),b0),b0)}if(J.t(w,"kind")==="browser"){r=J.t(w,"browserUrl")
 l=C.a.i(r==null?"":r)
 r=J.t(w,"browserLabel")
 k=C.a.i(r==null?"":r)
@@ -12846,7 +12846,7 @@ r=k.length!==0?k:"Browsing"
 p=J.t(w,"browserShotB64")
 o=J.t(w,"browserLoading")
 t=l.length===0?b0:new B.dw6(t,l,k)
-return new A.bJ(C.a5,b0,b0,new B.b0a(r,l,p,o==="1",t,b0),b0)}j=J.t(w,"role")==="user"
+return new A.bJ(C.a5,b0,b0,new B.b0b(r,l,p,o==="1",t,b0),b0)}j=J.t(w,"role")==="user"
 i=J.t(w,"text")
 if(i==null)i=""
 h=J.t(w,"reaction")
@@ -12866,7 +12866,7 @@ if((a4==null?"":a4).length!==0){a4=J.t(w,"replyToRole")
 a4=(a4==null?"ai":a4)==="user"?"You":B.Mg(t.a.r.b)
 a5=J.t(w,"replyTo")
 a5.toString
-a3.push(new B.bnN(a4,a5,b0))}a4=J.t(w,b2)
+a3.push(new B.bnO(a4,a5,b0))}a4=J.t(w,b2)
 if((a4==null?"":a4).length===0){a4=J.t(w,"imageId")
 a4=(a4==null?"":a4).length!==0}else a4=!0
 if(a4){a4=A.p(14)
@@ -12875,33 +12875,33 @@ if(a5==null)a5=""
 a6=J.t(w,"imageId")
 a3.push(new A.C(C.cw,A.bB(a4,t.aSa(a5,a6==null?"":a6),C.ap),b0))}if(i.length!==0){if(j||J.t(w,"framed")!=="1"||!t.gayj())a4=A.c(i,b0,b0,b0,b0,b0,b0,D.Xe,b0,b0,b0)
 else{a4=J.t(w,b3)
-a4=new B.b2t(i,(a4==null?"":a4).length!==0,b0)}a3.push(a4)}a4=!j
-if(a4&&B.rA(t.a.r.w)&&C.a.i(i).length!==0)a3.push(new A.C(C.k_,A.iC(D.c0Q,D.hbI,new B.dw7(t,i),A.fP(b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,C.aw,b0,C.fh,b0,b0,b0,b0,b0,C.jH,b0,b0)),b0))
+a4=new B.b2u(i,(a4==null?"":a4).length!==0,b0)}a3.push(a4)}a4=!j
+if(a4&&B.rA(t.a.r.w)&&C.a.i(i).length!==0)a3.push(new A.C(C.k_,A.iB(D.c0Q,D.hbJ,new B.dw7(t,i),A.fP(b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,b0,C.aw,b0,C.fh,b0,b0,b0,b0,b0,C.jH,b0,b0)),b0))
 if(a4&&t.a.r.w==="debater"&&C.a.i(i).length!==0){a5=C.a.i(t.xr.a.a)
 a6=C.a.i(t.y1.a.a)
 a3.push(B.irh(a9.d,t.y2,new B.dw8(t,i),new B.dw9(t,i),a5,a6,i))}a7=A.r(b0,A.x(a3,C.B,b0,C.e,C.j,0,C.p),C.f,b0,new A.b_(0,o.a.a*0.8,0,1/0),new A.q(b0,b0,a0,new A.bb(C.q4,C.q4,new A.aL(f,f),new A.aL(e,e)),a1,d,C.o),b0,b0,b0,C.za,C.zg,b0,b0,b0)
 o=j?b0:new B.dwa(t,n)
-o=A.a([new B.aDp(a7,i,t.gbMU(),h,o,b0)],a2)
+o=A.a([new B.aDq(a7,i,t.gbMU(),h,o,b0)],a2)
 f=h.length!==0
 if(f){e=j?4:b0
 d=j?b0:8
-o.push(A.ao(-14,new B.b0b(h,b0),b0,b0,d,e,b0,b0))}a8=new A.an(C.a0,b0,C.ac,C.f,o,b0)
+o.push(A.ao(-14,new B.b0c(h,b0),b0,b0,d,e,b0,b0))}a8=new A.an(C.a0,b0,C.ac,C.f,o,b0)
 o=j?C.a9:C.a5
 e=j?C.dA:C.B
 d=a9.d
 a0=C.a.i(i).length===0?b0:new B.dwb(t,i,j)
-a0=A.a([new B.aHc(f?new A.C(C.ed,a8,b0):a8,a0,d,b0)],a2)
+a0=A.a([new B.aHd(f?new A.C(C.ed,a8,b0):a8,a0,d,b0)],a2)
 if(a4){f=J.t(w,b3)
 p=(f==null?"":f).length!==0&&n===p.length-1}else p=!1
 if(p){r=A.aH(b4,C.c3,r).w
 a2=A.a([],a2)
 for(p=C.d.gad(A.a(J.t(w,b3).split("|"),x.s)),f=new A.eo(p,new B.dw2());f.A();){a1=p.gN(0)
-a2.push(new B.bmI(C.a.i(a1),d,new B.dw3(t,a1),b0))}a0.push(new A.C(D.bKL,new A.cV(new A.b_(0,r.a.a*0.86,0,1/0),A.bY(C.bE,a2,C.bp,b0,8,8),b0),b0))}if(a4&&g.length!==0)a0.push(new A.C(D.bLe,A.hJn(g,a9.e,t.gcF_()),b0))
+a2.push(new B.bmJ(C.a.i(a1),d,new B.dw3(t,a1),b0))}a0.push(new A.C(D.bKL,new A.cV(new A.b_(0,r.a.a*0.86,0,1/0),A.bY(C.bE,a2,C.bp,b0,8,8),b0),b0))}if(a4&&g.length!==0)a0.push(new A.C(D.bLe,A.hJn(g,a9.e,t.gcF_()),b0))
 return new A.bJ(o,b0,b0,A.x(a0,e,b0,C.e,C.j,0,C.p),b0)},
 $S:673}
 B.dw5.prototype={
 $1(d){var w=this.a
-w.id.jx()
+w.id.jw()
 w.fy.cZT(0,d)},
 $S:2}
 B.dw6.prototype={
@@ -12939,11 +12939,11 @@ w.Fu()},
 $S:0}
 B.dwe.prototype={
 $0(){var w=this.a
-return B.aTr(this.b,w.a.r,w.gcX())},
+return B.aTs(this.b,w.a.r,w.gcX())},
 $S:0}
 B.dwf.prototype={
 $0(){var w=this.a
-return B.aTr(this.b,w.a.r,w.gcX())},
+return B.aTs(this.b,w.a.r,w.gcX())},
 $S:0}
 B.dwh.prototype={
 $1(d){var w=this.a
@@ -13086,7 +13086,7 @@ B.ceK.prototype={
 $1(d){return A.a4(d,x.N,x.z)},
 $S:21}
 B.ceL.prototype={
-$0(){return B.OJ(this.a,this.b,this.c)},
+$0(){return B.OK(this.a,this.b,this.c)},
 $S:1}
 B.ceU.prototype={
 $0(){var w=0,v=A.j(x.a),u=this,t,s,r,q,p,o,n,m,l,k,j,i,h,g
@@ -13121,14 +13121,14 @@ w=J.aa(p)!==0?3:4
 break
 case 3:o=B.ceE(j,i)
 w=5
-return A.b(B.arr(o,p),$async$$0)
+return A.b(B.ars(o,p),$async$$0)
 case 5:if(e){J.aN(g,"browserShotId",o)
 J.aN(g,"browserShotB64",p)}case 4:k=u.ay
 w=k.length!==0?6:7
 break
 case 6:n=B.ceE(j,i)
 w=8
-return A.b(B.arr(n,k),$async$$0)
+return A.b(B.ars(n,k),$async$$0)
 case 8:m=e
 if(m){J.aN(g,"imageId",n)
 J.aN(g,"imageB64",k)}else J.aN(g,"imageB64",k)
@@ -13136,7 +13136,7 @@ l=C.a.i(u.ch)
 if(J.aa(l)!==0)J.aN(g,"imageMime",l)
 case 7:J.bR(h,g)
 w=9
-return A.b(B.Ww(j,i,h),$async$$0)
+return A.b(B.Wx(j,i,h),$async$$0)
 case 9:return A.h(null,v)}})
 return A.i($async$$0,v)},
 $S:39}
@@ -13160,7 +13160,7 @@ if(q.length===0)J.fI(r,"reaction")
 else J.aN(r,"reaction",q)
 J.aN(l,s,r)
 w=7
-return A.b(B.Ww(n,m,l),$async$$0)
+return A.b(B.Wx(n,m,l),$async$$0)
 case 7:w=1
 break
 case 5:--s
@@ -13186,7 +13186,7 @@ q=A.a4(J.t(n,s),x.N,x.z)
 q.n(0,"reaction",t.c)
 J.aN(n,r,q)
 w=7
-return A.b(B.Ww(p,o,n),$async$$0)
+return A.b(B.Wx(p,o,n),$async$$0)
 case 7:w=1
 break
 case 5:--s
@@ -13200,7 +13200,7 @@ $2(d,e){var w=C.a.i(e==null?"":e)
 if(w.length!==0)this.a.n(0,d,w)},
 $S:778}
 B.ceZ.prototype={
-$0(){return B.Ww(this.a,this.b,this.c)},
+$0(){return B.Wx(this.a,this.b,this.c)},
 $S:1}
 B.ceX.prototype={
 $2(d,e){var w,v=J.t(d,"at")
@@ -13224,7 +13224,7 @@ q=A.co(A.v(p==null?"":p),null)
 w=q!=null?7:8
 break
 case 7:w=9
-return A.b(B.art(s.c,q),$async$$0)
+return A.b(B.aru(s.c,q),$async$$0)
 case 9:case 8:u=1
 w=5
 break
@@ -13326,7 +13326,7 @@ for(;;)switch(w){case 0:s=t.a
 r=s.a
 q=r.c
 w=3
-return A.b(B.b1I(r.d,q,r.e,null),$async$$0)
+return A.b(B.b1J(r.d,q,r.e,null),$async$$0)
 case 3:p=e
 if(s.c==null){w=1
 break}if(p==null){s.BI("No saved conversations to export yet.")
@@ -13347,7 +13347,7 @@ for(;;)switch(w){case 0:s=t.a
 r=s.a
 q=r.c
 w=3
-return A.b(B.b1I(r.d,q,r.e,t.b),$async$$0)
+return A.b(B.b1J(r.d,q,r.e,t.b),$async$$0)
 case 3:p=e
 if(s.c==null){w=1
 break}if(p==null){s.BI("Could not export this advisor.")
@@ -13378,7 +13378,7 @@ break}if(q==null){n.BI(i?"No NGMY Helper messages found in that backup.":"No con
 w=1
 break}n.a.f.$0()
 w=8
-return A.b(A.a4J(n.a.d),$async$$0)
+return A.b(A.a4K(n.a.d),$async$$0)
 case 8:if(n.c!=null)n.l(new B.dVR())
 p=null
 if(i){if(q.a>0){m=q.a
@@ -13418,7 +13418,7 @@ for(;;)switch(w){case 0:s=t.a
 r=s.a
 q=r.c
 w=3
-return A.b(B.b1H(r.d,q,r.e),$async$$0)
+return A.b(B.b1I(r.d,q,r.e),$async$$0)
 case 3:p=e
 r=s.c
 if(r==null){w=1
@@ -13434,10 +13434,10 @@ return A.i($async$$0,v)},
 $S:1}
 B.dVV.prototype={
 $1(d){var w=this.b
-return new B.a1b(this.a.a.c,w.b,w.a,w.c,null)},
+return new B.a1c(this.a.a.c,w.b,w.a,w.c,null)},
 $S:z+31}
 B.dVU.prototype={
-$1(d){return D.hTA},
+$1(d){return D.hTz},
 $S:z+32}
 B.dVZ.prototype={
 $0(){A.a8(this.a,!1).P(null)
@@ -13564,50 +13564,50 @@ return J.m(w==null?"":w).toUpperCase()===this.a},
 $S:167}
 B.fZB.prototype={
 $1(d){return J.z(J.t(d,"crash"),!0)},
-$S:167};(function aliases(){var w=B.aMY.prototype
+$S:167};(function aliases(){var w=B.aMZ.prototype
 w.byy=w.t
-w=B.aMZ.prototype
+w=B.aN_.prototype
 w.byA=w.a1
 w.byz=w.t
-w=B.aJ7.prototype
+w=B.aJ8.prototype
 w.bxs=w.bT
 w.bxt=w.bK
-w=B.aNT.prototype
+w=B.aNU.prototype
 w.bzu=w.t
-w=B.aOa.prototype
+w=B.aOb.prototype
 w.bzM=w.t
-w=B.aP2.prototype
+w=B.aP3.prototype
 w.bAF=w.t})();(function installTearOffs(){var w=a._instance_1u,v=a._instance_0u,u=a._instance_2u,t=a._static_1,s=a._instance_0i,r=a.installInstanceTearOff
 var q
-w(q=B.aBo.prototype,"gc_7","c_8",12)
+w(q=B.aBp.prototype,"gc_7","c_8",12)
 w(q,"gcEk","cEl",10)
 w(q,"gcEm","cEn",9)
 w(q,"gcEi","cEj",24)
 w(q,"gbaC","cEf",19)
-v(q=B.aL4.prototype,"gcEg","cEh",0)
+v(q=B.aL5.prototype,"gcEg","cEh",0)
 v(q,"gfD","t",0)
-w(q=B.awz.prototype,"gdv","cS",3)
+w(q=B.awA.prototype,"gdv","cS",3)
 w(q,"gcY","cQ",3)
 w(q,"gdE","cR",3)
 w(q,"gdk","d_",3)
 u(q,"gcmq","cmr",7)
-v(B.aFb.prototype,"gb0F","c99",0)
-v(q=B.aq5.prototype,"gcRf","cRg",0)
+v(B.aFc.prototype,"gb0F","c99",0)
+v(q=B.aq6.prototype,"gcRf","cRg",0)
 v(q,"gfD","t",0)
 t(B,"iwk","ipC",22)
-w(B.aFc.prototype,"gcgD","cgE",8)
-s(q=B.VY.prototype,"gd0Y","blD",0)
+w(B.aFd.prototype,"gcgD","cgE",8)
+s(q=B.VZ.prototype,"gd0Y","blD",0)
 v(q,"gcpD","aim",1)
-v(q,"gcVr","jx",0)
+v(q,"gcVr","jw",0)
 v(q,"gfD","t",0)
-v(B.aFd.prototype,"ga_C","az7",0)
 v(B.aFe.prototype,"ga_C","az7",0)
-v(B.aFH.prototype,"gcjA","cjB",0)
-v(q=B.aFJ.prototype,"gckE","ahL",1)
+v(B.aFf.prototype,"ga_C","az7",0)
+v(B.aFI.prototype,"gcjA","cjB",0)
+v(q=B.aFK.prototype,"gckE","ahL",1)
 v(q,"gcH4","cH5",0)
 w(q,"gbIR","bIS",18)
-v(B.aDq.prototype,"gcaI","afE",1)
-v(q=B.aEf.prototype,"gbHy","bHz",21)
+v(B.aDr.prototype,"gcaI","afE",1)
+v(q=B.aEg.prototype,"gbHy","bHz",21)
 v(q,"gb3q","cg1",0)
 w(q,"gcg_","cg0",34)
 r(q,"gcpd",0,0,function(){return{required:!1}},["$1$required","$0"],["KD","cpe"],23,0,0)
@@ -13618,52 +13618,52 @@ w(q,"gcF_","LB",25)
 v(q,"gcGz","cGA",0)
 v(q,"gcHS","al4",1)
 v(q,"gcaJ","Fu",1)
-v(q=B.aFI.prototype,"gcaK","a_Y",1)
+v(q=B.aFJ.prototype,"gcaK","a_Y",1)
 w(q,"gcaL","a_Z",6)
 v(q,"gcaM","a0_",1)
 v(q,"gcaS","a02",1)
 v(q,"gcaR","a01",1)
-v(B.aFf.prototype,"gcaQ","afI",1)
-w(B.aFg.prototype,"gcaO","caP",33)})();(function inheritance(){var w=a.mixinHard,v=a.mixin,u=a.inheritMany,t=a.inherit
+v(B.aFg.prototype,"gcaQ","afI",1)
+w(B.aFh.prototype,"gcaO","caP",33)})();(function inheritance(){var w=a.mixinHard,v=a.mixin,u=a.inheritMany,t=a.inherit
 u(A.hi,[B.bVS,B.dcj,B.dck,B.dch,B.dIz,B.fOe,B.fOo,B.fOf,B.fOh,B.fOg,B.fOp,B.fYY,B.fYZ,B.dIJ,B.dII,B.dIE,B.c5f,B.c5g,B.fSv,B.fSw,B.fOa,B.c5l,B.c5m,B.fVJ,B.fVK,B.dIR,B.dIX,B.dJ_,B.ens,B.fqw,B.dJ1,B.dJ2,B.fVi,B.chq,B.fzQ,B.fZn,B.fOi,B.fOj,B.fVC,B.fVD,B.fVE,B.cmf,B.cmc,B.cmd,B.cme,B.fUb,B.fUc,B.fTO,B.fTJ,B.fTK,B.fTL,B.fTM,B.fTN,B.fOb,B.c5h,B.c5k,B.c5t,B.fqe,B.fSD,B.fSF,B.c8P,B.fTa,B.fXI,B.fW9,B.cf4,B.cf5,B.cf6,B.cf7,B.cf8,B.fQW,B.fQX,B.h1_,B.dVL,B.dVN,B.h1a,B.h1b,B.h13,B.h14,B.h17,B.h18,B.fQY,B.fQZ,B.dWd,B.dWe,B.dWf,B.dW1,B.dW2,B.dWl,B.dW7,B.dW6,B.dpu,B.duJ,B.dvN,B.dvO,B.dwp,B.dwr,B.dwo,B.dws,B.dwn,B.dwt,B.duV,B.duW,B.dv4,B.dvs,B.dvt,B.dvu,B.dvH,B.dvI,B.duy,B.dvA,B.dvB,B.dvC,B.dvw,B.dvx,B.dvy,B.duA,B.duB,B.duC,B.duE,B.dv6,B.dv7,B.dvV,B.dvW,B.dvX,B.dvY,B.dvp,B.dvn,B.duu,B.dvP,B.dvQ,B.duG,B.duH,B.dv9,B.dva,B.dvb,B.dvc,B.dvd,B.dvk,B.dvl,B.dwg,B.dwc,B.dw5,B.dwa,B.dw2,B.dwh,B.dwi,B.dwl,B.dwm,B.eQQ,B.eQR,B.eQP,B.fyA,B.fRp,B.ceP,B.ceQ,B.ceR,B.ceS,B.ceW,B.ceK,B.ceO,B.cey,B.cez,B.cfa,B.cfd,B.cfc,B.ceF,B.ceG,B.c5r,B.c5q,B.c5o,B.c5p,B.cfe,B.cff,B.dVV,B.dVU,B.dJb,B.dJc,B.fZb,B.fZ9,B.fZa,B.fVu,B.fVs,B.fZK,B.fZu,B.fZv,B.fZw,B.fZC,B.fZD,B.fZE,B.fZF,B.fZG,B.fZH,B.fZI,B.fZz,B.fZA,B.fZB])
-u(A.ah,[B.a64,B.aq4,B.aGK,B.aq6,B.a1a,B.aq7,B.aGB,B.a85,B.Wv,B.OM,B.aDp,B.aEe,B.aHc,B.ars,B.a1b,B.a1c])
-u(A.ai,[B.aMY,B.aFb,B.bnF,B.aFc,B.aFd,B.aNT,B.bAZ,B.bmq,B.aFH,B.aOa,B.aDq,B.bAy,B.aP2,B.aFI,B.aFf,B.aFg])
-t(B.aMZ,B.aMY)
-t(B.aBo,B.aMZ)
-u(A.iK,[B.dci,B.dIA,B.dIx,B.dIy,B.dIB,B.erD,B.erE,B.erF,B.c5i,B.dIK,B.dIL,B.dIH,B.dID,B.dIC,B.dIN,B.dIO,B.dIP,B.dIF,B.dIG,B.dIM,B.c5e,B.c5n,B.dIQ,B.dIT,B.dIS,B.dIU,B.dIV,B.dIW,B.dIY,B.dIZ,B.dJ0,B.enq,B.enr,B.fVj,B.fYT,B.fOr,B.fSE,B.c8Q,B.cf9,B.h0Y,B.h0Z,B.dVJ,B.dVK,B.dVO,B.dVM,B.h19,B.h11,B.h10,B.h16,B.dWb,B.dWa,B.dWh,B.dWc,B.dWg,B.dW0,B.dW_,B.dWi,B.dWk,B.dWj,B.dW9,B.dW8,B.dW4,B.dW3,B.d9z,B.dps,B.dpt,B.dpv,B.duT,B.duU,B.dut,B.dv0,B.dwq,B.duX,B.duY,B.dv_,B.duZ,B.dvS,B.dvR,B.duQ,B.duR,B.duS,B.dv2,B.dv3,B.dv5,B.dvv,B.dvG,B.dvF,B.duO,B.duP,B.duz,B.duM,B.dv1,B.duF,B.dvD,B.dvz,B.duD,B.dvq,B.dvo,B.duv,B.duw,B.dvr,B.duI,B.dvE,B.dvT,B.dvU,B.dvJ,B.dvK,B.dvL,B.dvM,B.duK,B.duL,B.dv8,B.dvh,B.dvi,B.dvj,B.dvm,B.dve,B.dvf,B.dvg,B.dw6,B.dw7,B.dw8,B.dw9,B.dwb,B.dvZ,B.dw3,B.dwe,B.dwf,B.dw4,B.dwj,B.dw0,B.dw1,B.dwk,B.dw_,B.eQN,B.eQM,B.eQO,B.dQQ,B.frf,B.fRq,B.fRr,B.ceL,B.ceU,B.cf_,B.cf1,B.ceZ,B.cfj,B.dVT,B.dVX,B.dVY,B.dVP,B.dVQ,B.dVS,B.dVR,B.dVW,B.dVZ,B.ffN,B.dJ3,B.dJ4,B.dJ5,B.dJ6,B.dJ7,B.dJa,B.dJ9,B.dJ8])
-t(B.aL4,A.Qy)
-u(A.aF,[B.bUF,B.ji,B.a83,B.c5j,B.a86,B.Jh,B.ml,B.Pf,B.jW,B.FV,B.JC,B.Ab,B.aq8,B.a2M,B.ffR,B.b3S])
+u(A.ah,[B.a65,B.aq5,B.aGL,B.aq7,B.a1b,B.aq8,B.aGC,B.a86,B.Ww,B.ON,B.aDq,B.aEf,B.aHd,B.art,B.a1c,B.a1d])
+u(A.ai,[B.aMZ,B.aFc,B.bnG,B.aFd,B.aFe,B.aNU,B.bAZ,B.bmr,B.aFI,B.aOb,B.aDr,B.bAy,B.aP3,B.aFJ,B.aFg,B.aFh])
+t(B.aN_,B.aMZ)
+t(B.aBp,B.aN_)
+u(A.iJ,[B.dci,B.dIA,B.dIx,B.dIy,B.dIB,B.erD,B.erE,B.erF,B.c5i,B.dIK,B.dIL,B.dIH,B.dID,B.dIC,B.dIN,B.dIO,B.dIP,B.dIF,B.dIG,B.dIM,B.c5e,B.c5n,B.dIQ,B.dIT,B.dIS,B.dIU,B.dIV,B.dIW,B.dIY,B.dIZ,B.dJ0,B.enq,B.enr,B.fVj,B.fYT,B.fOr,B.fSE,B.c8Q,B.cf9,B.h0Y,B.h0Z,B.dVJ,B.dVK,B.dVO,B.dVM,B.h19,B.h11,B.h10,B.h16,B.dWb,B.dWa,B.dWh,B.dWc,B.dWg,B.dW0,B.dW_,B.dWi,B.dWk,B.dWj,B.dW9,B.dW8,B.dW4,B.dW3,B.d9z,B.dps,B.dpt,B.dpv,B.duT,B.duU,B.dut,B.dv0,B.dwq,B.duX,B.duY,B.dv_,B.duZ,B.dvS,B.dvR,B.duQ,B.duR,B.duS,B.dv2,B.dv3,B.dv5,B.dvv,B.dvG,B.dvF,B.duO,B.duP,B.duz,B.duM,B.dv1,B.duF,B.dvD,B.dvz,B.duD,B.dvq,B.dvo,B.duv,B.duw,B.dvr,B.duI,B.dvE,B.dvT,B.dvU,B.dvJ,B.dvK,B.dvL,B.dvM,B.duK,B.duL,B.dv8,B.dvh,B.dvi,B.dvj,B.dvm,B.dve,B.dvf,B.dvg,B.dw6,B.dw7,B.dw8,B.dw9,B.dwb,B.dvZ,B.dw3,B.dwe,B.dwf,B.dw4,B.dwj,B.dw0,B.dw1,B.dwk,B.dw_,B.eQN,B.eQM,B.eQO,B.dQQ,B.frf,B.fRq,B.fRr,B.ceL,B.ceU,B.cf_,B.cf1,B.ceZ,B.cfj,B.dVT,B.dVX,B.dVY,B.dVP,B.dVQ,B.dVS,B.dVR,B.dVW,B.dVZ,B.ffN,B.dJ3,B.dJ4,B.dJ5,B.dJ6,B.dJ7,B.dJa,B.dJ9,B.dJ8])
+t(B.aL5,A.Qz)
+u(A.aF,[B.bUF,B.ji,B.a84,B.c5j,B.a87,B.Jh,B.ml,B.Pg,B.jW,B.FV,B.JC,B.Ab,B.aq9,B.a2N,B.ffR,B.b3T])
 t(B.F3,A.oU)
-t(B.aJ7,A.aP)
-t(B.bt_,B.aJ7)
-t(B.awz,B.bt_)
+t(B.aJ8,A.aP)
+t(B.bt_,B.aJ8)
+t(B.awA,B.bt_)
 u(A.jf,[B.cw6,B.cw5,B.fOk,B.fOl,B.fOm,B.fVF,B.c5v,B.fOd,B.h12,B.h15,B.dW5,B.d9A,B.dus,B.dux,B.duN,B.dwd,B.ceM,B.ceH,B.ceX,B.c5s,B.cfh,B.fVv,B.fVt,B.fZJ,B.fZx,B.fZy])
-t(B.aXO,A.n6)
-u(A.lY,[B.a84,B.VZ,B.x8])
-u(A.oT,[B.aq5,B.VY])
-u(A.av,[B.b0c,B.b2t,B.bn2,B.b0a,B.b0b,B.adW,B.a0W,B.bnN,B.bnM,B.bmI,B.bwI,B.aL7,B.bwD,B.bwE,B.bwF,B.bwG,B.bwK])
-t(B.aFe,B.aNT)
-t(B.bnx,B.bAZ)
-t(B.aFJ,B.aOa)
+t(B.aXP,A.n6)
+u(A.lY,[B.a85,B.W_,B.x8])
+u(A.oT,[B.aq6,B.VZ])
+u(A.av,[B.b0d,B.b2u,B.bn3,B.b0b,B.b0c,B.adX,B.a0X,B.bnO,B.bnN,B.bmJ,B.bwI,B.aL8,B.bwD,B.bwE,B.bwF,B.bwG,B.bwK])
+t(B.aFf,B.aNU)
+t(B.bny,B.bAZ)
+t(B.aFK,B.aOb)
 t(B.dwu,B.bUF)
-t(B.aEf,B.bAy)
-t(B.bo3,B.aP2)
-t(B.Xn,A.dz)
-w(B.aMY,A.f3)
-w(B.aMZ,A.qG)
-w(B.aJ7,A.cn)
+t(B.aEg,B.bAy)
+t(B.bo4,B.aP3)
+t(B.Xo,A.dz)
+w(B.aMZ,A.f3)
+w(B.aN_,A.qG)
+w(B.aJ8,A.cn)
 v(B.bt_,A.fU)
-w(B.aNT,A.cl)
+w(B.aNU,A.cl)
 v(B.bAZ,A.eS)
 v(B.bAy,A.eS)
-w(B.aOa,A.f3)
-w(B.aP2,A.cl)})()
-A.ja(b.typeUniverse,JSON.parse('{"a64":{"ah":[],"w":[]},"aBo":{"qG":["a64"],"ai":["a64"]},"aL4":{"aC":[]},"F3":{"oU":["aP"],"oS":[],"mc":["aP"],"ju":[]},"awz":{"fU":["aP","F3"],"aP":[],"cn":["aP","F3"],"aX":[],"cD":[],"cn.1":"F3","fU.1":"F3","fU.0":"aP","cn.0":"aP"},"aXO":{"n6":[],"cE":[],"w":[]},"aq4":{"ah":[],"w":[]},"aGK":{"ah":[],"w":[]},"aFb":{"ai":["aq4"]},"bnF":{"ai":["aGK"]},"aq5":{"aC":[]},"aq6":{"ah":[],"w":[]},"aFc":{"ai":["aq6"]},"VY":{"aC":[]},"a1a":{"ah":[],"w":[]},"aq7":{"ah":[],"w":[]},"aGB":{"ah":[],"w":[]},"b0c":{"av":[],"w":[]},"aFd":{"ai":["a1a"]},"aFe":{"ai":["aq7"]},"bnx":{"ai":["aGB"],"eS":[]},"a85":{"ah":[],"w":[]},"bmq":{"ai":["a85"]},"b2t":{"av":[],"w":[]},"bn2":{"av":[],"w":[]},"b0a":{"av":[],"w":[]},"b0b":{"av":[],"w":[]},"Wv":{"ah":[],"w":[]},"adW":{"av":[],"w":[]},"a0W":{"av":[],"w":[]},"aDp":{"ah":[],"w":[]},"aEe":{"ah":[],"w":[]},"aHc":{"ah":[],"w":[]},"aFH":{"ai":["Wv"]},"OM":{"ah":[],"w":[]},"aFJ":{"ai":["OM"]},"aDq":{"ai":["aDp"]},"aEf":{"ai":["aEe"],"eS":[]},"bo3":{"ai":["aHc"]},"bnN":{"av":[],"w":[]},"bnM":{"av":[],"w":[]},"bmI":{"av":[],"w":[]},"ars":{"ah":[],"w":[]},"a1b":{"ah":[],"w":[]},"a1c":{"ah":[],"w":[]},"aFI":{"ai":["ars"]},"bwI":{"av":[],"w":[]},"aL7":{"av":[],"w":[]},"bwD":{"av":[],"w":[]},"bwE":{"av":[],"w":[]},"bwF":{"av":[],"w":[]},"bwG":{"av":[],"w":[]},"bwK":{"av":[],"w":[]},"aFf":{"ai":["a1b"]},"aFg":{"ai":["a1c"]},"Xn":{"dz":[],"dj":[],"w":[]}}'))
+w(B.aOb,A.f3)
+w(B.aP3,A.cl)})()
+A.j9(b.typeUniverse,JSON.parse('{"a65":{"ah":[],"w":[]},"aBp":{"qG":["a65"],"ai":["a65"]},"aL5":{"aC":[]},"F3":{"oU":["aP"],"oS":[],"mc":["aP"],"ju":[]},"awA":{"fU":["aP","F3"],"aP":[],"cn":["aP","F3"],"aX":[],"cD":[],"cn.1":"F3","fU.1":"F3","fU.0":"aP","cn.0":"aP"},"aXP":{"n6":[],"cE":[],"w":[]},"aq5":{"ah":[],"w":[]},"aGL":{"ah":[],"w":[]},"aFc":{"ai":["aq5"]},"bnG":{"ai":["aGL"]},"aq6":{"aC":[]},"aq7":{"ah":[],"w":[]},"aFd":{"ai":["aq7"]},"VZ":{"aC":[]},"a1b":{"ah":[],"w":[]},"aq8":{"ah":[],"w":[]},"aGC":{"ah":[],"w":[]},"b0d":{"av":[],"w":[]},"aFe":{"ai":["a1b"]},"aFf":{"ai":["aq8"]},"bny":{"ai":["aGC"],"eS":[]},"a86":{"ah":[],"w":[]},"bmr":{"ai":["a86"]},"b2u":{"av":[],"w":[]},"bn3":{"av":[],"w":[]},"b0b":{"av":[],"w":[]},"b0c":{"av":[],"w":[]},"Ww":{"ah":[],"w":[]},"adX":{"av":[],"w":[]},"a0X":{"av":[],"w":[]},"aDq":{"ah":[],"w":[]},"aEf":{"ah":[],"w":[]},"aHd":{"ah":[],"w":[]},"aFI":{"ai":["Ww"]},"ON":{"ah":[],"w":[]},"aFK":{"ai":["ON"]},"aDr":{"ai":["aDq"]},"aEg":{"ai":["aEf"],"eS":[]},"bo4":{"ai":["aHd"]},"bnO":{"av":[],"w":[]},"bnN":{"av":[],"w":[]},"bmJ":{"av":[],"w":[]},"art":{"ah":[],"w":[]},"a1c":{"ah":[],"w":[]},"a1d":{"ah":[],"w":[]},"aFJ":{"ai":["art"]},"bwI":{"av":[],"w":[]},"aL8":{"av":[],"w":[]},"bwD":{"av":[],"w":[]},"bwE":{"av":[],"w":[]},"bwF":{"av":[],"w":[]},"bwG":{"av":[],"w":[]},"bwK":{"av":[],"w":[]},"aFg":{"ai":["a1c"]},"aFh":{"ai":["a1d"]},"Xo":{"dz":[],"dj":[],"w":[]}}'))
 var y={A:"(\\+?1[\\s.-]?)?\\(?\\d{3}\\)?[\\s.-]?\\d{3}[\\s.-]?\\d{4}",b:'Below is what a person wrote in a chat (lines starting "Advisor asked" are the question they were answering).\nPick out ONLY facts about THE PERSON THEMSELF (not friends, family, employers or businesses) for these fields:\nfirst_name, last_name (their legal name), email, phone, street (house number + street, apt), city, state (2 letters for US), zip, age (a number), availability (the days/hours they said they can work).\nUse the latest value when they changed it. Leave a field "" if they did not clearly say it. Never guess.\nAnswer with JSON only, no markdown, e.g. {"first_name":"","last_name":"","email":"","phone":"","street":"","city":"","state":"","zip":"","age":"","availability":""}\n\n',G:"I don't send pics like that unless we're official \ud83d\ude0c",Y:"I keep things professional, so I don't send personal pictures.",O:"I tried to open my live browser but it didn't start (",r:"One sec babe, my camera glitched. Send that again and I'll get you a pic \ud83d\udc95",T:"TEXT LIKE A REAL PERSON: answer what they actually said and how they feel \u2014 if they laugh, laugh with them; if they are sad, upset or angry, be kind and caring first; if they thank you, accept it warmly in a fresh way (never the same line twice in this chat) and keep the conversation going. Vary your wording, keep it short like a text, ask a natural follow-up when it fits. Never say you are opening or using a browser unless they asked you to do something online.\n",U:"Young Bible Study Teacher on NGMY Advisors \u2014 Scripture explained clearly, questions welcomed.",m:"Young Career Coach on NGMY Advisors \u2014 resumes, interviews, and career direction.",X:"Young Financial Advisor on NGMY Advisors \u2014 budgeting, saving, and money basics that actually make sense.",s:"Young Fitness Coach on NGMY Advisors \u2014 workouts, nutrition basics, and real motivation.",x:"Young Friend on NGMY Advisors \u2014 someone to talk to, no agenda, just real conversation.",N:"Young Health Advisor on NGMY Advisors \u2014 general health information, never a diagnosis.",B:"Young Legal Advisor on NGMY Advisors \u2014 clear, practical guidance on everyday legal questions.",Q:"Young Teacher on NGMY Advisors \u2014 patient homework help and study coaching.",R:"\\b(live (computer|browser|screen)|(open|use|start) (the |your )?(computer|browser))\\b",D:"\\b(never ?mind|nvm|forget (it|that|about it)|cancel( it| that)?|don'?t (do it|worry about it)|stop it|not now|leave it)\\b",W:"^\\s*(ok(ay)?[,!. ]*|yes[,!. ]*|please[,!. ]*)*(continue|keep going|go ahead|go on|proceed|start( it| now)?|do it( now)?|apply( now| for me)?|submit( it)?|let'?s go|let'?s do it|begin)\\b|\\b(open|start|use) (the |your |my )?(live )?(computer|browser|screen)\\b|\\blive (computer|browser)\\b",V:"https://www.google.com/maps/search/?api=1&query="}
 var x=(function rtii(){var w=A.ar
-return{cT:w("b_"),dI:w("mU"),G:w("bl<n,ji>"),l:w("bl<n,n>"),R:w("bl<n,@>"),M:w("dc<n>"),c2:w("rL"),I:w("tP"),e7:w("f0<n>"),n:w("F3"),fp:w("pB<n?>"),bF:w("ay<P>"),x:w("ay<~>"),V:w("N<ad>"),O:w("N<u>"),f9:w("N<ay<a7<n,@>?>>"),m:w("N<a7<n,n>>"),X:w("N<a7<n,@>>"),dy:w("N<Jh>"),o:w("N<a83>"),g:w("N<Ab>"),dw:w("N<Pf>"),Z:w("N<kt>"),fj:w("N<fO>"),v:w("N<+data,mimeType(n,n)>"),d:w("N<+title,url(n,n)>"),e_:w("N<+adultMode,text(P,n)>"),c:w("N<+count,id,name(G,n,n)>"),gL:w("N<aP>"),aE:w("N<dS>"),s:w("N<n>"),p:w("N<w>"),F:w("N<jW>"),dg:w("N<a2M>"),f7:w("N<P>"),u:w("N<F>"),t:w("N<G>"),A:w("N<aC?>"),D:w("ag<a7<n,@>>"),bC:w("ag<+count,id,name(G,n,n)>"),df:w("ag<n>"),j:w("ag<@>"),bW:w("ag<G>"),J:w("bt<n,n>"),ck:w("a7<n,n>"),P:w("a7<n,@>"),f:w("a7<@,@>"),e:w("O<n,n>"),bi:w("O<a7<n,@>,n>"),bz:w("O<n,G?>"),w:w("iM"),gA:w("vc"),eG:w("a86"),ex:w("VZ"),e8:w("yc"),dC:w("b3S"),an:w("kt"),Q:w("FV"),i:w("j0<rk>"),a:w("cu"),L:w("+cleaned,error(n,n?)"),ad:w("+appShell,html(P,n?)"),fL:w("+avatarB64,avatarUrl(n?,n?)"),C:w("+error,text(n?,n?)"),W:w("+bytes,error(dE?,n?)"),bR:w("+helperOnly,raw,restoreHelper(P,n,P)"),af:w("+credited,free,pack,until(G,G,G,G)"),g4:w("+error,ok,screenshotB64,sources,summary,title,url(n?,P,n?,ag<+title,url(n,n)>,n,n,n)"),cz:w("D9"),N:w("n"),k:w("bp<F>"),ak:w("mq"),E:w("dE"),f1:w("b7<aF>"),Y:w("b7<n>"),B:w("jk<P>"),U:w("X<n>"),gc:w("X<P>"),r:w("ei<a7<n,@>>"),aR:w("ei<Ab>"),cS:w("ei<JC>"),gn:w("ei<G>"),cl:w("q3<e3>"),cd:w("bn<~>"),q:w("lk"),d8:w("cT<js>"),b:w("cT<u?>"),y:w("P"),gR:w("F"),z:w("@"),S:w("G"),bM:w("ag<@>?"),cZ:w("a7<n,n>?"),h:w("a7<n,@>?"),_:w("aq8?"),b6:w("Ab?"),cK:w("aF?"),eo:w("+code,qrPayload,usesRemaining(n,n,G)?"),fO:w("+qrPayload,token,usesRemaining(n,n,G)?"),ac:w("+helperMessages,messages,threads(G,G,G)?"),dO:w("+ask,options,ready,task,url,web(n,ag<n>,P,n,n,P)?"),T:w("n?"),K:w("dE?"),H:w("~")}})();(function constants(){var w=a.makeConstList
+return{cT:w("b_"),dI:w("mU"),G:w("bl<n,ji>"),l:w("bl<n,n>"),R:w("bl<n,@>"),M:w("dc<n>"),c2:w("rL"),I:w("tP"),e7:w("f0<n>"),n:w("F3"),fp:w("pB<n?>"),bF:w("ay<P>"),x:w("ay<~>"),V:w("N<ad>"),O:w("N<u>"),f9:w("N<ay<a7<n,@>?>>"),m:w("N<a7<n,n>>"),X:w("N<a7<n,@>>"),dy:w("N<Jh>"),o:w("N<a84>"),g:w("N<Ab>"),dw:w("N<Pg>"),Z:w("N<kt>"),fj:w("N<fO>"),v:w("N<+data,mimeType(n,n)>"),d:w("N<+title,url(n,n)>"),e_:w("N<+adultMode,text(P,n)>"),c:w("N<+count,id,name(G,n,n)>"),gL:w("N<aP>"),aE:w("N<dS>"),s:w("N<n>"),p:w("N<w>"),F:w("N<jW>"),dg:w("N<a2N>"),f7:w("N<P>"),u:w("N<F>"),t:w("N<G>"),A:w("N<aC?>"),D:w("ag<a7<n,@>>"),bC:w("ag<+count,id,name(G,n,n)>"),df:w("ag<n>"),j:w("ag<@>"),bW:w("ag<G>"),J:w("bt<n,n>"),ck:w("a7<n,n>"),P:w("a7<n,@>"),f:w("a7<@,@>"),e:w("O<n,n>"),bi:w("O<a7<n,@>,n>"),bz:w("O<n,G?>"),w:w("iL"),gA:w("vc"),eG:w("a87"),ex:w("W_"),e8:w("yc"),dC:w("b3T"),an:w("kt"),Q:w("FV"),i:w("j_<rk>"),a:w("cu"),L:w("+cleaned,error(n,n?)"),ad:w("+appShell,html(P,n?)"),fL:w("+avatarB64,avatarUrl(n?,n?)"),C:w("+error,text(n?,n?)"),W:w("+bytes,error(dE?,n?)"),bR:w("+helperOnly,raw,restoreHelper(P,n,P)"),af:w("+credited,free,pack,until(G,G,G,G)"),g4:w("+error,ok,screenshotB64,sources,summary,title,url(n?,P,n?,ag<+title,url(n,n)>,n,n,n)"),cz:w("D9"),N:w("n"),k:w("bp<F>"),ak:w("mq"),E:w("dE"),f1:w("b7<aF>"),Y:w("b7<n>"),B:w("jk<P>"),U:w("X<n>"),gc:w("X<P>"),r:w("ei<a7<n,@>>"),aR:w("ei<Ab>"),cS:w("ei<JC>"),gn:w("ei<G>"),cl:w("q3<e3>"),cd:w("bn<~>"),q:w("lk"),d8:w("cT<js>"),b:w("cT<u?>"),y:w("P"),gR:w("F"),z:w("@"),S:w("G"),bM:w("ag<@>?"),cZ:w("a7<n,n>?"),h:w("a7<n,@>?"),_:w("aq9?"),b6:w("Ab?"),cK:w("aF?"),eo:w("+code,qrPayload,usesRemaining(n,n,G)?"),fO:w("+qrPayload,token,usesRemaining(n,n,G)?"),ac:w("+helperMessages,messages,threads(G,G,G)?"),dO:w("+ask,options,ready,task,url,web(n,ag<n>,P,n,n,P)?"),T:w("n?"),K:w("dE?"),H:w("~")}})();(function constants(){var w=a.makeConstList
 D.b6b=new A.ln(0,A.ar("ln<F>"))
-D.i0w=new A.bb(C.q4,C.q4,C.q4,C.q4)
+D.i0v=new A.bb(C.q4,C.q4,C.q4,C.q4)
 D.b8Q=new A.az(C.ae,3,C.r,-1)
 D.b9C=new A.bD(C.a1,C.a1,C.a1,D.b8Q)
 D.bgE=new A.cw(C.A,null,null,C.auE,null)
@@ -13690,22 +13690,22 @@ D.byi=new A.u(1,0.027450980392156862,0.0392156862745098,0.07058823529411765,C.q)
 D.byL=new A.u(1,0.10980392156862745,0.10980392156862745,0.13333333333333333,C.q)
 D.bzY=new A.u(1,0.027450980392156862,0.01568627450980392,0.058823529411764705,C.q)
 D.bA5=new A.u(1,0.08627450980392157,0.08627450980392157,0.10980392156862745,C.q)
-D.h2h=new A.D("Watching in full screen",null,N.hp,null,null,null,null,null,null,null,null,null)
-D.bh6=new A.cw(C.A,null,null,D.h2h,null)
-D.bAY=new A.hM(C.a_,!0,D.bh6,null)
+D.h2i=new A.D("Watching in full screen",null,N.hp,null,null,null,null,null,null,null,null,null)
+D.bh6=new A.cw(C.A,null,null,D.h2i,null)
+D.bAY=new A.hL(C.a_,!0,D.bh6,null)
 D.bhX=new A.fn(2,null,null,null,null,C.ae,null,null,null,null)
 D.fAn=new A.a6(22,22,D.bhX,null)
 D.bfQ=new A.cw(C.A,null,null,D.fAn,null)
-D.bB_=new A.hM(L.akq,!0,D.bfQ,null)
+D.bB_=new A.hL(L.akq,!0,D.bfQ,null)
 D.ahg=new A.fn(2.4,null,null,null,null,C.cu,null,null,null,null)
 D.fAA=new A.a6(26,26,D.ahg,null)
-D.fZ1=new A.D("Opening a live browser\u2026",null,N.hp,null,null,null,null,null,null,null,null,null)
-D.dGD=w([D.fAA,C.Y,D.fZ1],x.p)
+D.fZ2=new A.D("Opening a live browser\u2026",null,N.hp,null,null,null,null,null,null,null,null,null)
+D.dGD=w([D.fAA,C.Y,D.fZ2],x.p)
 D.bBF=new A.ft(C.ah,C.e,C.O,C.m,null,C.p,null,0,D.dGD,null)
 D.H7=new A.u(1,0.7019607843137254,0.7019607843137254,0.7019607843137254,C.q)
-D.bCr=new A.iu(D.H7,"offSwitchLabel",null,D.H7,D.H7,C.c,C.c,D.H7,D.H7,C.c,C.c)
+D.bCr=new A.it(D.H7,"offSwitchLabel",null,D.H7,D.H7,C.c,C.c,D.H7,D.H7,C.c,C.c)
 D.bEz=new A.bh(16e6)
-D.i0S=new A.bh(26e6)
+D.i0R=new A.bh(26e6)
 D.bG6=new A.R(10,14,10,6)
 D.bGA=new A.R(12,10,12,8)
 D.bGC=new A.R(12,10,4,6)
@@ -13765,80 +13765,80 @@ D.cXB=w(["Aww that's sweet of you, but I'm actually seeing someone right now. St
 D.a6l=w(["MSHAURI AMANI"],x.s)
 D.b3l=new B.x8(9,"wavy")
 D.cJs=w([4293675161,4290648157],x.t)
-D.hVH=new B.jW(4294171071,4293445502,D.b3l,D.cJs,!1,!0,null)
-D.hQd=new B.x8(8,"straight")
+D.hVG=new B.jW(4294171071,4293445502,D.b3l,D.cJs,!1,!0,null)
+D.hQc=new B.x8(8,"straight")
 D.a5T=w([4280640491,4280110808],x.t)
-D.hVZ=new B.jW(4294435270,4282067488,D.hQd,D.a5T,!1,!0,null)
-D.hQ9=new B.x8(10,"ponytail")
+D.hVY=new B.jW(4294435270,4282067488,D.hQc,D.a5T,!1,!0,null)
+D.hQ8=new B.x8(10,"ponytail")
 D.cJx=w([4294538006,4290920716],x.t)
-D.hVE=new B.jW(4293577640,4288696877,D.hQ9,D.cJx,!1,!0,null)
-D.hQa=new B.x8(11,"bun")
+D.hVD=new B.jW(4293577640,4288696877,D.hQ8,D.cJx,!1,!0,null)
+D.hQ9=new B.x8(11,"bun")
 D.aB8=w([4279203438,4279455306],x.t)
-D.hW4=new B.jW(4293972140,4285219366,D.hQa,D.aB8,!1,!0,null)
+D.hW3=new B.jW(4293972140,4285219366,D.hQ9,D.aB8,!1,!0,null)
 D.a5U=w([4286331629,4284162486],x.t)
-D.hVS=new B.jW(4293444768,4279964176,D.b3l,D.a5U,!1,!0,null)
-D.d5Y=w([D.hVH,D.hVZ,D.hVE,D.hW4,D.hVS],x.F)
+D.hVR=new B.jW(4293444768,4279964176,D.b3l,D.a5U,!1,!0,null)
+D.d5Y=w([D.hVG,D.hVY,D.hVD,D.hW3,D.hVR],x.F)
 D.d6n=w(["accounts.google.com","accounts.youtube.com","appleid.apple.com","idmsa.apple.com","login.microsoftonline.com","login.live.com","auth0.com","okta.com"],x.s)
 D.aCK=w(["SUZANA VANESSA","ANNA AMURI","SUZANA MBUTO","SUZY BENET"],x.s)
 D.dak=w(["SUZANA VANESSA"],x.s)
 D.dal=w([C.c4,C.c4,C.c4],x.O)
 D.Y6=new B.x8(5,"fadeShort")
 D.cJ8=w([4280171146,4280172719],x.t)
-D.hVM=new B.jW(4288441159,4279570188,D.Y6,D.cJ8,!1,!1,null)
+D.hVL=new B.jW(4288441159,4279570188,D.Y6,D.cJ8,!1,!1,null)
 D.My=new B.x8(0,"afro")
 D.cJ6=w([4279657780,4279522093],x.t)
-D.hW5=new B.jW(4289755734,4279964176,D.My,D.cJ6,!1,!1,null)
+D.hW4=new B.jW(4289755734,4279964176,D.My,D.cJ6,!1,!1,null)
 D.Mz=new B.x8(2,"locs")
 D.cJk=w([4290920716,4288295954],x.t)
-D.hVN=new B.jW(4285219366,4279701773,D.Mz,D.cJk,!1,!1,null)
-D.hQc=new B.x8(7,"bald")
+D.hVM=new B.jW(4285219366,4279701773,D.Mz,D.cJk,!1,!1,null)
+D.hQb=new B.x8(7,"bald")
 D.cJ4=w([4279203438,4279328345],x.t)
-D.hVO=new B.jW(4287257147,4279570188,D.hQc,D.cJ4,!0,!1,null)
+D.hVN=new B.jW(4287257147,4279570188,D.hQb,D.cJ4,!0,!1,null)
 D.Y7=new B.x8(6,"twists")
 D.cJi=w([4290321436,4286520605],x.t)
-D.hVQ=new B.jW(4291399786,4280555539,D.Y7,D.cJi,!1,!1,null)
+D.hVP=new B.jW(4291399786,4280555539,D.Y7,D.cJi,!1,!1,null)
 D.cJc=w([4282595530,4281807011],x.t)
-D.hVU=new B.jW(4283051548,4278978566,D.Y6,D.cJc,!0,!1,null)
-D.dde=w([D.hVM,D.hW5,D.hVN,D.hVO,D.hVQ,D.hVU],x.F)
+D.hVT=new B.jW(4283051548,4278978566,D.Y6,D.cJc,!0,!1,null)
+D.dde=w([D.hVL,D.hW4,D.hVM,D.hVN,D.hVP,D.hVT],x.F)
 D.dgb=w(["Try again"],x.s)
-D.dgV=w(["\u2764\ufe0f","\ud83d\ude02","\ud83d\ude2e","\ud83d\ude22","\ud83d\ude21","\ud83d\udc4d"],x.s)
+D.dgW=w(["\u2764\ufe0f","\ud83d\ude02","\ud83d\ude2e","\ud83d\ude22","\ud83d\ude21","\ud83d\udc4d"],x.s)
 D.dhC=w(["I appreciate that, honestly. I'm seeing someone right now though, so I'll keep it friendly.","That's nice of you. I'm in a relationship though, so let's keep it cool and friendly.","Haha I'm flattered, but I'm taken right now. Happy to keep chatting as friends.","Respect, and thank you. I'm with someone though, so I'll keep things friendly."],x.s)
-D.hbc=new A.D("Say hi",null,C.LN,null,null,null,null,null,null,null,null,null)
+D.hbd=new A.D("Say hi",null,C.LN,null,null,null,null,null,null,null,null,null)
 D.c0O=new A.ae(C.If,11,C.c,null,null,null)
-D.do1=w([D.hbc,C.dt,D.c0O],x.p)
+D.do1=w([D.hbd,C.dt,D.c0O],x.p)
 D.dp2=w(["MARIAM DUSABE","SUZANA VANESSA"],x.s)
 D.cJt=w([4293675161,4292552567],x.t)
-D.hVR=new B.jW(4289755734,4279964176,D.Y7,D.cJt,!1,!0,null)
+D.hVQ=new B.jW(4289755734,4279964176,D.Y7,D.cJt,!1,!0,null)
 D.Y5=new B.x8(1,"braids")
 D.cJ0=w([4278630100,4278751666],x.t)
-D.hVP=new B.jW(4287257147,4279570188,D.Y5,D.cJ0,!1,!0,null)
+D.hVO=new B.jW(4287257147,4279570188,D.Y5,D.cJ0,!1,!0,null)
 D.aem=new B.x8(3,"bantuKnots")
 D.cJv=w([4294286859,4292441862],x.t)
-D.hW0=new B.jW(4285219366,4279898637,D.aem,D.cJv,!1,!0,null)
+D.hW_=new B.jW(4285219366,4279898637,D.aem,D.cJv,!1,!0,null)
 D.cJf=w([4287323382,4286331629],x.t)
-D.hVB=new B.jW(4291399786,4280555539,D.My,D.cJf,!1,!0,null)
+D.hVA=new B.jW(4291399786,4280555539,D.My,D.cJf,!1,!0,null)
 D.cJ5=w([4279286145,4278556265],x.t)
-D.hVI=new B.jW(4288441159,4279701773,D.Mz,D.cJ5,!1,!0,null)
-D.dqf=w([D.hVR,D.hVP,D.hW0,D.hVB,D.hVI],x.F)
-D.hW2=new B.jW(4287257147,4279570188,D.Y6,D.a5T,!1,!1,null)
+D.hVH=new B.jW(4288441159,4279701773,D.Mz,D.cJ5,!1,!0,null)
+D.dqf=w([D.hVQ,D.hVO,D.hW_,D.hVA,D.hVH],x.F)
+D.hW1=new B.jW(4287257147,4279570188,D.Y6,D.a5T,!1,!1,null)
 D.cJ_=w([4278556265,4278483031],x.t)
-D.hW_=new B.jW(4289755734,4279964176,D.My,D.cJ_,!1,!1,null)
+D.hVZ=new B.jW(4289755734,4279964176,D.My,D.cJ_,!1,!1,null)
 D.cJo=w([4292441862,4290007817],x.t)
-D.hVF=new B.jW(4285219366,4279701773,D.Mz,D.cJo,!1,!1,null)
+D.hVE=new B.jW(4285219366,4279701773,D.Mz,D.cJo,!1,!1,null)
 D.cJ3=w([4279150057,4278355143],x.t)
-D.hVT=new B.jW(4291399786,4280555539,D.Y7,D.cJ3,!1,!1,null)
-D.hVX=new B.jW(4288441159,4279570188,D.Y5,D.a5U,!1,!1,null)
+D.hVS=new B.jW(4291399786,4280555539,D.Y7,D.cJ3,!1,!1,null)
+D.hVW=new B.jW(4288441159,4279570188,D.Y5,D.a5U,!1,!1,null)
 D.cJq=w([4292617766,4288224027],x.t)
-D.hW3=new B.jW(4283051548,4278978566,D.Y6,D.cJq,!1,!1,null)
+D.hW2=new B.jW(4283051548,4278978566,D.Y6,D.cJq,!1,!1,null)
 D.cJ7=w([4279673674,4279599165],x.t)
-D.hVC=new B.jW(4289755734,4279964176,D.Y7,D.cJ7,!0,!1,null)
+D.hVB=new B.jW(4289755734,4279964176,D.Y7,D.cJ7,!0,!1,null)
 D.cJp=w([4292552567,4290648157],x.t)
-D.hVK=new B.jW(4287257147,4279570188,D.Mz,D.cJp,!1,!1,null)
+D.hVJ=new B.jW(4287257147,4279570188,D.Mz,D.cJp,!1,!1,null)
 D.cJ1=w([4279080072,4279203438],x.t)
-D.hW1=new B.jW(4291399786,4280555539,D.My,D.cJ1,!1,!1,null)
+D.hW0=new B.jW(4291399786,4280555539,D.My,D.cJ1,!1,!1,null)
 D.cJl=w([4291463684,4288766471],x.t)
-D.hVW=new B.jW(4285219366,4279701773,D.Y5,D.cJl,!0,!1,null)
-D.dqE=w([D.hW2,D.hW_,D.hVF,D.hVT,D.hVX,D.hW3,D.hVC,D.hVK,D.hW1,D.hVW],x.F)
+D.hVV=new B.jW(4285219366,4279701773,D.Y5,D.cJl,!0,!1,null)
+D.dqE=w([D.hW1,D.hVZ,D.hVE,D.hVS,D.hVW,D.hW2,D.hVB,D.hVJ,D.hW0,D.hVV],x.F)
 D.drU=w([8,7,6,5,4,3,2,10,0,9,8,7,6,5,4,3,2],x.t)
 D.dtU=w([],x.o)
 D.dtV=w([],x.d)
@@ -13870,18 +13870,18 @@ D.bjS=new A.u(1,0.10196078431372549,0.08235294117647059,0.10980392156862745,C.q)
 D.dxL=w([D.bkO,D.bn8,D.bjS],x.O)
 D.a7s=w(["MARIAM DUSABE","SUZANA VANESSA","ANNA AMURI","SUZANA MBUTO","SUZY BENET","MINA SAMUEL"],x.s)
 D.aF8=w(["Yes, use these","Change something"],x.s)
-D.hVV=new B.jW(4289755734,4279964176,D.My,D.aB8,!1,!0,null)
+D.hVU=new B.jW(4289755734,4279964176,D.My,D.aB8,!1,!0,null)
 D.cJj=w([4290648157,4286781507],x.t)
-D.hVG=new B.jW(4287257147,4279570188,D.Y5,D.cJj,!1,!0,null)
-D.hQb=new B.x8(4,"headwrap")
+D.hVF=new B.jW(4287257147,4279570188,D.Y5,D.cJj,!1,!0,null)
+D.hQa=new B.x8(4,"headwrap")
 D.cJh=w([4290283019,4287326484],x.t)
 D.cJm=w([4292128567,4291694625,4280110379],x.t)
-D.hVL=new B.jW(4285219366,4279898637,D.hQb,D.cJh,!1,!1,D.cJm)
-D.hVJ=new B.jW(4291399786,4280555539,D.aem,D.a5U,!1,!0,null)
+D.hVK=new B.jW(4285219366,4279898637,D.hQa,D.cJh,!1,!1,D.cJm)
+D.hVI=new B.jW(4291399786,4280555539,D.aem,D.a5U,!1,!0,null)
 D.cJr=w([4293548044,4290920716],x.t)
-D.hVY=new B.jW(4288441159,4279701773,D.aem,D.cJr,!1,!0,null)
-D.hVD=new B.jW(4283051548,4278978566,D.Mz,D.a5T,!1,!0,null)
-D.dAY=w([D.hVV,D.hVG,D.hVL,D.hVJ,D.hVY,D.hVD],x.F)
+D.hVX=new B.jW(4288441159,4279701773,D.aem,D.cJr,!1,!0,null)
+D.hVC=new B.jW(4283051548,4278978566,D.Mz,D.a5T,!1,!0,null)
+D.dAY=w([D.hVU,D.hVF,D.hVK,D.hVI,D.hVX,D.hVC],x.F)
 D.dEN=w(["emma carson","grace anderson","sophie morgan","chloe mitchell","olivia bennett"],x.s)
 D.dIo=w(["anika weston","nia robertson","destiny okafor","jasmine cole","aaliyah grant"],x.s)
 D.eaC=new B.ml("name","Name",C.ml,I.aAo,C.eZ)
@@ -13903,7 +13903,7 @@ D.dqH=w([C.eq,C.eQ],x.O)
 D.eal=new B.ml("money","Money",C.jD,D.dqH,C.bO)
 D.dE2=w([C.fM,C.uG],x.O)
 D.eau=new B.ml("job","Job",C.pP,D.dE2,C.mU)
-D.djF=w([C.dc,C.dT],x.O)
+D.djF=w([C.dc,C.dS],x.O)
 D.eap=new B.ml("link","Website",C.hQ,D.djF,C.dN)
 D.dxI=w([C.yG,Aa.a_n],x.O)
 D.eay=new B.ml("confirm","Quick check",A9.DG,D.dxI,C.a05)
@@ -13999,31 +13999,31 @@ D.dNr=new A.bl(D.eyU,[D.dS3,D.dS8,D.dRU,D.dRS,D.dRQ,D.dS6,D.dSb,D.dRN,D.dSc,D.dR
 D.ezY={pickup_line:0,smart_mouth:1,reply_help:2}
 D.a8s=new A.bl(D.ezY,["Pickup line","Smart mouth","Reply"],x.l)
 D.dRH=new B.Jh(0,"That site blocked my connection \u2014 reconnecting another way\u2026")
-D.UQ=new B.a84(0,"idle")
-D.AI=new B.a84(1,"loading")
-D.K1=new B.a84(2,"ready")
-D.aMm=new B.a84(3,"failed")
-D.dSd=new B.a86("not_datable",null,!1,0)
-D.a8F=new B.a86("unknown",null,!1,0)
-D.UR=new B.VZ(0,"started")
-D.dSe=new B.VZ(1,"notConfigured")
-D.a8G=new B.VZ(2,"failed")
-D.US=new B.VZ(3,"paymentNeeded")
+D.UQ=new B.a85(0,"idle")
+D.AI=new B.a85(1,"loading")
+D.K1=new B.a85(2,"ready")
+D.aMm=new B.a85(3,"failed")
+D.dSd=new B.a87("not_datable",null,!1,0)
+D.a8F=new B.a87("unknown",null,!1,0)
+D.UR=new B.W_(0,"started")
+D.dSe=new B.W_(1,"notConfigured")
+D.a8G=new B.W_(2,"failed")
+D.US=new B.W_(3,"paymentNeeded")
 D.dSl=new A.yc("Something went wrong while looking that up. Try again in a moment.",C.E8)
 D.Kc=new B.FV(C.fX)
 D.c_q=new A.ae(C.a3v,20,C.bG,null,null,null)
 D.eH4=new A.C(C.eO,D.c_q,null)
 D.ePn=new A.aL(15.5,15.5)
-D.ePM=new A.afZ(null)
+D.ePM=new A.ag_(null)
 D.aUa=new A.ke(null,"Photo timed out.")
 D.aUd=new A.ke(null,"AI image proxy unavailable.")
 D.f34=new A.ke(null,"AI proxy unavailable.")
 D.aUf=new A.ke(null,"Enter an image description.")
 D.f4G=new A.ke(null,"Empty image prompt.")
-D.f5T=new A.ag0("Macon","Georgia")
+D.f5T=new A.ag1("Macon","Georgia")
 D.ezF={"\u2764\ufe0f":0,"\ud83d\udc95":1,"\ud83d\udc96":2}
 D.fw5=new A.dc(D.ezF,3,x.M)
-D.fwg=new A.hU(["true","1","yes"],A.ar("hU<n>"))
+D.fwg=new A.hT(["true","1","yes"],A.ar("hT<n>"))
 D.eAn={teacher:0,lawyer:1,financial_advisor:2,pastor:3,bible_study_teacher:4,debater:5,marriage_advisor:6,doctor:7,mentor:8,career_coach:9,fitness_coach:10,life_coach:11,translator:12,mshauri:13}
 D.fwZ=new A.dc(D.eAn,14,x.M)
 D.eAL={"\u2764\ufe0f":0,"\ud83d\udc95":1,"\ud83e\udd70":2,"\ud83d\udc4d":3,"\ud83d\ude02":4,"\ud83d\ude4f":5,"\ud83d\udd25":6,"\u2728":7,"\ud83d\udc96":8,"\ud83d\ude0a":9,"\ud83c\udf89":10,"\ud83d\ude22":11,"\ud83d\ude2e":12,"\ud83d\udcaf":13,"\ud83e\udec2":14}
@@ -14040,53 +14040,53 @@ D.fA4=new A.a6(22,22,D.bhD,null)
 D.bid=new A.fn(2,null,null,null,null,C.cu,null,null,null,null)
 D.fAl=new A.a6(22,22,D.bid,null)
 D.bif=new A.fn(2.5,null,null,null,null,C.cl,null,null,null,null)
-D.fAT=new A.a6(20,20,D.bif,null)
-D.fBd=new A.it(2,14,14,0.7,null)
-D.fBm=new A.it(3,12,12,0.78,null)
-D.heF=new A.D("Your payment was sent. Thank you!",null,null,null,null,null,null,null,null,null,null,null)
-D.fD_=new A.b3(D.heF,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.h77=new A.D("Saved to QR Code Generator \u2192 Saved (NGMY Advisors).",null,null,null,null,null,null,null,null,null,null,null)
-D.fEz=new A.b3(D.h77,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.hlP=new A.D("Cash App is not set up yet.",null,null,null,null,null,null,null,null,null,null,null)
-D.fFU=new A.b3(D.hlP,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
-D.fLn=new A.I(!0,C.cl,null,null,null,null,12,C.F,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fLF=new A.I(!0,C.c,null,null,null,null,12,C.a7,null,null,null,null,1.25,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fQH=new A.I(!0,C.c,null,null,null,null,13,C.u,null,0.3,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fAU=new A.a6(20,20,D.bif,null)
+D.fBe=new A.is(2,14,14,0.7,null)
+D.fBn=new A.is(3,12,12,0.78,null)
+D.heG=new A.D("Your payment was sent. Thank you!",null,null,null,null,null,null,null,null,null,null,null)
+D.fD0=new A.b3(D.heG,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.h78=new A.D("Saved to QR Code Generator \u2192 Saved (NGMY Advisors).",null,null,null,null,null,null,null,null,null,null,null)
+D.fEA=new A.b3(D.h78,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.hlQ=new A.D("Cash App is not set up yet.",null,null,null,null,null,null,null,null,null,null,null)
+D.fFV=new A.b3(D.hlQ,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)
+D.fLo=new A.I(!0,C.cl,null,null,null,null,12,C.F,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fLG=new A.I(!0,C.c,null,null,null,null,12,C.a7,null,null,null,null,1.25,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fQI=new A.I(!0,C.c,null,null,null,null,13,C.u,null,0.3,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.Xe=new A.I(!0,C.c,null,null,null,null,14,null,null,null,null,null,1.45,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fUS=new A.I(!0,null,null,null,null,null,16,null,null,null,null,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fV2=new A.I(!0,C.ae,null,null,null,null,11,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fUT=new A.I(!0,null,null,null,null,null,16,null,null,null,null,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fV3=new A.I(!0,C.ae,null,null,null,null,11,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.aZy=new A.I(!0,C.c,null,null,null,null,16,C.F,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aGb,null,null,null)
-D.fVC=new A.I(!0,C.np,null,null,null,null,12.5,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fO8=new A.I(!0,null,null,null,null,null,14,C.a7,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.fYA=new A.D("Open browser",null,D.fO8,null,null,null,null,null,null,null,null,null)
-D.h_C=new A.D("Your languages",null,null,null,null,null,null,null,null,null,null,null)
-D.h0e=new A.D("Tap to open the page",null,C.hW,null,null,null,null,null,null,null,null,null)
-D.h3y=new A.D("Browser",null,C.oa,null,null,null,null,null,null,null,null,null)
-D.h3G=new A.D("Full live screen \xb7 tap in to sign in",null,C.w_,null,null,null,null,null,null,null,null,null)
-D.h5s=new A.D("Restore QR",null,C.d2,null,null,null,null,null,null,null,null,null)
-D.fSg=new A.I(!0,C.c,null,null,null,null,14,C.F,null,null,null,null,1.2,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.h5B=new A.D("Move your advisor chats",null,D.fSg,null,null,null,null,null,null,null,null,null)
-D.h6A=new A.D("Copy",null,C.dp,null,null,null,null,null,null,null,null,null)
-D.h97=new A.D("Load in mini browser",null,null,null,null,null,null,null,null,null,null,null)
-D.haM=new A.D("Tell your teacher what you speak and what you want to learn.",null,C.Lz,null,null,null,null,null,null,null,null,null)
-D.hbI=new A.D("Copy line",null,C.LC,null,null,null,null,null,null,null,null,null)
-D.hcx=new A.D("Start learning",null,null,null,null,null,null,null,null,null,null,null)
-D.he8=new A.D("LIVE",null,M.aYd,null,null,null,null,null,null,null,null,null)
-D.heP=new A.D("Scan restore QR",null,null,null,null,null,null,null,null,null,null,null)
-D.hfp=new A.D("Browser",null,C.acO,null,null,null,null,null,null,null,null,null)
-D.hfO=new A.D("Stop",null,C.cm,null,null,null,null,null,null,null,null,null)
-D.hjh=new A.D("LIVE",null,C.Bm,null,null,null,null,null,null,null,null,null)
-D.fTU=new A.I(!0,C.ae,null,null,null,null,10.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.hl_=new A.D("Snapshot",null,D.fTU,null,null,null,null,null,null,null,null,null)
-D.hKQ=new A.b7("advisors-filter-light",x.Y)
-D.hMd=new A.b7("ngmy_advisor_embedded_browser",x.Y)
-D.hTA=new B.a1c(null)})();(function staticFields(){$.fqx=null
+D.fVD=new A.I(!0,C.np,null,null,null,null,12.5,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fO9=new A.I(!0,null,null,null,null,null,14,C.a7,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.fYB=new A.D("Open browser",null,D.fO9,null,null,null,null,null,null,null,null,null)
+D.h_D=new A.D("Your languages",null,null,null,null,null,null,null,null,null,null,null)
+D.h0f=new A.D("Tap to open the page",null,C.hW,null,null,null,null,null,null,null,null,null)
+D.h3z=new A.D("Browser",null,C.oa,null,null,null,null,null,null,null,null,null)
+D.h3H=new A.D("Full live screen \xb7 tap in to sign in",null,C.w_,null,null,null,null,null,null,null,null,null)
+D.h5t=new A.D("Restore QR",null,C.d2,null,null,null,null,null,null,null,null,null)
+D.fSh=new A.I(!0,C.c,null,null,null,null,14,C.F,null,null,null,null,1.2,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.h5C=new A.D("Move your advisor chats",null,D.fSh,null,null,null,null,null,null,null,null,null)
+D.h6B=new A.D("Copy",null,C.dp,null,null,null,null,null,null,null,null,null)
+D.h98=new A.D("Load in mini browser",null,null,null,null,null,null,null,null,null,null,null)
+D.haN=new A.D("Tell your teacher what you speak and what you want to learn.",null,C.Lz,null,null,null,null,null,null,null,null,null)
+D.hbJ=new A.D("Copy line",null,C.LC,null,null,null,null,null,null,null,null,null)
+D.hcy=new A.D("Start learning",null,null,null,null,null,null,null,null,null,null,null)
+D.he9=new A.D("LIVE",null,M.aYd,null,null,null,null,null,null,null,null,null)
+D.heQ=new A.D("Scan restore QR",null,null,null,null,null,null,null,null,null,null,null)
+D.hfq=new A.D("Browser",null,C.acO,null,null,null,null,null,null,null,null,null)
+D.hfP=new A.D("Stop",null,C.cm,null,null,null,null,null,null,null,null,null)
+D.hji=new A.D("LIVE",null,C.Bm,null,null,null,null,null,null,null,null,null)
+D.fTV=new A.I(!0,C.ae,null,null,null,null,10.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.hl0=new A.D("Snapshot",null,D.fTV,null,null,null,null,null,null,null,null,null)
+D.hKR=new A.b7("advisors-filter-light",x.Y)
+D.hMc=new A.b7("ngmy_advisor_embedded_browser",x.Y)
+D.hTz=new B.a1d(null)})();(function staticFields(){$.fqx=null
 $.fAK=A.S(x.N,x.E)
-$.aQU=A.S(x.S,x.E)
-$.ahO=A.S(x.N,x.E)
-$.aQQ=A.S(x.N,A.ar("ay<n?>"))
+$.aQV=A.S(x.S,x.E)
+$.ahP=A.S(x.N,x.E)
+$.aQR=A.S(x.N,A.ar("ay<n?>"))
 $.ceB=A.S(x.N,x.E)
-$.aQp=null
+$.aQq=null
 $.cfi=0
 $.htR=null
 $.hgk=function(){var w=x.N
@@ -14110,4 +14110,4 @@ w($,"iHb","hOD",()=>A.af('\\b((?:[a-z0-9-]+\\.)+(?:com|org|net|io|co|ai|app|dev|
 w($,"iHe","hOF",()=>A.af("\\b(open|go to|goto|visit|pull up|load|check out|look at|browse)\\b.{0,40}\\b(site|website|web ?page|page|link|url|browser|online)\\b|\\b(open|use) (the|your|a) browser\\b|\\bbrowse\\b|\\bsearch (the )?(web|internet|online|google)\\b|\\bgoogle (it|that|this|for)\\b|\\b(search online for|search for|look up|look it up|look that up|find online)\\b|\\b(latest|today'?s|current|live|right now)\\b.{0,25}\\b(news|price|prices|score|scores|weather|rate|rates|results|headlines)\\b",!1,!1,!1,!1))
 v($,"htO","hmD",()=>A.fz(null,x.H))
 w($,"iJs","hQ0",()=>A.af("\\b[A-HJ-NPR-Z0-9]{17}\\b",!1,!1,!1,!1))})()};
-(a=>{a["NbkrEqdBZzIo9qGnpFm3sNMueZM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["vQNzJ5Mi3O0sVd8jzjMkqYjKzRc="]=a.current})($__dart_deferred_initializers__);

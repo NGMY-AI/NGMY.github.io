@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,B,Q,R,E,H,I,S,T,F,K,L,D={
-hvl(){return new D.atG(null)},
+hvl(){return new D.atH(null)},
 eB7(d){var w=J.a2(d),v=D.dB(w.h(d,"reading")).h(0,"action"),u=J.m(v==null?"":v)
 if(B.a.Z(u,"ENTER UP"))return 0
 if(B.a.Z(u,"ENTER DOWN"))return 1
@@ -22,31 +22,31 @@ if(!(typeof l=="number")){q=A.cJ(A.v(l==null?"":l))
 l=q==null?0:q}q=m?"In "+D.ea(n,!0,!1):"Out "+D.ea(l,!0,!0)
 if(m)p=f
 else p=l>0?C.cC:C.d1
-k.push(new D.QZ(o,q,p))}if(g!=null&&A.v(g.h(0,"symbol"))===e){w=g.h(0,"entryAt")
+k.push(new D.R_(o,q,p))}if(g!=null&&A.v(g.h(0,"symbol"))===e){w=g.h(0,"entryAt")
 o=A.bm(A.v(w==null?"":w))
 if(g.h(0,"spot")!=null)n=D.c2(g.h(0,"spot"))
 else n=t.b(g.h(0,"option"))?0:D.c2(g.h(0,"entryPrice"))
-if(o!=null&&n>0&&!B.d.aS(k,new D.fEV(o,f)))k.push(new D.QZ(o,"In "+D.ea(n,!0,!1),f))}return k},
+if(o!=null&&n>0&&!B.d.aS(k,new D.fEV(o,f)))k.push(new D.R_(o,"In "+D.ea(n,!0,!1),f))}return k},
 fw5(d){var w
-switch(d){case"SPY":w=C.hSO
+switch(d){case"SPY":w=C.hSN
 break
-case"QQQ":w=C.hST
+case"QQQ":w=C.hSS
 break
-case"AAPL":w=C.hSX
+case"AAPL":w=C.hSW
 break
-case"MSFT":w=C.hSS
+case"MSFT":w=C.hSR
 break
-case"NVDA":w=C.hSJ
+case"NVDA":w=C.hSI
 break
-case"TSLA":w=C.hSR
+case"TSLA":w=C.hSQ
 break
-case"AMZN":w=C.hT_
+case"AMZN":w=C.hSZ
 break
-case"BTC/USD":w=C.hSP
+case"BTC/USD":w=C.hSO
 break
-case"ETH/USD":w=C.hSL
+case"ETH/USD":w=C.hSK
 break
-case"SOL/USD":w=C.hSV
+case"SOL/USD":w=C.hSU
 break
 default:w=new D.yY(d,d.length===0?"?":d[0],B.b2)
 break}return w},
@@ -80,9 +80,9 @@ else w=f&&d>0?"+":""
 return w+(e?"$":"")+v},
 LH(d){var w=B.n.F(A.d6(d),12)===0?12:B.n.F(A.d6(d),12),v=B.a.b4(B.n.v(A.fK(d)),2,"0"),u=A.d6(d)<12?"AM":"PM"
 return""+w+":"+v+" "+u},
-St(d){var w=d.ac(),v=new D.fEP(),u=v.$3(A.bK(w),3,2).bO(252e8),t=v.$3(A.bK(w),11,1).bO(216e8),s=w.bO(0-A.dG(0,!w.dn(u)&&w.dn(t)?4:5,0,0,0,0).a)
+Su(d){var w=d.ac(),v=new D.fEP(),u=v.$3(A.bK(w),3,2).bO(252e8),t=v.$3(A.bK(w),11,1).bO(216e8),s=w.bO(0-A.dG(0,!w.dn(u)&&w.dn(t)?4:5,0,0,0,0).a)
 return A.cb(A.bK(s),A.bU(s),A.c6(s),A.d6(s),A.fK(s),0,0,0)},
-aQm(d){var w,v,u,t=d==null,s=A.v(t?"":d).split("-")
+aQn(d){var w,v,u,t=d==null,s=A.v(t?"":d).split("-")
 if(s.length!==3)return A.v(t?"":d)
 w=A.co(s[1],null)
 t=B.iP[B.n.D((w==null?1:w)-1,0,11)]
@@ -91,7 +91,7 @@ u=A.co(v,null)
 return t+" "+A.v(u==null?v:u)+", "+s[0]},
 hgH(d){var w,v=A.bm(A.v(d==null?"":d))
 if(v==null)return""
-w=D.St(v)
+w=D.Su(v)
 return B.iP[A.bU(w)-1]+" "+A.c6(w)+" at "+D.LH(w)+" ET"},
 hiC(d){var w,v,u=d.split(", ")
 if(u.length>=4){w=u[1]
@@ -100,7 +100,7 @@ return w+", "+A.aE(v," ET","")}return d},
 hAS(d){return d.length===0?d:d[0].toUpperCase()+B.a.aX(d,1)},
 ik7(d){var w=B.a.cd(d,"(")
 return B.a.i(w>0?B.a.aw(d,0,w):d)},
-hu7(d){return new D.OU(d,null)},
+hu7(d){return new D.OV(d,null)},
 hzg(d){var w
 switch(d){case"AGAINST_TREND":w="against trend"
 break
@@ -116,7 +116,7 @@ case"WIDE_SPREAD":w="wide spread"
 break
 default:w=d.toLowerCase()
 break}return w},
-hDD(){var w=D.St(new A.Y(Date.now(),0,!1).ac()),v=B.n.F(A.fK(w),5)
+hDD(){var w=D.Su(new A.Y(Date.now(),0,!1).ac()),v=B.n.F(A.fK(w),5)
 return"at "+D.LH(A.cb(A.bK(w),A.bU(w),A.c6(w),A.d6(w),A.fK(w),0,0,0).bO(A.dG(0,0,0,0,5-v,0).a))+" ET"},
 iaG(d){if(B.a.Z(d,"ENTER UP"))return C.cC
 if(B.a.Z(d,"ENTER DOWN"))return C.d1
@@ -173,8 +173,8 @@ g=A.a([d,g],x.O)
 m=A.a([new A.ad(0,B.I,d.j(0.35),B.cH,16)],m)
 f=B.c.j(0.22)
 f=A.r(a2,A.W(e?B.pJ:B.qZ,B.c,a2,a2,a2,34),B.f,a2,a2,new A.q(f,a2,a2,a2,a2,a2,B.a6),a2,52,a2,a2,a2,a2,a2,52)
-a1=A.c(e?"ENTER UP":"ENTER DOWN",a2,a2,a2,a2,a2,a2,C.fVm,a2,a2,a2)
-B.d.u(j,A.a([B.ad,A.r(a2,A.x(A.a([f,B.ak,a1,A.c(e?"BUY / CALL":"SELL / PUT",a2,a2,a2,a2,a2,a2,C.fNf,a2,a2,a2),B.Y,new D.aCn(a0,a2),B.Y,A.B(A.a([A.x(A.a([A.c(B.h.a7(D.c2(k.h(0,"durationMin")),0)+" min",a2,a2,a2,a2,a2,a2,B.jM,a2,a2,a2),A.c("Trade for",a2,a2,a2,a2,a2,a2,M.acF,a2,a2,a2)],i),B.m,a2,B.e,B.j,0,B.p),A.r(a2,a2,B.f,B.kn,a2,a2,a2,30,a2,B.tk,a2,a2,a2,1),A.x(A.a([A.c(A.v(k.h(0,"worked"))+" of "+A.v(k.h(0,"of")),a2,a2,a2,a2,a2,a2,B.jM,a2,a2,a2),A.c("Worked lately",a2,a2,a2,a2,a2,a2,M.acF,a2,a2,a2)],i),B.m,a2,B.e,B.j,0,B.p)],i),B.m,a2,B.bb,B.j,0,a2,a2)],i),B.m,a2,B.e,B.j,0,B.p),B.f,a2,a2,new A.q(a2,a2,a2,h,m,new A.ab(B.aY,B.b0,B.x,g,a2,a2),B.o),a2,a2,a2,a2,B.a1T,a2,a2,1/0)],i))}j.push(B.Y)
+a1=A.c(e?"ENTER UP":"ENTER DOWN",a2,a2,a2,a2,a2,a2,C.fVn,a2,a2,a2)
+B.d.u(j,A.a([B.ad,A.r(a2,A.x(A.a([f,B.ak,a1,A.c(e?"BUY / CALL":"SELL / PUT",a2,a2,a2,a2,a2,a2,C.fNg,a2,a2,a2),B.Y,new D.aCo(a0,a2),B.Y,A.B(A.a([A.x(A.a([A.c(B.h.a7(D.c2(k.h(0,"durationMin")),0)+" min",a2,a2,a2,a2,a2,a2,B.jM,a2,a2,a2),A.c("Trade for",a2,a2,a2,a2,a2,a2,M.acF,a2,a2,a2)],i),B.m,a2,B.e,B.j,0,B.p),A.r(a2,a2,B.f,B.kn,a2,a2,a2,30,a2,B.tk,a2,a2,a2,1),A.x(A.a([A.c(A.v(k.h(0,"worked"))+" of "+A.v(k.h(0,"of")),a2,a2,a2,a2,a2,a2,B.jM,a2,a2,a2),A.c("Worked lately",a2,a2,a2,a2,a2,a2,M.acF,a2,a2,a2)],i),B.m,a2,B.e,B.j,0,B.p)],i),B.m,a2,B.bb,B.j,0,a2,a2)],i),B.m,a2,B.e,B.j,0,B.p),B.f,a2,a2,new A.q(a2,a2,a2,h,m,new A.ab(B.aY,B.b0,B.x,g,a2,a2),B.o),a2,a2,a2,a2,B.a1T,a2,a2,1/0)],i))}j.push(B.Y)
 m=u.j(0.15)
 k=A.p(999)
 k=A.a([A.r(a2,A.c(v,a2,a2,a2,a2,a2,a2,A.o(a2,a2,u,a2,a2,a2,a2,a2,a2,a2,a2,10.5,a2,a2,B.u,a2,a2,!0,a2,0.4,a2,a2,a2,a2,a2,a2),a2,a2,a2),B.f,a2,a2,new A.q(m,a2,a2,k,a2,a2,B.o),a2,a2,a2,a2,B.qW,a2,a2,a2),B.b7],i)
@@ -200,7 +200,7 @@ if(h==null)h=k.a(h)
 g=A.W(B.oG,u,a2,a2,a2,4.5)
 f=a8?C.ck:B.c
 j.push(new A.C(B.kr,new A.c1(B.aK,B.e,B.j,B.B,a2,B.p,a2,0,A.a([new A.C(B.hh,g,a2),H.vS,new A.bz(1,B.b6,A.c(h,a2,a2,a2,a2,a2,a2,new A.I(!0,f,a2,a2,a2,a2,12.3,a2,a2,a2,a2,a2,1.35,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2),a2)],i),a2),a2))}if(J.z(a4.h(b0,"open"),!0))B.d.u(j,A.a([B.Y,D.id3(a9,a5,a6)],i))
-B.d.u(o,j)}if(b2!=null)o.push(new A.bJ(B.a9,a2,a2,A.iC(C.bYy,A.c("Ask the tutor about "+w,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2),b2,a2),a2))
+B.d.u(o,j)}if(b2!=null)o.push(new A.bJ(B.a9,a2,a2,A.iB(C.bYy,A.c("Ask the tutor about "+w,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2),b2,a2),a2))
 return A.r(a2,A.x(o,B.B,a2,B.e,B.j,0,B.p),B.f,a2,a2,new A.q(q,a2,n,p,l,a2,B.o),a2,a2,a2,B.d7,B.bH,a2,a2,a2)},
 ilE(a9,b0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1="activeSignal",a2=null,a3="explain",a4=J.a2(b0),a5=D.dB(a4.h(b0,"v2")),a6=x.f,a7=a6.b(a4.h(b0,a1))?D.dB(a4.h(b0,a1)):a2,a8=J.z(a4.h(b0,"open"),!0)
 a4=a5.h(0,"lean")
@@ -249,10 +249,10 @@ g=a9.a
 f=x.p
 i=A.a([A.B(A.a([j,B.aa,h,A.E(A.c(i,a2,1,B.a2,a2,a2,a2,A.o(a2,a2,g?C.bS:C.bT,a2,a2,a2,a2,a2,a2,a2,a2,10.5,a2,a2,B.Q,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),B.dJ,a2,a2),1)],f),B.m,a2,B.e,B.j,0,a2,a2)],f)
 if(v)B.d.u(i,A.a([B.at,A.c("WEAK SIGNAL \xb7 DO NOT ENTER",a2,a2,a2,a2,a2,a2,A.o(a2,a2,q,a2,a2,a2,a2,a2,a2,a2,a2,11.5,a2,a2,B.u,a2,a2,!0,a2,0.4,a2,a2,a2,a2,a2,a2),a2,a2,a2)],f))
-if(u&&l!=null&&m!=null)B.d.u(i,A.a([B.Y,new D.aKa(l,m,s,a2)],f))
+if(u&&l!=null&&m!=null)B.d.u(i,A.a([B.Y,new D.aKb(l,m,s,a2)],f))
 i.push(B.at)
-i.push(C.h6X)
-if(u&&m!=null){u=D.LH(D.St(m.ac()))
+i.push(C.h6Y)
+if(u&&m!=null){u=D.LH(D.Su(m.ac()))
 s=s?"higher":"lower"
 i.push(A.c("Graded at "+u+" ET, 30 minutes after it was given: WIN if the price finished "+s+".",a2,a2,a2,a2,a2,a2,A.o(a2,a2,g?C.bS:C.bT,a2,a2,a2,a2,a2,a2,a2,a2,11,a2,a2,a2,a2,1.3,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2))}i.push(B.P)
 i.push(A.c(k,a2,a2,a2,a2,a2,a2,A.o(a2,a2,g?C.ck:B.c,a2,a2,a2,a2,a2,a2,a2,a2,12.3,a2,a2,a2,a2,1.35,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2))
@@ -323,11 +323,11 @@ return A.x(A.a([u,A.c(f,w,w,w,w,w,w,A.o(w,w,v,w,w,w,w,w,w,w,w,13.5,w,w,B.F,w,w,!
 hEB(d){var w=J.a2(d),v=D.c2(w.h(d,"price"))
 if(!J.z(w.h(d,"kind"),"forex"))return D.ea(v,!0,!1)
 return B.h.a7(v,v>=100?3:5)},
-hdp(d,e){return new D.XN(d,e,null)},
-hzN(){var w=Math.max(0,$.aLH-1)
-$.aLH=w
+hdp(d,e){return new D.XO(d,e,null)},
+hzN(){var w=Math.max(0,$.aLI-1)
+$.aLI=w
 if(w===0){B.d.a6($.DL)
-$.ahg=!1
+$.ahh=!1
 $.hg3=""
 $.fiz=$.fiz+1}},
 eCd(d){var w
@@ -344,8 +344,8 @@ case"crypto":w="Crypto"
 break
 default:w="Stocks"
 break}return w},
-atG:function atG(d){this.a=d},
-aH0:function aH0(d,e){var _=this
+atH:function atH(d){this.a=d},
+aH1:function aH1(d,e){var _=this
 _.d=null
 _.e=d
 _.f=!0
@@ -473,12 +473,12 @@ eBi:function eBi(d){this.a=d},
 eBg:function eBg(d){this.a=d},
 eAi:function eAi(d){this.a=d},
 eAh:function eAh(d){this.a=d},
-QZ:function QZ(d,e,f){this.a=d
+R_:function R_(d,e,f){this.a=d
 this.c=e
 this.d=f},
 fEV:function fEV(d,e){this.a=d
 this.b=e},
-a_E:function a_E(d,e,f,g,h,i,j){var _=this
+a_F:function a_F(d,e,f,g,h,i,j){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -486,7 +486,7 @@ _.f=g
 _.r=h
 _.w=i
 _.a=j},
-bdS:function bdS(){this.c=this.a=this.d=null},
+bdT:function bdT(){this.c=this.a=this.d=null},
 cWi:function cWi(d,e){this.a=d
 this.b=e},
 cWr:function cWr(d){this.a=d},
@@ -501,7 +501,7 @@ cWl:function cWl(d){this.a=d},
 cWq:function cWq(d){this.a=d},
 cWk:function cWk(d){this.a=d},
 cWj:function cWj(d){this.a=d},
-bdT:function bdT(d,e,f,g,h,i,j,k,l){var _=this
+bdU:function bdU(d,e,f,g,h,i,j,k,l){var _=this
 _.b=d
 _.c=e
 _.d=f
@@ -529,13 +529,13 @@ this.b=e
 this.c=f},
 fqP:function fqP(d){this.a=d},
 fwr:function fwr(){},
-Ru:function Ru(d){this.a=d},
+Rv:function Rv(d){this.a=d},
 fAH:function fAH(){},
 fxu:function fxu(){},
 fEP:function fEP(){},
-OU:function OU(d,e){this.c=d
+OV:function OV(d,e){this.c=d
 this.a=e},
-aG1:function aG1(d){var _=this
+aG2:function aG2(d){var _=this
 _.d=null
 _.e=d
 _.f=!0
@@ -623,17 +623,17 @@ e4e:function e4e(d){this.a=d},
 e3H:function e3H(d){this.a=d},
 e3G:function e3G(d){this.a=d},
 e46:function e46(){},
-aB2:function aB2(d,e,f){this.c=d
+aB3:function aB3(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bew:function bew(){this.c=this.a=this.d=null},
+bex:function bex(){this.c=this.a=this.d=null},
 d9i:function d9i(d){this.a=d},
 d9h:function d9h(){},
 fBx:function fBx(){},
 fBy:function fBy(d,e){this.a=d
 this.b=e},
 fFj:function fFj(){},
-aKa:function aKa(d,e,f,g){var _=this
+aKb:function aKb(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -642,9 +642,9 @@ bv1:function bv1(){this.c=this.a=this.d=null},
 f9X:function f9X(d){this.a=d},
 f9W:function f9W(){},
 f9V:function f9V(){},
-aCn:function aCn(d,e){this.c=d
+aCo:function aCo(d,e){this.c=d
 this.a=e},
-bho:function bho(){this.c=this.a=this.d=null},
+bhp:function bhp(){this.c=this.a=this.d=null},
 dic:function dic(d){this.a=d},
 dib:function dib(){},
 frE:function frE(){},
@@ -663,12 +663,12 @@ _.f=i
 _.r=j
 _.w=k
 _.x=l},
-XN:function XN(d,e,f){this.c=d
+XO:function XO(d,e,f){this.c=d
 this.d=e
 this.a=f},
-a_K:function a_K(d,e){this.a=d
+a_L:function a_L(d,e){this.a=d
 this.b=e},
-aH1:function aH1(d,e,f,g,h,i,j,k,l){var _=this
+aH2:function aH2(d,e,f,g,h,i,j,k,l){var _=this
 _.d=$
 _.w=_.r=_.f=_.e=null
 _.x=d
@@ -782,7 +782,7 @@ this.b=e},
 eBp:function eBp(d,e){this.a=d
 this.b=e},
 eBq:function eBq(d){this.a=d},
-a0P:function a0P(d,e,f,g,h,i,j,k,l,m){var _=this
+a0Q:function a0Q(d,e,f,g,h,i,j,k,l,m){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -793,7 +793,7 @@ _.x=j
 _.y=k
 _.z=l
 _.a=m},
-bky:function bky(d){var _=this
+bkz:function bkz(d){var _=this
 _.x=_.w=_.r=_.f=_.e=_.d=$
 _.y=d
 _.c=_.a=_.z=null},
@@ -819,7 +819,7 @@ this.b=e},
 dt7:function dt7(d,e,f){this.a=d
 this.b=e
 this.c=f},
-aOV:function aOV(){}},C,M,G,U,V,W,N,O,P,X,Y,Z
+aOW:function aOW(){}},C,M,G,U,V,W,N,O,P,X,Y,Z
 J=c[1]
 A=c[0]
 B=c[2]
@@ -846,12 +846,12 @@ P=c[255]
 X=c[207]
 Y=c[144]
 Z=c[258]
-D.atG.prototype={
-S(){return new D.aH0(A.a([],x.t),A.lV(0,null,null))}}
-D.aH0.prototype={
+D.atH.prototype={
+S(){return new D.aH1(A.a([],x.t),A.lV(0,null,null))}}
+D.aH1.prototype={
 a1(){var w=this
 w.a3()
-$.aLH=$.aLH+1
+$.aLI=$.aLI+1
 w.a.toString
 w.aem()
 w.Bx()
@@ -991,7 +991,7 @@ a_4(d){return this.c5I(d)},
 c5H(){return this.a_4(!1)},
 c5I(d){var w=0,v=A.j(x.H),u,t=this,s,r
 var $async$a_4=A.e(function(e,f){if(e===1)return A.f(f,v)
-for(;;)switch(w){case 0:s=d&&J.cM(t.e)?J.t(J.Tj(t.e),"id"):0
+for(;;)switch(w){case 0:s=d&&J.cM(t.e)?J.t(J.Tk(t.e),"id"):0
 w=3
 return A.b(t.Z8(s==null?0:s),$async$a_4)
 case 3:r=f
@@ -1050,7 +1050,7 @@ p=t.c
 p.toString
 o=r?C.rQ:C.rP
 w=4
-return A.b(A.bW(o,null,new D.eAZ(t,new D.Ru(r),q,s),p,!0,!0,!0,B.aUW,!1,!1,x.H),$async$a3t)
+return A.b(A.bW(o,null,new D.eAZ(t,new D.Rv(r),q,s),p,!0,!0,!0,B.aUW,!1,!1,x.H),$async$a3t)
 case 4:case 1:return A.h(u,v)}})
 return A.i($async$a3t,v)},
 cxc(d,e,f,g){var w,v,u,t,s,r=null,q=D.fwq(e)
@@ -1065,13 +1065,13 @@ for(w=q.length,s=0;s<q.length;q.length===w||(0,A.H)(q),++s)v.push(D.hEI(d,q[s],!
 return A.cj(v,g,r,B.aoa,r,r,B.ah,!1)},
 b2M(d,e){var w=null
 this.c.L(x.q).f.T(A.b6(w,w,w,e,w,B.t,w,A.c(d,w,w,w,w,w,w,w,w,w,w),w,B.Z,w,w,w,w,w,w,w,w,w,w))},
-C(d){var w,v=this,u=null,t=A.Q(d).ax.a===B.da,s=new D.Ru(t),r=t?C.rQ:C.rP,q=t?C.rQ:C.rP
+C(d){var w,v=this,u=null,t=A.Q(d).ax.a===B.da,s=new D.Rv(t),r=t?C.rQ:C.rP,q=t?C.rQ:C.rP
 q=A.a([q,t?C.Of:C.O7],x.O)
 w=v.ceD(s)
 if(v.f)t=B.kK
 else{if(v.d==null){t=v.ay
 t=A.a([v.agy(s,t==null?"Nothing to show yet.":t,B.b2)],x.p)}else t=v.bHb(0,s)
-t=A.PW(A.cj(t,u,u,C.aop,u,u,B.ah,!1),u,new D.eBj(v))}return A.cd(u,r,A.r(u,A.bo(!0,A.x(A.a([w,A.E(t,1)],x.p),B.m,u,B.e,B.j,0,B.p),!0,!1,B.af,!0,!0),B.f,u,u,new A.q(u,u,u,u,u,new A.ab(B.aY,B.b0,B.x,q,u,u),B.o),u,u,u,u,u,u,u,u),u,!1,!1,u,u)},
+t=A.PX(A.cj(t,u,u,C.aop,u,u,B.ah,!1),u,new D.eBj(v))}return A.cd(u,r,A.r(u,A.bo(!0,A.x(A.a([w,A.E(t,1)],x.p),B.m,u,B.e,B.j,0,B.p),!0,!1,B.af,!0,!0),B.f,u,u,new A.q(u,u,u,u,u,new A.ab(B.aY,B.b0,B.x,q,u,u),B.o),u,u,u,u,u,u,u,u),u,!1,!1,u,u)},
 ceD(d){var w,v,u,t,s,r=this,q=null,p=r.d,o=D.dB(p==null?q:J.t(p,"state")),n=J.z(o.h(0,"brakePaused"),!0),m=J.z(o.h(0,"enabled"),!0)&&!n
 p=r.b2K(d,B.eS,new D.eBe(r))
 w=d.a
@@ -1213,7 +1213,7 @@ j=A.c(p,h,h,h,h,h,h,A.o(h,h,n,h,h,h,h,h,h,h,h,13.5,h,h,B.u,h,h,!0,h,0.3,h,h,h,h,
 f=A.c(o,h,h,h,h,h,h,A.o(h,h,e?C.ck:B.c,h,h,h,h,h,h,h,h,12,h,h,h,h,1.3,!0,h,h,h,h,h,h,h,h),h,h,h)
 i=x.p
 f=A.a([j,B.cU,f,B.cU,A.c("Buys only when the fast line crosses up AND the big trend is rising (slow line higher than 1 hour ago, price above it) AND the market moved +0.4% or more in the last hour.",h,h,h,h,h,h,A.o(h,h,e?C.bS:C.bT,h,h,h,h,h,h,h,h,11,h,h,h,h,1.3,!0,h,h,h,h,h,h,h,h),h,h,h)],i)
-if(r)B.d.u(f,A.a([B.at,A.c("Still holding the "+s+" trade from before: the agent keeps checking its exits every 5 minutes.",h,h,h,h,h,h,C.fMV,h,h,h)],i))
+if(r)B.d.u(f,A.a([B.at,A.c("Still holding the "+s+" trade from before: the agent keeps checking its exits every 5 minutes.",h,h,h,h,h,h,C.fMW,h,h,h)],i))
 return A.r(h,A.B(A.a([k,B.ar,A.E(A.x(f,B.B,h,B.e,B.j,0,B.p),1)],i),B.B,h,B.e,B.j,0,h,h),B.f,h,h,new A.q(w,h,l,m,h,h,B.o),h,h,h,h,B.bR,h,h,h)},
 cBn(d,e,f){var w=null,v=this.c
 v.toString
@@ -1271,7 +1271,7 @@ s=t?"NONE TRADED NOW":""+w+" WATCHED NOW"
 s=q.aAn(s,t?E.hM:C.cC)
 r=A.hbs(!1,p,!0,new A.C(B.ex,A.W(B.ll,t?E.hM:C.cC,p,p,p,19),p),!1,p,!0,!1,p,p,p,B.a6,p,p,p,p,p,p,p,p,p,p,p,p,p,p,new D.eAG(q,d,e,h),p,p,p,p,20,p,p,p)
 t=x.p
-return new A.C(B.f7,A.x(A.a([new A.C(C.apg,A.B(A.a([u,B.aa,s,B.dt,r,B.b7,A.c("tap one",p,p,p,p,p,p,A.o(p,p,v?C.bS:C.bT,p,p,p,p,p,p,p,p,11,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],t),B.m,p,B.e,B.j,0,p,p),p),new A.a6(p,66,A.i6(B.f,q.cpq(B.d.bp(f,new D.eAH(g))),new D.eAI(q,f,g,h,d),f.length,p,p,B.aK,new D.eAJ(),!1),p),B.at],t),B.B,p,B.e,B.j,0,B.p),p)},
+return new A.C(B.f7,A.x(A.a([new A.C(C.apg,A.B(A.a([u,B.aa,s,B.dt,r,B.b7,A.c("tap one",p,p,p,p,p,p,A.o(p,p,v?C.bS:C.bT,p,p,p,p,p,p,p,p,11,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],t),B.m,p,B.e,B.j,0,p,p),p),new A.a6(p,66,A.i5(B.f,q.cpq(B.d.bp(f,new D.eAH(g))),new D.eAI(q,f,g,h,d),f.length,p,p,B.aK,new D.eAJ(),!1),p),B.at],t),B.B,p,B.e,B.j,0,B.p),p)},
 bKa(d,e,f){var w,v,u,t,s,r,q,p,o,n=this,m=null,l=D.bEn(e),k=l.length
 if(k<2)return n.a0Q(d,new A.a6(m,120,A.at(A.c(y.b,m,m,m,m,m,m,A.o(m,m,d.a?C.bS:C.bT,m,m,m,m,m,m,m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),m,m,m),m))
 w=B.d.fB(l,Math.max(0,k-n.z))
@@ -1296,7 +1296,7 @@ p=J.cK(p,x.f)
 p=A.ct(p,new D.eAy(),p.$ti.k("L.E"),x.P)
 p=A.A(p,A.a1(p).k("L.E"))
 o=r.h(e,"asset")
-v=A.a([v,B.Y,new D.a_E(w,d,m,s,q,D.hFL(p,A.v(o==null?r.h(e,"symbol"):o),C.wz,f),m)],k)
+v=A.a([v,B.Y,new D.a_F(w,d,m,s,q,D.hFL(p,A.v(o==null?r.h(e,"symbol"):o),C.wz,f),m)],k)
 if(n.ax)B.d.u(v,A.a([B.P,A.bY(B.hr,A.a([n.ay7(d,B.bG,"Fast line (45 min)"),n.ay7(d,B.b2,"Slow line (1 h 45 min)"),n.ay7(d,C.wz,"Trade in")],k),B.bp,m,4,14)],k))
 return n.aAk(d,A.x(v,B.m,m,B.e,B.j,0,B.p),B.Hz)},
 cHO(d){var w,v,u,t,s,r,q=null,p=D.dB(J.t(d,"chart")).h(0,"trend")
@@ -1316,7 +1316,7 @@ u=s
 v=t
 r=w
 p=A.p(10)
-return A.fG(A.dw(q,q,q,A.r(q,A.W(v,B.c,q,q,q,20),B.f,q,q,new A.q(r,q,q,p,q,q,B.o),q,32,q,q,q,q,q,32),!1,q,q,q,q,!1,q,!1,q,q,q,q,q,q,q,q,q,q,u,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,B.c9,q),q,u,q,B.hnf,q)},
+return A.fG(A.dw(q,q,q,A.r(q,A.W(v,B.c,q,q,q,20),B.f,q,q,new A.q(r,q,q,p,q,q,B.o),q,32,q,q,q,q,q,32),!1,q,q,q,q,!1,q,!1,q,q,q,q,q,q,q,q,q,q,u,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,B.c9,q),q,u,q,B.hng,q)},
 bGO(a9,b0,b1,b2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e="equity",d=J.a2(b0),a0=D.dB(d.h(b0,"today")),a1=D.dB(d.h(b0,"record")),a2=D.dB(d.h(b0,"ticket")),a3=a1.h(0,"pnlSum")!=null?D.c2(a1.h(0,"pnlSum")):D.c2(b1.h(0,"totalPnl")),a4=D.c2(a0.h(0,"day_pnl")),a5=x.f,a6=a5.b(b1.h(0,"shadow"))?D.dB(b1.h(0,"shadow")):f,a7=a6!=null,a8=0
 if(a7){w=D.dB(b2.h(0,"held"))
 if(w.h(0,"pnl")!=null)a8=D.c2(w.h(0,"pnl"))
@@ -1333,7 +1333,7 @@ d=A.p(26)
 a5=A.a([new A.ad(0,B.I,B.ic.j(0.3),B.f5,24)],x.V)
 u=x.p
 n=A.B(A.a([C.b_b],u),B.m,f,B.e,B.j,0,f,f)
-n=A.a([n,B.at,new A.dy(B.dr,B.a5,B.f,A.c(b2.h(0,e)==null?"\u2014":D.ea(r+a3+a8+p,!0,!1),f,f,f,f,f,f,C.fKH,f,f,f),f)],u)
+n=A.a([n,B.at,new A.dy(B.dr,B.a5,B.f,A.c(b2.h(0,e)==null?"\u2014":D.ea(r+a3+a8+p,!0,!1),f,f,f,f,f,f,C.fKI,f,f,f),f)],u)
 if(b2.h(0,e)!=null){m=o>=0?L.a41:B.Ia
 l=o>0
 if(l)k=C.cC
@@ -1386,7 +1386,7 @@ i=A.v(i==null?0:i)
 h=t.h(0,"trades")
 j=j+"%  \xb7  "+i+" won of "+A.v(h==null?0:h)}if(k)k=B.c
 else k=D.c2(s)>=50?C.cC:C.d1
-n.push(g.aQT("EACH TRADE",A.a([a7,B.P,A.r(f,A.B(A.a([A.E(A.x(A.a([C.h0i,B.bD,A.c(j,f,f,f,f,f,f,A.o(f,f,k,f,f,f,f,f,f,f,f,16,f,f,B.F,f,f,!0,f,f,f,f,f,f,f,f),f,f,f)],u),B.B,f,B.e,B.j,0,B.p),1),C.hgd],u),B.m,f,B.e,B.j,0,f,f),B.f,f,f,new A.q(m,f,f,l,f,f,B.o),f,f,f,f,B.ek,f,f,1/0)],u)))
+n.push(g.aQT("EACH TRADE",A.a([a7,B.P,A.r(f,A.B(A.a([A.E(A.x(A.a([C.h0j,B.bD,A.c(j,f,f,f,f,f,f,A.o(f,f,k,f,f,f,f,f,f,f,f,16,f,f,B.F,f,f,!0,f,f,f,f,f,f,f,f),f,f,f)],u),B.B,f,B.e,B.j,0,B.p),1),C.hge],u),B.m,f,B.e,B.j,0,f,f),B.f,f,f,new A.q(m,f,f,l,f,f,B.o),f,f,f,f,B.ek,f,f,1/0)],u)))
 return A.r(f,A.x(n,B.B,f,B.e,B.j,0,B.p),B.f,f,f,new A.q(f,f,f,d,a5,C.avr,B.o),f,f,f,B.ed,B.f8,f,f,f)},
 aB_(a8,a9){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=null,a0="brakeNote",a1=J.a2(a9),a2=D.dB(a1.h(a9,"pace")),a3=D.dB(a1.h(a9,"todayStats")),a4=D.dB(a1.h(a9,"market")),a5=a2.h(0,"target"),a6=B.h.M(D.c2(a5==null?20:a5)),a7=B.h.M(D.c2(a2.h(0,"trades")))
 a5=x.g
@@ -1425,7 +1425,7 @@ l=a2.h(0,"checkpoints")
 l=A.v(l==null?"":l)
 a5=A.a([a5,B.bD,o,B.P,n,B.P,A.c(l,d,d,d,d,d,d,A.o(d,d,w?C.ck:B.c,d,d,d,d,d,d,d,d,11,d,d,B.Q,d,1.3,!0,d,d,d,d,d,d,d,d),d,d,d)],m)
 for(o=u.length,k=0;k<u.length;u.length===o||(0,A.H)(u),++k)a5.push(new A.C(B.qT,A.c(u[k],d,d,d,d,d,d,C.aZ1,d,d,d),d))
-if(r.length!==0)a5.push(new A.C(B.kT,A.c(r,d,d,d,d,d,d,C.fIQ,d,d,d),d))
+if(r.length!==0)a5.push(new A.C(B.kT,A.c(r,d,d,d,d,d,d,C.fIR,d,d,d),d))
 a5.push(B.P)
 if(a3.h(0,"closed")==null||D.c2(a3.h(0,"closed"))===0)o="No closed trades today yet"
 else{o=a3.h(0,"wins")
@@ -1443,7 +1443,7 @@ o=A.v(l==null?"?":l)
 n=J.z(a4.h(0,"cryptoFromAlpaca"),!1)?" (Alpaca's list could not be read, using the main ones for now)":" (the liquid majors only, thin coins are never traded)"
 l=J.z(a4.h(0,"weekend"),!0)?"":" plus the 10 stocks in market hours"
 a5.push(A.c("Watching "+o+" crypto pairs around the clock"+n+l+".",d,d,d,d,d,d,A.o(d,d,w?C.bS:C.bT,d,d,d,d,d,d,d,d,11.5,d,d,d,d,1.3,!0,d,d,d,d,d,d,d,d),d,d,d))
-if(t.length!==0)a5.push(A.c("Dropped today (no longer tradable on Alpaca): "+B.d.aJ(t,", "),d,d,d,d,d,d,C.fQq,d,d,d))
+if(t.length!==0)a5.push(A.c("Dropped today (no longer tradable on Alpaca): "+B.d.aJ(t,", "),d,d,d,d,d,d,C.fQr,d,d,d))
 a5.push(B.ak)
 o=q.length===0?"Cooldown: no market is resting right now.":"Cooldown (closed flat, not traded again for 2 hours): "+new A.O(q,new D.eAQ(new D.eAL()),A.U(q).k("O<1,n>")).aJ(0,", ")
 if(q.length===0)n=w?C.bS:C.bT
@@ -1452,7 +1452,7 @@ a5.push(A.c(o,d,d,d,d,d,d,A.o(d,d,n,d,d,d,d,d,d,d,d,11.5,d,d,B.Q,d,1.3,!0,d,d,d,
 if(p.length!==0){o=w?C.qH:C.qI
 n=A.p(12)
 l=A.a([],m)
-for(v=A.aof(p,0,v),j=J.aJ(v.a),v=v.b,i=new A.Ff(j,v);i.A();){h=i.c
+for(v=A.aog(p,0,v),j=J.aJ(v.a),v=v.b,i=new A.Ff(j,v);i.A();){h=i.c
 h=h>=0?new A.y(v+h,j.gN(j)):A.bf(A.fa())
 g=h.a===0
 f=g?0:3
@@ -1461,7 +1461,7 @@ else e=w?C.bS:C.bT
 g=g?B.F:B.cE
 l.push(new A.C(new A.R(0,f,0,0),A.c(h.b,d,d,d,d,d,d,new A.I(!0,e,d,d,d,d,11.5,g,d,d,d,d,1.3,d,d,d,d,d,d,d,d,d,d,d,d,d),d,d,d),d))}B.d.u(a5,A.a([B.P,A.r(d,A.x(l,B.B,d,B.e,B.j,0,B.p),B.f,d,d,new A.q(o,d,d,n,d,d,B.o),d,d,d,d,B.bX,d,d,1/0)],m))}if(a1.h(a9,a0)!=null){a1=A.v(a1.h(a9,a0))
 B.d.u(a5,A.a([B.ak,A.c(a1,d,d,d,d,d,d,A.o(d,d,w?C.bS:C.bT,d,d,d,d,d,d,d,d,11,d,d,d,d,1.3,!0,d,d,d,d,d,d,d,d),d,d,d)],m))}return this.a0Q(a8,A.x(a5,B.B,d,B.e,B.j,0,B.p))},
-aQT(d,e){var w=null,v=B.w.j(0.14),u=A.p(18),t=A.M(B.c.j(0.16),B.r,1),s=A.a([new A.C(B.ap8,A.c(d,w,w,w,w,w,w,C.fLI,w,w,w),w)],x.p)
+aQT(d,e){var w=null,v=B.w.j(0.14),u=A.p(18),t=A.M(B.c.j(0.16),B.r,1),s=A.a([new A.C(B.ap8,A.c(d,w,w,w,w,w,w,C.fLJ,w,w,w),w)],x.p)
 B.d.u(s,e)
 return A.r(w,A.x(s,B.B,w,B.e,B.j,0,B.p),B.f,w,w,new A.q(v,w,t,u,w,w,B.o),w,w,w,w,B.bX,w,w,1/0)},
 Bi(d,e,f){var w=null,v=B.c.j(0.1),u=A.p(14)
@@ -1497,7 +1497,7 @@ if(j){i=a7?C.qH:C.qI
 h=A.p(16)
 g=A.c("1 SPY call option",a1,a1,a1,a1,a1,a1,A.o(a1,a1,a7?C.bS:C.bT,a1,a1,a1,a1,a1,a1,a1,a1,11.5,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1)
 f=D.ea(D.c2(a6.h(0,"strike")),!0,!1)
-e=D.aQm(a6.h(0,"expiry"))
+e=D.aQn(a6.h(0,"expiry"))
 f=A.c("Strike "+f+" \xb7 expires "+e,a1,a1,a1,a1,a1,a1,A.o(a1,a1,a7?C.ck:B.c,a1,a1,a1,a1,a1,a1,a1,a1,15,a1,a1,B.F,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1)
 e=D.ea(a3,!0,!1)
 d=D.ea(v,!0,!1)
@@ -1514,7 +1514,7 @@ k.push(B.aO)
 k.push(A.ch(new D.eAT(a9,n)))
 k.push(B.ak)
 j=D.ea(o,!0,!1)
-k.push(A.B(A.a([A.E(A.c("Stop loss\n-"+j+" \xb7 at "+D.ea(l<0?0:l,!0,!1),a1,a1,a1,a1,a1,a1,C.fQy,a1,a1,a1),1),A.E(A.c("Take profit\n+"+D.ea(p,!0,!1)+" \xb7 at "+D.ea(a3+p*m,!0,!1),a1,a1,a1,a1,a1,a1,C.fPa,B.dJ,a1,a1),1)],q),B.m,a1,B.e,B.j,0,a1,a1))
+k.push(A.B(A.a([A.E(A.c("Stop loss\n-"+j+" \xb7 at "+D.ea(l<0?0:l,!0,!1),a1,a1,a1,a1,a1,a1,C.fQz,a1,a1,a1),1),A.E(A.c("Take profit\n+"+D.ea(p,!0,!1)+" \xb7 at "+D.ea(a3+p*m,!0,!1),a1,a1,a1,a1,a1,a1,C.fPb,B.dJ,a1,a1),1)],q),B.m,a1,B.e,B.j,0,a1,a1))
 k.push(B.ak)
 q=D.hgH(b0.h(0,"entryAt"))
 k.push(A.c("Bought "+q,a1,a1,a1,a1,a1,a1,A.o(a1,a1,a7?C.bS:C.bT,a1,a1,a1,a1,a1,a1,a1,a1,11.5,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1))
@@ -1531,7 +1531,7 @@ w=w?B.c.j(0.92):C.hZ
 u=A.dq(s,s,w,s,s,s,s,s,s,v,s,s,s,s,new A.bc(A.p(999),B.a1),new A.az(u,1.5,B.r,-1),s,s,s,s)
 w=t.r
 v=w?s:t.gcxa()
-return new A.C(B.ed,A.B(A.a([q,B.ar,A.E(new A.a6(s,52,A.eh(w?B.Ln:C.c5t,s,C.hii,v,u),s),2)],x.p),B.m,s,B.e,B.j,0,s,s),s)},
+return new A.C(B.ed,A.B(A.a([q,B.ar,A.E(new A.a6(s,52,A.eh(w?B.Ln:C.c5t,s,C.hij,v,u),s),2)],x.p),B.m,s,B.e,B.j,0,s,s),s)},
 bGD(d,e,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="every 5 min",h=J.z(e.h(0,"enabled"),!0)&&!J.z(e.h(0,"brakePaused"),!0),g=e.h(0,"lastTickAt"),f=A.bm(A.v(g==null?"":g))
 if(h)w=C.cC
 else w=d.a?C.bS:C.bT
@@ -1560,7 +1560,7 @@ m=h?"Trades are automatic":"Agent is stopped"
 m=A.E(A.c(m,j,j,j,j,j,j,A.o(j,j,u?C.ck:B.c,j,j,j,j,j,j,j,j,13.5,j,j,B.F,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),1)
 k=x.p
 m=A.a([A.B(A.a([l,B.aa,m,A.c("Check now only looks",j,j,j,j,j,j,A.o(j,j,u?C.bS:C.bT,j,j,j,j,j,j,j,j,10.5,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)],k),B.m,j,B.e,B.j,0,j,j),B.Y],k)
-if(h)B.d.u(m,A.a([A.B(A.a([g.$2("Last check",f==null?"not yet":D.LH(D.St(f))+" ET"),B.b9,g.$2("Next buy check",D.hDD())],k),B.m,j,B.e,B.j,0,j,j),B.ak,A.B(A.a([g.$2("Checks every market",i),B.b9,g.$2("Open trade exits",i)],k),B.m,j,B.e,B.j,0,j,j),B.ak],k))
+if(h)B.d.u(m,A.a([A.B(A.a([g.$2("Last check",f==null?"not yet":D.LH(D.Su(f))+" ET"),B.b9,g.$2("Next buy check",D.hDD())],k),B.m,j,B.e,B.j,0,j,j),B.ak,A.B(A.a([g.$2("Checks every market",i),B.b9,g.$2("Open trade exits",i)],k),B.m,j,B.e,B.j,0,j,j),B.ak],k))
 else B.d.u(m,A.a([A.c("It makes no trades. Press Start and it checks every market on the day's list every 5 minutes by itself.",j,j,j,j,j,j,A.o(j,j,u?C.bS:C.bT,j,j,j,j,j,j,j,j,12,j,j,j,j,1.35,!0,j,j,j,j,j,j,j,j),j,j,j),B.P],k))
 m.push(A.B(A.a([g.$2(r,q)],k),B.m,j,B.e,B.j,0,j,j))
 return A.r(j,A.x(m,B.B,j,B.e,B.j,0,B.p),B.f,j,j,new A.q(p,j,n,o,j,j,B.o),j,j,j,B.ed,B.bg,j,j,j)},
@@ -1608,7 +1608,7 @@ a0=j}}else{j=l.h(0,b3)
 if(typeof j=="number")a0=j
 else{j=A.cJ(A.v(j==null?"":j))
 if(j==null)j=0
-a0=j}}if(m)if(n)a1="expires "+D.aQm(k.h(0,"expiry"))+" \xb7 premium "+D.ea(d,!0,!1)+" x 100"
+a0=j}}if(m)if(n)a1="expires "+D.aQn(k.h(0,"expiry"))+" \xb7 premium "+D.ea(d,!0,!1)+" x 100"
 else{m=D.ea(d,!0,!1)
 j=D.ea(a0,!0,!1)
 a2=o.h(p,"reason")
@@ -1763,14 +1763,14 @@ aAo(d,e,f){return this.aAp(d,e,f,null)},
 cKw(d){var w=A.v(d==null?"":d),v=A.bm(w.length>=19?B.a.aw(w,0,19):"")
 if(v==null)return""
 return" \xb7 opens "+B.TE[A.ua(v)-1]+" "+D.LH(v)+" ET"}}
-D.QZ.prototype={}
-D.a_E.prototype={
-S(){return new D.bdS()}}
-D.bdS.prototype={
+D.R_.prototype={}
+D.a_F.prototype={
+S(){return new D.bdT()}}
+D.bdT.prototype={
 aAm(d,e){var w=this,v=w.a.c.length,u=B.n.D(B.h.bb(d.a/e*v),0,v-1)
 if(u!==w.d)w.l(new D.cWi(w,u))},
 C(d){return A.ch(new D.cWr(this))}}
-D.bdT.prototype={
+D.bdU.prototype={
 a2(e2,e3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0,d1,d2,d3,d4,d5=this,d6=null,d7={},d8=e3.b,d9=d8-18,e0=x.u,e1=A.a([],e0)
 for(w=d5.d,v=w.length,u=0;t=w.length,u<t;w.length===v||(0,A.H)(w),++u){s=w[u]
 t=J.a2(s)
@@ -1878,7 +1878,7 @@ e0=f.$1(e0)
 v=k.b.a.c
 v=v.gb2(v)
 t=k.b.a.c
-c5=J.a50(e0,v/2+2,d9-t.gb2(t)/2-2)
+c5=J.a51(e0,v/2+2,d9-t.gb2(t)/2-2)
 t=i+3
 v=k.b.a.c
 v=c5-v.gb2(v)/2-2
@@ -1919,7 +1919,7 @@ t=new A.as(B.U,B.T,B.W,B.X,B.V)
 a3=a6.d
 t.r=a3.gp(0)
 e2.ae(c7,t)
-c8=new A.j1(new A.eT(a6.c,d6,d6,B.d3,d6,d6,d6,d6,d6,d6,new A.I(!0,a3,d6,p,d6,d6,10,B.F,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6)),B.a8,B.cf,new A.kd(1),d6,d6,d6,d6,B.cg,d6,B.cK)
+c8=new A.j0(new A.eT(a6.c,d6,d6,B.d3,d6,d6,d6,d6,d6,d6,new A.I(!0,a3,d6,p,d6,d6,10,B.F,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6)),B.a8,B.cf,new A.kd(1),d6,d6,d6,d6,B.cg,d6,B.cK)
 c8.f1()
 t=a1+7
 a3=c8.b.c
@@ -1929,7 +1929,7 @@ for(e0=[0,l/3|0,B.n.aq(2*l,3),a5],v=e0.length,d8-=13,u=0;u<v;++u){d=e0[u]
 t=J.t(w[d],"t")
 b2=A.bm(A.v(t==null?"":t))
 if(b2==null)continue
-t=D.LH(D.St(b2))
+t=D.LH(D.Su(b2))
 a3=r?C.bS:C.bT
 c8.sb7(0,new A.eT(t,d6,d6,B.d3,d6,d6,d6,d6,d6,d6,new A.I(!0,a3,d6,p,d6,d6,10,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6)))
 c8.f1()
@@ -1955,7 +1955,7 @@ e0.c=2.5
 e2.O(new A.k(a1,c9),6,e0)
 e0=d8.h(s,"t")
 b2=A.bm(A.v(e0==null?"":e0))
-e0=b2==null?"":D.LH(D.St(b2))+" ET\n"
+e0=b2==null?"":D.LH(D.Su(b2))+" ET\n"
 d8=D.ea(D.c2(d8.h(s,"c")),!0,!1)
 c8.sb7(0,A.cY(d6,d6,d6,d6,d6,d6,d6,d6,d6,A.o(d6,d6,r?B.c:C.mN,d6,d6,d6,d6,d6,p,d6,d6,11.5,d6,d6,B.F,d6,1.3,!0,d6,d6,d6,d6,d6,d6,d6,d6),e0+d8))
 c8.sDJ(0,B.K)
@@ -2039,11 +2039,11 @@ o.r=p.gp(0)
 d.O(new A.k(l,r-(w-u)/t*r),3,o)},
 aH(d){return d.b!==this.b||!d.c.B(0,this.c)}}
 D.yY.prototype={}
-D.Ru.prototype={
+D.Rv.prototype={
 gIq(){return this.a?B.cl.j(0.08):B.w.j(0.35)}}
-D.OU.prototype={
-S(){return new D.aG1(A.a([],x.t))}}
-D.aG1.prototype={
+D.OV.prototype={
+S(){return new D.aG2(A.a([],x.t))}}
+D.aG2.prototype={
 a1(){var w=this
 w.a3()
 w.a.toString
@@ -2120,7 +2120,7 @@ if(t.c==null){w=1
 break}t.l(new D.e4c(t,s,r))
 case 1:return A.h(u,v)}})
 return A.i($async$zC,v)},
-C(c3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8=this,a9=null,b0="brakePaused",b1="enabled",b2="entryPrice",b3="weekendNote",b4="pnlSum",b5="brakeNote",b6=A.Q(c3).ax.a===B.da,b7=new D.Ru(b6),b8=a8.a.c==="options"?"Options":"Scalper",b9=a8.d,c0=D.dB(b9==null?a9:b9.h(0,"state")),c1=J.z(c0.h(0,b0),!0),c2=J.z(c0.h(0,b1),!0)&&!c1
+C(c3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8=this,a9=null,b0="brakePaused",b1="enabled",b2="entryPrice",b3="weekendNote",b4="pnlSum",b5="brakeNote",b6=A.Q(c3).ax.a===B.da,b7=new D.Rv(b6),b8=a8.a.c==="options"?"Options":"Scalper",b9=a8.d,c0=D.dB(b9==null?a9:b9.h(0,"state")),c1=J.z(c0.h(0,b0),!0),c2=J.z(c0.h(0,b1),!0)&&!c1
 b9=b6?C.rQ:C.rP
 w=b6?C.rQ:C.rP
 w=A.a([w,b6?C.Of:C.O7],x.O)
@@ -2162,12 +2162,12 @@ l=n==null?a9:n.bO(A.dG(0,0,0,0,m,0).a)
 k=D.c2(q.h(0,"pnl"))
 t=a8.a.c==="options"?B.ax:B.av
 j=A.c("OPEN TRADE",a9,a9,a9,a9,a9,a9,A.o(a9,a9,b6?C.bS:C.bT,a9,a9,a9,a9,a9,a9,a9,a9,10.5,a9,a9,B.u,a9,a9,!0,a9,0.8,a9,a9,a9,a9,a9,a9),a9,a9,a9)
-j=A.B(A.a([j,B.b7,new D.aB2(l,a8.a.c==="options"?B.ax:B.av,a9)],s),B.m,a9,B.e,B.j,0,a9,a9)
+j=A.B(A.a([j,B.b7,new D.aB3(l,a8.a.c==="options"?B.ax:B.av,a9)],s),B.m,a9,B.e,B.j,0,a9,a9)
 i=o!=null
 if(i){h=A.v(p.h(0,"symbol"))
 g=D.ea(D.c2(o.h(0,"strike")),!0,!1)
 f=o.h(0,"right")
-h=h+" "+g+" "+A.v(f==null?"call":f)+" \xb7 expires "+D.aQm(o.h(0,"expiry"))}else h=A.v(p.h(0,"symbol"))
+h=h+" "+g+" "+A.v(f==null?"call":f)+" \xb7 expires "+D.aQn(o.h(0,"expiry"))}else h=A.v(p.h(0,"symbol"))
 h=A.c(h,a9,a9,a9,a9,a9,a9,A.o(a9,a9,b6?C.ck:B.c,a9,a9,a9,a9,a9,a9,a9,a9,17,a9,a9,B.F,a9,a9,!0,a9,a9,a9,a9,a9,a9,a9,a9),a9,a9,a9)
 if(i){i=D.ea(D.c2(p.h(0,b2)),!0,!1)
 g=D.ea(D.c2(q.h(0,"cost")),!0,!1)
@@ -2180,7 +2180,7 @@ i=A.c(i,a9,a9,a9,a9,a9,a9,A.o(a9,a9,g?C.cC:C.d1,a9,a9,a9,a9,a9,a9,a9,a9,26,a9,a9
 g=g?"winning right now":"losing right now"
 i=A.B(A.a([i,B.aa,A.c(g,a9,a9,a9,a9,a9,a9,A.o(a9,a9,b6?C.bS:C.bT,a9,a9,a9,a9,a9,a9,a9,a9,12,a9,a9,a9,a9,a9,!0,a9,a9,a9,a9,a9,a9,a9,a9),a9,a9,a9)],s),B.m,a9,B.e,B.j,0,a9,a9)
 g=D.hgH(p.h(0,"entryAt"))
-f=l==null?"":" \xb7 max hold "+m+" min, closes by "+D.LH(D.St(l.ac()))+" ET"
+f=l==null?"":" \xb7 max hold "+m+" min, closes by "+D.LH(D.Su(l.ac()))+" ET"
 e=p.h(0,"tpUsd")==null?"":" \xb7 take profit +"+D.ea(D.c2(p.h(0,"tpUsd")),!0,!1)+" / stop -"+D.ea(D.c2(p.h(0,"slUsd")),!0,!1)
 r.push(a8.b2J(b7,t,A.x(A.a([j,B.P,h,B.bD,q,B.ak,i,A.c("Bought "+g+f+e,a9,a9,a9,a9,a9,a9,A.o(a9,a9,b6?C.bS:C.bT,a9,a9,a9,a9,a9,a9,a9,a9,11.5,a9,a9,a9,a9,a9,!0,a9,a9,a9,a9,a9,a9,a9,a9),a9,a9,a9)],s),B.B,a9,B.e,B.j,0,B.p)))}r.push(a8.c74(b7,u))
 r.push(a8.bK9(b7,u))
@@ -2188,8 +2188,8 @@ p=D.dB(u.h(0,"shared"))
 d=p.h(0,"balance")
 a0=D.c2(p.h(0,"closed"))+D.c2(p.h(0,"open"))
 t=A.p(26)
-q=A.B(A.a([C.b_b,B.b7,A.r(a9,C.h5Z,B.f,a9,a9,new A.q(B.c.j(0.14),a9,a9,A.p(999),a9,a9,B.o),a9,a9,a9,a9,B.f0,a9,a9,a9)],s),B.m,a9,B.e,B.j,0,a9,a9)
-j=A.c(d==null?"\u2014":D.ea(D.c2(d),!0,!1),a9,a9,a9,a9,a9,a9,C.fKa,a9,a9,a9)
+q=A.B(A.a([C.b_b,B.b7,A.r(a9,C.h6_,B.f,a9,a9,new A.q(B.c.j(0.14),a9,a9,A.p(999),a9,a9,B.o),a9,a9,a9,a9,B.f0,a9,a9,a9)],s),B.m,a9,B.e,B.j,0,a9,a9)
+j=A.c(d==null?"\u2014":D.ea(D.c2(d),!0,!1),a9,a9,a9,a9,a9,a9,C.fKb,a9,a9,a9)
 i=D.ea(a0,!0,!0)
 if(a0>0)h=C.cC
 else h=a0<0?C.d1:B.ae
@@ -2247,13 +2247,13 @@ else t=b6?C.bS:C.bT
 t=A.W(P.Qt,t,a9,a9,a9,18)
 q=J.z(c0.h(0,b1),!0)?"Checks every minute by itself":"Stopped: press Start to let it check every minute"
 q=A.a([A.c(q,a9,a9,a9,a9,a9,a9,A.o(a9,a9,b6?C.ck:B.c,a9,a9,a9,a9,a9,a9,a9,a9,13,a9,a9,B.F,a9,a9,!0,a9,a9,a9,a9,a9,a9,a9,a9),a9,a9,a9)],s)
-if(a6.length!==0){j=a7==null?"":D.LH(D.St(a7.ac()))+" ET \xb7 "
+if(a6.length!==0){j=a7==null?"":D.LH(D.Su(a7.ac()))+" ET \xb7 "
 B.d.u(q,A.a([B.cU,A.c(j+a6,a9,a9,a9,a9,a9,a9,A.o(a9,a9,b6?C.bS:C.bT,a9,a9,a9,a9,a9,a9,a9,a9,12,a9,a9,a9,a9,1.3,!0,a9,a9,a9,a9,a9,a9,a9,a9),a9,a9,a9)],s))}r.push(a8.wN(b7,A.B(A.a([t,B.aa,A.E(A.x(q,B.B,a9,B.e,B.j,0,B.p),1)],s),B.B,a9,B.e,B.j,0,a9,a9)))
 r.push(a8.cHs(b7,u))
 r.push(a8.bDV(b7))
 r.push(a8.cw6(b7,u))
 r.push(a8.wN(b7,A.B(A.a([C.c5G,B.aa,A.E(A.c("No order is ever sent to Alpaca. Orders are disabled.",a9,a9,a9,a9,a9,a9,A.o(a9,a9,b6?C.bS:C.bT,a9,a9,a9,a9,a9,a9,a9,a9,11.5,a9,a9,a9,a9,1.3,!0,a9,a9,a9,a9,a9,a9,a9,a9),a9,a9,a9),1)],s),B.m,a9,B.e,B.j,0,a9,a9)))
-b6=r}b6=A.PW(A.cj(b6,a9,a9,C.aop,a9,a9,B.ah,!1),a9,a8.gceC())}return A.cd(a9,b9,A.r(a9,A.bo(!0,A.x(A.a([new A.C(B.hj,v,a9),A.E(b6,1)],s),B.m,a9,B.e,B.j,0,B.p),!0,!1,B.af,!0,!0),B.f,a9,a9,new A.q(a9,a9,a9,a9,a9,new A.ab(B.aY,B.b0,B.x,w,a9,a9),B.o),a9,a9,a9,a9,a9,a9,a9,a9),a9,!1,!1,a9,a9)},
+b6=r}b6=A.PX(A.cj(b6,a9,a9,C.aop,a9,a9,B.ah,!1),a9,a8.gceC())}return A.cd(a9,b9,A.r(a9,A.bo(!0,A.x(A.a([new A.C(B.hj,v,a9),A.E(b6,1)],s),B.m,a9,B.e,B.j,0,B.p),!0,!1,B.af,!0,!0),B.f,a9,a9,new A.q(a9,a9,a9,a9,a9,new A.ab(B.aY,B.b0,B.x,w,a9,a9),B.o),a9,a9,a9,a9,a9,a9,a9,a9),a9,!1,!1,a9,a9)},
 aAl(d,e){var w,v,u,t=this,s=null,r=J.z(e.h(0,"enabled"),!0)&&!J.z(e.h(0,"brakePaused"),!0),q=r?C.d1:C.cC
 q=A.br(q,s,s,s,s,s,s,s,new A.bc(A.p(999),B.a1),s,s,s)
 w=t.r
@@ -2302,7 +2302,7 @@ g.push(B.bD)
 g.push(A.c("An entry needs the 5-minute and 15-minute trends to agree, at least that move in the trade's direction in the last 30 minutes, the price past both averages, and no more than 1.5% in the last hour (no chasing). Falling behind never loosens a rule.",a7,a7,a7,a7,a7,a7,A.o(a7,a7,b1?C.bS:C.bT,a7,a7,a7,a7,a7,a7,a7,a7,11,a7,a7,a7,a7,1.3,!0,a7,a7,a7,a7,a7,a7,a7,a7),a7,a7,a7))
 n=A.a([m,B.ak,j,B.bD,n,B.P,k,B.Y,A.r(a7,A.x(g,B.B,a7,B.e,B.j,0,B.p),B.f,a7,a7,new A.q(i,a7,a7,h,a7,a7,B.o),a7,a7,a7,a7,B.bX,a7,a7,1/0)],l)
 if(s.length!==0){m=A.a([B.P,A.c("Top 3 ranked right now",a7,a7,a7,a7,a7,a7,A.o(a7,a7,b1?C.ck:B.c,a7,a7,a7,a7,a7,a7,a7,a7,12.5,a7,a7,B.F,a7,a7,!0,a7,a7,a7,a7,a7,a7,a7,a7),a7,a7,a7),B.bD],l)
-for(t=A.aof(s,0,t),k=J.aJ(t.a),t=t.b,j=new A.Ff(k,t),i=x.N,h=x.z;j.A();){g=j.c
+for(t=A.aog(s,0,t),k=J.aJ(t.a),t=t.b,j=new A.Ff(k,t),i=x.N,h=x.z;j.A();){g=j.c
 g=g>=0?new A.y(t+g,k.gN(k)):A.bf(A.fa())
 f=g.b
 e=J.a2(f)
@@ -2358,7 +2358,7 @@ j.push(A.c(s,a2,a2,a2,a2,a2,a2,A.o(a2,a2,n?C.bS:C.bT,a2,a2,a2,a2,a2,a2,a2,a2,12,
 m=J.a2(g)
 l=m.h(g,a3)
 l=A.v(l==null?"":l)
-j.push(o.$1(l+(m.h(g,"at")==null?"":" \xb7 "+D.hiC(D.hgH(m.h(g,"at"))))))}if(q!=null&&q.ca(new A.Y(Date.now(),0,!1)))j.push(o.$3$c$icon("Paused after 2 losses in a row until "+D.LH(D.St(q.ac()))+" ET",E.hM,C.bW4))
+j.push(o.$1(l+(m.h(g,"at")==null?"":" \xb7 "+D.hiC(D.hgH(m.h(g,"at"))))))}if(q!=null&&q.ca(new A.Y(Date.now(),0,!1)))j.push(o.$3$c$icon("Paused after 2 losses in a row until "+D.LH(D.Su(q.ac()))+" ET",E.hM,C.bW4))
 if(J.z(a4.h(0,"stepUpNext"),!0))j.push(o.$3$c$icon("The next entry needs +0.8% or more in 30 minutes (after 2 losses in a row)",E.hM,B.tu))
 j.push(p.$1("Benched markets"))
 if(J.aa(u)===0)j.push(A.c("None benched today.",a2,a2,a2,a2,a2,a2,A.o(a2,a2,n?C.bS:C.bT,a2,a2,a2,a2,a2,a2,a2,a2,12,a2,a2,a2,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2))
@@ -2417,7 +2417,7 @@ if(s)s=t?C.bS:C.bT
 else s=C.cC
 s=q.Cl(r,s)
 r=x.p
-return new A.C(B.d7,A.x(A.a([new A.C(C.apg,A.B(A.a([u,B.aa,s,B.b7,A.c("tap one",p,p,p,p,p,p,A.o(p,p,t?C.bS:C.bT,p,p,p,p,p,p,p,p,11,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],r),B.m,p,B.e,B.j,0,p,p),p),new A.a6(p,96,A.i6(B.f,p,new D.e3V(q,o,w,d),o.length,p,p,B.aK,new D.e3W(),!1),p)],r),B.B,p,B.e,B.j,0,B.p),p)},
+return new A.C(B.d7,A.x(A.a([new A.C(C.apg,A.B(A.a([u,B.aa,s,B.b7,A.c("tap one",p,p,p,p,p,p,A.o(p,p,t?C.bS:C.bT,p,p,p,p,p,p,p,p,11,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],r),B.m,p,B.e,B.j,0,p,p),p),new A.a6(p,96,A.i5(B.f,p,new D.e3V(q,o,w,d),o.length,p,p,B.aK,new D.e3W(),!1),p)],r),B.B,p,B.e,B.j,0,B.p),p)},
 bK9(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f="symbol",e=h.b8j(h.b_A(a0))
 if(e==null)return B.bL
 w=J.a2(e)
@@ -2454,7 +2454,7 @@ s=A.ct(v,new D.e3J(),v.$ti.k("L.E"),s)
 v=A.A(s,A.a1(s).k("L.E"))
 w=A.v(w.h(e,f))
 s=h.a.c==="options"?B.ax:B.av
-u.push(new D.a_E(o,d,g,!0,m,D.hFL(v,w,s,t.b(D.dB(a0.h(0,"state")).h(0,"shadow"))?D.dB(D.dB(a0.h(0,"state")).h(0,"shadow")):g),g))}else u.push(A.c(y.b,g,g,g,g,g,g,A.o(g,g,n?C.bS:C.bT,g,g,g,g,g,g,g,g,12,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g))
+u.push(new D.a_F(o,d,g,!0,m,D.hFL(v,w,s,t.b(D.dB(a0.h(0,"state")).h(0,"shadow"))?D.dB(D.dB(a0.h(0,"state")).h(0,"shadow")):g),g))}else u.push(A.c(y.b,g,g,g,g,g,g,A.o(g,g,n?C.bS:C.bT,g,g,g,g,g,g,g,g,12,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g))
 if(q.h(0,"why")!=null){w=A.v(q.h(0,"why"))
 B.d.u(u,A.a([B.ak,A.c("Analysis: "+w,g,g,g,g,g,g,A.o(g,g,n?C.bS:C.bT,g,g,g,g,g,g,g,g,11.5,g,g,g,g,1.3,!0,g,g,g,g,g,g,g,g),g,g,g)],l))}return h.wN(d,A.x(u,B.B,g,B.e,B.j,0,B.p))},
 czq(d,a0){var w,v,u,t,s,r=this,q=null,p="takeProfitUsd",o="stopLossUsd",n="maxHoldMin",m="exitCheckEveryMin",l=D.dB(a0.h(0,"settings")),k=D.dB(a0.h(0,"today")),j=new D.e4d(d),i=r.a.c==="options"?"+"+D.ea(D.c2(l.h(0,p)),!0,!1):"+"+B.h.a7(D.c2(l.h(0,"takeProfitPct")),0)+"% (+$"+B.h.a7(D.c2(l.h(0,p)),0)+")",h=r.a.c==="options"?"-"+D.ea(D.c2(l.h(0,o)),!0,!1):"-"+B.h.a7(D.c2(l.h(0,"stopLossPct")),0)+"% (-$"+B.h.a7(D.c2(l.h(0,o)),0)+")",g=A.W(B.n3,r.a.c==="options"?B.ax:B.av,q,q,q,18),f=d.a,e=x.p
@@ -2495,15 +2495,15 @@ n=x.p
 o=A.B(A.a([p,k.Cl(o,u?C.cC:C.d1)],n),B.m,j,B.e,B.j,0,j,j)
 p=A.a([o,B.at,A.c("For the best-ranked market right now: a call when its trend is up, a put when it is down. Near the money (the strike closest to the price), at least 3 days to expiry, $150 or less, spread at most 10% of the premium.",j,j,j,j,j,j,A.o(j,j,q?C.bS:C.bT,j,j,j,j,j,j,j,j,11.5,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),B.P],n)
 if(u&&v.a!==0){o=D.ea(D.c2(v.h(0,"strike")),!0,!1)
-m=D.aQm(v.h(0,"expiry"))
+m=D.aQn(v.h(0,"expiry"))
 w=A.c(w+o+" "+t+" \xb7 expires "+m,j,j,j,j,j,j,A.o(j,j,q?C.ck:B.c,j,j,j,j,j,j,j,j,16,j,j,B.F,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
 o=D.ea(D.c2(v.h(0,"premium")),!0,!1)
 m=D.ea(D.c2(v.h(0,"cost")),!0,!1)
 l=D.ea(D.c2(i.h(0,"spot")),!0,!1)
 o=A.c("Premium "+o+" a share x 100 = "+m+"  \xb7  "+s+" "+l,j,j,j,j,j,j,A.o(j,j,q?C.bS:C.bT,j,j,j,j,j,j,j,j,12,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)
 m=i.h(0,"why")
-B.d.u(p,A.a([w,B.bD,o,B.at,A.c("It fits: "+A.v(m==null?"":m)+". On a passing setup it would buy this one.",j,j,j,j,j,j,C.fQ9,j,j,j)],n))}else{w=i.h(0,"why")
-p.push(A.c(A.v(w==null?"":w)+". It keeps checking every minute; the budget is never raised.",j,j,j,j,j,j,C.fW_,j,j,j))}if(r.length!==0)B.d.u(p,A.a([B.P,A.c("The $150 stepping, in order:",j,j,j,j,j,j,A.o(j,j,q?C.ck:B.c,j,j,j,j,j,j,j,j,12,j,j,B.F,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),B.at,new A.fp(new D.e40(k,r,d),j)],n))
+B.d.u(p,A.a([w,B.bD,o,B.at,A.c("It fits: "+A.v(m==null?"":m)+". On a passing setup it would buy this one.",j,j,j,j,j,j,C.fQa,j,j,j)],n))}else{w=i.h(0,"why")
+p.push(A.c(A.v(w==null?"":w)+". It keeps checking every minute; the budget is never raised.",j,j,j,j,j,j,C.fW0,j,j,j))}if(r.length!==0)B.d.u(p,A.a([B.P,A.c("The $150 stepping, in order:",j,j,j,j,j,j,A.o(j,j,q?C.ck:B.c,j,j,j,j,j,j,j,j,12,j,j,B.F,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),B.at,new A.fp(new D.e40(k,r,d),j)],n))
 return k.wN(d,A.x(p,B.B,j,B.e,B.j,0,B.p))},
 cHs(d,e){var w,v,u=this,t=null,s=x.g.a(e.h(0,"trades"))
 if(s==null)s=B.bK
@@ -2526,7 +2526,7 @@ if(v){u=A.v(f.h(a3,"asset"))
 t=D.ea(D.c2(a0.h(0,"strike")),!0,!1)
 s=a0.h(0,"right")
 r=u+" "+t+" "+A.v(s==null?"call":s)}else r=A.v(f.h(a3,"asset"))
-if(e)q=v?"expires "+D.aQm(a0.h(0,"expiry"))+" \xb7 premium "+D.ea(D.c2(d.h(0,g)),!0,!1)+" x 100":"at "+D.ea(D.c2(d.h(0,g)),!0,!1)
+if(e)q=v?"expires "+D.aQn(a0.h(0,"expiry"))+" \xb7 premium "+D.ea(D.c2(d.h(0,g)),!0,!1)+" x 100":"at "+D.ea(D.c2(d.h(0,g)),!0,!1)
 else{v=D.ea(D.c2(d.h(0,g)),!0,!1)
 u=D.ea(D.c2(d.h(0,"exitPrice")),!0,!1)
 t=d.h(0,"heldMin")==null?"":B.h.a7(D.c2(d.h(0,"heldMin")),0)+" min \xb7 "
@@ -2626,9 +2626,9 @@ Cl(d,e){var w=null,v=e.j(0.14),u=A.p(999)
 return A.r(w,A.c(d,w,w,w,w,w,w,A.o(w,w,e,w,w,w,w,w,w,w,w,10,w,w,B.u,w,w,!0,w,0.5,w,w,w,w,w,w),w,w,w),B.f,w,w,new A.q(v,w,w,u,w,w,B.o),w,w,w,w,B.f0,w,w,w)},
 a0S(d,e,f){var w=null,v=d.a,u=v?B.c.j(0.92):C.hZ,t=A.M(v?B.c:C.mV,B.r,1)
 return A.aI(!1,B.a4,!0,w,A.aM(!1,w,!0,A.r(w,A.W(e,v?C.ck:B.c,w,w,w,18),B.f,w,w,new A.q(w,w,t,w,w,w,B.a6),w,40,w,w,w,w,w,40),B.cA,!0,w,w,w,w,w,w,w,w,w,w,w,f,w,w,w,w,w,w,w),B.f,u,0,w,w,B.cA,w,w,B.aj)}}
-D.aB2.prototype={
-S(){return new D.bew()}}
-D.bew.prototype={
+D.aB3.prototype={
+S(){return new D.bex()}}
+D.bex.prototype={
 a1(){this.a3()
 this.d=A.dD(B.fN,new D.d9i(this))},
 t(){var w=this.d
@@ -2641,7 +2641,7 @@ w=""+B.n.aq(s,6e7)+":"+B.a.b4(B.n.v(B.n.F(B.n.aq(s,1e6),60)),2,"0")}v=this.a.d
 s=v.j(0.14)
 u=A.p(999)
 return A.r(t,A.c("closes in "+w+" at most",t,t,t,t,t,t,A.o(t,t,v,t,t,t,t,t,t,t,t,10,t,t,B.u,t,t,!0,t,0.5,t,t,t,t,t,t),t,t,t),B.f,t,t,new A.q(s,t,t,u,t,t,B.o),t,t,t,t,B.f0,t,t,t)}}
-D.aKa.prototype={
+D.aKb.prototype={
 S(){return new D.bv1()}}
 D.bv1.prototype={
 a1(){this.a3()
@@ -2649,7 +2649,7 @@ this.d=A.dD(B.fN,new D.f9X(this))},
 t(){var w=this.d
 if(w!=null)w.a5(0)
 this.a4()},
-C(a1){var w,v,u,t,s,r,q,p,o,n=this,m=null,l=new A.Y(Date.now(),0,!1).ac(),k=n.a.c.ac().bO(3e8),j=n.a,i=j.d.ac(),h=B.n.aq(i.by(j.c.ac()).a,6e7),g=j.e?C.cC:C.d1,f=l.ca(k),e=l.ca(i),d=A.am2(A.bK(l),A.bU(l),A.c6(l),A.d6(l),A.fK(l),0,0,0).bO(6e7).by(l),a0=B.n.aq(d.a,1e6)>=45
+C(a1){var w,v,u,t,s,r,q,p,o,n=this,m=null,l=new A.Y(Date.now(),0,!1).ac(),k=n.a.c.ac().bO(3e8),j=n.a,i=j.d.ac(),h=B.n.aq(i.by(j.c.ac()).a,6e7),g=j.e?C.cC:C.d1,f=l.ca(k),e=l.ca(i),d=A.am3(A.bK(l),A.bU(l),A.c6(l),A.d6(l),A.fK(l),0,0,0).bO(6e7).by(l),a0=B.n.aq(d.a,1e6)>=45
 if(e){w="Being graded now: WIN if the price finished "+(n.a.e?"higher":"lower")+"."
 v="SIGNAL CLOSED"}else if(f){v="TOO LATE TO ENTER"
 w="The 5-minute entry window has passed. Wait for the next signal: entering an old signal is how money is lost."}else{if(a0)v=(n.a.e?"BUY":"SELL")+" NOW"
@@ -2660,13 +2660,13 @@ t=!u||e?B.ao:g
 s=A.p(14)
 r=A.a([new A.ad(0,B.I,(!u||e?B.w:g).j(0.25),B.cZ,12)],x.V)
 q=A.c(v,m,m,m,m,m,m,A.o(m,m,B.c,m,m,m,m,m,m,m,F.Ak,a0&&u&&!e?26:22,m,m,B.u,m,m,!0,m,0.6,m,m,m,m,m,m),B.K,m,m)
-p=A.c(w,m,m,m,m,m,m,C.fJD,B.K,m,m)
+p=A.c(w,m,m,m,m,m,m,C.fJE,B.K,m,m)
 o=j.$2("Trade for",""+h+" min")
 u=x.p
 return A.r(m,A.x(A.a([q,B.bD,p,B.P,A.B(A.a([o,B.b9,j.$2("Entry window",f?"closed":D.f9U(k.by(l))),B.b9,j.$2("Signal closes in",D.f9U(i.by(l)))],u),B.m,m,B.e,B.j,0,m,m)],u),B.m,m,B.e,B.j,0,B.p),B.f,m,m,new A.q(t,m,m,s,r,m,B.o),m,m,m,m,B.bg,m,m,1/0)}}
-D.aCn.prototype={
-S(){return new D.bho()}}
-D.bho.prototype={
+D.aCo.prototype={
+S(){return new D.bhp()}}
+D.bhp.prototype={
 a1(){this.a3()
 this.d=A.dD(B.fN,new D.dic(this))},
 t(){var w=this.d
@@ -2677,19 +2677,19 @@ o=A.W(o,t?B.w:B.c,w,w,w,20)
 return A.db(w,A.B(A.a([o,B.b9,A.c(r,w,w,w,w,w,w,A.o(w,w,t?B.w:B.c,w,w,w,w,w,w,w,F.Ak,22,w,w,B.u,w,w,!0,w,w,w,w,w,w,w,w),w,w,w)],x.p),B.m,w,B.e,B.O,0,w,w),w,w,B.b4,new A.q(q,w,w,p,w,w,B.o),B.ig,w,w,w,w,B.HM,w,w,w)}}
 D.cH.prototype={}
 D.ut.prototype={}
-D.XN.prototype={
+D.XO.prototype={
 S(){var w,v,u,t=null,s=x.N,r=x.z
 r=A.J(["done",A.a([],x.s),"lessons",A.S(s,r)],s,r)
 s=$.hg3
 w=$.aA()
 v=A.lV(0,t,t)
 u=A.a([],x.t)
-return new D.aH1(r,new A.aw(new A.bi(s,B.b8,B.aN),w),v,u,new A.aw(B.az,w),B.cz,B.M,t,t)}}
-D.a_K.prototype={}
-D.aH1.prototype={
+return new D.aH2(r,new A.aw(new A.bi(s,B.b8,B.aN),w),v,u,new A.aw(B.az,w),B.cz,B.M,t,t)}}
+D.a_L.prototype={}
+D.aH2.prototype={
 gLA(){var w,v=this,u=v.d
 if(u===$){v.a.toString
-w=A.acC(null,0,3,v)
+w=A.acD(null,0,3,v)
 v.d!==$&&A.bE()
 v.d=w
 u=w}return u},
@@ -2707,12 +2707,12 @@ u=D.eCd(w==null?null:J.t(w,"markets"))
 if(u.length!==0)t.f=u
 t.r=new A.Y(Date.now(),0,!1)
 t.gLA().aV(0,new D.eCj(t))
-$.aLH=$.aLH+1
+$.aLI=$.aLI+1
 t.at.aV(0,new D.eCk(t))
-if($.DL.length!==0||$.ahg)t.aCz()
+if($.DL.length!==0||$.ahh)t.aCz()
 if(!t.a.d){t.a0R()
 t.Ru()
-A.T7().bD(new D.eCl(t),x.H)
+A.T8().bD(new D.eCl(t),x.H)
 t.w=A.dD(B.h3,new D.eCm(t))}},
 t(){var w,v=this,u=v.w
 if(u!=null)u.a5(0)
@@ -2843,7 +2843,7 @@ Kl(d){return this.bGh(d)},
 bGh(d){var w=0,v=A.j(x.H),u,t=this,s,r,q,p,o,n,m,l,k,j
 var $async$Kl=A.e(function(e,f){if(e===1)return A.f(f,v)
 for(;;)switch(w){case 0:j=B.a.i(d)
-if(j.length===0||$.ahg){w=1
+if(j.length===0||$.ahh){w=1
 break}t.at.bQ(0,B.cx)
 t.l(new D.eBr(t,j))
 t.aCz()
@@ -2876,8 +2876,8 @@ if(k.length!==0){s=A.aE(k,"**","")
 q=A.af("^#+\\s*",!0,!1,!0,!1)
 m=A.aE(s,q,"")}else{s=s?null:J.t(l,"error")
 m=J.m(s==null?"The tutor could not answer just now. Please try again.":s)}case 4:if(n!==$.fiz){w=1
-break}$.DL.push(new D.a_K(!1,m))
-$.ahg=!1
+break}$.DL.push(new D.a_L(!1,m))
+$.ahh=!1
 if(t.c==null){w=1
 break}t.l(new D.eBu())
 t.aCz()
@@ -2886,7 +2886,7 @@ return A.i($async$Kl,v)},
 aCz(){$.aV.ry$.push(new D.eC_(this))},
 aQI(d){this.gLA().Cw(2)
 this.Kl(d)},
-C(a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=A.Q(a0).ax.a===B.da,f=new D.Ru(g),e=g?C.rQ:C.rP,d=g?C.rQ:C.rP
+C(a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=A.Q(a0).ax.a===B.da,f=new D.Rv(g),e=g?C.rQ:C.rP,d=g?C.rQ:C.rP
 d=A.a([d,g?C.Of:C.O7],x.O)
 w=i.a0S(f,B.eS,new D.eCf(a0))
 v=A.c("Trading Academy",h,h,h,h,h,h,A.o(h,h,g?C.ck:B.c,h,h,h,h,h,h,h,h,17,h,h,B.F,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)
@@ -2910,11 +2910,11 @@ if(m)m=g?B.c:C.mN
 else m=g?C.bS:C.bT
 s.push(new A.bz(1,B.b6,A.ax(h,A.db(h,new A.c1(B.aK,B.bb,B.j,B.m,h,B.p,h,0,A.a([j,B.eh,new A.d_(1,B.c8,A.c(n.b,h,h,B.a2,h,h,h,new A.I(!0,m,h,h,h,h,12.5,B.F,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h),h,h,h),h)],u),h),h,h,B.b4,new A.q(l,h,h,new A.bb(k,k,k,k),h,h,B.o),B.a4,h,h,h,h,B.wU,h,h,h),B.y,!1,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,h,new D.eCg(o,i),h,h,h,h,h,h,!1,B.a3),h))}g=A.r(h,A.B(s,B.m,h,B.e,B.j,0,h,h),B.f,h,h,new A.q(w,h,h,t,h,h,B.o),h,h,h,h,B.ex,h,h,h)
 w=i.gLA()
-return A.cd(h,e,A.r(h,A.bo(!0,A.x(A.a([new A.C(C.bGY,v,h),new A.C(B.aoq,g,h),A.E(A.ba6(A.a([i.c4W(f),i.cBx(f),i.bGn(f)],u),w,h),1)],u),B.m,h,B.e,B.j,0,B.p),!0,!1,B.af,!0,!0),B.f,h,h,new A.q(h,h,h,h,h,new A.ab(B.aY,B.b0,B.x,d,h,h),B.o),h,h,h,h,h,h,h,h),h,!1,!1,h,h)},
+return A.cd(h,e,A.r(h,A.bo(!0,A.x(A.a([new A.C(C.bGY,v,h),new A.C(B.aoq,g,h),A.E(A.ba7(A.a([i.c4W(f),i.cBx(f),i.bGn(f)],u),w,h),1)],u),B.m,h,B.e,B.j,0,B.p),!0,!1,B.af,!0,!0),B.f,h,h,new A.q(h,h,h,h,h,new A.ab(B.aY,B.b0,B.x,d,h,h),B.o),h,h,h,h,h,h,h,h),h,!1,!1,h,h)},
 a0S(d,e,f){var w=null,v=d.a,u=v?B.c.j(0.92):C.hZ,t=A.M(v?B.c:C.mV,B.r,1)
 return A.aI(!1,B.a4,!0,w,A.aM(!1,w,!0,A.r(w,A.W(e,v?C.ck:B.c,w,w,w,18),B.f,w,w,new A.q(w,w,t,w,w,w,B.a6),w,40,w,w,w,w,w,40),B.cA,!0,w,w,w,w,w,w,w,w,w,w,w,f,w,w,w,w,w,w,w),B.f,u,0,w,w,B.cA,w,w,B.aj)},
 c4W(d){var w,v=null,u=new A.X(C.E4,new D.eBD(this),x.E).gI(0),t=A.p(24),s=x.p
-s=A.a([A.r(v,A.x(A.a([C.hiY,B.at,C.h0r,B.ay,A.bB(A.p(9),A.kn(B.c.j(0.18),v,v,8,v,u/10,B.af9),B.ap),B.ak,A.c(""+u+" of 10 lessons done",v,v,v,v,v,v,G.aYv,v,v,v)],s),B.B,v,B.e,B.j,0,B.p),B.f,v,v,new A.q(v,v,v,t,v,C.cdW,B.o),v,v,v,v,B.f8,v,v,v),B.ay],s)
+s=A.a([A.r(v,A.x(A.a([C.hiZ,B.at,C.h0s,B.ay,A.bB(A.p(9),A.kn(B.c.j(0.18),v,v,8,v,u/10,B.af9),B.ap),B.ak,A.c(""+u+" of 10 lessons done",v,v,v,v,v,v,G.aYv,v,v,v)],s),B.B,v,B.e,B.j,0,B.p),B.f,v,v,new A.q(v,v,v,t,v,C.cdW,B.o),v,v,v,v,B.f8,v,v,v),B.ay],s)
 for(w=0;w<10;++w)s.push(this.c4U(d,w))
 s.push(B.ak)
 s.push(A.c("Practice only, no real money. Signals and lessons are for learning; markets can always surprise.",v,v,v,v,v,v,A.o(v,v,d.a?C.bS:C.bT,v,v,v,v,v,v,v,v,11,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),B.K,v,v))
@@ -3083,7 +3083,7 @@ if(J.z(w.h(0,"paused"),!0)){a0=w.h(0,"pauseReason")
 a0=A.v(a0==null?"Record too weak \u2014 signals paused until the pattern improves.":a0)
 p=B.h.M(D.c2(w.h(0,"paperStreak")))
 o=w.h(0,"liftStreak")
-u.push(new A.C(B.kr,A.c(a0+" ("+p+" of "+B.h.M(D.c2(o==null?10:o))+" paper wins in a row to lift it)",f,f,f,f,f,f,C.fPi,B.K,f,f),f))}u.push(B.P)
+u.push(new A.C(B.kr,A.c(a0+" ("+p+" of "+B.h.M(D.c2(o==null?10:o))+" paper wins in a row to lift it)",f,f,f,f,f,f,C.fPj,B.K,f,f),f))}u.push(B.P)
 u.push(A.B(A.a([C.c0y,B.eh,new A.d_(1,B.c8,A.c("Live confirmations \xb7 updated "+t+" \xb7 signals are only given at the 30-minute checks",f,f,f,f,f,f,A.o(f,f,s?C.bS:C.bT,f,f,f,f,f,f,f,f,11,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),B.K,f,f),f)],e),B.m,f,B.bb,B.j,0,f,f))
 u.push(B.ad)
 if(d.length===0)u.push(A.c("Loading the markets...",f,f,f,f,f,f,A.o(f,f,s?C.bS:C.bT,f,f,f,f,f,f,f,f,f,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),f,f,f))
@@ -3091,7 +3091,7 @@ if(d.length!==0&&a1.length===0){e=g.ch
 u.push(A.at(A.c('No market matches "'+e+'".',f,f,f,f,f,f,A.o(f,f,s?C.bS:C.bT,f,f,f,f,f,f,f,f,f,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),f,f,f))}for(e=a1.length,r=0;r<a1.length;a1.length===e||(0,A.H)(a1),++r){h=a1[r]
 u.push(D.hEI(a2,h,!1,new D.eCa(g,h)))}u.push(g.cBv(a2))
 u.push(A.c("Signals are opinions from price patterns, not guarantees. Even strong signals lose. Signals only: nothing is ever traded here.",f,f,f,f,f,f,A.o(f,f,s?C.bS:C.bT,f,f,f,f,f,f,f,f,11,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),B.K,f,f))
-return A.PW(A.cj(u,f,f,B.a24,f,f,B.ah,!1),f,g.gceB())},
+return A.PX(A.cj(u,f,f,B.a24,f,f,B.ah,!1),f,g.gceB())},
 cBv(a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e="direction",d="graded",a0="exit_price",a1="move_pct",a2=x.g.a(this.db.h(0,"history"))
 if(a2==null)a2=B.bK
 a2=J.cK(a2,x.f)
@@ -3192,7 +3192,7 @@ if(u)m=j
 else{l=new A.az(v?B.c:C.mV,1,B.r,-1)
 m=new A.bD(l,l,l,l)}if(u)u=v?B.c:C.mN
 else u=v?C.ck:B.c
-h.push(new A.bJ(t,j,j,A.r(j,A.yE(n.b,new A.I(!0,u,j,j,j,j,13.5,j,j,j,j,j,1.4,j,j,j,j,j,j,j,j,j,j,j,j,j),j),B.f,j,C.b9W,new A.q(s,j,m,new A.bb(B.hV,B.hV,new A.aL(p,p),new A.aL(o,o)),j,j,B.o),j,j,j,B.k_,B.hx,j,j,j),j))}if($.ahg){w=v?B.c.j(0.92):C.hZ
+h.push(new A.bJ(t,j,j,A.r(j,A.yE(n.b,new A.I(!0,u,j,j,j,j,13.5,j,j,j,j,j,1.4,j,j,j,j,j,j,j,j,j,j,j,j,j),j),B.f,j,C.b9W,new A.q(s,j,m,new A.bb(B.hV,B.hV,new A.aL(p,p),new A.aL(o,o)),j,j,B.o),j,j,j,B.k_,B.hx,j,j,j),j))}if($.ahh){w=v?B.c.j(0.92):C.hZ
 u=A.p(18)
 h.push(new A.bJ(B.a5,j,j,A.r(j,A.B(A.a([B.Wx,B.aa,A.c("Reading the markets...",j,j,j,j,j,j,A.o(j,j,v?C.bS:C.bT,j,j,j,j,j,j,j,j,12.5,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)],i),B.m,j,B.e,B.O,0,j,j),B.f,j,j,new A.q(w,j,j,u,j,j,B.o),j,j,j,B.hh,B.hx,j,j,j),j))}h=A.E(A.cj(h,k.ax,j,C.bIj,j,j,B.ah,!1),1)
 w=A.o(j,j,v?C.ck:B.c,j,j,j,j,j,j,j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j)
@@ -3204,17 +3204,17 @@ o=A.p(999)
 m=v?C.or:C.om
 w=A.E(A.aQ(j,B.M,!1,j,!0,B.t,j,A.aS(),k.at,j,j,j,j,j,2,A.bC(j,new A.b8(4,s,new A.az(p,1,B.r,-1)),j,B.zg,j,j,j,j,!0,new A.b8(4,o,new A.az(m,1,B.r,-1)),j,j,j,j,j,t,!0,j,j,j,j,j,j,j,j,j,j,j,j,j,u,"Ask about trading or a market...",j,j,j,j,j,j,j,j,j,!0,!0,!1,j,j,j,j,j,j,j,j,j,j,j,j,j,j),B.y,!0,j,!0,j,!1,j,B.am,j,j,j,j,j,j,j,j,j,4,1,j,!1,"\u2022",j,j,j,k.gceA(),j,!1,j,j,!1,j,!0,j,B.ag,j,j,j,j,j,j,j,j,j,j,j,w,!0,B.a8,j,B.as,j,B.WM,j,j),1)
 u=v?C.mN:B.c
-t=$.ahg?j:new D.eBq(k)
+t=$.ahh?j:new D.eBq(k)
 return A.x(A.a([h,A.r(j,A.B(A.a([w,B.aa,A.aI(!1,B.a4,!0,j,A.aM(!1,j,!0,new A.a6(48,48,A.W(B.pJ,v?B.c:C.mN,j,j,j,j),j),B.cA,!0,j,j,j,j,j,j,j,j,j,j,j,t,j,j,j,j,j,j,j),B.f,u,0,j,j,B.cA,j,j,B.aj)],i),B.m,j,B.e,B.j,0,j,j),B.f,j,j,j,j,j,j,j,Z.HA,j,j,j)],i),B.m,j,B.e,B.j,0,B.p)}}
-D.a0P.prototype={
+D.a0Q.prototype={
 S(){var w=x.S
-return new D.bky(A.S(w,w))},
+return new D.bkz(A.S(w,w))},
 cWZ(d){return this.e.$0()},
 cZA(d){return this.x.$1(d)},
 rE(){return this.y.$0()},
 cYf(d){return this.z.$1(d)},
 gd3(d){return this.w}}
-D.bky.prototype={
+D.bkz.prototype={
 a1(){var w,v,u,t,s,r,q,p,o,n=this
 n.a3()
 w=C.dLU.h(0,n.a.c.a)
@@ -3315,7 +3315,7 @@ v=v.an(0,d)}else v=!0
 if(v)return
 w.l(new D.dt6(w,e,d))
 w.b2L()},
-C(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=A.Q(d).ax.a===B.da,i=new D.Ru(j),h=l.a.c,g=l.e
+C(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=A.Q(d).ax.a===B.da,i=new D.Rv(j),h=l.a.c,g=l.e
 g===$&&A.d()
 w=l.f
 w===$&&A.d()
@@ -3366,7 +3366,7 @@ for(m=0;w=l.e,m<w.length;++m)s.push(l.cs7(i,m,w[m]))
 s.push(B.P)
 w=j?C.ck:B.c
 p=j?C.or:C.om
-p=A.E(A.eh(C.c3A,k,C.h_c,new D.dtd(l,h),A.dq(k,k,k,k,k,k,k,k,k,w,k,k,B.cB,k,new A.bc(A.p(999),B.a1),new A.az(p,1.5,B.r,-1),k,k,k,k)),1)
+p=A.E(A.eh(C.c3A,k,C.h_d,new D.dtd(l,h),A.dq(k,k,k,k,k,k,k,k,k,w,k,k,B.cB,k,new A.bc(A.p(999),B.a1),new A.az(p,1.5,B.r,-1),k,k,k,k)),1)
 w=!u
 if(!w||l.a.r)j=C.cC
 else j=j?C.bS:C.bT
@@ -3419,11 +3419,11 @@ a4=a7?C.ck:B.c
 a2=A.a([new A.bz(1,B.b6,A.c(a2,a6,a6,a6,a6,a6,a6,new A.I(!0,a4,a6,a6,a6,a6,13.5,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6),a6,a6,a6),a6)],m)
 if(v&&e===g)a2.push(C.c1b)
 if(i&&s===e)a2.push(C.c6Q)
-l.push(A.ax(a6,A.r(a6,new A.c1(B.aK,B.e,B.j,B.m,a6,B.p,a6,0,a2,a6),B.f,a6,a6,new A.q(a0,a6,new A.bD(a3,a3,a3,a3),new A.bb(a1,a1,a1,a1),a6,a6,B.o),a6,a6,a6,B.f7,B.ek,a6,a6,a6),B.y,!1,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,d,a6,a6,a6,a6,a6,a6,!1,B.a3))}if(v)l.push(A.c("Right! "+w.d,a6,a6,a6,a6,a6,a6,C.fUp,a6,a6,a6))
-else if(t===1&&!a5.a.f)l.push(C.h1R)
-else if(t>=1)l.push(C.h_m)
+l.push(A.ax(a6,A.r(a6,new A.c1(B.aK,B.e,B.j,B.m,a6,B.p,a6,0,a2,a6),B.f,a6,a6,new A.q(a0,a6,new A.bD(a3,a3,a3,a3),new A.bb(a1,a1,a1,a1),a6,a6,B.o),a6,a6,a6,B.f7,B.ek,a6,a6,a6),B.y,!1,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,d,a6,a6,a6,a6,a6,a6,!1,B.a3))}if(v)l.push(A.c("Right! "+w.d,a6,a6,a6,a6,a6,a6,C.fUq,a6,a6,a6))
+else if(t===1&&!a5.a.f)l.push(C.h1S)
+else if(t>=1)l.push(C.h_n)
 return A.r(a6,A.x(l,B.B,a6,B.e,B.j,0,B.p),B.f,a6,a6,new A.q(p,a6,n,o,a6,a6,B.o),a6,a6,a6,B.d7,B.bH,a6,a6,a6)}}
-D.aOV.prototype={
+D.aOW.prototype={
 t(){var w=this,v=w.ab$
 if(v!=null)v.a9(0,w.gbE())
 w.ab$=null
@@ -3431,7 +3431,7 @@ w.a4()},
 aY(){this.ba()
 this.b9()
 this.bF()}}
-var z=a.updateTypes(["P(ut)","ay<~>()","~()","XN(a_)","P(QZ)","ay<~>(n)","n(a_K)","a0P(a_)"])
+var z=a.updateTypes(["P(ut)","ay<~>()","~()","XO(a_)","P(R_)","ay<~>(n)","n(a_L)","a0Q(a_)"])
 D.eBk.prototype={
 $1(d){var w=this.a
 if(w.c!=null)w.ze(!0)},
@@ -3484,7 +3484,7 @@ t.w=J.aa(v)>=30},
 $S:0}
 D.eB2.prototype={
 $1(d){var w=null
-return A.es(A.a([A.bM(!1,B.dF,w,w,!0,w,w,w,new D.eB0(d),w,w),A.bS(C.hlp,w,new D.eB1(d),w)],x.p),w,w,w,C.hlN,w,w,w,w,C.h3n,w)},
+return A.es(A.a([A.bM(!1,B.dF,w,w,!0,w,w,w,new D.eB0(d),w,w),A.bS(C.hlq,w,new D.eB1(d),w)],x.p),w,w,w,C.hlO,w,w,w,w,C.h3o,w)},
 $S:19}
 D.eB0.prototype={
 $0(){A.a8(this.a,!1).P(!1)
@@ -3546,7 +3546,7 @@ $S:1}
 D.eBe.prototype={
 $0(){var w=this.a.c
 w.toString
-return A.On(w)},
+return A.Oo(w)},
 $S:0}
 D.eBf.prototype={
 $0(){return this.a.ze(!0)},
@@ -3762,7 +3762,7 @@ r=r.r
 w=s.d
 v=d.L(x.D)
 if(v==null)v=B.z6
-return A.ax(u,new A.a6(t,250,A.b4(u,u,u,new D.bdT(v.w.d,s.a.w,q,p,o,n,r,w,u),B.aw),u),B.y,!1,u,u,u,u,u,new D.cWm(s),new D.cWn(s,t),new D.cWo(s,t),u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,new D.cWp(s,t),new D.cWq(s),u,u,u,!1,B.a3)},
+return A.ax(u,new A.a6(t,250,A.b4(u,u,u,new D.bdU(v.w.d,s.a.w,q,p,o,n,r,w,u),B.aw),u),B.y,!1,u,u,u,u,u,new D.cWm(s),new D.cWn(s,t),new D.cWo(s,t),u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,new D.cWp(s,t),new D.cWq(s),u,u,u,!1,B.a3)},
 $S:35}
 D.cWp.prototype={
 $1(d){return this.a.aAm(d.b,this.b)},
@@ -3843,7 +3843,7 @@ D.fxu.prototype={
 $1(d){return","},
 $S:58}
 D.fEP.prototype={
-$3(d,e,f){var w=A.am2(d,e,1,0,0,0,0,0)
+$3(d,e,f){var w=A.am3(d,e,1,0,0,0,0,0)
 while(A.ua(w)!==7)w=w.bO(864e8)
 return w.bO(A.dG(7*(f-1),0,0,0,0,0).a)},
 $S:2056}
@@ -3905,7 +3905,7 @@ v=t?null:J.t(u,"error")
 w.w=J.m(v==null?"Could not change it right now.":v)}},
 $S:0}
 D.e4m.prototype={
-$0(){return A.On(this.a)},
+$0(){return A.Oo(this.a)},
 $S:0}
 D.e4n.prototype={
 $0(){this.a.BS()
@@ -4062,7 +4062,7 @@ w=w.j(0.12)
 v=A.p(8)
 u=D.c2(d.h(0,o))
 u=B.h.a7(u,typeof d.h(0,o)=="number"&&B.h.F(D.c2(d.h(0,o)),1)!==0?2:0)
-t=D.aQm(d.h(0,"expiry"))
+t=D.aQn(d.h(0,"expiry"))
 s=A.af(", \\d{4}$",!0,!1,!1,!1)
 t=A.aE(t,s,"")
 s=this.a.a
@@ -4128,7 +4128,7 @@ u=B.h.M(D.c2(a0.h(0,"losses")))
 a0=D.ea(D.c2(a0.h(0,"pnl")),!0,!0)
 d.push(A.c("Its record here before: last "+w+": "+v+"W / "+u+"L \xb7 "+a0,j,j,j,j,j,j,A.o(j,j,g?C.bS:C.bT,j,j,j,j,j,j,j,j,12,j,j,j,j,1.35,!0,j,j,j,j,j,j,j,j),j,j,j))}a0=k.f
 if(a0.length!==0){w=A.a([B.Y,A.c("How the markets ranked:",j,j,j,j,j,j,A.o(j,j,g?C.ck:B.c,j,j,j,j,j,j,j,j,12.5,j,j,B.F,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)],q)
-for(a0=A.aof(a0,0,x.P),v=J.aJ(a0.a),a0=a0.b,u=new A.Ff(v,a0);u.A();){s=u.c
+for(a0=A.aog(a0,0,x.P),v=J.aJ(a0.a),a0=a0.b,u=new A.Ff(v,a0);u.A();){s=u.c
 s=s>=0?new A.y(a0+s,v.gN(v)):A.bf(A.fa())
 p=s.b
 r=J.a2(p)
@@ -4184,7 +4184,7 @@ $0(){},
 $S:0}
 D.f9V.prototype={
 $2(d,e){var w=null,v=B.c.j(0.16),u=A.p(10)
-return A.E(A.r(w,A.x(A.a([A.c(d,w,w,w,w,w,w,C.fXe,w,w,w),new A.dy(B.dr,B.a5,B.f,A.c(e,w,w,w,w,w,w,C.fKW,w,w,w),w)],x.p),B.B,w,B.e,B.j,0,B.p),B.f,w,w,new A.q(v,w,w,u,w,w,B.o),w,w,w,w,B.HU,w,w,w),1)},
+return A.E(A.r(w,A.x(A.a([A.c(d,w,w,w,w,w,w,C.fXf,w,w,w),new A.dy(B.dr,B.a5,B.f,A.c(e,w,w,w,w,w,w,C.fKX,w,w,w),w)],x.p),B.B,w,B.e,B.j,0,B.p),B.f,w,w,new A.q(v,w,w,u,w,w,B.o),w,w,w,w,B.HU,w,w,w),1)},
 $S:106}
 D.dic.prototype={
 $1(d){var w=this.a
@@ -4279,7 +4279,7 @@ $1(d){return this.a.gKm().q(0,d.a)},
 $S:z+0}
 D.eBB.prototype={
 $1(d){var w=null
-return A.es(A.a([A.bS(C.hfx,w,new D.eBx(this.a,d),w)],x.p),w,w,w,C.hcC,w,w,w,w,C.h0k,w)},
+return A.es(A.a([A.bS(C.hfy,w,new D.eBx(this.a,d),w)],x.p),w,w,w,C.hcD,w,w,w,w,C.h0l,w)},
 $S:19}
 D.eBx.prototype={
 $0(){var w=0,v=A.j(x.H),u=this,t,s
@@ -4357,8 +4357,8 @@ n=j.h(0,"action")
 return"- "+v+" ("+u+"): price "+t+", change "+s+"%, "+k+", "+r+", strength "+q+", RSI "+p+", last hour "+o+", reading: "+A.v(n==null?"n/a":n)+w+"."},
 $S:52}
 D.eBr.prototype={
-$0(){$.DL.push(new D.a_K(!0,this.b))
-$.ahg=!0},
+$0(){$.DL.push(new D.a_L(!0,this.b))
+$.ahh=!0},
 $S:0}
 D.eBs.prototype={
 $1(d){return(d.a?"Student":"Tutor")+": "+d.b},
@@ -4376,7 +4376,7 @@ v.toString
 w.lR(v+200,B.e6,B.f_)}},
 $S:7}
 D.eCf.prototype={
-$0(){return A.On(this.a)},
+$0(){return A.Oo(this.a)},
 $S:0}
 D.eCg.prototype={
 $0(){return this.b.gLA().Cw(this.a.a)},
@@ -4391,12 +4391,12 @@ D.eBW.prototype={
 $1(d){var w=this.b,v=B.d.cd(C.E4,w),u=this.a,t=u.y,s=w.a,r=u.gKm().q(0,s)
 s=x.Y.a(D.dB(u.x.h(0,"lessons")).h(0,s))
 if(s==null)s=B.l0
-return new D.a0P(w,v+1,new D.eBS(u,w),t,r,A.a4(s,x.N,x.z),new D.eBT(u,w),new D.eBU(u,w),new D.eBV(u),null)},
+return new D.a0Q(w,v+1,new D.eBS(u,w),t,r,A.a4(s,x.N,x.z),new D.eBT(u,w),new D.eBU(u,w),new D.eBV(u),null)},
 $S:z+7}
 D.eBS.prototype={
 $0(){var w=this.a,v=w.c
 v.toString
-return w.c5q(new D.Ru(A.Q(v).ax.a===B.da),this.b.r)},
+return w.c5q(new D.Rv(A.Q(v).ax.a===B.da),this.b.r)},
 $S:137}
 D.eBT.prototype={
 $1(d){var w=this.a
@@ -4421,7 +4421,7 @@ w.aQI(d)},
 $S:2}
 D.eBH.prototype={
 $2$last$lines(d,e){var w=this.a
-return new D.a_E(B.d.fB(w,Math.max(0,w.length-d)),this.b,null,e,this.c,C.dtG,null)},
+return new D.a_F(B.d.fB(w,Math.max(0,w.length-d)),this.b,null,e,this.c,C.dtG,null)},
 $0(){return this.$2$last$lines(36,!0)},
 $1$lines(d){return this.$2$last$lines(36,d)},
 $S:2061}
@@ -4619,38 +4619,38 @@ t===$&&A.d()
 t.n(0,w,new A.Y(Date.now(),0,!1).bO(3e8).a)}}},
 $S:0}
 D.dtc.prototype={
-$0(){return A.On(this.a)},
+$0(){return A.Oo(this.a)},
 $S:0}
 D.dtd.prototype={
 $0(){return this.a.a.cYf('I just read the lesson "'+this.b.b+'". Can you explain it again with a live example from the markets right now?')},
 $S:0}
 D.dte.prototype={
 $0(){this.a.a.rE()
-A.On(this.b)},
+A.Oo(this.b)},
 $S:0}
 D.dt7.prototype={
 $0(){return this.a.cez(this.b,this.c)},
-$S:0};(function aliases(){var w=D.aOV.prototype
+$S:0};(function aliases(){var w=D.aOW.prototype
 w.bAx=w.t})();(function installTearOffs(){var w=a._instance_0u,v=a._instance_1u
 var u
-w(u=D.aH0.prototype,"gcjT","cjU",2)
+w(u=D.aH1.prototype,"gcjT","cjU",2)
 w(u,"gcxa","a3t",1)
-w(D.aG1.prototype,"gceC","BS",1)
-w(u=D.aH1.prototype,"gceB","Ru",1)
+w(D.aG2.prototype,"gceC","BS",1)
+w(u=D.aH2.prototype,"gceB","Ru",1)
 v(u,"gceA","Kl",5)})();(function inheritance(){var w=a.mixinHard,v=a.inheritMany,u=a.inherit
-v(A.ah,[D.atG,D.a_E,D.OU,D.aB2,D.aKa,D.aCn,D.XN,D.a0P])
-v(A.ai,[D.aH0,D.bdS,D.aG1,D.bew,D.bv1,D.bho,D.aOV,D.bky])
+v(A.ah,[D.atH,D.a_F,D.OV,D.aB3,D.aKb,D.aCo,D.XO,D.a0Q])
+v(A.ai,[D.aH1,D.bdT,D.aG2,D.bex,D.bv1,D.bhp,D.aOW,D.bkz])
 v(A.hi,[D.eBk,D.eBl,D.eAS,D.eAA,D.eB2,D.eAK,D.eAZ,D.eAo,D.eAp,D.eAq,D.eAm,D.eAs,D.eBa,D.eBb,D.eBc,D.eBd,D.eB6,D.eB8,D.eAF,D.eAH,D.eAy,D.eAk,D.eAM,D.eAN,D.eAO,D.eAL,D.eAQ,D.eBh,D.fEV,D.cWp,D.cWn,D.cWo,D.cWm,D.cWq,D.cWs,D.cWu,D.fc6,D.fqP,D.fwr,D.fAH,D.fxu,D.fEP,D.e4o,D.e3Q,D.e44,D.e42,D.e3O,D.e3P,D.e3L,D.e3M,D.e3N,D.e3X,D.e49,D.e47,D.e3U,D.e3I,D.e3J,D.e4d,D.e4_,D.e40,D.e41,D.e4k,D.e4f,D.e4h,D.e4g,D.e46,D.d9i,D.fBx,D.fFj,D.f9X,D.dic,D.frE,D.eBv,D.eCl,D.eCm,D.eCe,D.eBy,D.eBA,D.eBB,D.eBX,D.eCb,D.eBE,D.eBG,D.eBs,D.eBt,D.eC_,D.eBD,D.eBW,D.eBT,D.eBV,D.eBH,D.eBP,D.eBI,D.eBJ,D.eBK,D.eBL,D.eBM,D.eBN,D.eBO,D.eC4,D.eC6,D.eC9,D.eC0,D.eBn,D.dtk,D.dtl,D.dti,D.dtg,D.dth,D.dta,D.dtb])
-v(A.iK,[D.eAB,D.eAD,D.eAR,D.eAU,D.eAV,D.eAC,D.eB0,D.eB1,D.eB3,D.eB4,D.eAX,D.eAY,D.eBj,D.eBe,D.eBf,D.eAr,D.eAn,D.eAt,D.eB5,D.eB9,D.eAG,D.eAE,D.eAw,D.eAv,D.eAx,D.eAu,D.eAl,D.eAz,D.eBi,D.eBg,D.eAi,D.eAh,D.cWi,D.cWl,D.cWk,D.cWj,D.e3R,D.e45,D.e4b,D.e4c,D.e4m,D.e4n,D.e3K,D.e4a,D.e48,D.e3T,D.e3S,D.e3Z,D.e3Y,D.e4l,D.e4j,D.e4i,D.e4e,D.e3H,D.e3G,D.d9h,D.f9W,D.dib,D.eCj,D.eCi,D.eCk,D.eCh,D.eBQ,D.eBZ,D.eBz,D.eBx,D.eBw,D.eBY,D.eBF,D.eBr,D.eBu,D.eCf,D.eCg,D.eBC,D.eBS,D.eBR,D.eBU,D.eC7,D.eC3,D.eC8,D.eC2,D.eC1,D.eCa,D.eBo,D.eBm,D.eBp,D.eBq,D.dtf,D.dt6,D.dtc,D.dtd,D.dte,D.dt7])
+v(A.iJ,[D.eAB,D.eAD,D.eAR,D.eAU,D.eAV,D.eAC,D.eB0,D.eB1,D.eB3,D.eB4,D.eAX,D.eAY,D.eBj,D.eBe,D.eBf,D.eAr,D.eAn,D.eAt,D.eB5,D.eB9,D.eAG,D.eAE,D.eAw,D.eAv,D.eAx,D.eAu,D.eAl,D.eAz,D.eBi,D.eBg,D.eAi,D.eAh,D.cWi,D.cWl,D.cWk,D.cWj,D.e3R,D.e45,D.e4b,D.e4c,D.e4m,D.e4n,D.e3K,D.e4a,D.e48,D.e3T,D.e3S,D.e3Z,D.e3Y,D.e4l,D.e4j,D.e4i,D.e4e,D.e3H,D.e3G,D.d9h,D.f9W,D.dib,D.eCj,D.eCi,D.eCk,D.eCh,D.eBQ,D.eBZ,D.eBz,D.eBx,D.eBw,D.eBY,D.eBF,D.eBr,D.eBu,D.eCf,D.eCg,D.eBC,D.eBS,D.eBR,D.eBU,D.eC7,D.eC3,D.eC8,D.eC2,D.eC1,D.eCa,D.eBo,D.eBm,D.eBp,D.eBq,D.dtf,D.dt6,D.dtc,D.dtd,D.dte,D.dt7])
 v(A.jf,[D.eAW,D.eB_,D.eAJ,D.eAI,D.eAP,D.eAT,D.eAj,D.cWr,D.cWt,D.e43,D.e3W,D.e3V,D.fBy,D.f9V,D.eCc,D.eC5,D.dtj,D.dt8,D.dt9])
-v(A.aF,[D.QZ,D.yY,D.Ru,D.cH,D.ut,D.a_K])
-v(A.mY,[D.bdT,D.bvE])
-u(D.aH1,D.aOV)
-w(D.aOV,A.cl)})()
-A.ja(b.typeUniverse,JSON.parse('{"atG":{"ah":[],"w":[]},"a_E":{"ah":[],"w":[]},"aB2":{"ah":[],"w":[]},"aKa":{"ah":[],"w":[]},"aCn":{"ah":[],"w":[]},"XN":{"ah":[],"w":[]},"a0P":{"ah":[],"w":[]},"aH0":{"ai":["atG"]},"bdS":{"ai":["a_E"]},"bdT":{"aC":[]},"bvE":{"aC":[]},"OU":{"ah":[],"w":[]},"aG1":{"ai":["OU"]},"bew":{"ai":["aB2"]},"bv1":{"ai":["aKa"]},"bho":{"ai":["aCn"]},"aH1":{"ai":["XN"]},"bky":{"ai":["a0P"]}}'))
+v(A.aF,[D.R_,D.yY,D.Rv,D.cH,D.ut,D.a_L])
+v(A.mY,[D.bdU,D.bvE])
+u(D.aH2,D.aOW)
+w(D.aOW,A.cl)})()
+A.j9(b.typeUniverse,JSON.parse('{"atH":{"ah":[],"w":[]},"a_F":{"ah":[],"w":[]},"aB3":{"ah":[],"w":[]},"aKb":{"ah":[],"w":[]},"aCo":{"ah":[],"w":[]},"XO":{"ah":[],"w":[]},"a0Q":{"ah":[],"w":[]},"aH1":{"ai":["atH"]},"bdT":{"ai":["a_F"]},"bdU":{"aC":[]},"bvE":{"aC":[]},"OV":{"ah":[],"w":[]},"aG2":{"ai":["OV"]},"bex":{"ai":["aB3"]},"bv1":{"ai":["aKb"]},"bhp":{"ai":["aCo"]},"aH2":{"ai":["XO"]},"bkz":{"ai":["a0Q"]}}'))
 var y={g:". Look over the trades, then press Start to turn it back on.",b:"The chart appears after the first reading."}
 var x=(function rtii(){var w=A.ar
-return{c:w("ln<u?>"),D:w("EM"),V:w("N<ad>"),O:w("N<u>"),o:w("N<ay<a7<n,@>?>>"),R:w("N<n3>"),t:w("N<a7<n,@>>"),v:w("N<hd>"),L:w("N<+(n,n)>"),T:w("N<+(G,QZ)>"),s:w("N<n>"),p:w("N<w>"),n:w("N<QZ>"),r:w("N<cH>"),u:w("N<F>"),X:w("N<G>"),w:w("N<Y?>"),W:w("bt<n,G>"),a:w("bt<G,G>"),P:w("a7<n,@>"),f:w("a7<@,@>"),b:w("cu"),K:w("aF"),N:w("n"),E:w("X<ut>"),q:w("lk"),y:w("P"),z:w("@"),S:w("G"),i:w("ag<a7<n,@>>?"),g:w("ag<@>?"),h:w("a7<n,@>?"),Y:w("a7<@,@>?"),H:w("~")}})();(function constants(){var w=a.makeConstList
+return{c:w("ln<u?>"),D:w("EM"),V:w("N<ad>"),O:w("N<u>"),o:w("N<ay<a7<n,@>?>>"),R:w("N<n3>"),t:w("N<a7<n,@>>"),v:w("N<hd>"),L:w("N<+(n,n)>"),T:w("N<+(G,R_)>"),s:w("N<n>"),p:w("N<w>"),n:w("N<R_>"),r:w("N<cH>"),u:w("N<F>"),X:w("N<G>"),w:w("N<Y?>"),W:w("bt<n,G>"),a:w("bt<G,G>"),P:w("a7<n,@>"),f:w("a7<@,@>"),b:w("cu"),K:w("aF"),N:w("n"),E:w("X<ut>"),q:w("lk"),y:w("P"),z:w("@"),S:w("G"),i:w("ag<a7<n,@>>?"),g:w("ag<@>?"),h:w("a7<n,@>?"),Y:w("a7<@,@>?"),H:w("~")}})();(function constants(){var w=a.makeConstList
 C.cC=new A.u(1,0.12156862745098039,0.7490196078431373,0.592156862745098,B.q)
 C.b6c=new A.ln(C.cC,x.c)
 C.b9W=new A.b_(0,330,0,1/0)
@@ -4717,7 +4717,7 @@ C.b4c=new D.cH("When do you make money on a trade?",C.dat,1,"Profit only exists 
 C.d4G=w(["More buyers than sellers","The app","The time of day"],x.s)
 C.b47=new D.cH("What makes a price go up?",C.d4G,0,"More people wanting to buy pushes the price up.")
 C.dz0=w([C.b4c,C.b47],x.r)
-C.hSC=new D.ut("basics","What trading really is","Buyers, sellers and why prices move",4,Q.kX,B.av,"basics",C.d8l,C.dz0)
+C.hSB=new D.ut("basics","What trading really is","Buyers, sellers and why prices move",4,Q.kX,B.av,"basics",C.d8l,C.dz0)
 C.bX5=new A.Z(983780,"MaterialIcons",!1)
 C.eVV=new A.y("One candle = one time slice","On this chart every candle is 5 minutes. It shows four prices: where it started (open), where it ended (close), the highest point (high) and the lowest point (low).")
 C.f2F=new A.y("The colours","Green candle: the price closed HIGHER than it opened, buyers won those 5 minutes. Yellow candle: it closed LOWER, sellers won. Many apps use red instead of yellow, it means the same thing.")
@@ -4728,8 +4728,8 @@ C.daA=w(["It closed higher than it opened","It is a good time to buy","The marke
 C.b4a=new D.cH("A green candle means...",C.daA,0,"Colour only tells you if it closed above or below where it opened.")
 C.cG8=w(["1 day","5 minutes","1 hour"],x.s)
 C.b4_=new D.cH("On this chart one candle covers...",C.cG8,1,"The agent works with 5-minute candles.")
-C.dgZ=w([C.b4a,C.b4_],x.r)
-C.hSE=new D.ut("candles","Reading candles","Open, close, high and low in one shape",5,C.bX5,C.cC,"candles",C.cfh,C.dgZ)
+C.dh_=w([C.b4a,C.b4_],x.r)
+C.hSD=new D.ut("candles","Reading candles","Open, close, high and low in one shape",5,C.bX5,C.cC,"candles",C.cfh,C.dh_)
 C.f6v=new A.y("Bullish","An uptrend. The price makes higher highs and higher lows, like climbing stairs. Buyers are in control. Traders call this bullish (a bull attacks upward with its horns).")
 C.ffg=new A.y("Bearish","A downtrend. Lower highs and lower lows, like walking down stairs. Sellers are in control. This is bearish (a bear swipes downward).")
 C.eXd=new A.y("Sideways","The price bounces between a ceiling and a floor with no clear direction. Most trading signals fail here, so the best move is often to wait.")
@@ -4740,7 +4740,7 @@ C.b4b=new D.cH("Higher highs and higher lows means...",C.d6B,1,"Climbing stairs 
 C.daL=w(["Work best","Often fail","Are always right"],x.s)
 C.b44=new D.cH("In a sideways market, signals...",C.daL,1,"With no direction, signals flip back and forth.")
 C.dzz=w([C.b4b,C.b44],x.r)
-C.hSx=new D.ut("trend","Trends: up, down, sideways","Bullish, bearish and how to tell",5,B.tu,B.cl,"trend",C.d8C,C.dzz)
+C.hSw=new D.ut("trend","Trends: up, down, sideways","Bullish, bearish and how to tell",5,B.tu,B.cl,"trend",C.d8C,C.dzz)
 C.fgm=new A.y("What an average line is","A moving average is the average closing price of the last few candles, drawn as a smooth line. It hides the small wiggles so you can see the real direction.")
 C.eV4=new A.y("Fast line (pink)","The average of the last 9 candles, about 45 minutes. It reacts quickly to new moves.")
 C.eWI=new A.y("Slow line (purple)","The average of the last 21 candles, about 1 hour 45 minutes. It moves slowly and shows the bigger direction.")
@@ -4751,7 +4751,7 @@ C.b4d=new D.cH("The pink fast line averages about...",C.dIG,0,"9 candles x 5 min
 C.dE4=w(["Trend is up","Trend is down","Market closed"],x.s)
 C.b46=new D.cH("Fast line above slow line means...",C.dE4,0,"Recent prices are higher than older prices.")
 C.doo=w([C.b4d,C.b46],x.r)
-C.hSy=new D.ut("ma","Moving averages","The pink fast line and the purple slow line",6,B.xk,B.bG,"ma",C.dsF,C.doo)
+C.hSx=new D.ut("ma","Moving averages","The pink fast line and the purple slow line",6,B.xk,B.bG,"ma",C.dsF,C.doo)
 C.fcj=new A.y("Buy signal","When the fast line crosses UP through the slow line, the short-term trend has just turned up. That moment is the buy signal. The agent buys at that point ($100 of the stock or coin), but only if the big trend is rising too. It watches the 10 stocks on weekdays and the 15 liquid crypto majors around the clock, all at the same time, and buys whichever gives a valid entry first.")
 C.f4u=new A.y("Sell signal","When the fast line crosses back DOWN through the slow line, the up move is over. That is the sell signal, and the agent closes the trade.")
 C.f9s=new A.y("Why it must be fresh","If the cross happened an hour ago, the easy part of the move may be gone. Buying late means buying high. So the agent only acts on a cross that happened since its last check, never on an old one.")
@@ -4762,18 +4762,18 @@ C.b45=new D.cH("The buy signal is when the fast line...",C.duZ,0,"Crossing up = 
 C.dHC=w(["To avoid buying late","The app is slow","Old crosses are illegal"],x.s)
 C.b3Y=new D.cH("Why does the agent skip old crosses?",C.dHC,0,"A late entry means buying after most of the move.")
 C.d4N=w([C.b45,C.b3Y],x.r)
-C.hSv=new D.ut("cross","The crossover signal","Exactly when the agent buys and sells",6,B.arT,B.b2,"cross",C.djD,C.d4N)
+C.hSu=new D.ut("cross","The crossover signal","Exactly when the agent buys and sells",6,B.arT,B.b2,"cross",C.djD,C.d4N)
 C.bWA=new A.Z(983477,"MaterialIcons",!1)
 C.f90=new A.y("What RSI measures","RSI (Relative Strength Index) compares the size of recent rises with recent falls and gives a number from 0 to 100. Above 50, rises have been bigger. Below 50, falls have been bigger.")
 C.eYW=new A.y("Above 70: stretched","The price rose very fast. It is called overbought. It often pauses or pulls back, so buying right then is risky. It can still keep rising in a strong trend.")
 C.f97=new A.y("Below 30: oversold","The price fell very fast. It often bounces, but in a strong downtrend it can stay low. Oversold is not a reason to buy on its own.")
 C.f8g=new A.y("How to use it","Use RSI as a second opinion. A buy signal with RSI between 50 and 70 is healthy. A buy signal with RSI above 75 means the move may already be tired.")
 C.d5c=w([C.f90,C.eYW,C.f97,C.f8g],x.L)
-C.dgP=w(["Oversold","Overbought","Neutral"],x.s)
-C.b3X=new D.cH("RSI above 70 is called...",C.dgP,1,"It rose fast and is stretched.")
+C.dgQ=w(["Oversold","Overbought","Neutral"],x.s)
+C.b3X=new D.cH("RSI above 70 is called...",C.dgQ,1,"It rose fast and is stretched.")
 C.b49=new D.cH("RSI below 30 always means buy.",G.TB,1,"Falling markets can stay oversold. It is a hint, not a signal.")
 C.dIy=w([C.b3X,C.b49],x.r)
-C.hSD=new D.ut("rsi","RSI: momentum","Is the move strong, stretched or tired?",5,C.bWA,B.cD,"rsi",C.d5c,C.dIy)
+C.hSC=new D.ut("rsi","RSI: momentum","Is the move strong, stretched or tired?",5,C.bWA,B.cD,"rsi",C.d5c,C.dIy)
 C.f_o=new A.y("Decide the exit before you enter","Every agent trade has two exits set before it starts, in dollars: take profit when the trade is up $50, stop loss when it is down $50.")
 C.f2z=new A.y("Win the same as you risk","The win (+$50) is the same size as the loss (-$50). So every win cancels one loss: winning 5 out of 10 trades breaks even. More than 5 out of 10 is profit, fewer is a loss. The win rate on the agent screen shows which side it is on.")
 C.ePU=new A.y("Size matters most","The agent uses $100 per trade even though the paper account has $100,000. Small trades mean no single mistake can hurt much. Pros rarely risk more than 1 to 2 percent of their money on one trade.")
@@ -4784,17 +4784,17 @@ C.b42=new D.cH("With +$50 wins and -$50 losses, to break even you must win about
 C.dfi=w(["Move the stop lower","Let the stop loss work","Buy more"],x.s)
 C.b40=new D.cH("A trade is losing. The best move is...",C.dfi,1,"The stop exists to keep losses small.")
 C.dl9=w([C.b42,C.b40],x.r)
-C.hSw=new D.ut("risk","Risk: stop loss and take profit","Why small losses beat big wins",7,B.r9,C.d1,"risk",C.dCs,C.dl9)
+C.hSv=new D.ut("risk","Risk: stop loss and take profit","Why small losses beat big wins",7,B.r9,C.d1,"risk",C.dCs,C.dl9)
 C.bXb=new A.Z(983848,"MaterialIcons",!1)
 C.eZx=new A.y("Bad days happen","Some days every signal fails. The danger is trying to win it back by trading more and bigger. That is called revenge trading and it is how small losses become big ones.")
 C.f4Q=new A.y("Daily stop: $50","If the day loses $50, the agent makes no more buys until tomorrow. It walks away and lets the market calm down.")
 C.fca=new A.y("Total brake: $100","If total losses reach $100, the agent pauses completely until you review what happened and turn it back on. Reviewing is the most important part of learning.")
 C.eXV=new A.y("Your own rules","When you trade yourself, set the same kind of limits before the day starts, and keep them even when it hurts.")
-C.dhi=w([C.eZx,C.f4Q,C.fca,C.eXV],x.L)
+C.dhj=w([C.eZx,C.f4Q,C.fca,C.eXV],x.L)
 C.dk4=w(["Doubles the next trade","Stops buying for the day","Sells everything forever"],x.s)
 C.b41=new D.cH("After losing $50 in a day, the agent...",C.dk4,1,"The daily stop prevents revenge trading.")
-C.dh_=w([C.b41],x.r)
-C.hSz=new D.ut("brakes","Daily stop and total brake","Protecting your account from bad days",4,C.bXb,E.hM,"brakes",C.dhi,C.dh_)
+C.dh0=w([C.b41],x.r)
+C.hSy=new D.ut("brakes","Daily stop and total brake","Protecting your account from bad days",4,C.bXb,E.hM,"brakes",C.dhj,C.dh0)
 C.aj8=new A.u(1,0.3843137254901961,0.49411764705882355,0.9176470588235294,B.q)
 C.f3z=new A.y("Stocks and funds","SPY, QQQ, Apple, Microsoft, Nvidia, Tesla and Amazon trade on US market days from 9:30 AM to 4:00 PM Eastern Time. Closed at night, on weekends and on holidays.")
 C.f4r=new A.y("Overnight gaps","News can come out while the stock market is closed, so the next morning it can open far higher or lower. That is why the agent sells stocks by 3:55 PM and never holds them overnight.")
@@ -4806,7 +4806,7 @@ C.b48=new D.cH("When can Bitcoin be traded?",C.d8B,1,"Crypto never closes.")
 C.d5r=w(["To avoid overnight gaps","Stocks expire","It is the law"],x.s)
 C.b3Z=new D.cH("Why sell stocks before the close?",C.d5r,0,"Overnight news can make the price jump at the open.")
 C.dpp=w([C.b48,C.b3Z],x.r)
-C.hSB=new D.ut("hours","Stocks vs crypto","Market hours, weekends and jumpiness",5,B.kw,C.aj8,"hours",C.cSX,C.dpp)
+C.hSA=new D.ut("hours","Stocks vs crypto","Market hours, weekends and jumpiness",5,B.kw,C.aj8,"hours",C.cSX,C.dpp)
 C.f9t=new A.y("Judge many trades, not one","One trade tells you nothing. Luck decides single trades. After 20 to 50 trades you start to see if a method really works. That is why the plan is 2 to 4 weeks of paper trading.")
 C.eYH=new A.y("Keep a journal","For each trade write: why you bought, where your stop and target were, what happened, and what you learned. The Trades list on the main screen is the agent's journal.")
 C.eUY=new A.y("Follow the rules exactly","The point of the agent is to follow rules perfectly, with no fear and no greed. Check that it did. If it ever breaks a rule, that is a bug to fix before real money.")
@@ -4817,263 +4817,263 @@ C.b3W=new D.cH("How many trades before judging a method?",C.dF1,2,"Small samples
 C.dI5=w(["Borrowed","Money you can afford to lose","Rent money"],x.s)
 C.b43=new D.cH("Money for trading should be...",C.dI5,1,"Never trade money you need.")
 C.dIt=w([C.b3W,C.b43],x.r)
-C.hSA=new D.ut("practice","Practising like a pro","Journals, patience and judging results",5,B.n0,B.bn,"practice",C.dxU,C.dIt)
-C.E4=w([C.hSC,C.hSE,C.hSx,C.hSy,C.hSv,C.hSD,C.hSw,C.hSz,C.hSB,C.hSA],A.ar("N<ut>"))
+C.hSz=new D.ut("practice","Practising like a pro","Journals, patience and judging results",5,B.n0,B.bn,"practice",C.dxU,C.dIt)
+C.E4=w([C.hSB,C.hSD,C.hSw,C.hSx,C.hSu,C.hSC,C.hSv,C.hSy,C.hSA,C.hSz],A.ar("N<ut>"))
 C.dtG=w([],x.n)
 C.eyH={basics:0,candles:1,trend:2,ma:3,cross:4,rsi:5,risk:6,brakes:7,hours:8,practice:9}
 C.dbn=w(["A $4 profit","A $4 loss","Nothing"],x.s)
-C.hWo=new D.cH("You buy at $100 and sell at $96. What happened?",C.dbn,1,"Selling lower than you bought is a loss.")
+C.hWn=new D.cH("You buy at $100 and sell at $96. What happened?",C.dbn,1,"Selling lower than you bought is a loss.")
 C.duX=w(["The future price","How the price moved over time","Who is buying"],x.s)
-C.hWm=new D.cH("What does a price chart show?",C.duX,1,"A chart is a record of past prices.")
+C.hWl=new D.cH("What does a price chart show?",C.duX,1,"A chart is a record of past prices.")
 C.dGP=w(["Yes, experts can","Yes, an AI can","No, nobody can"],x.s)
-C.hWu=new D.cH("Can anyone know for sure where a price goes next?",C.dGP,2,"Markets are uncertain; rules and stops manage that.")
+C.hWt=new D.cH("Can anyone know for sure where a price goes next?",C.dGP,2,"Markets are uncertain; rules and stops manage that.")
 C.dFt=w(["Trading with real prices and practice money","Trading newspapers","Trading on paper forms"],x.s)
-C.hYb=new D.cH("What is paper trading?",C.dFt,0,"Real prices, fake dollars: practice without risk.")
+C.hYa=new D.cH("What is paper trading?",C.dFt,0,"Real prices, fake dollars: practice without risk.")
 C.dtc=w(["It is faster","To learn without risking real money","Practice money earns more"],x.s)
-C.hY6=new D.cH("Why practise first?",C.dtc,1,"Mistakes cost nothing while you learn.")
+C.hY5=new D.cH("Why practise first?",C.dtc,1,"Mistakes cost nothing while you learn.")
 C.cs7=w(["Rise","Fall","Stay frozen"],x.s)
-C.hWv=new D.cH("More people want to sell than buy. The price will most likely...",C.cs7,1,"Selling pressure pushes prices down.")
-C.dgA=w(["Clear rules and small losses","Lucky guesses","Tips from friends"],x.s)
-C.hXZ=new D.cH("Good traders mostly rely on...",C.dgA,0,"Rules and risk control beat guessing.")
+C.hWu=new D.cH("More people want to sell than buy. The price will most likely...",C.cs7,1,"Selling pressure pushes prices down.")
+C.dgB=w(["Clear rules and small losses","Lucky guesses","Tips from friends"],x.s)
+C.hXY=new D.cH("Good traders mostly rely on...",C.dgB,0,"Rules and risk control beat guessing.")
 C.cem=w(["$45","$55","$60"],x.s)
-C.hXq=new D.cH("You buy $50 of something and it rises 10%. It is now worth...",C.cem,1,"10% of $50 is $5, so $55.")
+C.hXp=new D.cH("You buy $50 of something and it rises 10%. It is now worth...",C.cem,1,"10% of $50 is $5, so $55.")
 C.cXH=w(["Buy","Sell","Look at the chart"],x.s)
-C.hWM=new D.cH("A trade is only finished when you...",C.cXH,1,"Until you sell, a gain or loss is not locked in.")
+C.hWL=new D.cH("A trade is only finished when you...",C.cXH,1,"Until you sell, a gain or loss is not locked in.")
 C.dG0=w(["Good traders never lose","Every trader has losing trades","Losses only happen to beginners"],x.s)
-C.hWH=new D.cH("Which is true about losses?",C.dG0,1,"Losing trades are normal; keeping them small is the skill.")
+C.hWG=new D.cH("Which is true about losses?",C.dG0,1,"Losing trades are normal; keeping them small is the skill.")
 C.cQy=w(["Real dollars are spent","No real money is at risk","It trades in secret"],x.s)
-C.hXy=new D.cH("The agent uses Alpaca paper money. That means...",C.cQy,1,"Paper accounts use fake dollars.")
+C.hXx=new D.cH("The agent uses Alpaca paper money. That means...",C.cQy,1,"Paper accounts use fake dollars.")
 C.dqs=w(["The government","Buyers and sellers agreeing","The app makers"],x.s)
-C.hWl=new D.cH("A price is set by...",C.dqs,1,"Each trade is a buyer and seller agreeing on a price.")
-C.dBv=w([C.b4c,C.b47,C.hWo,C.hWm,C.hWu,C.hYb,C.hY6,C.hWv,C.hXZ,C.hXq,C.hWM,C.hWH,C.hXy,C.hWl],x.r)
+C.hWk=new D.cH("A price is set by...",C.dqs,1,"Each trade is a buyer and seller agreeing on a price.")
+C.dBv=w([C.b4c,C.b47,C.hWn,C.hWl,C.hWt,C.hYa,C.hY5,C.hWu,C.hXY,C.hXp,C.hWL,C.hWG,C.hXx,C.hWk],x.r)
 C.dad=w(["It closed lower than it opened","It closed higher","Nothing traded"],x.s)
-C.hXJ=new D.cH("A yellow (or red) candle means...",C.dad,0,"Sellers won that time slice.")
+C.hXI=new D.cH("A yellow (or red) candle means...",C.dad,0,"Sellers won that time slice.")
 C.dev=w(["Wick","Body","Tail light"],x.s)
-C.hWw=new D.cH("The thick part of a candle is called the...",C.dev,1,"The body runs from open to close.")
+C.hWv=new D.cH("The thick part of a candle is called the...",C.dev,1,"The body runs from open to close.")
 C.dnn=w(["Wicks","Bodies","Averages"],x.s)
-C.hXe=new D.cH("The thin lines above and below are the...",C.dnn,0,"Wicks show the high and the low.")
+C.hXd=new D.cH("The thin lines above and below are the...",C.dnn,0,"Wicks show the high and the low.")
 C.ddX=w(["Open","Close","Highest price"],x.s)
-C.hXA=new D.cH("The top of the upper wick shows the...",C.ddX,2,"The tip of the upper wick is the high.")
+C.hXz=new D.cH("The top of the upper wick shows the...",C.ddX,2,"The tip of the upper wick is the high.")
 C.dIX=w(["Lowest price","Open","Average"],x.s)
-C.hXS=new D.cH("The bottom of the lower wick shows the...",C.dIX,0,"The tip of the lower wick is the low.")
-C.dgL=w(["One","Two","Four"],x.s)
-C.hXr=new D.cH("How many prices does one candle show?",C.dgL,2,"Open, high, low and close.")
+C.hXR=new D.cH("The bottom of the lower wick shows the...",C.dIX,0,"The tip of the lower wick is the low.")
+C.dgM=w(["One","Two","Four"],x.s)
+C.hXq=new D.cH("How many prices does one candle show?",C.dgM,2,"Open, high, low and close.")
 C.dso=w(["Buyers pushed up but sellers pushed it back down","The price never moved","The market closed early"],x.s)
-C.hXt=new D.cH("A long upper wick means...",C.dso,0,"The price went high, then fell back before the close.")
+C.hXs=new D.cH("A long upper wick means...",C.dso,0,"The price went high, then fell back before the close.")
 C.d4W=w(["Sellers in control","Buyers in control","No direction"],x.s)
-C.hXa=new D.cH("Many green candles in a row, each closing higher, show...",C.d4W,1,"Rising closes mean buyers are winning.")
+C.hX9=new D.cH("Many green candles in a row, each closing higher, show...",C.d4W,1,"Rising closes mean buyers are winning.")
 C.d4C=w(["A strong uptrend","The market is undecided","A crash"],x.s)
-C.hXH=new D.cH("Candles going up and down with no direction mean...",C.d4C,1,"Mixed candles show indecision.")
+C.hXG=new D.cH("Candles going up and down with no direction mean...",C.d4C,1,"Mixed candles show indecision.")
 C.daC=w(["Green","Yellow","Grey"],x.s)
-C.hXp=new D.cH("A candle opened at 10 and closed at 12. Its colour here is...",C.daC,0,"It closed above the open.")
+C.hXo=new D.cH("A candle opened at 10 and closed at 12. Its colour here is...",C.daC,0,"It closed above the open.")
 C.dJB=w(["5 candles","12 candles","60 candles"],x.s)
-C.hWy=new D.cH("In 1 hour of 5-minute candles there are...",C.dJB,1,"60 minutes divided by 5 is 12.")
+C.hWx=new D.cH("In 1 hour of 5-minute candles there are...",C.dJB,1,"60 minutes divided by 5 is 12.")
 C.dr5=w(["The first price in that time","The last price in that time","The highest price"],x.s)
-C.hY0=new D.cH('The "close" of a candle is...',C.dr5,1,"Close is where the price ended.")
-C.dyq=w([C.b4a,C.b4_,C.hXJ,C.hWw,C.hXe,C.hXA,C.hXS,C.hXr,C.hXt,C.hXa,C.hXH,C.hXp,C.hWy,C.hY0],x.r)
+C.hY_=new D.cH('The "close" of a candle is...',C.dr5,1,"Close is where the price ended.")
+C.dyq=w([C.b4a,C.b4_,C.hXI,C.hWv,C.hXd,C.hXz,C.hXR,C.hXq,C.hXs,C.hX9,C.hXG,C.hXo,C.hWx,C.hY_],x.r)
 C.d6S=w(["Bullish","Bearish","Sideways"],x.s)
-C.hXC=new D.cH("Lower highs and lower lows means...",C.d6S,1,"Walking down stairs = downtrend = bearish.")
+C.hXB=new D.cH("Lower highs and lower lows means...",C.d6S,1,"Walking down stairs = downtrend = bearish.")
 C.dmN=w(["Rise","Fall","Stay the same"],x.s)
-C.hY5=new D.cH('"Bullish" means you expect prices to...',C.dmN,0,"A bull attacks upward.")
+C.hY4=new D.cH('"Bullish" means you expect prices to...',C.dmN,0,"A bull attacks upward.")
 C.dj9=w(["Rise","Fall","Double"],x.s)
-C.hY3=new D.cH('"Bearish" means you expect prices to...',C.dj9,1,"A bear swipes downward.")
+C.hY2=new D.cH('"Bearish" means you expect prices to...',C.dj9,1,"A bear swipes downward.")
 C.dmX=w(["Trade against the trend","Trade with the trend","Ignore the trend"],x.s)
-C.hXi=new D.cH("The golden rule of trends is...",C.dmX,1,"Going with the trend wins more often.")
+C.hXh=new D.cH("The golden rule of trends is...",C.dmX,1,"Going with the trend wins more often.")
 C.d8o=w(["A safe plan","A common beginner mistake","What the agent does"],x.s)
-C.hXM=new D.cH("Buying in a downtrend because it looks cheap is...",C.d8o,1,"Cheap can get cheaper.")
+C.hXL=new D.cH("Buying in a downtrend because it looks cheap is...",C.d8o,1,"Cheap can get cheaper.")
 C.djB=w(["Sideways","Bullish","Bearish"],x.s)
-C.hWQ=new D.cH("A price bouncing between a ceiling and a floor is...",C.djB,0,"No higher highs or lower lows: sideways.")
+C.hWP=new D.cH("A price bouncing between a ceiling and a floor is...",C.djB,0,"No higher highs or lower lows: sideways.")
 C.dBJ=w(["Trade a lot","Wait","Borrow money"],x.s)
-C.hX2=new D.cH("In a sideways market the best move is often to...",C.dBJ,1,"Patience avoids false signals.")
+C.hX1=new D.cH("In a sideways market the best move is often to...",C.dBJ,1,"Patience avoids false signals.")
 C.dly=w(["Up","Down","Flat"],x.s)
-C.hX5=new D.cH("When sellers are in control, the trend is...",C.dly,1,"Sellers push prices down.")
+C.hX4=new D.cH("When sellers are in control, the trend is...",C.dly,1,"Sellers push prices down.")
 C.dlv=w(["Stairs going up","Stairs going down","A flat road"],x.s)
-C.hWn=new D.cH("Which picture fits an uptrend?",C.dlv,0,"Each step a bit higher.")
+C.hWm=new D.cH("Which picture fits an uptrend?",C.dlv,0,"Each step a bit higher.")
 C.dBt=w(["Turns down","Turns up","Is sideways"],x.s)
-C.hXn=new D.cH("The agent only buys when the trend...",C.dBt,1,"It buys the start of up moves.")
+C.hXm=new D.cH("The agent only buys when the trend...",C.dBt,1,"It buys the start of up moves.")
 C.dzS=w(["Getting lower","Getting higher","Gone"],x.s)
-C.hWC=new D.cH("A trend changes from bearish to bullish. Lows are now...",C.dzS,1,"Higher lows are the first sign of an uptrend.")
+C.hWB=new D.cH("A trend changes from bearish to bullish. Lows are now...",C.dzS,1,"Higher lows are the first sign of an uptrend.")
 C.dqP=w(["Strong uptrend","Strong downtrend","Sideways"],x.s)
-C.hXw=new D.cH("Most trading signals fail in which market?",C.dqP,2,"Without direction, signals flip constantly.")
-C.d8m=w([C.b4b,C.b44,C.hXC,C.hY5,C.hY3,C.hXi,C.hXM,C.hWQ,C.hX2,C.hX5,C.hWn,C.hXn,C.hWC,C.hXw],x.r)
-C.dgz=w(["The average closing price of recent candles","The highest price ever","A news feed"],x.s)
-C.hXT=new D.cH("A moving average is...",C.dgz,0,"It smooths prices into a line.")
+C.hXv=new D.cH("Most trading signals fail in which market?",C.dqP,2,"Without direction, signals flip constantly.")
+C.d8m=w([C.b4b,C.b44,C.hXB,C.hY4,C.hY2,C.hXh,C.hXL,C.hWP,C.hX1,C.hX4,C.hWm,C.hXm,C.hWB,C.hXv],x.r)
+C.dgA=w(["The average closing price of recent candles","The highest price ever","A news feed"],x.s)
+C.hXS=new D.cH("A moving average is...",C.dgA,0,"It smooths prices into a line.")
 C.dHr=w(["To hide small wiggles and show direction","To predict news","To make charts colourful"],x.s)
-C.hXV=new D.cH("Why use a moving average?",C.dHr,0,"It filters noise.")
+C.hXU=new D.cH("Why use a moving average?",C.dHr,0,"It filters noise.")
 C.dd0=w(["9","21","100"],x.s)
-C.hXf=new D.cH("The purple slow line averages how many candles?",C.dd0,1,"21 candles, about 1 hour 45 minutes.")
+C.hXe=new D.cH("The purple slow line averages how many candles?",C.dd0,1,"21 candles, about 1 hour 45 minutes.")
 C.dra=w(["The fast (pink) line","The slow (purple) line","Both the same"],x.s)
-C.hXh=new D.cH("Which line reacts faster to new moves?",C.dra,0,"Fewer candles means quicker reaction.")
+C.hXg=new D.cH("Which line reacts faster to new moves?",C.dra,0,"Fewer candles means quicker reaction.")
 C.dHH=w(["Trend is up","Trend is down","Buy now"],x.s)
-C.hX3=new D.cH("Fast line below slow line means...",C.dHH,1,"Recent prices are lower than older ones.")
+C.hX2=new D.cH("Fast line below slow line means...",C.dHH,1,"Recent prices are lower than older ones.")
 C.d8Z=w(["Buyers are strong","Sellers are strong","Nothing"],x.s)
-C.hWq=new D.cH("The price is above both lines. That shows...",C.d8Z,0,"Price above its averages = strength.")
+C.hWp=new D.cH("The price is above both lines. That shows...",C.d8Z,0,"Price above its averages = strength.")
 C.d4L=w(["The bigger direction","Only the last candle","Tomorrow price"],x.s)
-C.hXB=new D.cH("The slow line shows...",C.d4L,0,"It changes slowly and shows the wider trend.")
+C.hXA=new D.cH("The slow line shows...",C.d4L,0,"It changes slowly and shows the wider trend.")
 C.d13=w(["15 minutes","1 hour 45 minutes","1 week"],x.s)
-C.hWG=new D.cH("The slow line covers about...",C.d13,1,"21 x 5 minutes = 105 minutes.")
+C.hWF=new D.cH("The slow line covers about...",C.d13,1,"21 x 5 minutes = 105 minutes.")
 C.cnQ=w(["Past prices","Future prices","Opinions"],x.s)
-C.hXI=new D.cH("Moving averages are based on...",C.cnQ,0,"They average prices that already happened.")
+C.hXH=new D.cH("Moving averages are based on...",C.cnQ,0,"They average prices that already happened.")
 C.d5a=w(["Lag behind the price","Lead the price","Never move"],x.s)
-C.hXW=new D.cH("Because they use past prices, moving averages...",C.d5a,0,"Averages are always a little late.")
+C.hXV=new D.cH("Because they use past prices, moving averages...",C.d5a,0,"Averages are always a little late.")
 C.dq6=w(["A bullish picture","A bearish picture","A closed market"],x.s)
-C.hX4=new D.cH("Both lines pointing up and the price above them is...",C.dq6,0,"Everything points up.")
+C.hX3=new D.cH("Both lines pointing up and the price above them is...",C.dq6,0,"Everything points up.")
 C.dfh=w(["Trending strongly","Sideways","Crashing"],x.s)
-C.hY4=new D.cH("When the two lines are tangled together, the market is often...",C.dfh,1,"Tangled lines mean no clear direction.")
-C.dBd=w([C.b4d,C.b46,C.hXT,C.hXV,C.hXf,C.hXh,C.hX3,C.hWq,C.hXB,C.hWG,C.hXI,C.hXW,C.hX4,C.hY4],x.r)
-C.dgx=w(["Crosses below the slow line","Crosses above the slow line","Touches the price"],x.s)
-C.hWk=new D.cH("The sell signal is when the fast line...",C.dgx,0,"Crossing down = the up move is over.")
+C.hY3=new D.cH("When the two lines are tangled together, the market is often...",C.dfh,1,"Tangled lines mean no clear direction.")
+C.dBd=w([C.b4d,C.b46,C.hXS,C.hXU,C.hXe,C.hXg,C.hX2,C.hWp,C.hXA,C.hWF,C.hXH,C.hXV,C.hX3,C.hY3],x.r)
+C.dgy=w(["Crosses below the slow line","Crosses above the slow line","Touches the price"],x.s)
+C.hWj=new D.cH("The sell signal is when the fast line...",C.dgy,0,"Crossing down = the up move is over.")
 C.dGM=w(["About $100","$5,000","All the money"],x.s)
-C.hYc=new D.cH("How much does the agent put into one trade?",C.dGM,0,"Every trade is $100 of the stock (weekdays) or coin (weekends) itself.")
+C.hYb=new D.cH("How much does the agent put into one trade?",C.dGM,0,"Every trade is $100 of the stock (weekdays) or coin (weekends) itself.")
 C.dB7=w(["A fresh signal","An old signal","Not a signal at all ever"],x.s)
-C.hXN=new D.cH("A cross that happened an hour ago is...",C.dB7,1,"Fresh means since the last check.")
+C.hXM=new D.cH("A cross that happened an hour ago is...",C.dB7,1,"Fresh means since the last check.")
 C.csh=w(["Sideways markets","Strong trends","Closed markets"],x.s)
-C.hXR=new D.cH("Crossovers give many false signals in...",C.csh,0,"Lines cross back and forth with no direction.")
+C.hXQ=new D.cH("Crossovers give many false signals in...",C.csh,0,"Lines cross back and forth with no direction.")
 C.dpg=w(["The stop loss","Buying more","Ignoring it"],x.s)
-C.hWF=new D.cH("What protects you when a signal is wrong?",C.dpg,0,"The stop keeps the loss small.")
+C.hWE=new D.cH("What protects you when a signal is wrong?",C.dpg,0,"The stop keeps the loss small.")
 C.diV=w(["Just changed direction","Ended forever","Doubled"],x.s)
-C.hY1=new D.cH("The crossover tells you the short-term trend has...",C.diV,0,"A cross marks a turn.")
+C.hY0=new D.cH("The crossover tells you the short-term trend has...",C.diV,0,"A cross marks a turn.")
 C.d24=w(["1 second","5 minutes","1 day"],x.s)
-C.hXU=new D.cH("The agent checks every market on the list every...",C.d24,1,"The automatic check runs every 5 minutes and looks at all of the day markets at once.")
+C.hXT=new D.cH("The agent checks every market on the list every...",C.d24,1,"The automatic check runs every 5 minutes and looks at all of the day markets at once.")
 C.d6f=w(["Buying higher, with less room to rise","A guaranteed win","A cheaper price"],x.s)
-C.hWz=new D.cH("Buying late in a move usually means...",C.d6f,0,"Most of the move is already gone.")
+C.hWy=new D.cH("Buying late in a move usually means...",C.d6f,0,"Most of the move is already gone.")
 C.dus=w(["Trust it more","Trust it less","Bet bigger"],x.s)
-C.hXL=new D.cH("If a signal fails often on one market, you should...",C.dus,1,"Check how often it worked before trusting it.")
+C.hXK=new D.cH("If a signal fails often on one market, you should...",C.dus,1,"Check how often it worked before trusting it.")
 C.d68=w(["Buys more","Sells","Waits a week"],x.s)
-C.hXs=new D.cH("When the agent holds a trade and the fast line crosses down, it...",C.d68,1,"The sell signal closes the trade.")
+C.hXr=new D.cH("When the agent holds a trade and the fast line crosses down, it...",C.d68,1,"The sell signal closes the trade.")
 C.cNq=w(["Yes","No","Only on Fridays"],x.s)
-C.hX7=new D.cH("Does a buy signal guarantee the price will rise?",C.cNq,1,"Signals improve the odds; they never guarantee.")
+C.hX6=new D.cH("Does a buy signal guarantee the price will rise?",C.cNq,1,"Signals improve the odds; they never guarantee.")
 C.d9Q=w(["Holds no other position","Already holds three","Has lost $100"],x.s)
-C.hYd=new D.cH("The agent buys on a signal only if it...",C.d9Q,0,"One position at a time.")
-C.dHy=w([C.b45,C.b3Y,C.hWk,C.hYc,C.hXN,C.hXR,C.hWF,C.hY1,C.hXU,C.hWz,C.hXL,C.hXs,C.hX7,C.hYd],x.r)
+C.hYc=new D.cH("The agent buys on a signal only if it...",C.d9Q,0,"One position at a time.")
+C.dHy=w([C.b45,C.b3Y,C.hWj,C.hYb,C.hXM,C.hXQ,C.hWE,C.hY0,C.hXT,C.hWy,C.hXK,C.hXr,C.hX6,C.hYc],x.r)
 C.dlj=w(["0 to 100","1 to 10","-50 to 50"],x.s)
-C.hXP=new D.cH("RSI is a number from...",C.dlj,0,"It always sits between 0 and 100.")
+C.hXO=new D.cH("RSI is a number from...",C.dlj,0,"It always sits between 0 and 100.")
 C.dwC=w(["Rises were bigger than falls","Falls were bigger than rises","Nothing moved"],x.s)
-C.hX0=new D.cH("RSI above 50 means recent...",C.dwC,0,"Above 50 = buyers stronger lately.")
-C.dgO=w(["Overbought","Oversold","Balanced"],x.s)
-C.hX9=new D.cH("RSI below 30 is called...",C.dgO,1,"It fell fast and is stretched downward.")
+C.hX_=new D.cH("RSI above 50 means recent...",C.dwC,0,"Above 50 = buyers stronger lately.")
+C.dgP=w(["Overbought","Oversold","Balanced"],x.s)
+C.hX8=new D.cH("RSI below 30 is called...",C.dgP,1,"It fell fast and is stretched downward.")
 C.du6=w(["Momentum: strength of recent moves","The company profit","Trading volume"],x.s)
-C.hXk=new D.cH("RSI measures...",C.du6,0,"It compares gains with losses.")
+C.hXj=new D.cH("RSI measures...",C.du6,0,"It compares gains with losses.")
 C.d5W=w(["Healthy","Very stretched","Impossible"],x.s)
-C.hWO=new D.cH("A buy signal with RSI 60 is...",C.d5W,0,"Between 50 and 70 is healthy strength.")
+C.hWN=new D.cH("A buy signal with RSI 60 is...",C.d5W,0,"Between 50 and 70 is healthy strength.")
 C.ddH=w(["Just starting","Tired and stretched","Guaranteed"],x.s)
-C.hWr=new D.cH("A buy signal with RSI 80 means the move may be...",C.ddH,1,"Very high RSI often comes before a pause.")
+C.hWq=new D.cH("A buy signal with RSI 80 means the move may be...",C.ddH,1,"Very high RSI often comes before a pause.")
 C.dkW=w(["As a second opinion","As the only reason to trade","Never"],x.s)
-C.hWU=new D.cH("Best way to use RSI?",C.dkW,0,"Combine it with the trend signal.")
+C.hWT=new D.cH("Best way to use RSI?",C.dkW,0,"Combine it with the trend signal.")
 C.dvN=w(["For a while","Never","Only one candle"],x.s)
-C.hXj=new D.cH("In a strong uptrend, RSI can stay above 70...",C.dvN,0,"Strong trends can stay overbought.")
+C.hXi=new D.cH("In a strong uptrend, RSI can stay above 70...",C.dvN,0,"Strong trends can stay overbought.")
 C.dqg=w(["Balanced buyers and sellers","Market closed","Crash coming"],x.s)
-C.hXl=new D.cH("RSI of 50 means...",C.dqg,0,"50 is the middle.")
+C.hXk=new D.cH("RSI of 50 means...",C.dqg,0,"50 is the middle.")
 C.d8X=w(["Rose very fast","Fell very fast","Did not move"],x.s)
-C.hXX=new D.cH("Overbought means prices...",C.d8X,0,"Overbought = rose fast.")
+C.hXW=new D.cH("Overbought means prices...",C.d8X,0,"Overbought = rose fast.")
 C.cPC=w(["Stay oversold and keep falling","Only go up","Freeze the market"],x.s)
-C.hWW=new D.cH("Oversold in a strong downtrend can...",C.cPC,0,"Oversold is not a reason to buy on its own.")
+C.hWV=new D.cH("Oversold in a strong downtrend can...",C.cPC,0,"Oversold is not a reason to buy on its own.")
 C.cLG=w(["Sellers a little stronger","Extreme buying","Extreme selling"],x.s)
-C.hXb=new D.cH("RSI 45 suggests...",C.cLG,0,"Just below 50: sellers slightly ahead.")
-C.dkU=w([C.b3X,C.b49,C.hXP,C.hX0,C.hX9,C.hXk,C.hWO,C.hWr,C.hWU,C.hXj,C.hXl,C.hXX,C.hWW,C.hXb],x.r)
+C.hXa=new D.cH("RSI 45 suggests...",C.cLG,0,"Just below 50: sellers slightly ahead.")
+C.dkU=w([C.b3X,C.b49,C.hXO,C.hX_,C.hX8,C.hXj,C.hWN,C.hWq,C.hWT,C.hXi,C.hXk,C.hXW,C.hWV,C.hXa],x.r)
 C.dIN=w(["When the trade is up $50","When the trade is up $5","Never"],x.s)
-C.hXY=new D.cH("The agent take profit is...",C.dIN,0,"It sells when the trade is up $50.")
+C.hXX=new D.cH("The agent take profit is...",C.dIN,0,"It sells when the trade is up $50.")
 C.dAL=w(["When the trade is down $50","When the trade is down $500","It has none"],x.s)
-C.hXD=new D.cH("The agent stop loss is...",C.dAL,0,"It sells when the trade is down $50.")
+C.hXC=new D.cH("The agent stop loss is...",C.dAL,0,"It sells when the trade is down $50.")
 C.doX=w(["A planned exit that limits a loss","A way to stop the app","A bonus"],x.s)
-C.hWE=new D.cH("A stop loss is...",C.doX,0,"It sells automatically when the loss reaches a set size.")
+C.hWD=new D.cH("A stop loss is...",C.doX,0,"It sells automatically when the loss reaches a set size.")
 C.deb=w(["Before entering the trade","After it goes wrong","Never"],x.s)
-C.hWN=new D.cH("When should you decide your exits?",C.deb,0,"Plan exits first, while calm.")
+C.hWM=new D.cH("When should you decide your exits?",C.deb,0,"Plan exits first, while calm.")
 C.dkH=w(["So no single mistake hurts much","It is the maximum allowed","To lose faster"],x.s)
-C.hWV=new D.cH("Why does the agent use only about $100 per trade?",C.dkH,0,"Small size protects the account.")
+C.hWU=new D.cH("Why does the agent use only about $100 per trade?",C.dkH,0,"Small size protects the account.")
 C.dIp=w(["1 to 2 percent","50 percent","100 percent"],x.s)
-C.hXx=new D.cH("Pros rarely risk more than about ... of their money on one trade.",C.dIp,0,"Small risk per trade keeps them in the game.")
+C.hXw=new D.cH("Pros rarely risk more than about ... of their money on one trade.",C.dIp,0,"Small risk per trade keeps them in the game.")
 C.dix=w(["$0","+$100","-$100"],x.s)
-C.hXK=new D.cH("Win $50 twice and lose $50 twice. Your total is...",C.dix,0,"50 + 50 - 50 - 50 = 0.")
+C.hXJ=new D.cH("Win $50 twice and lose $50 twice. Your total is...",C.dix,0,"50 + 50 - 50 - 50 = 0.")
 C.dt_=w(["Profitable","Break even","A loss"],x.s)
-C.hXE=new D.cH("Winning half the time with 2 to 1 reward to risk is...",C.dt_,0,"Each win is twice each loss.")
+C.hXD=new D.cH("Winning half the time with 2 to 1 reward to risk is...",C.dt_,0,"Each win is twice each loss.")
 C.dej=w(["Turns small losses into big ones","Guarantees a win","Has no effect"],x.s)
-C.hX_=new D.cH('Moving your stop lower to "give it room" usually...',C.dej,0,"Hope is not a plan.")
+C.hWZ=new D.cH('Moving your stop lower to "give it room" usually...',C.dej,0,"Hope is not a plan.")
 C.d73=w(["1 to 1","1 to 2","10 to 1"],x.s)
-C.hX6=new D.cH("Reward to risk of the agent is...",C.d73,0,"$50 target vs $50 stop: the same size.")
+C.hX5=new D.cH("Reward to risk of the agent is...",C.d73,0,"$50 target vs $50 stop: the same size.")
 C.crL=w(["Can end an account","Are rare","Do not matter"],x.s)
-C.hY9=new D.cH("Big losses are dangerous because they...",C.crL,0,"A 50% loss needs a 100% gain to recover.")
+C.hY8=new D.cH("Big losses are dangerous because they...",C.crL,0,"A 50% loss needs a 100% gain to recover.")
 C.cV4=w(["Selling when the planned gain is reached","Buying more","Holding forever"],x.s)
-C.hWT=new D.cH("Take profit means...",C.cV4,0,"It locks in the win.")
-C.dcx=w([C.b42,C.b40,C.hXY,C.hXD,C.hWE,C.hWN,C.hWV,C.hXx,C.hXK,C.hXE,C.hX_,C.hX6,C.hY9,C.hWT],x.r)
+C.hWS=new D.cH("Take profit means...",C.cV4,0,"It locks in the win.")
+C.dcx=w([C.b42,C.b40,C.hXX,C.hXC,C.hWD,C.hWM,C.hWU,C.hXw,C.hXJ,C.hXD,C.hWZ,C.hX5,C.hY8,C.hWS],x.r)
 C.dwI=w(["Trading more to win losses back","Taking a break","Following rules"],x.s)
-C.hXg=new D.cH("Revenge trading means...",C.dwI,0,"It usually makes losses bigger.")
+C.hXf=new D.cH("Revenge trading means...",C.dwI,0,"It usually makes losses bigger.")
 C.d6H=w(["$100 total losses","$25 total losses","Never"],x.s)
-C.hWP=new D.cH("The total brake pauses the agent at...",C.d6H,0,"$100 total demo losses.")
+C.hWO=new D.cH("The total brake pauses the agent at...",C.d6H,0,"$100 total demo losses.")
 C.d6g=w(["An admin, after a review","It turns itself on","Nobody ever"],x.s)
-C.hXc=new D.cH("Who turns the agent back on after the $100 brake?",C.d6g,0,"A human review comes first.")
+C.hXb=new D.cH("Who turns the agent back on after the $100 brake?",C.d6g,0,"A human review comes first.")
 C.cen=w(["$50","$1","$500"],x.s)
-C.hWx=new D.cH("The daily stop is...",C.cen,0,"If the day loses $50, no more buys.")
+C.hWw=new D.cH("The daily stop is...",C.cen,0,"If the day loses $50, no more buys.")
 C.d19=w(["Stop and reset","Trade bigger","Ignore your limits"],x.s)
-C.hXQ=new D.cH("Bad days happen. The best response is...",C.d19,0,"Walking away protects your money.")
+C.hXP=new D.cH("Bad days happen. The best response is...",C.d19,0,"Walking away protects your money.")
 C.dnz=w(["Before the day starts","After you lose","Only on weekends"],x.s)
-C.hWs=new D.cH("Limits should be set...",C.dnz,0,"Decide limits while calm.")
+C.hWr=new D.cH("Limits should be set...",C.dnz,0,"Decide limits while calm.")
 C.dD7=w(["Reviewing what happened","Forgetting it","Blaming the market"],x.s)
-C.hX1=new D.cH("The most important part of learning after a bad run is...",C.dD7,0,"Reviews turn losses into lessons.")
+C.hX0=new D.cH("The most important part of learning after a bad run is...",C.dD7,0,"Reviews turn losses into lessons.")
 C.cQ2=w(["Yes, exits still work","No, it freezes","It buys more instead"],x.s)
-C.hXu=new D.cH("After the daily stop, can the agent still sell an open trade?",C.cQ2,0,"The stop blocks new buys, not exits.")
+C.hXt=new D.cH("After the daily stop, can the agent still sell an open trade?",C.cQ2,0,"The stop blocks new buys, not exits.")
 C.dHX=w(["Protect the account from bad days","Make more trades","Win every day"],x.s)
-C.hXo=new D.cH("Brakes are there to...",C.dHX,0,"They cap the damage.")
+C.hXn=new D.cH("Brakes are there to...",C.dHX,0,"They cap the damage.")
 C.d8p=w(["Stop trading and rethink","Raise the limits","Borrow money"],x.s)
-C.hWY=new D.cH("If you keep breaking your own limits, you should...",C.d8p,0,"Rules only work when kept.")
+C.hWX=new D.cH("If you keep breaking your own limits, you should...",C.d8p,0,"Rules only work when kept.")
 C.dzZ=w(["The next day","Never","Every minute"],x.s)
-C.hXv=new D.cH("The daily stop resets...",C.dzZ,0,"A new Eastern Time day starts fresh.")
+C.hXu=new D.cH("The daily stop resets...",C.dzZ,0,"A new Eastern Time day starts fresh.")
 C.dmy=w(["Can lose everything on a bad day","Always wins","Pays no fees"],x.s)
-C.hWA=new D.cH("A trader with no loss limits...",C.dmy,0,"Limits are the safety net.")
+C.hWz=new D.cH("A trader with no loss limits...",C.dmy,0,"Limits are the safety net.")
 C.dGE=w(["Pause","Trade faster","Bet bigger"],x.s)
-C.hWp=new D.cH("Feeling angry after a loss is a sign to...",C.dGE,0,"Emotions lead to bad trades.")
-C.d8K=w([C.b41,C.hXg,C.hWP,C.hXc,C.hWx,C.hXQ,C.hWs,C.hX1,C.hXu,C.hXo,C.hWY,C.hXv,C.hWA,C.hWp],x.r)
+C.hWo=new D.cH("Feeling angry after a loss is a sign to...",C.dGE,0,"Emotions lead to bad trades.")
+C.d8K=w([C.b41,C.hXf,C.hWO,C.hXb,C.hWw,C.hXP,C.hWr,C.hX0,C.hXt,C.hXn,C.hWX,C.hXu,C.hWz,C.hWo],x.r)
 C.daD=w(["9:30 AM to 4:00 PM Eastern","24 hours","8 PM to midnight"],x.s)
-C.hWI=new D.cH("US stock market hours are...",C.daD,0,"On market days only.")
-C.hWB=new D.cH("Is the US stock market open on Saturday?",U.a6Y,1,"Weekends are closed.")
+C.hWH=new D.cH("US stock market hours are...",C.daD,0,"On market days only.")
+C.hWA=new D.cH("Is the US stock market open on Saturday?",U.a6Y,1,"Weekends are closed.")
 C.dGa=w(["A jump between the close and the next open","A break in the chart software","A holiday"],x.s)
-C.hXm=new D.cH("An overnight gap is...",C.dGa,0,"News while closed moves the next open.")
+C.hXl=new D.cH("An overnight gap is...",C.dGa,0,"News while closed moves the next open.")
 C.d18=w(["Faster and harder","Slower","Exactly the same"],x.s)
-C.hWZ=new D.cH("Crypto compared with SPY usually moves...",C.d18,0,"Crypto is more jumpy.")
+C.hWY=new D.cH("Crypto compared with SPY usually moves...",C.d18,0,"Crypto is more jumpy.")
 C.duU=w(["The 500 biggest US companies","One company","Bitcoin"],x.s)
-C.hY7=new D.cH("SPY holds...",C.duU,0,"It is a fund of 500 companies.")
+C.hY6=new D.cH("SPY holds...",C.duU,0,"It is a fund of 500 companies.")
 C.dJz=w(["They spread over many companies","They are closed","They are crypto"],x.s)
-C.hWj=new D.cH("Why do funds like SPY move more calmly?",C.dJz,0,"One bad company matters less.")
+C.hWi=new D.cH("Why do funds like SPY move more calmly?",C.dJz,0,"One bad company matters less.")
 C.dBa=w(["3:55 PM Eastern","Midnight","Noon"],x.s)
-C.hY_=new D.cH("The agent sells stocks by...",C.dBa,0,"Before the 4:00 PM close.")
+C.hXZ=new D.cH("The agent sells stocks by...",C.dBa,0,"Before the 4:00 PM close.")
 C.d8q=w(["Sunday 5 PM to Friday 5 PM Eastern","Only 9:30 to 4","Only weekends"],x.s)
-C.hWJ=new D.cH("Forex (currency pairs) trades...",C.d8q,0,"Real forex is closed on weekends.")
+C.hWI=new D.cH("Forex (currency pairs) trades...",C.d8q,0,"Real forex is closed on weekends.")
 C.ddI=w(["The broker itself","The real world market","The government"],x.s)
-C.hWS=new D.cH("OTC prices at a broker on weekends come from...",C.ddI,0,"They are made by the broker and can differ.")
+C.hWR=new D.cH("OTC prices at a broker on weekends come from...",C.ddI,0,"They are made by the broker and can differ.")
 C.dwY=w(["Do not trade","Trade double","Trade at night"],x.s)
-C.hXd=new D.cH("On a US market holiday, stocks...",C.dwY,0,"Holidays are closed days.")
+C.hXc=new D.cH("On a US market holiday, stocks...",C.dwY,0,"Holidays are closed days.")
 C.ceG=w(["More often","Never","Less often"],x.s)
-C.hY2=new D.cH("Because crypto moves fast, stop losses are hit...",C.ceG,0,"Bigger swings reach stops sooner.")
+C.hY1=new D.cH("Because crypto moves fast, stop losses are hit...",C.ceG,0,"Bigger swings reach stops sooner.")
 C.dB9=w(["Its own news","Weekend rules","The colour of candles"],x.s)
-C.hXO=new D.cH("One company like Tesla can jump a lot because of...",C.dB9,0,"Single stocks react to company news.")
-C.dr1=w([C.b48,C.b3Z,C.hWI,C.hWB,C.hXm,C.hWZ,C.hY7,C.hWj,C.hY_,C.hWJ,C.hWS,C.hXd,C.hY2,C.hXO],x.r)
+C.hXN=new D.cH("One company like Tesla can jump a lot because of...",C.dB9,0,"Single stocks react to company news.")
+C.dr1=w([C.b48,C.b3Z,C.hWH,C.hWA,C.hXl,C.hWY,C.hY6,C.hWi,C.hXZ,C.hWI,C.hWR,C.hXc,C.hY1,C.hXN],x.r)
 C.dfq=w(["Why you entered, your exits and what happened","Only wins","Nothing"],x.s)
-C.hWL=new D.cH("A trading journal records...",C.dfq,0,"It shows what really works.")
-C.hX8=new D.cH("One winning trade proves a method works.",G.TB,1,"One trade can be pure luck.")
+C.hWK=new D.cH("A trading journal records...",C.dfq,0,"It shows what really works.")
+C.hX7=new D.cH("One winning trade proves a method works.",G.TB,1,"One trade can be pure luck.")
 C.djP=w(["2 to 4 weeks","1 hour","1 day"],x.s)
-C.hWt=new D.cH("The plan is to paper trade for...",C.djP,0,"Enough time for many trades.")
+C.hWs=new D.cH("The plan is to paper trade for...",C.djP,0,"Enough time for many trades.")
 C.dof=w(["A bug to fix before real money","Fine","A bonus"],x.s)
-C.hWD=new D.cH("If the agent ever breaks a rule, that is...",C.dof,0,"Rules must be followed exactly.")
+C.hWC=new D.cH("If the agent ever breaks a rule, that is...",C.dof,0,"Rules must be followed exactly.")
 C.dtg=w(["A long positive paper test and a full review","One good day","A tip from a friend"],x.s)
-C.hY8=new D.cH("Before using real money you need...",C.dtg,0,"Evidence first.")
+C.hY7=new D.cH("Before using real money you need...",C.dtg,0,"Evidence first.")
 C.da7=w(["Worse than a coin flip","Excellent","Guaranteed"],x.s)
-C.hXF=new D.cH("Signals that worked under 50% of the time are...",C.da7,0,"Do not trust them.")
+C.hXE=new D.cH("Signals that worked under 50% of the time are...",C.da7,0,"Do not trust them.")
 C.d5l=w(["Never a good idea for beginners","Smart","Required"],x.s)
-C.hXz=new D.cH("Borrowing money to trade is...",C.d5l,0,"Borrowed losses still have to be paid.")
+C.hXy=new D.cH("Borrowing money to trade is...",C.d5l,0,"Borrowed losses still have to be paid.")
 C.dc4=w(["The agent journal","An advert","A game"],x.s)
-C.hXG=new D.cH("The Trades list on the main screen is...",C.dc4,0,"Every buy and sell is recorded.")
+C.hXF=new D.cH("The Trades list on the main screen is...",C.dc4,0,"Every buy and sell is recorded.")
 C.dpw=w(["No fear and no greed","Lots of emotion","Random choices"],x.s)
-C.hWX=new D.cH("The point of an agent is to follow rules with...",C.dpw,0,"Discipline is its strength.")
+C.hWW=new D.cH("The point of an agent is to follow rules with...",C.dpw,0,"Discipline is its strength.")
 C.cTB=w(["+$100","-$100","$0"],x.s)
-C.hYa=new D.cH("After 10 trades you have 6 wins at +$50 and 4 losses at -$50. Total?",C.cTB,0,"6 x 50 = 300; 4 x 50 = 200; 300 - 200 = +100.")
+C.hY9=new D.cH("After 10 trades you have 6 wins at +$50 and 4 losses at -$50. Total?",C.cTB,0,"6 x 50 = 300; 4 x 50 = 200; 300 - 200 = +100.")
 C.cY1=w(["Review the trades calmly","Quit forever without looking","Double the size"],x.s)
-C.hWK=new D.cH("A losing week means you should...",C.cY1,0,"Reviews find what to fix.")
+C.hWJ=new D.cH("A losing week means you should...",C.cY1,0,"Reviews find what to fix.")
 C.dEM=w(["Patient and disciplined","Lucky","Fast clickers"],x.s)
-C.hWR=new D.cH("The best traders are mostly...",C.dEM,0,"Patience and rules win over time.")
-C.dik=w([C.b3W,C.b43,C.hWL,C.hX8,C.hWt,C.hWD,C.hY8,C.hXF,C.hXz,C.hXG,C.hWX,C.hYa,C.hWK,C.hWR],x.r)
+C.hWQ=new D.cH("The best traders are mostly...",C.dEM,0,"Patience and rules win over time.")
+C.dik=w([C.b3W,C.b43,C.hWK,C.hX7,C.hWs,C.hWC,C.hY7,C.hXE,C.hXy,C.hXF,C.hWW,C.hY9,C.hWJ,C.hWQ],x.r)
 C.dLU=new A.bl(C.eyH,[C.dBv,C.dyq,C.d8m,C.dBd,C.dHy,C.dkU,C.dcx,C.d8K,C.dr1,C.dik],A.ar("bl<n,ag<cH>>"))
 C.eAH={EUR:0,USD:1,GBP:2,JPY:3,CAD:4,AUD:5,NZD:6,CHF:7,TRY:8,NOK:9,THB:10}
-C.ff2=new A.y("\u20ac",B.dT)
+C.ff2=new A.y("\u20ac",B.dS)
 C.ffZ=new A.y("$",B.eQ)
 C.eV5=new A.y("\xa3",B.dc)
 C.f3D=new A.y("\xa5",B.bA)
@@ -5105,66 +5105,66 @@ C.fkK=new A.aR(B.bQ,B.n1,"waiting")
 C.foU=new A.aY([B.DA,C.cC,"Signal alerts are ON: only STRONG BUY or SELL signals (all 5 confirmations), built for a 15\u201330 minute expiry, while NGMY is open or in the background.",null])
 C.fpI=new A.aY([B.asD,E.hM,"Signal alerts are unlocked. Allow notifications so the app can tell you when a STRONG signal is given.","Allow"])
 C.c_g=new A.ae(B.oG,8,C.cC,null,null,null)
-C.fQB=new A.I(!0,C.cC,null,null,null,null,11.5,B.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.hf4=new A.D("LIVE",null,C.fQB,null,null,null,null,null,null,null,null,null)
-C.dvM=w([C.c_g,B.b9,C.hf4],x.p)
+C.fQC=new A.I(!0,C.cC,null,null,null,null,11.5,B.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.hf5=new A.D("LIVE",null,C.fQC,null,null,null,null,null,null,null,null,null)
+C.dvM=w([C.c_g,B.b9,C.hf5],x.p)
 C.fua=new A.c1(B.aK,B.e,B.O,B.m,null,B.p,null,0,C.dvM,null)
 C.c_I=new A.ae(B.r8,14,B.c,null,null,null)
-C.hlJ=new A.D("Learn",null,B.ob,null,null,null,null,null,null,null,null,null)
-C.d9T=w([C.c_I,B.dt,C.hlJ],x.p)
+C.hlK=new A.D("Learn",null,B.ob,null,null,null,null,null,null,null,null,null)
+C.d9T=w([C.c_I,B.dt,C.hlK],x.p)
 C.fud=new A.c1(B.aK,B.e,B.O,B.m,null,B.p,null,0,C.d9T,null)
-C.fIQ=new A.I(!0,E.hM,null,null,null,null,12,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fJD=new A.I(!0,B.c,null,null,null,null,11.5,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fKa=new A.I(!0,B.c,null,null,null,null,34,B.F,null,-0.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fKH=new A.I(!0,B.c,null,null,null,null,36,B.F,null,-0.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fKW=new A.I(!0,B.c,null,null,null,null,14,B.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,F.Ak,null,null)
-C.fLI=new A.I(!0,B.ae,null,null,null,null,10.5,B.u,null,0.9,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fMV=new A.I(!0,C.wz,null,null,null,null,11,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fNf=new A.I(!0,B.ae,null,null,null,null,11.5,B.F,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fPa=new A.I(!0,C.cC,null,null,null,null,11.5,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fPi=new A.I(!0,C.d1,null,null,null,null,12,B.F,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fQ9=new A.I(!0,C.cC,null,null,null,null,12,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fQq=new A.I(!0,C.d1,null,null,null,null,11.5,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fQy=new A.I(!0,C.d1,null,null,null,null,11.5,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fIR=new A.I(!0,E.hM,null,null,null,null,12,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fJE=new A.I(!0,B.c,null,null,null,null,11.5,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fKb=new A.I(!0,B.c,null,null,null,null,34,B.F,null,-0.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fKI=new A.I(!0,B.c,null,null,null,null,36,B.F,null,-0.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fKX=new A.I(!0,B.c,null,null,null,null,14,B.u,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,F.Ak,null,null)
+C.fLJ=new A.I(!0,B.ae,null,null,null,null,10.5,B.u,null,0.9,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fMW=new A.I(!0,C.wz,null,null,null,null,11,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fNg=new A.I(!0,B.ae,null,null,null,null,11.5,B.F,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fPb=new A.I(!0,C.cC,null,null,null,null,11.5,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fPj=new A.I(!0,C.d1,null,null,null,null,12,B.F,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fQa=new A.I(!0,C.cC,null,null,null,null,12,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fQr=new A.I(!0,C.d1,null,null,null,null,11.5,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fQz=new A.I(!0,C.d1,null,null,null,null,11.5,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.aZ1=new A.I(!0,E.hM,null,null,null,null,11.5,B.Q,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fUp=new A.I(!0,C.cC,null,null,null,null,12.5,B.Q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fVm=new A.I(!0,B.c,null,null,null,null,22,B.u,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fW_=new A.I(!0,C.d1,null,null,null,null,12,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fUq=new A.I(!0,C.cC,null,null,null,null,12.5,B.Q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fVn=new A.I(!0,B.c,null,null,null,null,22,B.u,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.fW0=new A.I(!0,C.d1,null,null,null,null,12,null,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
 C.aZK=new A.I(!0,C.d1,null,null,null,null,11.5,B.F,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.fXe=new A.I(!0,B.ae,null,null,null,null,9.5,B.Q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.h_c=new A.D("Ask the tutor",null,B.cm,null,null,null,null,null,null,null,null,null)
+C.fXf=new A.I(!0,B.ae,null,null,null,null,9.5,B.Q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.h_d=new A.D("Ask the tutor",null,B.cm,null,null,null,null,null,null,null,null,null)
 C.aYh=new A.I(!0,C.d1,null,null,null,null,12.5,B.Q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.h_m=new A.D("Not quite. Try again.",null,C.aYh,null,null,null,null,null,null,null,null,null)
-C.h0i=new A.D("Win rate ($100 trades)",null,B.M0,null,null,null,null,null,null,null,null,null)
-C.h0k=new A.D("All 10 lessons done!",null,null,null,null,null,null,null,null,null,null,null)
-C.h0r=new A.D("10 short lessons. Each one shows you the idea live on the real markets the agent is watching.",null,W.Fn,null,null,null,null,null,null,null,null,null)
-C.h1R=new A.D("Wrong. You have one more try.",null,C.aYh,null,null,null,null,null,null,null,null,null)
-C.h3n=new A.D("Turn the agent back on?",null,null,null,null,null,null,null,null,null,null,null)
-C.fXy=new A.I(!0,B.c,null,null,null,null,9.5,B.u,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.h5Z=new A.D("ALL SYSTEMS",null,C.fXy,null,null,null,null,null,null,null,null,null)
-C.h6X=new A.D("Built for a 15\u201330 minute expiry. Do NOT use this for 1\u20135 minute trades.",null,C.aZK,null,null,null,null,null,null,null,null,null)
-C.hcC=new A.D("Signal alerts are now unlocked. When a market says ENTER UP or ENTER DOWN, the app will tell you the market, the direction and the duration. Allow notifications to receive them.",null,null,null,null,null,null,null,null,null,null,null)
+C.h_n=new A.D("Not quite. Try again.",null,C.aYh,null,null,null,null,null,null,null,null,null)
+C.h0j=new A.D("Win rate ($100 trades)",null,B.M0,null,null,null,null,null,null,null,null,null)
+C.h0l=new A.D("All 10 lessons done!",null,null,null,null,null,null,null,null,null,null,null)
+C.h0s=new A.D("10 short lessons. Each one shows you the idea live on the real markets the agent is watching.",null,W.Fn,null,null,null,null,null,null,null,null,null)
+C.h1S=new A.D("Wrong. You have one more try.",null,C.aYh,null,null,null,null,null,null,null,null,null)
+C.h3o=new A.D("Turn the agent back on?",null,null,null,null,null,null,null,null,null,null,null)
+C.fXz=new A.I(!0,B.c,null,null,null,null,9.5,B.u,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.h6_=new A.D("ALL SYSTEMS",null,C.fXz,null,null,null,null,null,null,null,null,null)
+C.h6Y=new A.D("Built for a 15\u201330 minute expiry. Do NOT use this for 1\u20135 minute trades.",null,C.aZK,null,null,null,null,null,null,null,null,null)
+C.hcD=new A.D("Signal alerts are now unlocked. When a market says ENTER UP or ENTER DOWN, the app will tell you the market, the direction and the duration. Allow notifications to receive them.",null,null,null,null,null,null,null,null,null,null,null)
 C.b_b=new A.D("Balance",null,B.X4,null,null,null,null,null,null,null,null,null)
-C.hfx=new A.D("Allow notifications",null,null,null,null,null,null,null,null,null,null,null)
-C.fSU=new A.I(!0,B.aR,null,null,null,null,10.5,null,null,null,null,null,1.25,null,null,null,null,null,null,null,null,null,null,null,null,null)
-C.hgd=new A.D("5 of 10\n= break even",null,C.fSU,null,B.dJ,null,null,null,null,null,null,null)
-C.hii=new A.D("Check now",null,B.cm,null,null,null,null,null,null,null,null,null)
-C.hiY=new A.D("Learn to trade",null,B.q9,null,null,null,null,null,null,null,null,null)
-C.hlp=new A.D("Turn back on",null,null,null,null,null,null,null,null,null,null,null)
-C.hlN=new A.D("The $100 brake paused the agent. Turning it back on means you have reviewed it. The running demo profit and loss starts again from $0.",null,null,null,null,null,null,null,null,null,null,null)
-C.hSJ=new D.yY("Nvidia","N",B.NI)
-C.hSL=new D.yY("Ethereum","\u039e",C.aj8)
-C.hSO=new D.yY("S&P 500 fund","S&P",B.cl)
-C.hSP=new D.yY("Bitcoin","B",C.wz)
-C.hSR=new D.yY("Tesla","T",B.bA)
-C.hSS=new D.yY("Microsoft","M",B.bm)
-C.hST=new D.yY("Nasdaq 100 fund","Q",B.cD)
+C.hfy=new A.D("Allow notifications",null,null,null,null,null,null,null,null,null,null,null)
+C.fSV=new A.I(!0,B.aR,null,null,null,null,10.5,null,null,null,null,null,1.25,null,null,null,null,null,null,null,null,null,null,null,null,null)
+C.hge=new A.D("5 of 10\n= break even",null,C.fSV,null,B.dJ,null,null,null,null,null,null,null)
+C.hij=new A.D("Check now",null,B.cm,null,null,null,null,null,null,null,null,null)
+C.hiZ=new A.D("Learn to trade",null,B.q9,null,null,null,null,null,null,null,null,null)
+C.hlq=new A.D("Turn back on",null,null,null,null,null,null,null,null,null,null,null)
+C.hlO=new A.D("The $100 brake paused the agent. Turning it back on means you have reviewed it. The running demo profit and loss starts again from $0.",null,null,null,null,null,null,null,null,null,null,null)
+C.hSI=new D.yY("Nvidia","N",B.NI)
+C.hSK=new D.yY("Ethereum","\u039e",C.aj8)
+C.hSN=new D.yY("S&P 500 fund","S&P",B.cl)
+C.hSO=new D.yY("Bitcoin","B",C.wz)
+C.hSQ=new D.yY("Tesla","T",B.bA)
+C.hSR=new D.yY("Microsoft","M",B.bm)
+C.hSS=new D.yY("Nasdaq 100 fund","Q",B.cD)
 C.boK=new A.u(1,0.6,0.27058823529411763,1,B.q)
-C.hSV=new D.yY("Solana","S",C.boK)
-C.hSX=new D.yY("Apple","A",B.cT)
-C.hT_=new D.yY("Amazon","a",B.av)})();(function staticFields(){$.DL=A.a([],A.ar("N<a_K>"))
-$.ahg=!1
+C.hSU=new D.yY("Solana","S",C.boK)
+C.hSW=new D.yY("Apple","A",B.cT)
+C.hSZ=new D.yY("Amazon","a",B.av)})();(function staticFields(){$.DL=A.a([],A.ar("N<a_L>"))
+$.ahh=!1
 $.hg3=""
-$.aLH=0
+$.aLI=0
 $.fiz=0})()};
-(a=>{a["WtsN/tYaWyl23Pe8WpIWx+xLQp0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["4nvGo65a0R6N97mn3sli4+WyJsM="]=a.current})($__dart_deferred_initializers__);
