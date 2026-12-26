@@ -385,10 +385,11 @@ async function precacheUrl(cache, url) {
     if (await cache.match(url)) return true;
     // 'no-cache' asks the server whether the copy the browser just downloaded for the app is still current, and
     // reuses it when it is ('reload' downloaded main.dart.js, the engine and fonts a second time on every first visit).
-    const res = await fetch(new Request(url, { cache: 'no-cache' }));
+    // 'low': a download for later never pushes ahead of what the app needs now (browsers that do not know it ignore it).
+    const res = await fetch(new Request(url, { cache: 'no-cache', priority: 'low' }));
     if (res && res.ok) {
       await putWithRev(cache, url, res);
-      return true;
+      return 'fetched';
     }
   } catch (e) {
     ngmySwQuiet('[ngmy-sw] precache skip', url, e);
@@ -396,20 +397,56 @@ async function precacheUrl(cache, url) {
   return false;
 }
 
+/** An update starts downloading this long after the app was opened, once the app has started and settled. */
+const UPDATE_START_DELAY_MS = 10000;
+/** The rest after each file an update downloads, so the app's own downloads (a menu, a picture, the server) go first. */
+const GENTLE_REST_MS = 150;
+
+function rest(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+/** One file at a time, resting after every download, so a phone stays smooth while it happens. */
+async function eachGently(items, job) {
+  for (const item of items) {
+    var fetched = false;
+    try {
+      fetched = (await job(item)) === 'fetched';
+    } catch (e) {
+      ngmySwQuiet('[ngmy-sw] job', e);
+    }
+    if (fetched) await rest(GENTLE_REST_MS);
+  }
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(CACHE_NAME);
+      // An update almost always changes the whole app (13 to 17 MB, because every published version renames the code
+      // inside it). It used to be downloaded four files at a time the moment the app was opened, while the app was
+      // starting and the person was already using it: after a long break the labs and the billboards were slow until
+      // it was done. The older version keeps running and this one only takes over at the next open, so there is no
+      // hurry: wait until the app has settled, then download one file at a time with a rest after each. What is
+      // already stored here is kept, so an update cut short (the app was closed) carries on where it stopped.
+      const updating = !!self.registration.active;
+      if (updating) await rest(UPDATE_START_DELAY_MS);
       try {
         await reuseUnchangedFromOldCaches(cache);
       } catch (e) {
         ngmySwQuiet('[ngmy-sw] reuse old cache', e);
       }
-      // Only the boot shell is downloaded up front. Everything else (advisor
+      // Only the boot shell and the menus' code are downloaded up front. Everything else (advisor
       // photos, other wasm variants, twemoji, …) is cached the first time the
       // app requests it — precaching all published files cost ~100 MB and
       // ~390 requests on every first visit and every deploy.
-      await eachTogether(CRITICAL_OFFLINE_URLS.concat(criticalPartUrls()), 4, (url) => precacheUrl(cache, url));
+      if (updating) {
+        await eachGently(CRITICAL_OFFLINE_URLS, (url) => precacheUrl(cache, url));
+        await eachGently(criticalPartUrls(), (url) => precacheUrl(cache, url));
+      } else {
+        // The first visit (this already starts a few seconds after the first screen): two at a time, not four.
+        await eachTogether(CRITICAL_OFFLINE_URLS.concat(criticalPartUrls()), 2, (url) => precacheUrl(cache, url));
+      }
       await cacheAbsoluteShell(cache);
       // An update waits until the app is opened the next time (SWITCH_NOW below). Taking over while the app is in use
       // would hand the open, older app menu files of the newer version.

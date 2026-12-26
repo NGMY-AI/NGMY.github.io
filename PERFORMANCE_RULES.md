@@ -100,6 +100,10 @@ H. **Lists that grow with users are paged**, and queries filter on indexed colum
     imports in `main.dart` may only go up, and the arcade games stay deferred. *(checked)* The startup file
     `main.dart.js` may not go over 9.6 MB; it was 9.23 MB on 2026-12-06. The deploy workflow checks this after the
     build. *(checked)*
+16b. **An update downloads gently.** Almost every update changes the whole app (13 to 17 MB). The service worker waits
+    10 seconds after the app opens, then takes one file at a time at low priority with a short rest after each, so the
+    app's own downloads go first. Four files at once while the app started made the labs and the billboards slow after
+    a long break (2026-12-25). *(checked)*
 17. **Do not touch the 6-second warm delay in `main.dart`** or any of the app sizing / black-bar code (see the layout
     guard).
 18. **Shrink pictures when they are read:** `pickImage(maxWidth: ...)`, and `cacheWidth` / `cacheHeight` on

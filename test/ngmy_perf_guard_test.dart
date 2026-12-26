@@ -89,6 +89,11 @@ void main() {
       expect(sw, contains("rev + '-__NGMY_DEPLOY_ID__'"));
       expect(sw, contains('if (!self.registration.active) await self.skipWaiting();'), reason: 'never swapped under an open app');
       expect(sw, contains('criticalPartUrls()'), reason: 'every menu is stored for offline use');
+      // An update is 13 to 17 MB. Downloaded four files at a time while the app was starting, it made the labs and the
+      // billboards slow after a long break. It waits until the app has settled and then takes one file at a time.
+      expect(sw, contains('if (updating) await rest(UPDATE_START_DELAY_MS);'), reason: 'an update waits for the app to settle');
+      expect(sw, contains('await eachGently(criticalPartUrls(), (url) => precacheUrl(cache, url));'), reason: 'an update downloads one file at a time');
+      expect(sw, contains("priority: 'low'"), reason: 'downloads for later never push ahead of the app');
       final html = _read('web/index.html');
       expect(html, contains("postMessage({ type: 'SWITCH_NOW' })"));
       expect(html, isNot(contains('adoptNewServiceWorker')), reason: 'the start does not wait for a download');
