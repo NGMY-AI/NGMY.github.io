@@ -367,7 +367,9 @@ class _FamilyBookScreenState extends State<_FamilyBookScreen> {
   static const String _listenKey = 'family-book';
   bool _listenBusy = false;
 
-  /// Listen: reads the book aloud from the page that is open (the whole book from the cover) to the end.
+  /// Listen: reads the book aloud from the page that is open (the whole book from the cover) to the end. Each page is
+  /// read as a part of its own, so its voice is saved on the phone the first time and played from there afterwards
+  /// (wherever the reading starts): a book read again does not use the AI again.
   Future<void> _listen() async {
     if (_listenBusy) return;
     if (NgmyElevenLabsTts.isSpeaking(_listenKey)) {
@@ -376,13 +378,13 @@ class _FamilyBookScreenState extends State<_FamilyBookScreen> {
     }
     if (_editing) await _saveCurrentPage();
     final from = _pageIndex < 0 ? 0 : _pageIndex;
-    final text = [
+    final pages = [
       if (_pageIndex < 0) _title,
       for (var i = from; i < _entries.length; i++) '${_entries[i].title.trim()}.\n${_entries[i].body.trim()}',
-    ].where((t) => t.trim().isNotEmpty).join('\n\n');
-    if (text.trim().isEmpty) return;
+    ].where((t) => t.trim().isNotEmpty).toList();
+    if (pages.isEmpty) return;
     setState(() => _listenBusy = true);
-    final r = await NgmyElevenLabsTts.speak(text: text, langCode: ngmyDetectTextLanguage(text) ?? 'en', key: _listenKey);
+    final r = await NgmyElevenLabsTts.speak(sections: pages, langCode: ngmyDetectTextLanguage(pages.join('\n\n')) ?? 'en', key: _listenKey);
     if (!mounted) return;
     setState(() => _listenBusy = false);
     if (r.error != null) {

@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'ngmy_ai_client.dart';
 import 'ngmy_edge_invoke.dart';
+import 'ngmy_voice_cache.dart';
 
 /// ElevenLabs text-to-speech for translated chat messages (English / Swahili).
 /// AI text without its markdown marks, for showing and for reading aloud: "### Summary" becomes "Summary",
@@ -105,9 +106,26 @@ class NgmyElevenLabsTts {
     return out.where((c) => c.isNotEmpty).toList();
   }
 
-  /// One part read aloud: the Gemini voice first (the Gemini key kept on the NGMY server, no key on the phone),
-  /// ElevenLabs as a back-up.
+  /// Tests only: stands in for the server's Gemini voice.
+  @visibleForTesting
+  static Future<({Uint8List? bytes, String? error})> Function(String text)? debugGeminiFetch;
+
+  /// Tests only: one part, exactly as [speak] gets it (saved voice or a new one from the AI).
+  @visibleForTesting
+  static Future<({Uint8List? bytes, String mime, String? error})> voiceForTest(String text) => _voice(text, '', 'en');
+
+  /// One part read aloud. Read before on this phone: the saved voice, and the AI is not asked again. Otherwise the
+  /// Gemini voice (the Gemini key kept on the NGMY server, no key on the phone), ElevenLabs as a back-up, and the new
+  /// voice is saved for the next time.
   static Future<({Uint8List? bytes, String mime, String? error})> _voice(String text, String apiKey, String langCode) async {
+    final saved = await NgmyVoiceCache.get(text);
+    if (saved != null) return (bytes: saved, mime: NgmyVoiceCache.mimeOf(saved), error: null);
+    final made = await _voiceFromAi(text, apiKey, langCode);
+    if (made.bytes != null && made.bytes!.isNotEmpty) unawaited(NgmyVoiceCache.put(text, made.bytes!));
+    return made;
+  }
+
+  static Future<({Uint8List? bytes, String mime, String? error})> _voiceFromAi(String text, String apiKey, String langCode) async {
     var g = await _fetchGeminiSpeech(text: text);
     // Busy or too fast (a slideshow asks for the voice slide after slide): wait a moment and try again, twice.
     for (final wait in const [5, 12]) {
@@ -124,17 +142,26 @@ class NgmyElevenLabsTts {
     return (bytes: null, mime: '', error: g.error ?? e.error ?? 'Could not load the voice. Please try again.');
   }
 
-  /// Reads [text] aloud. Returns as soon as the voice starts (or fails); the rest of a long text keeps playing,
-  /// part after part, until the end or until [stop]. Tapping the same [key] again while it reads stops it.
+  /// The parts to read for [sections] (the pages of a book): each section is cut on its own, so a page always gives
+  /// the same parts, wherever the reading started, and its saved voice is found again.
+  @visibleForTesting
+  static List<String> sectionParts(List<String> sections) => [
+        for (final s in sections) ...chunks(speechText(s)),
+      ];
+
+  /// Reads [text] aloud (or [sections], one after another: the pages of a book). Returns as soon as the voice starts
+  /// (or fails); the rest of a long text keeps playing, part after part, until the end or until [stop]. Tapping the
+  /// same [key] again while it reads stops it. A part read before on this phone plays its saved voice (no AI).
   static Future<({bool ok, String? error})> speak({
     String apiKey = '',
-    required String text,
+    String text = '',
+    List<String>? sections,
     required String langCode,
     required String key,
   }) async {
     // Read the words only, never the marks of the AI text (### titles, ** bold, bullets).
-    final trimmed = speechText(text);
-    if (trimmed.isEmpty) return (ok: false, error: 'Nothing to read aloud.');
+    final parts = sections != null ? sectionParts(sections) : chunks(speechText(text));
+    if (parts.isEmpty) return (ok: false, error: 'Nothing to read aloud.');
     if (isSpeaking(key)) {
       await stop();
       return (ok: true, error: null);
@@ -144,7 +171,6 @@ class NgmyElevenLabsTts {
     _setActive(key);
 
     final cleanedKey = sanitizeKey(apiKey);
-    final parts = chunks(trimmed);
     final started = Completer<({bool ok, String? error})>();
     unawaited(() async {
       var next = _voice(parts.first, cleanedKey, langCode);
@@ -329,6 +355,8 @@ class NgmyElevenLabsTts {
 
   /// The Gemini voice of the server: a WAV file of [text] read aloud.
   static Future<({Uint8List? bytes, String? error})> _fetchGeminiSpeech({required String text}) async {
+    final fake = debugGeminiFetch;
+    if (fake != null) return fake(text);
     try {
       final data = await ngmyEdgeInvoke({'action': 'geminiTts', 'text': text, 'voice': 'Kore'}, timeout: const Duration(seconds: 75));
       if (data == null) return (bytes: null, error: null);
