@@ -6,11 +6,11 @@ _.c=f
 _.d=g},a3:function a3(d,e,f){this.a=d
 this.b=e
 this.c=f},
-hm3(d,e){C.cp(null,C.a5(209,D.w.m()>>>16&255,D.w.m()>>>8&255,D.w.m()&255),!0,null,new B.h4M(e),d,null,!0,!0,y.H)},
-h4M:function h4M(d){this.a=d},
+hmr(d,e){C.cp(null,C.a5(209,D.w.m()>>>16&255,D.w.m()>>>8&255,D.w.m()&255),!0,null,new B.h56(e),d,null,!0,!0,y.H)},
+h56:function h56(d){this.a=d},
 a1o:function a1o(d,e){this.c=d
 this.a=e},
-aG4:function aG4(d,e,f,g,h){var _=this
+aG7:function aG7(d,e,f,g,h){var _=this
 _.e=_.d=0
 _.f=d
 _.r=e
@@ -31,160 +31,160 @@ _.id=f
 _.dG$=g
 _.bh$=h
 _.c=_.a=null},
-e5n:function e5n(d,e,f,g){var _=this
+e5J:function e5J(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-e5m:function e5m(d,e){this.a=d
+e5I:function e5I(d,e){this.a=d
 this.b=e},
-e5f:function e5f(d,e,f){this.a=d
+e5B:function e5B(d,e,f){this.a=d
 this.b=e
 this.c=f},
-e5g:function e5g(d){this.a=d},
-e5e:function e5e(d){this.a=d},
-e5C:function e5C(d,e){this.a=d
-this.b=e},
-e5D:function e5D(d){this.a=d},
-e5B:function e5B(d){this.a=d},
-e5M:function e5M(d,e){this.a=d
-this.b=e},
-e5L:function e5L(d){this.a=d},
-e5j:function e5j(d){this.a=d},
-e5i:function e5i(d,e){this.a=d
-this.b=e},
-e5h:function e5h(d,e){this.a=d
-this.b=e},
-e5t:function e5t(d){this.a=d},
-e5s:function e5s(d,e){this.a=d
-this.b=e},
-e5r:function e5r(d,e){this.a=d
-this.b=e},
-e5o:function e5o(d){this.a=d},
-e5p:function e5p(d){this.a=d},
-e5q:function e5q(d){this.a=d},
-e5v:function e5v(d,e){this.a=d
-this.b=e},
-e5x:function e5x(d){this.a=d},
-e5w:function e5w(d){this.a=d},
-e5F:function e5F(d,e,f){this.a=d
-this.b=e
-this.c=f},
-e5G:function e5G(d){this.a=d},
-e5E:function e5E(d){this.a=d},
-e5K:function e5K(d){this.a=d},
-e5z:function e5z(d,e){this.a=d
-this.b=e},
+e5C:function e5C(d){this.a=d},
 e5A:function e5A(d){this.a=d},
-e5y:function e5y(d){this.a=d},
-e5I:function e5I(d,e,f){this.a=d
+e5Y:function e5Y(d,e){this.a=d
+this.b=e},
+e5Z:function e5Z(d){this.a=d},
+e5X:function e5X(d){this.a=d},
+e67:function e67(d,e){this.a=d
+this.b=e},
+e66:function e66(d){this.a=d},
+e5F:function e5F(d){this.a=d},
+e5E:function e5E(d,e){this.a=d
+this.b=e},
+e5D:function e5D(d,e){this.a=d
+this.b=e},
+e5P:function e5P(d){this.a=d},
+e5O:function e5O(d,e){this.a=d
+this.b=e},
+e5N:function e5N(d,e){this.a=d
+this.b=e},
+e5K:function e5K(d){this.a=d},
+e5L:function e5L(d){this.a=d},
+e5M:function e5M(d){this.a=d},
+e5R:function e5R(d,e){this.a=d
+this.b=e},
+e5T:function e5T(d){this.a=d},
+e5S:function e5S(d){this.a=d},
+e60:function e60(d,e,f){this.a=d
 this.b=e
 this.c=f},
-e5J:function e5J(d){this.a=d},
+e61:function e61(d){this.a=d},
+e6_:function e6_(d){this.a=d},
+e65:function e65(d){this.a=d},
+e5V:function e5V(d,e){this.a=d
+this.b=e},
+e5W:function e5W(d){this.a=d},
+e5U:function e5U(d){this.a=d},
+e63:function e63(d,e,f){this.a=d
+this.b=e
+this.c=f},
+e64:function e64(d){this.a=d},
+e62:function e62(d){this.a=d},
+e5G:function e5G(d){this.a=d},
 e5H:function e5H(d){this.a=d},
-e5k:function e5k(d){this.a=d},
-e5l:function e5l(d){this.a=d},
-e5u:function e5u(d,e,f){this.a=d
+e5Q:function e5Q(d,e,f){this.a=d
 this.b=e
 this.c=f},
 a_K:function a_K(d,e,f){this.a=d
 this.b=e
 this.c=f},
-a2L:function a2L(d,e){this.a=d
+a2K:function a2K(d,e){this.a=d
 this.b=e},
-aOo:function aOo(){},
-h49(d,e){var x=0,w=C.j(y.H),v,u
-var $async$h49=C.e(function(f,g){if(f===1)return C.f(g,w)
-for(;;)switch(x){case 0:u=C.rb(d,!0)
+aOr:function aOr(){},
+h4u(d,e){var x=0,w=C.j(y.H),v,u
+var $async$h4u=C.e(function(f,g){if(f===1)return C.f(g,w)
+for(;;)switch(x){case 0:u=C.rc(d,!0)
 u.toString
 v=C.dr()
-v.b=C.pQ(new B.h4b(e,v),!1,!1)
-u.mo(0,v.bk())
+v.b=C.pR(new B.h4w(e,v),!1,!1)
+u.mp(0,v.bk())
 return C.h(null,w)}})
-return C.i($async$h49,w)},
-h4I(d,e){var x=0,w=C.j(y.H),v,u
-var $async$h4I=C.e(function(f,g){if(f===1)return C.f(g,w)
-for(;;)switch(x){case 0:u=C.rb(d,!0)
+return C.i($async$h4u,w)},
+h52(d,e){var x=0,w=C.j(y.H),v,u
+var $async$h52=C.e(function(f,g){if(f===1)return C.f(g,w)
+for(;;)switch(x){case 0:u=C.rc(d,!0)
 u.toString
 v=C.dr()
-v.b=C.pQ(new B.h4K(e,v),!1,!1)
-u.mo(0,v.bk())
+v.b=C.pR(new B.h54(e,v),!1,!1)
+u.mp(0,v.bk())
 return C.h(null,w)}})
-return C.i($async$h4I,w)},
-h4b:function h4b(d,e){this.a=d
+return C.i($async$h52,w)},
+h4w:function h4w(d,e){this.a=d
 this.b=e},
-h4a:function h4a(d){this.a=d},
-h4K:function h4K(d,e){this.a=d
+h4v:function h4v(d){this.a=d},
+h54:function h54(d,e){this.a=d
 this.b=e},
-h4J:function h4J(d){this.a=d},
+h53:function h53(d){this.a=d},
 a_P:function a_P(d,e,f){this.c=d
 this.d=e
 this.a=f},
-beH:function beH(d,e){var _=this
+beP:function beP(d,e){var _=this
 _.d=$
 _.bv$=d
 _.ab$=e
 _.c=_.a=null},
-d9F:function d9F(d){this.a=d},
+da0:function da0(d){this.a=d},
 a0t:function a0t(d,e,f){this.c=d
 this.d=e
 this.a=f},
-biu:function biu(d,e){var _=this
+biC:function biC(d,e){var _=this
 _.e=_.d=$
 _.dG$=d
 _.bh$=e
 _.c=_.a=null},
-dmi:function dmi(d,e){this.a=d
+dmE:function dmE(d,e){this.a=d
 this.b=e},
-aMU:function aMU(){},
-aNm:function aNm(){},
-h6_(d,e,f){var x=0,w=C.j(y.H),v,u
-var $async$h6_=C.e(function(g,h){if(g===1)return C.f(h,w)
-for(;;)switch(x){case 0:u=C.rb(d,!0)
+aMX:function aMX(){},
+aNp:function aNp(){},
+h6k(d,e,f){var x=0,w=C.j(y.H),v,u
+var $async$h6k=C.e(function(g,h){if(g===1)return C.f(h,w)
+for(;;)switch(x){case 0:u=C.rc(d,!0)
 u.toString
 v=C.dr()
-v.b=C.pQ(new B.h61(f,e,v),!1,!1)
-u.mo(0,v.bk())
+v.b=C.pR(new B.h6m(f,e,v),!1,!1)
+u.mp(0,v.bk())
 x=2
-return C.b(C.bO(D.te,null,y.H),$async$h6_)
-case 2:J.m7(v.bk())
+return C.b(C.bO(D.te,null,y.H),$async$h6k)
+case 2:J.ma(v.bk())
 return C.h(null,w)}})
-return C.i($async$h6_,w)},
-h5X(d,e,f,g){var x=0,w=C.j(y.H),v,u
-var $async$h5X=C.e(function(h,i){if(h===1)return C.f(i,w)
-for(;;)switch(x){case 0:u=C.rb(d,!0)
+return C.i($async$h6k,w)},
+h6h(d,e,f,g){var x=0,w=C.j(y.H),v,u
+var $async$h6h=C.e(function(h,i){if(h===1)return C.f(i,w)
+for(;;)switch(x){case 0:u=C.rc(d,!0)
 u.toString
 v=C.dr()
-v.b=C.pQ(new B.h5Z(g,e,f,D.bG,v),!1,!1)
-u.mo(0,v.bk())
+v.b=C.pR(new B.h6j(g,e,f,D.bG,v),!1,!1)
+u.mp(0,v.bk())
 x=2
-return C.b(C.bO(A.an7,null,y.H),$async$h5X)
-case 2:J.m7(v.bk())
+return C.b(C.bO(A.an7,null,y.H),$async$h6h)
+case 2:J.ma(v.bk())
 return C.h(null,w)}})
-return C.i($async$h5X,w)},
-h61:function h61(d,e,f){this.a=d
+return C.i($async$h6h,w)},
+h6m:function h6m(d,e,f){this.a=d
 this.b=e
 this.c=f},
-h60:function h60(d){this.a=d},
-h5Z:function h5Z(d,e,f,g,h){var _=this
+h6l:function h6l(d){this.a=d},
+h6j:function h6j(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-h5Y:function h5Y(d){this.a=d},
+h6i:function h6i(d){this.a=d},
 a0W:function a0W(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.e=f
 _.a=g},
-blb:function blb(d,e){var _=this
+blj:function blj(d,e){var _=this
 _.d=$
 _.bv$=d
 _.ab$=e
 _.c=_.a=null},
-dur:function dur(d){this.a=d},
-duq:function duq(d){this.a=d},
+duN:function duN(d){this.a=d},
+duM:function duM(d){this.a=d},
 a0V:function a0V(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
@@ -192,49 +192,49 @@ _.e=f
 _.f=g
 _.r=h
 _.a=i},
-bla:function bla(d,e){var _=this
+bli:function bli(d,e){var _=this
 _.d=$
 _.bv$=d
 _.ab$=e
 _.c=_.a=null},
-dup:function dup(d){this.a=d},
-duo:function duo(d,e){this.a=d
+duL:function duL(d){this.a=d},
+duK:function duK(d,e){this.a=d
 this.b=e},
-aNI:function aNI(){},
-aNJ:function aNJ(){},
-chr(){var x=0,w=C.j(y.h),v,u,t,s
-var $async$chr=C.e(function(d,e){if(d===1)return C.f(e,w)
+aNL:function aNL(){},
+aNM:function aNM(){},
+chC(){var x=0,w=C.j(y.h),v,u,t,s
+var $async$chC=C.e(function(d,e){if(d===1)return C.f(e,w)
 for(;;)switch(x){case 0:x=3
-return C.b(C.aB(),$async$chr)
+return C.b(C.aB(),$async$chC)
 case 3:u=e.a
 t=J.a2(u)
-s=C.eu(t.h(u,"ngmy_fun_games_category"))
+s=C.ev(t.h(u,"ngmy_fun_games_category"))
 s=D.n.D(s==null?0:s,0,3)
-u=C.eu(t.h(u,"ngmy_fun_games_love_tab"))
-v=new C.brR(s,D.n.D(u==null?0:u,0,3))
+u=C.ev(t.h(u,"ngmy_fun_games_love_tab"))
+v=new C.brZ(s,D.n.D(u==null?0:u,0,3))
 x=1
 break
 case 1:return C.h(v,w)}})
-return C.i($async$chr,w)},
-asa(d){var x=0,w=C.j(y.H),v
-var $async$asa=C.e(function(e,f){if(e===1)return C.f(f,w)
+return C.i($async$chC,w)},
+asc(d){var x=0,w=C.j(y.H),v
+var $async$asc=C.e(function(e,f){if(e===1)return C.f(f,w)
 for(;;)switch(x){case 0:x=2
-return C.b(C.aB(),$async$asa)
+return C.b(C.aB(),$async$asc)
 case 2:v=f
 x=3
-return C.b(v.aF("Int","ngmy_fun_games_category",D.n.D(d,0,3)),$async$asa)
+return C.b(v.aD("Int","ngmy_fun_games_category",D.n.D(d,0,3)),$async$asc)
 case 3:x=4
-return C.b(v.aF("Bool","ngmy_fun_games_seen_v1",!0),$async$asa)
+return C.b(v.aD("Bool","ngmy_fun_games_seen_v1",!0),$async$asc)
 case 4:return C.h(null,w)}})
-return C.i($async$asa,w)},
-b2v(d){var x=0,w=C.j(y.H)
-var $async$b2v=C.e(function(e,f){if(e===1)return C.f(f,w)
+return C.i($async$asc,w)},
+b2B(d){var x=0,w=C.j(y.H)
+var $async$b2B=C.e(function(e,f){if(e===1)return C.f(f,w)
 for(;;)switch(x){case 0:x=3
-return C.b(C.aB(),$async$b2v)
+return C.b(C.aB(),$async$b2B)
 case 3:x=2
-return C.b(f.aF("Int","ngmy_fun_games_love_tab",D.n.D(d,0,3)),$async$b2v)
+return C.b(f.aD("Int","ngmy_fun_games_love_tab",D.n.D(d,0,3)),$async$b2B)
 case 2:return C.h(null,w)}})
-return C.i($async$b2v,w)},
+return C.i($async$b2B,w)},
 OZ(d){var x=0,w=C.j(y.H),v,u,t,s,r
 var $async$OZ=C.e(function(e,f){if(e===1)return C.f(f,w)
 for(;;)switch(x){case 0:x=3
@@ -245,7 +245,7 @@ if(r==null)r=""
 x=r.length!==0?4:5
 break
 case 4:x=6
-return C.b(s.aF("String","ngmy_fg_user_key",r),$async$OZ)
+return C.b(s.aD("String","ngmy_fg_user_key",r),$async$OZ)
 case 6:x=1
 break
 case 5:u=C.aZ(J.t(s.a,"ngmy_fg_device_id"))
@@ -254,41 +254,41 @@ break
 case 7:t=Date.now()
 u="dev_"+1000*t+"_"+D.d6.aL(999999)
 x=9
-return C.b(s.aF("String","ngmy_fg_device_id",u),$async$OZ)
+return C.b(s.aD("String","ngmy_fg_device_id",u),$async$OZ)
 case 9:case 8:x=10
-return C.b(s.aF("String","ngmy_fg_user_key",u),$async$OZ)
+return C.b(s.aD("String","ngmy_fg_user_key",u),$async$OZ)
 case 10:case 1:return C.h(v,w)}})
 return C.i($async$OZ,w)},
-asb(){var x=0,w=C.j(y.R),v,u,t,s
-var $async$asb=C.e(function(d,e){if(d===1)return C.f(e,w)
+asd(){var x=0,w=C.j(y.R),v,u,t,s
+var $async$asd=C.e(function(d,e){if(d===1)return C.f(e,w)
 for(;;)switch(x){case 0:x=3
-return C.b(C.aB(),$async$asb)
+return C.b(C.aB(),$async$asd)
 case 3:u=e.a
 t=J.a2(u)
 s=C.aZ(t.h(u,"ngmy_fg_user_key"))
 if(s!=null&&s.length!==0){v=s
 x=1
 break}x=4
-return C.b(B.OZ(null),$async$asb)
+return C.b(B.OZ(null),$async$asd)
 case 4:u=C.aZ(t.h(u,"ngmy_fg_user_key"))
 v=u==null?"guest":u
 x=1
 break
 case 1:return C.h(v,w)}})
-return C.i($async$asb,w)},
+return C.i($async$asd,w)},
 OY(d,e){var x=0,w=C.j(y.H),v,u,t
 var $async$OY=C.e(function(f,g){if(f===1)return C.f(g,w)
 for(;;)switch(x){case 0:x=2
 return C.b(C.aB(),$async$OY)
 case 2:v=g
 u=new C.Y(Date.now(),0,!1)
-t=""+C.bK(u)+"-"+C.bU(u)+"-"+C.c6(u)
+t=""+C.bK(u)+"-"+C.bU(u)+"-"+C.c7(u)
 x=C.aZ(J.t(v.a,d))!==t?3:4
 break
 case 3:x=5
-return C.b(v.aF("String",d,t),$async$OY)
+return C.b(v.aD("String",d,t),$async$OY)
 case 5:x=6
-return C.b(v.aF("Int",e,0),$async$OY)
+return C.b(v.aD("Int",e,0),$async$OY)
 case 6:case 4:return C.h(null,w)}})
 return C.i($async$OY,w)},
 X3(d,e,f,g){var x=0,w=C.j(y.S),v,u,t,s,r,q,p
@@ -297,14 +297,14 @@ for(;;)switch(x){case 0:x=3
 return C.b(C.aB(),$async$X3)
 case 3:t=i
 x=4
-return C.b(B.asb(),$async$X3)
+return C.b(B.asd(),$async$X3)
 case 4:s=i
 r=t.a
 q=J.a2(r)
-p=C.eu(q.h(r,f))
+p=C.ev(q.h(r,f))
 if(p==null)p=0
-u=C.eu(q.h(r,g))
-v=B.hua(d,e,u==null?0:u,p,s)
+u=C.ev(q.h(r,g))
+v=B.huz(d,e,u==null?0:u,p,s)
 x=1
 break
 case 1:return C.h(v,w)}})
@@ -316,23 +316,23 @@ return C.b(C.aB(),$async$OX)
 case 3:u=i
 t=u.a
 s=J.a2(t)
-r=C.eu(s.h(t,f))
+r=C.ev(s.h(t,f))
 q=(r==null?0:r)+1
-p=C.eu(s.h(t,g))
+p=C.ev(s.h(t,g))
 if(p==null)p=0
 if(q>=e){++p
 q=0}x=4
-return C.b(u.aF("Int",f,q),$async$OX)
+return C.b(u.aD("Int",f,q),$async$OX)
 case 4:x=5
-return C.b(u.aF("Int",g,p),$async$OX)
+return C.b(u.aD("Int",g,p),$async$OX)
 case 5:o=B
 n=d
 m=e
 l=p
 k=q
 x=6
-return C.b(B.asb(),$async$OX)
-case 6:v=o.hua(n,m,l,k,i)
+return C.b(B.asd(),$async$OX)
+case 6:v=o.huz(n,m,l,k,i)
 x=1
 break
 case 1:return C.h(v,w)}})
@@ -341,9 +341,9 @@ X4(d,e){var x=0,w=C.j(y.H),v
 var $async$X4=C.e(function(f,g){if(f===1)return C.f(g,w)
 for(;;)switch(x){case 0:if(C.aZ(J.t(d.a,"ngmy_fg_conf_day"))===e){x=1
 break}x=3
-return C.b(d.aF("String","ngmy_fg_conf_day",e),$async$X4)
+return C.b(d.aD("String","ngmy_fg_conf_day",e),$async$X4)
 case 3:x=4
-return C.b(d.aF("Int","ngmy_fg_conf_day_used",0),$async$X4)
+return C.b(d.aD("Int","ngmy_fg_conf_day_used",0),$async$X4)
 case 4:x=5
 return C.b(d.U(0,"ngmy_fg_conf_today_quote"),$async$X4)
 case 5:x=6
@@ -357,21 +357,21 @@ return C.b(C.aB(),$async$a9f)
 case 3:o=f
 n=new C.Y(Date.now(),0,!1)
 x=4
-return C.b(B.X4(o,""+C.bK(n)+"-"+C.bU(n)+"-"+C.c6(n)),$async$a9f)
+return C.b(B.X4(o,""+C.bK(n)+"-"+C.bU(n)+"-"+C.c7(n)),$async$a9f)
 case 4:n=o.a
 u=J.a2(n)
-t=C.eu(u.h(n,"ngmy_fg_conf_day_used"))
+t=C.ev(u.h(n,"ngmy_fg_conf_day_used"))
 if(t==null)t=0
-s=C.eu(u.h(n,"ngmy_fg_conf_pos"))
+s=C.ev(u.h(n,"ngmy_fg_conf_pos"))
 if(s==null)s=0
 x=5
 return C.b(B.X3("confidence",d,"ngmy_fg_conf_pos","ngmy_fg_conf_gen"),$async$a9f)
 case 5:r=f
 q=D.n.F(s,d)
 p=C.aZ(u.h(n,"ngmy_fg_conf_today_quote"))
-n=C.eu(u.h(n,"ngmy_fg_conf_today_content"))
+n=C.ev(u.h(n,"ngmy_fg_conf_today_content"))
 if(n==null)n=-1
-v=new C.bsG([t<1,r,q,d,n,p])
+v=new C.bsO([t<1,r,q,d,n,p])
 x=1
 break
 case 1:return C.h(v,w)}})
@@ -383,66 +383,66 @@ return C.b(C.aB(),$async$JL)
 case 3:r=h
 q=new C.Y(Date.now(),0,!1)
 x=4
-return C.b(B.X4(r,""+C.bK(q)+"-"+C.bU(q)+"-"+C.c6(q)),$async$JL)
+return C.b(B.X4(r,""+C.bK(q)+"-"+C.bU(q)+"-"+C.c7(q)),$async$JL)
 case 4:q=r.a
 u=J.a2(q)
-t=C.eu(u.h(q,"ngmy_fg_conf_day_used"))
+t=C.ev(u.h(q,"ngmy_fg_conf_day_used"))
 if(t==null)t=0
 if(t>=1){v=null
 x=1
 break}x=5
-return C.b(r.aF("Int","ngmy_fg_conf_day_used",t+1),$async$JL)
+return C.b(r.aD("Int","ngmy_fg_conf_day_used",t+1),$async$JL)
 case 5:x=6
-return C.b(r.aF("String","ngmy_fg_conf_today_quote",d),$async$JL)
+return C.b(r.aD("String","ngmy_fg_conf_today_quote",d),$async$JL)
 case 6:x=7
-return C.b(r.aF("Int","ngmy_fg_conf_today_content",e),$async$JL)
+return C.b(r.aD("Int","ngmy_fg_conf_today_content",e),$async$JL)
 case 7:x=8
-return C.b(r.aF("Bool","ngmy_fg_conf_ever",!0),$async$JL)
-case 8:s=C.eu(u.h(q,"ngmy_fg_conf_pos"))
+return C.b(r.aD("Bool","ngmy_fg_conf_ever",!0),$async$JL)
+case 8:s=C.ev(u.h(q,"ngmy_fg_conf_pos"))
 if(s==null)s=0
 x=9
 return C.b(B.OX("confidence",f,"ngmy_fg_conf_pos","ngmy_fg_conf_gen"),$async$JL)
-case 9:v=new C.bsp(e,s,d)
+case 9:v=new C.bsx(e,s,d)
 x=1
 break
 case 1:return C.h(v,w)}})
 return C.i($async$JL,w)},
-asd(d){var x=0,w=C.j(y.N),v,u,t,s
-var $async$asd=C.e(function(e,f){if(e===1)return C.f(f,w)
+asf(d){var x=0,w=C.j(y.N),v,u,t,s
+var $async$asf=C.e(function(e,f){if(e===1)return C.f(f,w)
 for(;;)switch(x){case 0:x=3
-return C.b(B.OY("ngmy_fg_riddle_day","ngmy_fg_riddle_count"),$async$asd)
+return C.b(B.OY("ngmy_fg_riddle_day","ngmy_fg_riddle_count"),$async$asf)
 case 3:t=C
 s=J
 x=4
-return C.b(C.aB(),$async$asd)
-case 4:u=t.eu(s.t(f.a,"ngmy_fg_riddle_count"))
+return C.b(C.aB(),$async$asf)
+case 4:u=t.ev(s.t(f.a,"ngmy_fg_riddle_count"))
 if(u==null)u=0
 t=C
 x=5
-return C.b(B.X3("riddle",d,"ngmy_fg_riddle_pos","ngmy_fg_riddle_gen"),$async$asd)
-case 5:v=new t.bsq(f,D.n.D(15-u,0,15),u)
+return C.b(B.X3("riddle",d,"ngmy_fg_riddle_pos","ngmy_fg_riddle_gen"),$async$asf)
+case 5:v=new t.bsy(f,D.n.D(15-u,0,15),u)
 x=1
 break
 case 1:return C.h(v,w)}})
-return C.i($async$asd,w)},
-asc(d){var x=0,w=C.j(y.I),v,u,t
-var $async$asc=C.e(function(e,f){if(e===1)return C.f(f,w)
+return C.i($async$asf,w)},
+ase(d){var x=0,w=C.j(y.I),v,u,t
+var $async$ase=C.e(function(e,f){if(e===1)return C.f(f,w)
 for(;;)switch(x){case 0:x=3
-return C.b(B.OY("ngmy_fg_riddle_day","ngmy_fg_riddle_count"),$async$asc)
+return C.b(B.OY("ngmy_fg_riddle_day","ngmy_fg_riddle_count"),$async$ase)
 case 3:x=4
-return C.b(C.aB(),$async$asc)
+return C.b(C.aB(),$async$ase)
 case 4:u=f
-t=C.eu(J.t(u.a,"ngmy_fg_riddle_count"))
+t=C.ev(J.t(u.a,"ngmy_fg_riddle_count"))
 if(t==null)t=0
 if(t>=15){v=null
 x=1
 break}x=5
-return C.b(u.aF("Int","ngmy_fg_riddle_count",t+1),$async$asc)
+return C.b(u.aD("Int","ngmy_fg_riddle_count",t+1),$async$ase)
 case 5:v=B.OX("riddle",d,"ngmy_fg_riddle_pos","ngmy_fg_riddle_gen")
 x=1
 break
 case 1:return C.h(v,w)}})
-return C.i($async$asc,w)},
+return C.i($async$ase,w)},
 a9g(d){var x=0,w=C.j(y.a),v,u,t,s
 var $async$a9g=C.e(function(e,f){if(e===1)return C.f(f,w)
 for(;;)switch(x){case 0:x=3
@@ -451,12 +451,12 @@ case 3:t=C
 s=J
 x=4
 return C.b(C.aB(),$async$a9g)
-case 4:u=t.eu(s.t(f.a,"ngmy_fg_fortune_count"))
+case 4:u=t.ev(s.t(f.a,"ngmy_fg_fortune_count"))
 if(u==null)u=0
 t=C
 x=5
 return C.b(B.X3("fortune",d,"ngmy_fg_fortune_pos","ngmy_fg_fortune_gen"),$async$a9g)
-case 5:v=new t.brV(f,D.n.D(1-u,0,1))
+case 5:v=new t.bs2(f,D.n.D(1-u,0,1))
 x=1
 break
 case 1:return C.h(v,w)}})
@@ -468,23 +468,23 @@ return C.b(B.OY("ngmy_fg_fortune_day","ngmy_fg_fortune_count"),$async$X5)
 case 3:x=4
 return C.b(C.aB(),$async$X5)
 case 4:u=f
-t=C.eu(J.t(u.a,"ngmy_fg_fortune_count"))
+t=C.ev(J.t(u.a,"ngmy_fg_fortune_count"))
 if(t==null)t=0
 if(t>=1){v=null
 x=1
 break}x=5
-return C.b(u.aF("Int","ngmy_fg_fortune_count",t+1),$async$X5)
+return C.b(u.aD("Int","ngmy_fg_fortune_count",t+1),$async$X5)
 case 5:x=6
 return C.b(B.X3("fortune",d,"ngmy_fg_fortune_pos","ngmy_fg_fortune_gen"),$async$X5)
 case 6:s=f
 x=7
 return C.b(B.OX("fortune",d,"ngmy_fg_fortune_pos","ngmy_fg_fortune_gen"),$async$X5)
-case 7:v=new C.brH(s)
+case 7:v=new C.brP(s)
 x=1
 break
 case 1:return C.h(v,w)}})
 return C.i($async$X5,w)},
-i0d(d,e){var x,w,v,u,t=new C.e1()
+i0J(d,e){var x,w,v,u,t=new C.e1()
 t.cV(e)
 x=J.eF(d,y.S)
 for(w=0;w<d;++w)x[w]=w
@@ -492,16 +492,16 @@ for(w=x.length-1;w>0;--w){v=t.aL(w+1)
 u=x[w]
 x[w]=x[v]
 x[v]=u}return x},
-i0e(d,e,f){var x,w,v,u,t
-for(x=new C.cZ(d.toLowerCase()),w=y.E,v=w.k("bN<c3.E>"),x=new C.bN(x,x.gI(0),v),w=w.k("c3.E"),u=17;x.A();){t=x.d
+i0K(d,e,f){var x,w,v,u,t
+for(x=new C.d_(d.toLowerCase()),w=y.E,v=w.k("bN<c3.E>"),x=new C.bN(x,x.gI(0),v),w=w.k("c3.E"),u=17;x.A();){t=x.d
 if(t==null)t=w.a(t)
-u=37*u+t}for(x=new C.cZ(e),v=new C.bN(x,x.gI(0),v);v.A();){x=v.d
+u=37*u+t}for(x=new C.d_(e),v=new C.bN(x,x.gI(0),v);v.A();){x=v.d
 if(x==null)x=w.a(x)
 u=37*u+x}return 37*u+f},
-hua(d,e,f,g,h){var x
+huz(d,e,f,g,h){var x
 if(e<=0)return 0
 x=D.n.F(g,e)
-return B.i0d(e,B.i0e(h,d,f))[x]}},A
+return B.i0J(e,B.i0K(h,d,f))[x]}},A
 J=c[1]
 C=c[0]
 D=c[2]
@@ -513,20 +513,20 @@ B.cW.prototype={}
 B.a3.prototype={}
 B.a1o.prototype={
 S(){var x=$.aA()
-return new B.aG4(new C.aw(D.az,x),new C.aw(D.az,x),D.d6,null,null)},
+return new B.aG7(new C.aw(D.az,x),new C.aw(D.az,x),D.d6,null,null)},
 ge5(){return this.c}}
-B.aG4.prototype={
+B.aG7.prototype={
 a1(){var x,w=this,v=null
 w.a3()
-x=C.bs(v,D.oz,v,1,v,w)
+x=C.bt(v,D.oz,v,1,v,w)
 x.dB(0)
 w.fx!==$&&C.aW()
 w.fx=x
-x=C.bs(v,D.uN,v,1,v,w)
+x=C.bt(v,D.uN,v,1,v,w)
 x.dB(0)
 w.fy!==$&&C.aW()
 w.fy=x
-x=C.bs(v,D.td,v,1,v,w)
+x=C.bt(v,D.td,v,1,v,w)
 x.dB(0)
 w.go!==$&&C.aW()
 w.go=x
@@ -541,22 +541,22 @@ case 3:x=4
 return C.b(B.a9f(300),$async$z0)
 case 4:t=e
 x=5
-return C.b(B.asd(1000),$async$z0)
+return C.b(B.asf(1000),$async$z0)
 case 5:s=e
 x=6
 return C.b(B.a9g(120),$async$z0)
 case 6:r=e
 if(u.c==null){x=1
-break}u.l(new B.e5n(u,t,s,r))
+break}u.l(new B.e5J(u,t,s,r))
 case 1:return C.h(v,w)}})
 return C.i($async$z0,w)},
 ae9(){var x=0,w=C.j(y.H),v,u=this,t
 var $async$ae9=C.e(function(d,e){if(d===1)return C.f(e,w)
 for(;;)switch(x){case 0:x=3
-return C.b(B.chr(),$async$ae9)
+return C.b(B.chC(),$async$ae9)
 case 3:t=e
 if(u.c==null){x=1
-break}u.l(new B.e5m(u,t))
+break}u.l(new B.e5I(u,t))
 case 1:return C.h(v,w)}})
 return C.i($async$ae9,w)},
 t(){var x,w=this,v=w.fx
@@ -584,25 +584,25 @@ if(q.length===0||p.length===0){u.c.L(y.q).f.T(A.fDP)
 x=1
 break}t=u.c6h(q,p)
 s=u.c6j(t)
-u.l(new B.e5f(u,t,s))
-C.bO(D.jX,new B.e5g(u),y.H)
+u.l(new B.e5B(u,t,s))
+C.bO(D.jX,new B.e5C(u),y.H)
 r=u.c
 r.toString
 x=3
-return C.b(B.h6_(r,s,t),$async$aaU)
+return C.b(B.h6k(r,s,t),$async$aaU)
 case 3:case 1:return C.h(v,w)}})
 return C.i($async$aaU,w)},
-c6h(d,e){var x,w,v=C.af("\\s+",!0,!1,!1,!1),u=C.aE((d+e).toLowerCase(),v,"")
+c6h(d,e){var x,w,v=C.ag("\\s+",!0,!1,!1,!1),u=C.aE((d+e).toLowerCase(),v,"")
 for(v=u.length,x=0,w=0;w<v;++w)x=x*31+u.charCodeAt(w)&2147483647
-return D.n.D(D.n.F(x+D.n.F(d.length+e.length+C.af("[aeiou]",!0,!1,!1,!1).l4(0,u).gI(0)*7,23),56)+44,44,99)},
+return D.n.D(D.n.F(x+D.n.F(d.length+e.length+C.ag("[aeiou]",!0,!1,!1,!1).l4(0,u).gI(0)*7,23),56)+44,44,99)},
 c6j(d){if(d>=90)return"Soulmate energy! The stars are aligned for you two."
 if(d>=80)return"Strong chemistry \u2014 this connection has serious potential."
 if(d>=70)return"A sweet match with room to grow even closer."
 if(d>=60)return"Good vibes! Friendship could bloom into something more."
 return"Every great story starts somewhere \u2014 keep exploring together."},
 aBd(d){var x,w,v,u=this
-u.l(new B.e5C(u,d))
-C.bO(D.z7,new B.e5D(u),y.H)
+u.l(new B.e5Y(u,d))
+C.bO(D.z8,new B.e5Z(u),y.H)
 switch(d){case 1:x=A.f_V
 break
 case 2:x=A.ff9
@@ -613,11 +613,11 @@ default:x=A.f07
 break}w=u.y
 if(w!=null&&x.a.length!==0){v=u.c
 v.toString
-B.h5X(v,x.b,w,x.a)}},
+B.h6h(v,x.b,w,x.a)}},
 C(d){var x=null,w=C.aH(d,x,y.w).w.a.a
-return C.eX(x,D.L,new C.lQ(x,new B.e5M(this,C.hkl(d,w>520?420:w-28)),x),x,x,x,D.a1V,x,D.dh,x,x,x)},
-bJT(){return C.B(C.kp(4,new B.e5j(this),!0,y.l),D.m,null,D.e,D.j,0,null,null)},
-c6k(){return C.B(C.kp(4,new B.e5t(this),!0,y.l),D.m,null,D.e,D.j,0,null,null)},
+return C.eX(x,D.L,new C.lS(x,new B.e67(this,C.hkJ(d,w>520?420:w-28)),x),x,x,x,D.a1V,x,D.dh,x,x,x)},
+bJT(){return C.B(C.kp(4,new B.e5F(this),!0,y.l),D.m,null,D.e,D.j,0,null,null)},
+c6k(){return C.B(C.kp(4,new B.e5P(this),!0,y.l),D.m,null,D.e,D.j,0,null,null)},
 c6i(){var x,w,v,u,t,s,r,q,p,o,n,m=this,l=null
 switch(m.e){case 0:x=C.ao(l,m.aeU(42),l,l,l,12,8,l)
 w=C.ao(l,m.aeU(30),l,l,8,l,48,l)
@@ -633,10 +633,10 @@ n=m.x
 if(n!=null&&n.length!==0)D.d.u(o,C.a([D.Y,C.c(n,l,l,l,l,l,l,C.o(l,l,C.a5(235,D.c.m()>>>16&255,D.c.m()>>>8&255,D.c.m()&255),l,l,l,l,l,l,l,l,13,l,l,D.a7,l,1.35,!0,l,l,l,l,l,l,l,l),D.K,l,l)],t))
 D.d.u(s,C.a([D.bI,C.r(l,C.x(o,D.m,l,D.e,D.j,0,D.p),D.f,l,l,new C.q(l,l,q,r,p,A.cdp,D.o),l,l,l,l,D.HF,l,l,1/0)],t))}s.push(D.bI)
 s.push(m.b_n("Calculate Love Match",m.gbJd()))
-return new C.an(D.a0,l,D.ac,D.f,C.a([x,w,C.r(l,C.x(s,D.m,l,D.e,D.j,0,D.p),D.f,l,l,new C.q(D.je,l,u,v,l,l,D.o),l,l,l,l,D.wY,l,l,1/0)],t),l)
-case 1:return m.ayy("Show me what's next","\ud83c\udf39",new B.e5o(m),"You just met \u2014 here is a romantic first-step idea.","What happens next?")
-case 2:return m.ayy("Get relationship tip","\ud83d\udc9e",new B.e5p(m),"Tap for a relationship tip \u2014 what to do after the first spark.","Keep the connection growing")
-case 3:return m.ayy("Generate date idea","\ud83c\udf19",new B.e5q(m),"Romantic date ideas when you are ready to plan something special.","Date inspiration")
+return new C.an(D.a0,l,D.ac,D.f,C.a([x,w,C.r(l,C.x(s,D.m,l,D.e,D.j,0,D.p),D.f,l,l,new C.q(D.je,l,u,v,l,l,D.o),l,l,l,l,D.wZ,l,l,1/0)],t),l)
+case 1:return m.ayy("Show me what's next","\ud83c\udf39",new B.e5K(m),"You just met \u2014 here is a romantic first-step idea.","What happens next?")
+case 2:return m.ayy("Get relationship tip","\ud83d\udc9e",new B.e5L(m),"Tap for a relationship tip \u2014 what to do after the first spark.","Keep the connection growing")
+case 3:return m.ayy("Generate date idea","\ud83c\udf19",new B.e5M(m),"Romantic date ideas when you are ready to plan something special.","Date inspiration")
 default:return D.bL}},
 ayy(d,e,f,g,h){var x,w,v,u,t=this,s=null,r=C.ao(s,t.aeU(36),s,s,s,16,12,s),q=C.ao(40,t.aeU(28),s,s,10,s,s,s),p=C.p(18),o=C.M(C.a5(89,D.aA.m()>>>16&255,D.aA.m()>>>8&255,D.aA.m()&255),D.r,1),n=C.a([new C.ad(0,D.I,C.a5(31,D.bG.m()>>>16&255,D.bG.m()>>>8&255,D.bG.m()&255),D.J,18)],y.V),m=y.p,l=C.a([C.p5(e,40),D.P,C.c(h,s,s,s,s,s,s,D.dj,D.K,s,s),D.ak,C.c(g,s,s,s,s,s,s,C.o(s,s,C.a5(140,D.c.m()>>>16&255,D.c.m()>>>8&255,D.c.m()&255),s,s,s,s,s,s,s,s,12,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),D.K,s,s),D.aO],m)
 if(t.y!=null&&t.e!==0){x=C.a([C.a5(38,D.aA.m()>>>16&255,D.aA.m()>>>8&255,D.aA.m()&255),C.a5(D.h.R(25.5),D.e3.m()>>>16&255,D.e3.m()>>>8&255,D.e3.m()&255)],y.O)
@@ -647,14 +647,14 @@ u.toString
 D.d.u(l,C.a([C.r(s,C.c(u,s,s,s,s,s,s,A.fV8,s,s,s),D.f,s,s,new C.q(s,s,v,w,s,new C.ab(D.a5,D.a9,D.x,x,s,s),D.o),s,s,s,s,D.bH,s,s,1/0),D.ay],m))}l.push(t.b_n(d,f))
 l.push(D.P)
 l.push(C.c("50 romantic ideas \xb7 saved on your device",s,s,s,s,s,s,C.o(s,s,C.a5(89,D.c.m()>>>16&255,D.c.m()>>>8&255,D.c.m()&255),s,s,s,s,s,s,s,s,10,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s))
-return new C.an(D.a0,s,D.ac,D.f,C.a([r,q,C.r(s,C.x(l,D.m,s,D.e,D.j,0,D.p),D.f,s,s,new C.q(D.je,s,o,p,n,s,D.o),s,s,s,s,D.wY,s,s,1/0)],m),s)},
+return new C.an(D.a0,s,D.ac,D.f,C.a([r,q,C.r(s,C.x(l,D.m,s,D.e,D.j,0,D.p),D.f,s,s,new C.q(D.je,s,o,p,n,s,D.o),s,s,s,s,D.wZ,s,s,1/0)],m),s)},
 aeU(d){var x=this.fx
 x===$&&C.d()
-return C.c9(x,new B.e5v(this,d),null)},
+return C.c9(x,new B.e5R(this,d),null)},
 b_n(d,e){var x=null,w=this.Q?0.96:1
-return C.xG(new C.a6(1/0,x,new C.bQ(new C.q(x,x,x,C.p(14),C.a([new C.ad(0,D.I,C.a5(115,D.aA.m()>>>16&255,D.aA.m()>>>8&255,D.aA.m()&255),D.cH,14)],y.V),A.ccC,D.o),D.bl,C.aI(!1,D.a4,!0,x,C.aM(!1,C.p(14),!0,new C.C(D.zb,C.B(C.a([A.aNG,D.aa,C.c(d,x,x,x,x,x,x,D.l6,x,x,x)],y.p),D.m,x,D.bb,D.j,0,x,x),x),x,!0,x,x,x,x,x,x,x,x,x,x,x,e,x,x,x,x,x,x,x),D.f,D.L,0,x,x,x,x,x,D.aj),x),x),D.b4,D.jX,w)},
+return C.xG(new C.a6(1/0,x,new C.bQ(new C.q(x,x,x,C.p(14),C.a([new C.ad(0,D.I,C.a5(115,D.aA.m()>>>16&255,D.aA.m()>>>8&255,D.aA.m()&255),D.cH,14)],y.V),A.ccC,D.o),D.bl,C.aI(!1,D.a4,!0,x,C.aM(!1,C.p(14),!0,new C.C(D.zc,C.B(C.a([A.aNG,D.aa,C.c(d,x,x,x,x,x,x,D.l6,x,x,x)],y.p),D.m,x,D.bb,D.j,0,x,x),x),x,!0,x,x,x,x,x,x,x,x,x,x,x,e,x,x,x,x,x,x,x),D.f,D.L,0,x,x,x,x,x,D.aj),x),x),D.b4,D.jX,w)},
 b0b(d,e,f){var x=null,w=C.o(x,x,C.a5(89,D.c.m()>>>16&255,D.c.m()>>>8&255,D.c.m()&255),x,x,x,x,x,x,x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x),v=C.p5(f,22)
-return C.aQ(x,D.M,!1,x,!0,D.t,x,C.aS(),d,x,x,x,x,x,2,C.bC(x,x,x,D.bH,x,x,x,x,!0,new C.b8(4,C.p(14),new C.az(C.a5(115,D.bG.m()>>>16&255,D.bG.m()>>>8&255,D.bG.m()&255),1.2,D.r,-1)),x,x,x,x,x,D.qu,!0,x,x,x,x,new C.b8(4,C.p(14),A.b95),x,x,x,x,x,x,x,x,w,e,x,x,x,x,x,x,x,x,x,!0,!0,!1,x,new C.C(A.bGx,new C.bJ(D.A,1,x,v,x),x),x,D.qn,x,x,x,x,x,x,x,x,x,x),D.y,!0,x,!0,x,!1,x,D.am,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,new B.e5x(this),x,x,x,!1,x,x,!1,x,!0,x,D.ag,x,x,x,x,x,x,x,x,x,x,x,D.WZ,!0,D.a8,x,D.l5,x,x,x,x)},
+return C.aQ(x,D.M,!1,x,!0,D.t,x,C.aS(),d,x,x,x,x,x,2,C.bC(x,x,x,D.bH,x,x,x,x,!0,new C.b8(4,C.p(14),new C.az(C.a5(115,D.bG.m()>>>16&255,D.bG.m()>>>8&255,D.bG.m()&255),1.2,D.r,-1)),x,x,x,x,x,D.qu,!0,x,x,x,x,new C.b8(4,C.p(14),A.b95),x,x,x,x,x,x,x,x,w,e,x,x,x,x,x,x,x,x,x,!0,!0,!1,x,new C.C(A.bGx,new C.bJ(D.A,1,x,v,x),x),x,D.qn,x,x,x,x,x,x,x,x,x,x),D.y,!0,x,!0,x,!1,x,D.am,x,x,x,x,x,x,x,x,x,1,x,x,!1,"\u2022",x,new B.e5T(this),x,x,x,!1,x,x,!1,x,!0,x,D.ag,x,x,x,x,x,x,x,x,x,x,x,D.WZ,!0,D.a8,x,D.l5,x,x,x,x)},
 Lb(){var x=0,w=C.j(y.H),v,u=this,t,s,r,q,p,o
 var $async$Lb=C.e(function(d,e){if(d===1)return C.f(e,w)
 for(;;)switch(x){case 0:x=!u.ax?3:4
@@ -665,7 +665,7 @@ x=t!=null?5:7
 break
 case 5:s.toString
 x=8
-return C.b(B.h49(s,t),$async$Lb)
+return C.b(B.h4u(s,t),$async$Lb)
 case 8:x=6
 break
 case 7:s.L(y.q).f.T(A.fDl)
@@ -680,17 +680,17 @@ break}p=B
 o=q
 x=10
 return C.b(B.a9f(300),$async$Lb)
-case 10:u.l(new p.e5F(u,o,e))
-C.bO(D.z7,new B.e5G(u),y.H)
+case 10:u.l(new p.e60(u,o,e))
+C.bO(D.z8,new B.e61(u),y.H)
 t=u.c
 t.toString
 x=11
-return C.b(B.h49(t,q.c),$async$Lb)
+return C.b(B.h4u(t,q.c),$async$Lb)
 case 11:case 1:return C.h(v,w)}})
 return C.i($async$Lb,w)},
 aCi(){var x=0,w=C.j(y.H),v=this
 var $async$aCi=C.e(function(d,e){if(d===1)return C.f(e,w)
-for(;;)switch(x){case 0:v.l(new B.e5K(v))
+for(;;)switch(x){case 0:v.l(new B.e65(v))
 return C.h(null,w)}})
 return C.i($async$aCi,w)},
 a_y(){var x=0,w=C.j(y.H),v,u=this,t
@@ -698,7 +698,7 @@ var $async$a_y=C.e(function(d,e){if(d===1)return C.f(e,w)
 for(;;)switch(x){case 0:if(u.cx<=0){u.c.L(y.q).f.T(A.fFt)
 x=1
 break}x=3
-return C.b(B.asc(1000),$async$a_y)
+return C.b(B.ase(1000),$async$a_y)
 case 3:t=e
 x=t==null?4:5
 break
@@ -708,12 +708,12 @@ case 6:x=8
 return C.b(u.z0(),$async$a_y)
 case 8:case 7:x=1
 break
-case 5:u.l(new B.e5z(u,t))
-C.bO(D.z7,new B.e5A(u),y.H)
+case 5:u.l(new B.e5V(u,t))
+C.bO(D.z8,new B.e5W(u),y.H)
 case 1:return C.h(v,w)}})
 return C.i($async$a_y,w)},
-G8(){var x=0,w=C.j(y.H),v,u=this,t,s,r,q,p,o
-var $async$G8=C.e(function(d,e){if(d===1)return C.f(e,w)
+Gb(){var x=0,w=C.j(y.H),v,u=this,t,s,r,q,p,o
+var $async$Gb=C.e(function(d,e){if(d===1)return C.f(e,w)
 for(;;)switch(x){case 0:x=u.fr&&u.dy!=null&&u.dx<=0?3:4
 break
 case 3:t=u.c
@@ -721,35 +721,35 @@ t.toString
 s=u.dy
 s.toString
 x=5
-return C.b(B.h4I(t,s),$async$G8)
+return C.b(B.h52(t,s),$async$Gb)
 case 5:x=1
 break
 case 4:if(u.dx<=0){u.c.L(y.q).f.T(A.fFr)
 x=1
 break}x=6
-return C.b(B.X5(120),$async$G8)
+return C.b(B.X5(120),$async$Gb)
 case 6:r=e
 x=r==null?7:8
 break
 case 7:x=u.c!=null?9:10
 break
 case 9:x=11
-return C.b(u.z0(),$async$G8)
+return C.b(u.z0(),$async$Gb)
 case 11:case 10:x=1
 break
 case 8:q=A.cGm[D.n.F(r.a,120)]
 p=B
 o=q
 x=12
-return C.b(B.a9g(120),$async$G8)
-case 12:u.l(new p.e5I(u,o,e))
-C.bO(D.z7,new B.e5J(u),y.H)
+return C.b(B.a9g(120),$async$Gb)
+case 12:u.l(new p.e63(u,o,e))
+C.bO(D.z8,new B.e64(u),y.H)
 t=u.c
 t.toString
 x=13
-return C.b(B.h4I(t,q),$async$G8)
+return C.b(B.h52(t,q),$async$Gb)
 case 13:case 1:return C.h(v,w)}})
-return C.i($async$G8,w)},
+return C.i($async$Gb,w)},
 bMc(){var x,w,v,u,t,s,r,q,p,o,n=this,m=null,l=n.at/300,k=n.fy
 k===$&&C.d()
 x=C.ao(m,n.aeT("\ud83d\udcaa",38,k),m,m,m,14,10,m)
@@ -759,7 +759,7 @@ u=C.M(C.a5(102,D.av.m()>>>16&255,D.av.m()>>>8&255,D.av.m()&255),D.r,1)
 t=C.a([new C.ad(0,D.I,C.a5(38,D.av.m()>>>16&255,D.av.m()>>>8&255,D.av.m()&255),D.J,18)],y.V)
 s=l===0?m:l
 r=y.p
-k=C.a([new C.a6(120,120,C.of(C.a5(38,D.av.m()>>>16&255,D.av.m()>>>8&255,D.av.m()&255),D.av,m,m,m,m,m,8,s,m),m),C.c9(k,new B.e5k(n),m)],r)
+k=C.a([new C.a6(120,120,C.og(C.a5(38,D.av.m()>>>16&255,D.av.m()>>>8&255,D.av.m()&255),D.av,m,m,m,m,m,8,s,m),m),C.c9(k,new B.e5G(n),m)],r)
 s=n.ax?"One powerful quote per day \u2014 keep building your confidence circle.":"Today's boost unlocked \u2014 come back tomorrow for the next."
 s=C.a([new C.a6(120,120,new C.an(D.A,m,D.ac,D.t,k,m),m),D.Y,A.h51,D.ak,C.c(s,m,m,m,m,m,m,C.o(m,m,C.a5(140,D.c.m()>>>16&255,D.c.m()>>>8&255,D.c.m()&255),m,m,m,m,m,m,m,m,12,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),D.K,m,m),D.aO],r)
 if(n.ch!=null){k=C.a([C.a5(51,D.av.m()>>>16&255,D.av.m()>>>8&255,D.av.m()&255),C.a5(31,D.df.m()>>>16&255,D.df.m()>>>8&255,D.df.m()&255)],y.O)
@@ -770,14 +770,14 @@ o.toString
 s.push(C.r(m,C.c(o,m,m,m,m,m,m,A.aYm,m,m,m),D.f,m,m,new C.q(m,m,p,q,m,new C.ab(D.a5,D.a9,D.x,k,m,m),D.o),m,m,m,m,D.bH,m,m,1/0))}s.push(D.ay)
 k=n.ax?"Reveal Today's Boost":"View Today's Boost Again"
 s.push(n.aae(A.aCU,D.av,k,n.gcvD()))
-return new C.an(D.a0,m,D.ac,D.f,C.a([x,w,C.r(m,C.x(s,D.m,m,D.e,D.j,0,D.p),D.f,m,m,new C.q(D.je,m,u,v,t,m,D.o),m,m,m,m,D.wY,m,m,1/0)],r),m)},
+return new C.an(D.a0,m,D.ac,D.f,C.a([x,w,C.r(m,C.x(s,D.m,m,D.e,D.j,0,D.p),D.f,m,m,new C.q(D.je,m,u,v,t,m,D.o),m,m,m,m,D.wZ,m,m,1/0)],r),m)},
 bV2(){var x,w,v,u,t,s,r,q,p=this,o=null,n=p.dy,m=p.fy
 m===$&&C.d()
 x=C.ao(o,p.aeT("\ud83d\udd2e",36,m),o,o,o,10,6,o)
 w=C.p(18)
 v=C.M(C.a5(89,D.bY.m()>>>16&255,D.bY.m()>>>8&255,D.bY.m()&255),D.r,1)
 u=C.a([new C.ad(0,D.I,C.a5(31,D.bY.m()>>>16&255,D.bY.m()>>>8&255,D.bY.m()&255),D.J,18)],y.V)
-m=C.c9(m,new B.e5l(p),o)
+m=C.c9(m,new B.e5H(p),o)
 t=p.dx>0?"Your daily fortune is ready":"Come back tomorrow for a new fortune"
 s=y.p
 t=C.a([m,D.ad,A.h88,D.at,C.c(t,o,o,o,o,o,o,C.o(o,o,D.bY,o,o,o,o,o,o,o,o,12,o,o,D.Q,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),D.ay],s)
@@ -788,14 +788,14 @@ t.push(C.r(o,C.x(C.a([C.c(n.d,o,o,o,o,o,o,C.o(o,o,D.bY,o,o,o,o,o,o,o,o,12,o,o,D.
 t.push(D.ay)
 m=p.fr?"View Today's Fortune Again":"Reveal My Fortune"
 t.push(p.aae(A.dnW,D.bY,m,p.gcvE()))
-return new C.an(D.a0,o,D.ac,D.f,C.a([x,C.r(o,C.x(t,D.m,o,D.e,D.j,0,D.p),D.f,o,o,new C.q(D.je,o,v,w,u,o,D.o),o,o,o,o,D.wY,o,o,1/0)],s),o)},
-aeT(d,e,f){return C.c9(f,new B.e5u(f,d,e),null)},
+return new C.an(D.a0,o,D.ac,D.f,C.a([x,C.r(o,C.x(t,D.m,o,D.e,D.j,0,D.p),D.f,o,o,new C.q(D.je,o,v,w,u,o,D.o),o,o,o,o,D.wZ,o,o,1/0)],s),o)},
+aeT(d,e,f){return C.c9(f,new B.e5Q(f,d,e),null)},
 aae(d,e,f,g){var x=null,w=this.Q?0.96:1
-return C.xG(new C.a6(1/0,x,new C.bQ(new C.q(x,x,x,C.p(14),C.a([new C.ad(0,D.I,C.a5(115,e.m()>>>16&255,e.m()>>>8&255,e.m()&255),D.cH,14)],y.V),new C.ab(D.a5,D.a9,D.x,d,x,x),D.o),D.bl,C.aI(!1,D.a4,!0,x,C.aM(!1,C.p(14),!0,new C.C(D.zb,C.B(C.a([A.aNG,D.aa,C.c(f,x,x,x,x,x,x,D.l6,x,x,x)],y.p),D.m,x,D.bb,D.j,0,x,x),x),x,!0,x,x,x,x,x,x,x,x,x,x,x,g,x,x,x,x,x,x,x),D.f,D.L,0,x,x,x,x,x,D.aj),x),x),D.b4,D.jX,w)}}
+return C.xG(new C.a6(1/0,x,new C.bQ(new C.q(x,x,x,C.p(14),C.a([new C.ad(0,D.I,C.a5(115,e.m()>>>16&255,e.m()>>>8&255,e.m()&255),D.cH,14)],y.V),new C.ab(D.a5,D.a9,D.x,d,x,x),D.o),D.bl,C.aI(!1,D.a4,!0,x,C.aM(!1,C.p(14),!0,new C.C(D.zc,C.B(C.a([A.aNG,D.aa,C.c(f,x,x,x,x,x,x,D.l6,x,x,x)],y.p),D.m,x,D.bb,D.j,0,x,x),x),x,!0,x,x,x,x,x,x,x,x,x,x,x,g,x,x,x,x,x,x,x),D.f,D.L,0,x,x,x,x,x,D.aj),x),x),D.b4,D.jX,w)}}
 B.a_K.prototype={}
-B.a2L.prototype={}
-B.aOo.prototype={
-aY(){this.ba()
+B.a2K.prototype={}
+B.aOr.prototype={
+aZ(){this.ba()
 this.b9()
 this.dZ()},
 t(){var x=this,w=x.bh$
@@ -803,11 +803,11 @@ if(w!=null)w.a9(0,x.gdX())
 x.bh$=null
 x.a4()}}
 B.a_P.prototype={
-S(){return new B.beH(null,null)}}
-B.beH.prototype={
+S(){return new B.beP(null,null)}}
+B.beP.prototype={
 a1(){var x,w=this
 w.a3()
-x=C.bs(null,D.hN,null,1,null,w)
+x=C.bt(null,D.hN,null,1,null,w)
 x.cB(0)
 w.d!==$&&C.aW()
 w.d=x},
@@ -817,17 +817,17 @@ x.t()
 this.bys()},
 C(d){var x=null,w=D.w.j(0.78),v=this.a.d,u=this.d
 u===$&&C.d()
-return C.aI(!1,D.a4,!0,x,C.ax(x,C.c9(u,new B.d9F(this),x),D.y,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,v,x,x,x,x,x,x,!1,D.a3),D.f,w,0,x,x,x,x,x,D.aj)}}
+return C.aI(!1,D.a4,!0,x,C.ay(x,C.c9(u,new B.da0(this),x),D.y,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,v,x,x,x,x,x,x,!1,D.a3),D.f,w,0,x,x,x,x,x,D.aj)}}
 B.a0t.prototype={
-S(){return new B.biu(null,null)}}
-B.biu.prototype={
+S(){return new B.biC(null,null)}}
+B.biC.prototype={
 a1(){var x,w=this,v=null
 w.a3()
-x=C.bs(v,D.qS,v,1,v,w)
+x=C.bt(v,D.qS,v,1,v,w)
 x.cB(0)
 w.d!==$&&C.aW()
 w.d=x
-x=C.bs(v,D.oB,v,1,v,w)
+x=C.bt(v,D.oB,v,1,v,w)
 x.dB(0)
 w.e!==$&&C.aW()
 w.e=x},
@@ -858,17 +858,17 @@ C(d){var x,w=this,v=null,u=w.bGz(),t=D.w.j(0.82),s=w.a.d,r=w.d
 r===$&&C.d()
 x=w.e
 x===$&&C.d()
-return C.aI(!1,D.a4,!0,v,C.ax(v,C.c9(new C.hS(C.a([r,x],y.U)),new B.dmi(w,u),v),D.y,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,s,v,v,v,v,v,v,!1,D.a3),D.f,t,0,v,v,v,v,v,D.aj)}}
-B.aMU.prototype={
+return C.aI(!1,D.a4,!0,v,C.ay(v,C.c9(new C.hS(C.a([r,x],y.U)),new B.dmE(w,u),v),D.y,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,s,v,v,v,v,v,v,!1,D.a3),D.f,t,0,v,v,v,v,v,D.aj)}}
+B.aMX.prototype={
 t(){var x=this,w=x.ab$
 if(w!=null)w.a9(0,x.gbE())
 x.ab$=null
 x.a4()},
-aY(){this.ba()
+aZ(){this.ba()
 this.b9()
 this.bF()}}
-B.aNm.prototype={
-aY(){this.ba()
+B.aNp.prototype={
+aZ(){this.ba()
 this.b9()
 this.dZ()},
 t(){var x=this,w=x.bh$
@@ -876,62 +876,62 @@ if(w!=null)w.a9(0,x.gdX())
 x.bh$=null
 x.a4()}}
 B.a0W.prototype={
-S(){return new B.blb(null,null)},
+S(){return new B.blj(null,null)},
 rE(){return this.e.$0()}}
-B.blb.prototype={
+B.blj.prototype={
 a1(){var x,w=this
 w.a3()
-x=C.bs(null,D.hN,null,1,null,w)
+x=C.bt(null,D.hN,null,1,null,w)
 x.cB(0)
 w.d!==$&&C.aW()
 w.d=x
-C.bO(D.te,new B.dur(w),y.H)},
+C.bO(D.te,new B.duN(w),y.H)},
 t(){var x=this.d
 x===$&&C.d()
 x.t()
 this.bzj()},
 C(d){var x=null,w=D.w.j(0.72),v=this.d
 v===$&&C.d()
-return C.aI(!1,D.a4,!0,x,C.c9(v,new B.duq(this),x),D.f,w,0,x,x,x,x,x,D.aj)}}
+return C.aI(!1,D.a4,!0,x,C.c9(v,new B.duM(this),x),D.f,w,0,x,x,x,x,x,D.aj)}}
 B.a0V.prototype={
-S(){return new B.bla(null,null)},
+S(){return new B.bli(null,null)},
 rE(){return this.r.$0()}}
-B.bla.prototype={
+B.bli.prototype={
 a1(){var x,w=this
 w.a3()
-x=C.bs(null,D.an9,null,1,null,w)
+x=C.bt(null,D.an9,null,1,null,w)
 x.cB(0)
 w.d!==$&&C.aW()
 w.d=x
-C.bO(A.an7,new B.dup(w),y.H)},
+C.bO(A.an7,new B.duL(w),y.H)},
 t(){var x=this.d
 x===$&&C.d()
 x.t()
 this.bzi()},
 C(d){var x=null,w=C.aH(d,D.c3,y.w).w,v=this.d
 v===$&&C.d()
-return new C.du(!0,C.aI(!1,D.a4,!0,x,C.c9(v,new B.duo(this,w.a.a*0.88),x),D.f,D.L,0,x,x,x,x,x,D.aj),x)}}
-B.aNI.prototype={
+return new C.du(!0,C.aI(!1,D.a4,!0,x,C.c9(v,new B.duK(this,w.a.a*0.88),x),D.f,D.L,0,x,x,x,x,x,D.aj),x)}}
+B.aNL.prototype={
 t(){var x=this,w=x.ab$
 if(w!=null)w.a9(0,x.gbE())
 x.ab$=null
 x.a4()},
-aY(){this.ba()
+aZ(){this.ba()
 this.b9()
 this.bF()}}
-B.aNJ.prototype={
+B.aNM.prototype={
 t(){var x=this,w=x.ab$
 if(w!=null)w.a9(0,x.gbE())
 x.ab$=null
 x.a4()},
-aY(){this.ba()
+aZ(){this.ba()
 this.b9()
 this.bF()}}
-var z=a.updateTypes(["ay<~>()","a1o(a_)","~()","a_P(a_)","a0t(a_)","a0W(a_)","a0V(a_)"])
-B.h4M.prototype={
+var z=a.updateTypes(["ax<~>()","a1o(a_)","~()","a_P(a_)","a0t(a_)","a0W(a_)","a0V(a_)"])
+B.h56.prototype={
 $1(d){return new B.a1o(this.a,null)},
 $S:z+1}
-B.e5n.prototype={
+B.e5J.prototype={
 $0(){var x=this,w=x.a,v=x.b.a,u=v[1]
 w.as=u
 w.at=v[2]
@@ -944,42 +944,42 @@ w.cx=v.b
 w.cy=!1
 w.dx=x.d.b},
 $S:0}
-B.e5m.prototype={
+B.e5I.prototype={
 $0(){var x=this.a,w=this.b
 x.d=w.a
 x.e=w.b},
 $S:0}
-B.e5f.prototype={
+B.e5B.prototype={
 $0(){var x=this.a
 x.w=this.b
 x.x=this.c
 x.Q=!0},
 $S:0}
-B.e5g.prototype={
+B.e5C.prototype={
 $0(){var x=this.a
-if(x.c!=null)x.l(new B.e5e(x))},
+if(x.c!=null)x.l(new B.e5A(x))},
 $S:11}
-B.e5e.prototype={
+B.e5A.prototype={
 $0(){return this.a.Q=!1},
 $S:0}
-B.e5C.prototype={
+B.e5Y.prototype={
 $0(){var x,w=this.a,v=w.z=w.id.aL(50)
 w.Q=!0
 x=this.b
 if(x===1)w.y=A.cFZ[D.n.F(v,50)]
 else if(x===2)w.y=A.dsr[D.n.F(v,51)]
-else if(x===3)w.y=A.diN[D.n.F(v,50)]
+else if(x===3)w.y=A.diM[D.n.F(v,50)]
 else w.y=null},
 $S:0}
-B.e5D.prototype={
+B.e5Z.prototype={
 $0(){var x=this.a
-if(x.c!=null)x.l(new B.e5B(x))},
+if(x.c!=null)x.l(new B.e5X(x))},
 $S:11}
-B.e5B.prototype={
+B.e5X.prototype={
 $0(){return this.a.Q=!1},
 $S:0}
-B.e5M.prototype={
-$4(d,a0,a1,a2){var x,w,v,u,t,s,r,q=null,p=C.aH(d,q,y.w).w,o=C.G1(E.Te,!1,"\ud83c\udfae",!1,q,new B.e5L(d),q,a2,a0,"Entertainment Hub \xb7 live","Play Zone",q),n=this.a,m=C.k8(n.bJT(),E.Te,q,a2,D.ct,0.1,a0,a1),l=A.aD5[n.d],k=l.c,j=C.a5(15,k.m()>>>16&255,k.m()>>>8&255,k.m()&255),i=C.p(12),h=C.M(C.a5(140,k.m()>>>16&255,k.m()>>>8&255,k.m()&255),D.r,1.2),g=C.p5(l.b,20),f=n.d===0?"Your Love Journey":l.a+" Zone",e=y.p
+B.e67.prototype={
+$4(d,a0,a1,a2){var x,w,v,u,t,s,r,q=null,p=C.aH(d,q,y.w).w,o=C.G1(E.Te,!1,"\ud83c\udfae",!1,q,new B.e66(d),q,a2,a0,"Entertainment Hub \xb7 live","Play Zone",q),n=this.a,m=C.k8(n.bJT(),E.Te,q,a2,D.ct,0.1,a0,a1),l=A.aD5[n.d],k=l.c,j=C.a5(15,k.m()>>>16&255,k.m()>>>8&255,k.m()&255),i=C.p(12),h=C.M(C.a5(140,k.m()>>>16&255,k.m()>>>8&255,k.m()&255),D.r,1.2),g=C.p5(l.b,20),f=n.d===0?"Your Love Journey":l.a+" Zone",e=y.p
 i=C.a([m,D.ay,C.k8(C.r(q,C.B(C.a([g,D.aa,C.c(f,q,q,q,q,q,q,C.o(q,q,k,q,q,q,q,q,q,q,q,14,q,q,D.F,q,q,!0,q,q,q,q,q,q,q,q),q,q,q)],e),D.m,q,D.bb,D.j,0,q,q),D.f,q,q,new C.q(j,q,h,i,q,q,D.o),q,q,q,q,D.jx,q,q,1/0),A.dCN,q,a2,D.bg,0.24,a0,a1),D.ad],e)
 m=n.d
 if(m===0)D.d.u(i,C.a([n.c6k(),D.aO,n.c6i()],e))
@@ -987,7 +987,7 @@ else if(m===1)i.push(n.bMc())
 else if(m===2){x=A.dxx[D.n.F(n.CW,1000)]
 m=x.a
 k=m[0]
-m=D.a.aX(m,1)
+m=D.a.aY(m,1)
 j=n.go
 j===$&&C.d()
 j=C.ao(q,n.aeT("\ud83e\udde0",40,j),q,q,q,12,8,q)
@@ -1003,21 +1003,21 @@ t=C.c(""+n.cx+" of 15 riddles left today",q,q,q,q,q,q,C.o(q,q,D.b2,q,q,q,q,q,q,q
 w=C.p(14)
 m=C.M(C.a5(89,D.b2.m()>>>16&255,D.b2.m()>>>8&255,D.b2.m()&255),D.r,1)
 k=C.a([A.h7N,D.P,C.c(x.b,q,q,q,q,q,q,A.aYm,q,q,q)],e)
-if(n.cy){s=C.a([C.a5(64,D.b2.m()>>>16&255,D.b2.m()>>>8&255,D.b2.m()&255),C.a5(38,D.ic.m()>>>16&255,D.ic.m()>>>8&255,D.ic.m()&255)],y.O)
+if(n.cy){s=C.a([C.a5(64,D.b2.m()>>>16&255,D.b2.m()>>>8&255,D.b2.m()&255),C.a5(38,D.id.m()>>>16&255,D.id.m()>>>8&255,D.id.m()&255)],y.O)
 r=C.p(12)
 u=C.M(C.a5(u,D.b2.m()>>>16&255,D.b2.m()>>>8&255,D.b2.m()&255),D.r,1)
 D.d.u(k,C.a([D.ay,C.r(q,C.x(C.a([A.h3L,D.ak,C.c(x.c,q,q,q,q,q,q,D.oc,q,q,q)],e),D.B,q,D.e,D.j,0,D.p),D.f,q,q,new C.q(q,q,u,r,q,new C.ab(D.a5,D.a9,D.x,s,q,q),D.o),q,q,q,q,D.bg,q,q,1/0)],e))}m=C.a([v,D.ad,A.hgP,D.at,t,D.ay,C.r(q,C.x(k,D.B,q,D.e,D.j,0,D.p),D.f,q,q,new C.q(D.qu,q,m,w,q,q,D.o),q,q,q,q,D.bR,q,q,1/0),D.ay],e)
 if(!n.cy)m.push(n.aae(D.a5X,D.b2,"Reveal Answer",n.gcvF()))
 else m.push(n.aae(D.a5X,D.b2,"Next Riddle \u2192",n.gc8T()))
-i.push(new C.an(D.a0,q,D.ac,D.f,C.a([j,C.r(q,C.x(m,D.m,q,D.e,D.j,0,D.p),D.f,q,q,new C.q(D.je,q,g,h,f,q,D.o),q,q,q,q,D.wY,q,q,1/0)],e),q))}else i.push(n.bV2())
-return C.b4V(22,C.x(C.a([o,new C.d_(1,D.c8,C.cf(C.x(i,D.m,q,D.e,D.j,0,D.p),D.t,q,D.y,q,q,D.ao8,q,q,D.ah),q)],e),D.m,q,D.e,D.O,0,D.p),E.Te,!1,p.a.b*0.88,a2,a0,a1,this.b)},
+i.push(new C.an(D.a0,q,D.ac,D.f,C.a([j,C.r(q,C.x(m,D.m,q,D.e,D.j,0,D.p),D.f,q,q,new C.q(D.je,q,g,h,f,q,D.o),q,q,q,q,D.wZ,q,q,1/0)],e),q))}else i.push(n.bV2())
+return C.b50(22,C.x(C.a([o,new C.d0(1,D.c8,C.cf(C.x(i,D.m,q,D.e,D.j,0,D.p),D.t,q,D.y,q,q,D.ao8,q,q,D.ah),q)],e),D.m,q,D.e,D.O,0,D.p),E.Te,!1,p.a.b*0.88,a2,a0,a1,this.b)},
 $C:"$4",
 $R:4,
-$S:339}
-B.e5L.prototype={
+$S:322}
+B.e66.prototype={
 $0(){return C.a8(this.a,!1).eb()},
 $S:0}
-B.e5j.prototype={
+B.e5F.prototype={
 $1(d){var x,w,v,u,t=null,s=A.aD5[d],r=this.a,q=r.d===d,p=d===0?0:4,o=d===3?0:4,n=q?D.je:D.L,m=C.p(14),l=C.M(q?C.a5(56,D.c.m()>>>16&255,D.c.m()>>>8&255,D.c.m()&255):C.a5(15,D.c.m()>>>16&255,D.c.m()>>>8&255,D.c.m()&255),D.r,1)
 if(q){x=s.c
 x=new C.ab(D.a5,D.a9,D.x,C.a([x,x.j(0.65)],y.O),t,t)}else x=t
@@ -1025,49 +1025,49 @@ w=q?t:s.c.j(0.15)
 v=C.p(10)
 u=C.M(q?D.bV:D.bB,D.r,1)
 x=C.r(t,C.at(C.p5(s.b,20),t,t,t),D.f,t,t,new C.q(w,t,u,v,t,x,D.o),t,36,t,t,t,t,t,36)
-return C.E(new C.C(new C.R(p,0,o,0),C.ax(t,C.db(t,C.x(C.a([x,D.at,C.c(s.a,t,t,t,t,t,t,C.o(t,t,q?D.c:D.aF,t,t,t,t,t,t,t,t,9,t,t,D.Q,t,t,!0,t,t,t,t,t,t,t,t),D.K,t,t)],y.p),D.m,t,D.e,D.j,0,D.p),t,t,D.b4,new C.q(n,t,l,m,t,t,D.o),D.a4,t,t,t,t,D.hv,t,t,t),D.y,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,new B.e5i(r,d),t,t,t,t,t,t,!1,D.a3),t),1)},
-$S:278}
-B.e5i.prototype={
+return C.E(new C.C(new C.R(p,0,o,0),C.ay(t,C.db(t,C.x(C.a([x,D.at,C.c(s.a,t,t,t,t,t,t,C.o(t,t,q?D.c:D.aF,t,t,t,t,t,t,t,t,9,t,t,D.Q,t,t,!0,t,t,t,t,t,t,t,t),D.K,t,t)],y.p),D.m,t,D.e,D.j,0,D.p),t,t,D.b4,new C.q(n,t,l,m,t,t,D.o),D.a4,t,t,t,t,D.hv,t,t,t),D.y,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,new B.e5E(r,d),t,t,t,t,t,t,!1,D.a3),t),1)},
+$S:268}
+B.e5E.prototype={
 $0(){var x=this.a,w=this.b
-x.l(new B.e5h(x,w))
-B.asa(w)
+x.l(new B.e5D(x,w))
+B.asc(w)
 x.z0()},
 $S:0}
-B.e5h.prototype={
+B.e5D.prototype={
 $0(){var x=this.a
 x.d=this.b
 x.y=x.x=x.w=null
 x.fr=x.cy=!1},
 $S:0}
-B.e5t.prototype={
+B.e5P.prototype={
 $1(d){var x=null,w=A.cew[d],v=this.a,u=v.e===d,t=d===0?0:3,s=d===3?0:3,r=u?1.04:1,q=u?A.cbr:x,p=u?x:C.a5(153,D.je.m()>>>16&255,D.je.m()>>>8&255,D.je.m()&255),o=C.p(12),n=C.M(u?C.a5(140,D.cc.m()>>>16&255,D.cc.m()>>>8&255,D.cc.m()&255):C.a5(15,D.c.m()>>>16&255,D.c.m()>>>8&255,D.c.m()&255),D.r,1),m=u?C.a([new C.ad(0,D.I,C.a5(102,D.aA.m()>>>16&255,D.aA.m()>>>8&255,D.aA.m()&255),D.cZ,10)],y.V):x,l=C.p5(w.b,20)
-return C.E(new C.C(new C.R(t,0,s,0),C.ax(x,C.xG(C.db(x,C.x(C.a([l,C.c(w.a,x,x,x,x,x,x,C.o(x,x,u?D.c:D.aF,x,x,x,x,x,x,x,x,10,x,x,D.F,x,x,!0,x,x,x,x,x,x,x,x),x,x,x)],y.p),D.m,x,D.e,D.j,0,D.p),x,x,D.b4,new C.q(p,x,n,o,m,q,D.o),D.a4,x,x,x,x,D.wU,x,x,x),D.b4,D.eR,r),D.y,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,new B.e5s(v,d),x,x,x,x,x,x,!1,D.a3),x),1)},
-$S:278}
-B.e5s.prototype={
+return C.E(new C.C(new C.R(t,0,s,0),C.ay(x,C.xG(C.db(x,C.x(C.a([l,C.c(w.a,x,x,x,x,x,x,C.o(x,x,u?D.c:D.aF,x,x,x,x,x,x,x,x,10,x,x,D.F,x,x,!0,x,x,x,x,x,x,x,x),x,x,x)],y.p),D.m,x,D.e,D.j,0,D.p),x,x,D.b4,new C.q(p,x,n,o,m,q,D.o),D.a4,x,x,x,x,D.wV,x,x,x),D.b4,D.eR,r),D.y,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,new B.e5O(v,d),x,x,x,x,x,x,!1,D.a3),x),1)},
+$S:268}
+B.e5O.prototype={
 $0(){var x=this.a,w=this.b
-x.l(new B.e5r(x,w))
-B.b2v(w)},
+x.l(new B.e5N(x,w))
+B.b2B(w)},
 $S:0}
-B.e5r.prototype={
+B.e5N.prototype={
 $0(){var x=this.a
 x.e=this.b
 x.x=x.w=null},
 $S:0}
-B.e5o.prototype={
+B.e5K.prototype={
 $0(){return this.a.aBd(1)},
 $S:0}
-B.e5p.prototype={
+B.e5L.prototype={
 $0(){return this.a.aBd(2)},
 $S:0}
-B.e5q.prototype={
+B.e5M.prototype={
 $0(){return this.a.aBd(3)},
 $S:0}
-B.e5v.prototype={
+B.e5R.prototype={
 $2(d,e){var x,w,v=this.a.fx
 v===$&&C.d()
 v=v.x
 v===$&&C.d()
-x=C.dA()
+x=C.dB()
 w=x.a
 w.$flags&2&&C.aj(w)
 w[11]=0.002
@@ -1075,15 +1075,15 @@ x.fX(Math.sin(v*3.141592653589793*2)*0.35)
 x.kU(0.4)
 return C.fQ(D.A,C.p5("\ud83d\udc98",this.b*0.85),null,x,!0)},
 $S:48}
-B.e5x.prototype={
+B.e5T.prototype={
 $1(d){var x=this.a
-if(x.w!=null)x.l(new B.e5w(x))},
+if(x.w!=null)x.l(new B.e5S(x))},
 $S:2}
-B.e5w.prototype={
+B.e5S.prototype={
 $0(){var x=this.a
 x.x=x.w=null},
 $S:0}
-B.e5F.prototype={
+B.e60.prototype={
 $0(){var x,w=this.a
 w.ax=!1
 w.ch=w.ay=this.b.c
@@ -1092,63 +1092,63 @@ w.as=x[1]
 w.at=x[2]
 w.Q=!0},
 $S:0}
-B.e5G.prototype={
+B.e61.prototype={
 $0(){var x=this.a
-if(x.c!=null)x.l(new B.e5E(x))},
+if(x.c!=null)x.l(new B.e6_(x))},
 $S:11}
-B.e5E.prototype={
+B.e6_.prototype={
 $0(){return this.a.Q=!1},
 $S:0}
-B.e5K.prototype={
+B.e65.prototype={
 $0(){return this.a.cy=!0},
 $S:0}
-B.e5z.prototype={
+B.e5V.prototype={
 $0(){var x=this.a
 x.CW=this.b
 x.cx=D.n.D(x.cx-1,0,15)
 x.cy=!1
 x.Q=!0},
 $S:0}
-B.e5A.prototype={
+B.e5W.prototype={
 $0(){var x=this.a
-if(x.c!=null)x.l(new B.e5y(x))},
+if(x.c!=null)x.l(new B.e5U(x))},
 $S:11}
-B.e5y.prototype={
+B.e5U.prototype={
 $0(){return this.a.Q=!1},
 $S:0}
-B.e5I.prototype={
+B.e63.prototype={
 $0(){var x=this.a
 x.dy=this.b
 x.fr=!0
 x.dx=this.c.b
 x.Q=!0},
 $S:0}
-B.e5J.prototype={
+B.e64.prototype={
 $0(){var x=this.a
-if(x.c!=null)x.l(new B.e5H(x))},
+if(x.c!=null)x.l(new B.e62(x))},
 $S:11}
-B.e5H.prototype={
+B.e62.prototype={
 $0(){return this.a.Q=!1},
 $S:0}
-B.e5k.prototype={
+B.e5G.prototype={
 $2(d,e){var x,w,v=this.a.fy
 v===$&&C.d()
 v=v.x
 v===$&&C.d()
-x=C.dA()
+x=C.dB()
 w=x.a
 w.$flags&2&&C.aj(w)
 w[11]=0.003
 x.fX(Math.sin(v*3.141592653589793*2)*0.4)
 return C.fQ(D.A,A.ebZ,null,x,!0)},
 $S:48}
-B.e5l.prototype={
+B.e5H.prototype={
 $2(d,e){var x,w,v,u=null,t=this.a.fy
 t===$&&C.d()
 t=t.x
 t===$&&C.d()
 x=t*3.141592653589793*2
-t=C.dA()
+t=C.dB()
 w=t.a
 w.$flags&2&&C.aj(w)
 w[11]=0.004
@@ -1159,10 +1159,10 @@ v=D.h.R(127.5)
 w=C.a([w,D.bY,C.a5(v,D.fC.m()>>>16&255,D.fC.m()>>>8&255,D.fC.m()&255)],y.O)
 return C.fQ(D.A,C.r(u,A.bgd,D.f,u,u,new C.q(u,u,u,u,C.a([new C.ad(0,D.I,C.a5(v,D.bY.m()>>>16&255,D.bY.m()>>>8&255,D.bY.m()&255),D.J,20)],y.V),new C.c_(D.A,0.5,D.x,u,0,w,u,u),D.a6),u,96,u,u,u,u,u,96),u,t,!0)},
 $S:48}
-B.e5u.prototype={
+B.e5Q.prototype={
 $2(d,e){var x,w,v=this.a.x
 v===$&&C.d()
-x=C.dA()
+x=C.dB()
 w=x.a
 w.$flags&2&&C.aj(w)
 w[11]=0.002
@@ -1170,19 +1170,19 @@ x.fX(Math.sin(v*3.141592653589793*2)*0.35)
 x.kU(0.35)
 return C.fQ(D.A,C.p5(this.b,this.c*0.85),null,x,!0)},
 $S:48}
-B.h4b.prototype={
-$1(d){return new B.a_P(this.a,new B.h4a(this.b),null)},
+B.h4w.prototype={
+$1(d){return new B.a_P(this.a,new B.h4v(this.b),null)},
 $S:z+3}
-B.h4a.prototype={
-$0(){return J.m7(this.a.bk())},
+B.h4v.prototype={
+$0(){return J.ma(this.a.bk())},
 $S:0}
-B.h4K.prototype={
-$1(d){return new B.a0t(this.a,new B.h4J(this.b),null)},
+B.h54.prototype={
+$1(d){return new B.a0t(this.a,new B.h53(this.b),null)},
 $S:z+4}
-B.h4J.prototype={
-$0(){return J.m7(this.a.bk())},
+B.h53.prototype={
+$0(){return J.ma(this.a.bk())},
 $S:0}
-B.d9F.prototype={
+B.da0.prototype={
 $2(d,e){var x,w,v,u,t,s=null,r=this.a,q=r.d
 q===$&&C.d()
 x=q.x
@@ -1190,7 +1190,7 @@ x===$&&C.d()
 w=D.mG.aA(0,D.h.D(x,0,1))
 q=q.x
 q===$&&C.d()
-x=C.dA()
+x=C.dB()
 v=x.a
 v.$flags&2&&C.aj(v)
 v[11]=0.003
@@ -1201,8 +1201,8 @@ v=C.p(28)
 u=C.M(D.c.j(0.55),D.r,2)
 t=C.a([new C.ad(4,D.I,D.av.j(0.6),D.J,36)],y.V)
 return C.at(C.e0(D.A,C.fQ(D.A,C.r(s,C.x(C.a([A.ebV,D.P,A.hj5,D.ay,C.c(r.a.c,s,s,s,s,s,s,A.fJA,D.K,s,s),D.aO,C.c("Tap anywhere to close",s,s,s,s,s,s,C.o(s,s,D.c.j(0.7),s,s,s,s,s,s,s,s,11,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)],y.p),D.m,s,D.e,D.O,0,D.p),D.f,s,s,new C.q(s,s,u,v,t,A.cdf,D.o),s,s,s,s,A.bKr,s,s,q),s,x,!0),0.45+w*0.55,s,s),s,s,s)},
-$S:273}
-B.dmi.prototype={
+$S:252}
+B.dmE.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l=null,k=this.a,j=k.d
 j===$&&C.d()
 x=j.x
@@ -1223,7 +1223,7 @@ r=C.a([D.a_,t.j(0.35)],s)
 q=C.M(t.j(0.75),D.r,1.5)
 p=y.V
 o=C.a([new C.ad(2,D.I,t.j(0.45),D.J,30)],p)
-n=C.dA()
+n=C.dB()
 m=n.a
 m.$flags&2&&C.aj(m)
 m[11]=0.004
@@ -1234,25 +1234,25 @@ n=C.fQ(D.A,C.r(l,A.bgW,D.f,l,l,new C.q(l,l,l,l,C.a([new C.ad(0,D.I,t.j(0.6),D.J,
 t=C.c(k.a.c.d,l,l,l,l,l,l,C.o(l,l,t,l,l,l,l,l,l,l,l,14,l,l,D.u,l,l,!0,l,1.2,l,l,l,l,l,l),l,l,l)
 k=k.a.c
 return C.at(C.d2(C.e0(D.A,C.r(l,C.x(C.a([n,D.ad,t,D.Y,C.c(k.a,l,l,l,l,l,l,A.fLM,D.K,l,l),D.ay,C.c("Lucky: "+D.d.aJ(k.b," \xb7 "),l,l,l,l,l,l,C.o(l,l,D.c.j(0.75),l,l,l,l,l,l,l,l,12,l,l,D.Q,l,l,!0,l,l,l,l,l,l,l,l),l,l,l),D.Y,C.c("Tap to close",l,l,l,l,l,l,C.o(l,l,D.c.j(0.45),l,l,l,l,l,l,l,l,10,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)],y.p),D.m,l,D.e,D.O,0,D.p),D.f,l,l,new C.q(l,l,q,u,o,new C.ab(D.aC,D.aH,D.x,r,l,l),D.o),l,l,l,l,D.ap0,l,l,x),0.7+w*0.3,l,l),j),l,l,l)},
-$S:273}
-B.h61.prototype={
-$1(d){return new B.a0W(this.a,this.b,new B.h60(this.c),null)},
+$S:252}
+B.h6m.prototype={
+$1(d){return new B.a0W(this.a,this.b,new B.h6l(this.c),null)},
 $S:z+5}
-B.h60.prototype={
-$0(){return J.m7(this.a.bk())},
+B.h6l.prototype={
+$0(){return J.ma(this.a.bk())},
 $S:0}
-B.h5Z.prototype={
+B.h6j.prototype={
 $1(d){var x=this
-return new B.a0V(x.a,x.b,x.c,x.d,new B.h5Y(x.e),null)},
+return new B.a0V(x.a,x.b,x.c,x.d,new B.h6i(x.e),null)},
 $S:z+6}
-B.h5Y.prototype={
-$0(){return J.m7(this.a.bk())},
+B.h6i.prototype={
+$0(){return J.ma(this.a.bk())},
 $S:0}
-B.dur.prototype={
+B.duN.prototype={
 $0(){var x=this.a
 if(x.c!=null)x.a.rE()},
 $S:11}
-B.duq.prototype={
+B.duM.prototype={
 $2(d,e){var x,w,v,u,t,s,r=null,q=this.a,p=q.d
 p===$&&C.d()
 x=p.x
@@ -1261,7 +1261,7 @@ w=D.mG.aA(0,D.h.D(x,0,1))
 p=p.x
 p===$&&C.d()
 v=p*3.141592653589793*2
-p=C.dA()
+p=C.dB()
 x=p.a
 x.$flags&2&&C.aj(x)
 x[11]=0.003
@@ -1273,12 +1273,12 @@ t=C.M(D.c.j(0.55),D.r,2)
 s=C.a([new C.ad(4,D.I,D.bG.j(0.65),D.J,40),new C.ad(0,D.I,D.w.j(0.45),D.kC,24)],y.V)
 q=q.a
 return C.at(C.e0(D.A,C.fQ(D.A,C.r(r,C.x(C.a([A.aNH,D.P,C.c(""+q.c+"%",r,r,r,r,r,r,A.fJs,r,r,r),D.ak,A.haa,D.ad,C.c(q.d,r,r,r,r,r,r,C.o(r,r,D.c.j(0.92),r,r,r,r,r,r,r,r,14,r,r,D.a7,r,1.35,!0,r,r,r,r,r,r,r,r),D.K,r,r)],y.p),D.m,r,D.e,D.O,0,D.p),D.f,r,r,new C.q(r,r,t,u,s,A.ccB,D.o),r,r,r,r,D.bKb,r,r,x),r,p,!0),0.4+w*0.6,r,r),r,r,r)},
-$S:273}
-B.dup.prototype={
+$S:252}
+B.duL.prototype={
 $0(){var x=this.a
 if(x.c!=null)x.a.rE()},
 $S:11}
-B.duo.prototype={
+B.duK.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q=null,p=this.a,o=p.d
 o===$&&C.d()
 x=o.x
@@ -1293,46 +1293,46 @@ t=C.a([new C.ad(0,D.I,p.a.f.j(0.35),D.J,16)],y.V)
 s=p.a
 r=y.p
 return new C.bJ(D.A,q,q,C.e0(D.A,C.d2(C.r(q,C.B(C.a([C.p5(s.d,22),D.ar,C.E(C.x(C.a([C.c(s.c,q,q,q,q,q,q,C.o(q,q,s.f,q,q,q,q,q,q,q,q,12,q,q,D.F,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),D.ak,C.c(p.a.e,q,q,q,q,q,q,A.fM5,q,q,q)],r),D.B,q,D.e,D.O,0,D.p),1)],r),D.B,q,D.e,D.j,0,q,q),D.f,q,new C.b_(0,this.b,0,1/0),new C.q(q,q,u,x,t,new C.ab(D.aC,D.aH,D.x,v,q,q),D.o),q,q,q,D.mj,D.jz,q,q,q),o),0.85+w*0.15,q,q),q)},
-$S:1889};(function aliases(){var x=B.aOo.prototype
+$S:1889};(function aliases(){var x=B.aOr.prototype
 x.bzZ=x.t
-x=B.aMU.prototype
+x=B.aMX.prototype
 x.bys=x.t
-x=B.aNm.prototype
+x=B.aNp.prototype
 x.byW=x.t
-x=B.aNI.prototype
+x=B.aNL.prototype
 x.bzi=x.t
-x=B.aNJ.prototype
+x=B.aNM.prototype
 x.bzj=x.t})();(function installTearOffs(){var x=a._instance_0u
 var w
-x(w=B.aG4.prototype,"gbJd","aaU",2)
+x(w=B.aG7.prototype,"gbJd","aaU",2)
 x(w,"gcvD","Lb",0)
 x(w,"gcvF","aCi",0)
 x(w,"gc8T","a_y",0)
-x(w,"gcvE","G8",0)})();(function inheritance(){var x=a.mixinHard,w=a.inheritMany,v=a.inherit
-w(C.aF,[B.cW,B.a3,B.a_K,B.a2L])
-w(C.hi,[B.h4M,B.e5M,B.e5j,B.e5t,B.e5x,B.h4b,B.h4K,B.h61,B.h5Z])
+x(w,"gcvE","Gb",0)})();(function inheritance(){var x=a.mixinHard,w=a.inheritMany,v=a.inherit
+w(C.aF,[B.cW,B.a3,B.a_K,B.a2K])
+w(C.hi,[B.h56,B.e67,B.e5F,B.e5P,B.e5T,B.h4w,B.h54,B.h6m,B.h6j])
 w(C.ah,[B.a1o,B.a_P,B.a0t,B.a0W,B.a0V])
-w(C.ai,[B.aOo,B.aMU,B.aNm,B.aNJ,B.aNI])
-v(B.aG4,B.aOo)
-w(C.iJ,[B.e5n,B.e5m,B.e5f,B.e5g,B.e5e,B.e5C,B.e5D,B.e5B,B.e5L,B.e5i,B.e5h,B.e5s,B.e5r,B.e5o,B.e5p,B.e5q,B.e5w,B.e5F,B.e5G,B.e5E,B.e5K,B.e5z,B.e5A,B.e5y,B.e5I,B.e5J,B.e5H,B.h4a,B.h4J,B.h60,B.h5Y,B.dur,B.dup])
-w(C.jf,[B.e5v,B.e5k,B.e5l,B.e5u,B.d9F,B.dmi,B.duq,B.duo])
-v(B.beH,B.aMU)
-v(B.biu,B.aNm)
-v(B.blb,B.aNJ)
-v(B.bla,B.aNI)
-x(B.aOo,C.f3)
-x(B.aMU,C.cl)
-x(B.aNm,C.f3)
-x(B.aNI,C.cl)
-x(B.aNJ,C.cl)})()
-C.j9(b.typeUniverse,JSON.parse('{"a1o":{"ah":[],"w":[]},"aG4":{"ai":["a1o"]},"a_P":{"ah":[],"w":[]},"a0t":{"ah":[],"w":[]},"beH":{"ai":["a_P"]},"biu":{"ai":["a0t"]},"a0W":{"ah":[],"w":[]},"a0V":{"ah":[],"w":[]},"blb":{"ai":["a0W"]},"bla":{"ai":["a0V"]}}'))
-var y=(function rtii(){var x=C.ar
-return{E:x("cZ"),V:x("N<ad>"),O:x("N<u>"),s:x("N<n>"),p:x("N<w>"),t:x("N<G>"),U:x("N<aC?>"),w:x("iL"),h:x("+category,loveTab(G,G)"),a:x("+contentIndex,remaining(G,G)"),N:x("+contentIndex,remaining,viewedToday(G,G,G)"),j:x("+canViewToday,contentIndex,cyclePosition,cycleTotal,todayContentIndex,todayQuote(P,G,G,G,G,n?)"),R:x("n"),l:x("w"),q:x("lk"),S:x("G"),n:x("+contentIndex(G)?"),J:x("+contentIndex,cyclePosition,quote(G,G,n)?"),I:x("G?"),H:x("~")}})();(function constants(){var x=a.makeConstList
+w(C.ai,[B.aOr,B.aMX,B.aNp,B.aNM,B.aNL])
+v(B.aG7,B.aOr)
+w(C.iJ,[B.e5J,B.e5I,B.e5B,B.e5C,B.e5A,B.e5Y,B.e5Z,B.e5X,B.e66,B.e5E,B.e5D,B.e5O,B.e5N,B.e5K,B.e5L,B.e5M,B.e5S,B.e60,B.e61,B.e6_,B.e65,B.e5V,B.e5W,B.e5U,B.e63,B.e64,B.e62,B.h4v,B.h53,B.h6l,B.h6i,B.duN,B.duL])
+w(C.j2,[B.e5R,B.e5G,B.e5H,B.e5Q,B.da0,B.dmE,B.duM,B.duK])
+v(B.beP,B.aMX)
+v(B.biC,B.aNp)
+v(B.blj,B.aNM)
+v(B.bli,B.aNL)
+x(B.aOr,C.f3)
+x(B.aMX,C.cl)
+x(B.aNp,C.f3)
+x(B.aNL,C.cl)
+x(B.aNM,C.cl)})()
+C.ja(b.typeUniverse,JSON.parse('{"a1o":{"ah":[],"w":[]},"aG7":{"ai":["a1o"]},"a_P":{"ah":[],"w":[]},"a0t":{"ah":[],"w":[]},"beP":{"ai":["a_P"]},"biC":{"ai":["a0t"]},"a0W":{"ah":[],"w":[]},"a0V":{"ah":[],"w":[]},"blj":{"ai":["a0W"]},"bli":{"ai":["a0V"]}}'))
+var y=(function rtii(){var x=C.as
+return{E:x("d_"),V:x("N<ad>"),O:x("N<u>"),s:x("N<n>"),p:x("N<w>"),t:x("N<G>"),U:x("N<aC?>"),w:x("iL"),h:x("+category,loveTab(G,G)"),a:x("+contentIndex,remaining(G,G)"),N:x("+contentIndex,remaining,viewedToday(G,G,G)"),j:x("+canViewToday,contentIndex,cyclePosition,cycleTotal,todayContentIndex,todayQuote(O,G,G,G,G,n?)"),R:x("n"),l:x("w"),q:x("lk"),S:x("G"),n:x("+contentIndex(G)?"),J:x("+contentIndex,cyclePosition,quote(G,G,n)?"),I:x("G?"),H:x("~")}})();(function constants(){var x=a.makeConstList
 A.b95=new C.az(D.cc,1.5,D.r,-1)
 A.ebY=new C.Ao("\ud83d\udd2e",42,null)
-A.bgd=new C.cw(D.A,null,null,A.ebY,null)
+A.bgd=new C.cx(D.A,null,null,A.ebY,null)
 A.ebX=new C.Ao("\ud83d\udd2e",36,null)
-A.bgW=new C.cw(D.A,null,null,A.ebX,null)
+A.bgW=new C.cx(D.A,null,null,A.ebX,null)
 A.bjb=new C.u(1,0.16470588235294117,0.08235294117647059,0.1568627450980392,D.q)
 A.boX=new C.u(1,0.10196078431372549,0.06274509803921569,0.12549019607843137,D.q)
 A.an7=new C.bh(45e5)
@@ -1340,18 +1340,18 @@ A.bGx=new C.R(12,0,8,0)
 A.bKr=new C.R(24,30,24,26)
 A.dHA=x([D.aA,D.e3],y.O)
 A.cbr=new C.ab(D.aC,D.aH,D.x,A.dHA,null,null)
-A.dta=x([D.i0,D.bG,D.Gk],y.O)
+A.dta=x([D.i1,D.bG,D.Gk],y.O)
 A.ccB=new C.ab(D.aC,D.aH,D.x,A.dta,null,null)
 A.aBS=x([D.aA,D.e3,D.Gk],y.O)
 A.ccC=new C.ab(D.a5,D.a9,D.x,A.aBS,null,null)
 A.aCU=x([D.aW,D.av,D.df],y.O)
 A.cdf=new C.ab(D.aC,D.aH,D.x,A.aCU,null,null)
 A.cdp=new C.ab(D.aC,D.aH,D.x,A.aBS,null,null)
-A.hZ3=new B.a2L("Match","\ud83d\udc98")
-A.hZ6=new B.a2L("Next","\ud83c\udf39")
-A.hZ4=new B.a2L("Keep","\ud83d\udc9e")
-A.hZ5=new B.a2L("Date","\ud83c\udf19")
-A.cew=x([A.hZ3,A.hZ6,A.hZ4,A.hZ5],C.ar("N<a2L>"))
+A.hZ3=new B.a2K("Match","\ud83d\udc98")
+A.hZ6=new B.a2K("Next","\ud83c\udf39")
+A.hZ4=new B.a2K("Keep","\ud83d\udc9e")
+A.hZ5=new B.a2K("Date","\ud83c\udf19")
+A.cew=x([A.hZ3,A.hZ6,A.hZ4,A.hZ5],C.as("N<a2K>"))
 A.azM=x(["Your fear is not a stop sign \u2014 it is proof you are standing at the edge of growth.","The version of you that tries again tomorrow is already braver than the one who quit today.","Confidence is not the absence of doubt; it is moving forward while doubt watches. Keep going.","Remember: Every bold step teaches your nervous system that you are safe being visible.","You have survived every hard day so far \u2014 that is an undefeated record worth trusting.","Today \u2014 Speak as if your voice belongs in the room, because it does.","The world does not need a perfect you \u2014 it needs the real you, fully present.","Your potential expands every time you choose action over overthinking.","Stand tall not because life is easy, but because you refuse to shrink for comfort.","Courage is a muscle \u2014 today\u2019s small brave act is tomorrow\u2019s natural reflex.","Remember: You are not behind \u2014 you are on your own timeline, and it is valid.","Your value was never tied to productivity; you matter simply because you exist.","Stop apologizing for taking up space \u2014 the universe made room for you on purpose.","Comparison steals joy; your lane is custom-built for your gifts.","You deserve good things not because you earned them, but because you are human.","Self-respect sounds like: I will not negotiate my peace for temporary approval.","Today \u2014 You are enough right now, not after the next achievement.","Remember: Your story is still being written \u2014 past chapters do not define the ending.","Treat yourself with the kindness you freely give to people you love.","You are allowed to outgrow places that no longer fit who you are becoming. Keep going.","Start messy \u2014 momentum polishes what perfectionism never finishes.","One focused hour beats a week of anxious planning.","Done is a door; perfect is a wall.","Your future self is cheering for the decision you make today.","Remember: Small consistent steps compound into a life that looks impossible from the start.","Action creates clarity \u2014 waiting for clarity creates delay.","You do not need every answer to take the next step.","Today \u2014 Progress is louder than perfection \u2014 let people hear you moving.","The best time was yesterday; the second best time is now.","Show up even at sixty percent \u2014 showing up is the whole game.","Your thoughts are suggestions, not orders \u2014 choose the ones that build you.","Remember: A setback is data, not a verdict.","Train your mind to find proof you can, not evidence you cannot.","Gratitude is not denial of pain \u2014 it is fuel while you heal.","You are the author of your inner dialogue \u2014 edit ruthlessly.",'Replace "What if I fail?" with "What if I fly?"',"Confidence grows where self-talk is kind but honest. Keep going.","Your mindset is the lens \u2014 clean it daily.","Today \u2014 Remember: Obstacles bend for people who refuse to stop bending forward.","Peace and ambition can coexist \u2014 calm minds build lasting success.","The right people celebrate your light instead of dimming it.","Boundaries are bridges to healthier love, not walls against it.","You teach others how to treat you by what you accept.","Vulnerability is strength wearing a softer voice.","You do not need everyone to understand you \u2014 understand yourself.","Remember: Walk away from tables where your worth is questioned.","Real connection starts when masks come off.","Your energy is precious \u2014 invest it where it is returned.","Being alone is not failure; settling is.","Today \u2014 Love yourself first so love from others is a bonus, not a rescue.","Faith is walking when the path is foggy but your purpose is clear.","Prayer plus preparation creates miracles ordinary people call luck.","Remember: You are never alone on the road \u2014 grace walks beside doubt.","Trust the timing that you cannot see yet. Keep going.","Broken places become light if you let healing in.","God does not waste pain \u2014 it becomes purpose in patient hands.","When doors close, windows open \u2014 keep your eyes lifted.","Your testimony is being written in seasons you did not choose.","Hope is defiance with a gentle smile.","Remember: Serve where you are planted \u2014 roots grow before branches.","Today \u2014 Your body carried you here \u2014 honor it with rest, fuel, and movement.","Strength looks different every season \u2014 adapt with compassion.","Rest is productive when your soul is rebuilding.","Hydrate, breathe, stretch \u2014 confidence lives in a cared-for body.","You are not a project to fix; you are a person to nurture.","Energy follows intention \u2014 aim your body toward what matters.","Remember: Sleep is strategy, not laziness.","Stand in your frame \u2014 posture tells your brain you are ready.","Celebrate what your body can do, not only how it appears.","Move today in a way future-you will thank you for.","Your work ethic is a love letter to your future. Keep going.","Today \u2014 Skills are built in public long before results look impressive.","Ask for what you deserve \u2014 silence discounts your value.","Remember: Every expert was once embarrassed to be a beginner.","Discipline is choosing what you want most over what you want now.","Your reputation is built one kept promise at a time.","Network with generosity \u2014 lift others and rise together.","Failure at work is tuition, not expulsion.","Lead with integrity even when no one is grading you.","Build a career that feels like calling, not captivity.","Remember: You are not too young to start and not too old to restart.","Mistakes in your twenties are cheaper than regrets in your forties.","Today \u2014 Learn fast, forgive yourself faster.","Your curiosity is a superpower \u2014 protect it from cynics.","Dream big enough to scare small minds.","Education never ends at graduation \u2014 stay teachable.","Your friends shape your future \u2014 choose wisely.","Remember: Say yes to experiences that expand you, no to ones that shrink you. Keep going.","You will outgrow versions of yourself \u2014 let them go with grace.","The world needs your fresh eyes and fearless questions.","Storms pass \u2014 your roots decide whether you bend or break.","Healing is not linear; neither is confidence \u2014 keep going anyway.","You are harder to destroy than you think.","Today \u2014 Pain taught you empathy \u2014 that is power disguised as softness.","Remember: Rise again \u2014 that is your signature move.","Scars are proof you fought and stayed.","When tired, rest \u2014 do not quit.","Every comeback starts with one honest breath.","You have reframed worse \u2014 this chapter is manageable.","Resilience is hope that learned to work out.","Your fear is not a stop sign \u2014 it is proof you are standing at the edge of growth. (101)","Remember: The version of you that tries again tomorrow is already braver than the one who quit today.","Confidence is not the absence of doubt; it is moving forward while doubt watches.","Every bold step teaches your nervous system that you are safe being visible.","Today \u2014 You have survived every hard day so far \u2014 that is an undefeated record worth trusting. Keep going.","Speak as if your voice belongs in the room, because it does.","The world does not need a perfect you \u2014 it needs the real you, fully present. (107)","Your potential expands every time you choose action over overthinking. (108)","Remember: Stand tall not because life is easy, but because you refuse to shrink for comfort.","Courage is a muscle \u2014 today\u2019s small brave act is tomorrow\u2019s natural reflex. (110)","You are not behind \u2014 you are on your own timeline, and it is valid.","Your value was never tied to productivity; you matter simply because you exist. (112)","Stop apologizing for taking up space \u2014 the universe made room for you on purpose. (113)","Comparison steals joy; your lane is custom-built for your gifts. (114)","You deserve good things not because you earned them, but because you are human. (115)","Today \u2014 Remember: Self-respect sounds like: I will not negotiate my peace for temporary approval.","You are enough right now, not after the next achievement.","Your story is still being written \u2014 past chapters do not define the ending.","Treat yourself with the kindness you freely give to people you love. (119)","You are allowed to outgrow places that no longer fit who you are becoming.","Start messy \u2014 momentum polishes what perfectionism never finishes. (121)","One focused hour beats a week of anxious planning. Keep going.","Remember: Done is a door; perfect is a wall.","Your future self is cheering for the decision you make today. (124)","Small consistent steps compound into a life that looks impossible from the start.","Action creates clarity \u2014 waiting for clarity creates delay. (126)","Today \u2014 You do not need every answer to take the next step.","Progress is louder than perfection \u2014 let people hear you moving.","The best time was yesterday; the second best time is now. (129)","Remember: Show up even at sixty percent \u2014 showing up is the whole game.","Your thoughts are suggestions, not orders \u2014 choose the ones that build you. (131)","A setback is data, not a verdict.","Train your mind to find proof you can, not evidence you cannot. (133)","Gratitude is not denial of pain \u2014 it is fuel while you heal. (134)","You are the author of your inner dialogue \u2014 edit ruthlessly. (135)",'Replace "What if I fail?" with "What if I fly?" (136)',"Remember: Confidence grows where self-talk is kind but honest.","Today \u2014 Your mindset is the lens \u2014 clean it daily.","Obstacles bend for people who refuse to stop bending forward. Keep going.","Peace and ambition can coexist \u2014 calm minds build lasting success. (140)","The right people celebrate your light instead of dimming it. (141)","Boundaries are bridges to healthier love, not walls against it. (142)","You teach others how to treat you by what you accept. (143)","Remember: Vulnerability is strength wearing a softer voice.","You do not need everyone to understand you \u2014 understand yourself. (145)","Walk away from tables where your worth is questioned.","Real connection starts when masks come off. (147)","Your energy is precious \u2014 invest it where it is returned. (148)","Today \u2014 Being alone is not failure; settling is.","Love yourself first so love from others is a bonus, not a rescue.","Remember: Faith is walking when the path is foggy but your purpose is clear.","Prayer plus preparation creates miracles ordinary people call luck. (152)","You are never alone on the road \u2014 grace walks beside doubt.","Trust the timing that you cannot see yet.","Broken places become light if you let healing in. (155)","God does not waste pain \u2014 it becomes purpose in patient hands. Keep going.","When doors close, windows open \u2014 keep your eyes lifted. (157)","Remember: Your testimony is being written in seasons you did not choose.","Hope is defiance with a gentle smile. (159)","Today \u2014 Serve where you are planted \u2014 roots grow before branches.","Your body carried you here \u2014 honor it with rest, fuel, and movement.","Strength looks different every season \u2014 adapt with compassion. (162)","Rest is productive when your soul is rebuilding. (163)","Hydrate, breathe, stretch \u2014 confidence lives in a cared-for body. (164)","Remember: You are not a project to fix; you are a person to nurture.","Energy follows intention \u2014 aim your body toward what matters. (166)","Sleep is strategy, not laziness.","Stand in your frame \u2014 posture tells your brain you are ready. (168)","Celebrate what your body can do, not only how it appears. (169)","Move today in a way future-you will thank you for. (170)","Today \u2014 Your work ethic is a love letter to your future.","Remember: Skills are built in public long before results look impressive.","Ask for what you deserve \u2014 silence discounts your value. Keep going.","Every expert was once embarrassed to be a beginner.","Discipline is choosing what you want most over what you want now. (175)","Your reputation is built one kept promise at a time. (176)","Network with generosity \u2014 lift others and rise together. (177)","Failure at work is tuition, not expulsion. (178)","Remember: Lead with integrity even when no one is grading you.","Build a career that feels like calling, not captivity. (180)","You are not too young to start and not too old to restart.","Today \u2014 Mistakes in your twenties are cheaper than regrets in your forties.","Learn fast, forgive yourself faster.","Your curiosity is a superpower \u2014 protect it from cynics. (184)","Dream big enough to scare small minds. (185)","Remember: Education never ends at graduation \u2014 stay teachable.","Your friends shape your future \u2014 choose wisely. (187)","Say yes to experiences that expand you, no to ones that shrink you.","You will outgrow versions of yourself \u2014 let them go with grace. (189)","The world needs your fresh eyes and fearless questions. Keep going.","Storms pass \u2014 your roots decide whether you bend or break. (191)","Healing is not linear; neither is confidence \u2014 keep going anyway. (192)","Today \u2014 Remember: You are harder to destroy than you think.","Pain taught you empathy \u2014 that is power disguised as softness.","Rise again \u2014 that is your signature move.","Scars are proof you fought and stayed. (196)","When tired, rest \u2014 do not quit. (197)","Every comeback starts with one honest breath. (198)","You have reframed worse \u2014 this chapter is manageable. (199)","Remember: Resilience is hope that learned to work out.","Your fear is not a stop sign \u2014 it is proof you are standing at the edge of growth. (201)","The version of you that tries again tomorrow is already braver than the one who quit today. (202)","Confidence is not the absence of doubt; it is moving forward while doubt watches. (203)","Today \u2014 Every bold step teaches your nervous system that you are safe being visible.","You have survived every hard day so far \u2014 that is an undefeated record worth trusting. (205)","Speak as if your voice belongs in the room, because it does. (206)","Remember: The world does not need a perfect you \u2014 it needs the real you, fully present. Keep going.","Your potential expands every time you choose action over overthinking. (208)","Stand tall not because life is easy, but because you refuse to shrink for comfort. (209)","Courage is a muscle \u2014 today\u2019s small brave act is tomorrow\u2019s natural reflex. (210)","You are not behind \u2014 you are on your own timeline, and it is valid. (211)","Your value was never tied to productivity; you matter simply because you exist. (212)","Stop apologizing for taking up space \u2014 the universe made room for you on purpose. (213)","Remember: Comparison steals joy; your lane is custom-built for your gifts.","Today \u2014 You deserve good things not because you earned them, but because you are human.","Self-respect sounds like: I will not negotiate my peace for temporary approval. (216)","You are enough right now, not after the next achievement. (217)","Your story is still being written \u2014 past chapters do not define the ending. (218)","Treat yourself with the kindness you freely give to people you love. (219)","You are allowed to outgrow places that no longer fit who you are becoming. (220)","Remember: Start messy \u2014 momentum polishes what perfectionism never finishes.","One focused hour beats a week of anxious planning. (222)","Done is a door; perfect is a wall. (223)","Your future self is cheering for the decision you make today. Keep going.","Small consistent steps compound into a life that looks impossible from the start. (225)","Today \u2014 Action creates clarity \u2014 waiting for clarity creates delay.","You do not need every answer to take the next step. (227)","Remember: Progress is louder than perfection \u2014 let people hear you moving.","The best time was yesterday; the second best time is now. (229)","Show up even at sixty percent \u2014 showing up is the whole game. (230)","Your thoughts are suggestions, not orders \u2014 choose the ones that build you. (231)","A setback is data, not a verdict. (232)","Train your mind to find proof you can, not evidence you cannot. (233)","Gratitude is not denial of pain \u2014 it is fuel while you heal. (234)","Remember: You are the author of your inner dialogue \u2014 edit ruthlessly.",'Replace "What if I fail?" with "What if I fly?" (236)',"Today \u2014 Confidence grows where self-talk is kind but honest.","Your mindset is the lens \u2014 clean it daily. (238)","Obstacles bend for people who refuse to stop bending forward.","Peace and ambition can coexist \u2014 calm minds build lasting success. (240)","The right people celebrate your light instead of dimming it. Keep going.","Remember: Boundaries are bridges to healthier love, not walls against it.","You teach others how to treat you by what you accept. (243)","Vulnerability is strength wearing a softer voice. (244)","You do not need everyone to understand you \u2014 understand yourself. (245)","Walk away from tables where your worth is questioned. (246)","Real connection starts when masks come off. (247)","Today \u2014 Your energy is precious \u2014 invest it where it is returned.","Remember: Being alone is not failure; settling is.","Love yourself first so love from others is a bonus, not a rescue. (250)","Faith is walking when the path is foggy but your purpose is clear. (251)","Prayer plus preparation creates miracles ordinary people call luck. (252)","You are never alone on the road \u2014 grace walks beside doubt. (253)","Trust the timing that you cannot see yet. (254)","Broken places become light if you let healing in. (255)","Remember: God does not waste pain \u2014 it becomes purpose in patient hands.","When doors close, windows open \u2014 keep your eyes lifted. (257)","Your testimony is being written in seasons you did not choose. Keep going.","Today \u2014 Hope is defiance with a gentle smile.","Serve where you are planted \u2014 roots grow before branches.","Your body carried you here \u2014 honor it with rest, fuel, and movement. (261)","Strength looks different every season \u2014 adapt with compassion. (262)","Remember: Rest is productive when your soul is rebuilding.","Hydrate, breathe, stretch \u2014 confidence lives in a cared-for body. (264)","You are not a project to fix; you are a person to nurture. (265)","Energy follows intention \u2014 aim your body toward what matters. (266)","Sleep is strategy, not laziness. (267)","Stand in your frame \u2014 posture tells your brain you are ready. (268)","Celebrate what your body can do, not only how it appears. (269)","Today \u2014 Remember: Move today in a way future-you will thank you for.","Your work ethic is a love letter to your future.","Skills are built in public long before results look impressive.","Ask for what you deserve \u2014 silence discounts your value. (273)","Every expert was once embarrassed to be a beginner. (274)","Discipline is choosing what you want most over what you want now. Keep going.","Your reputation is built one kept promise at a time. (276)","Remember: Network with generosity \u2014 lift others and rise together.","Failure at work is tuition, not expulsion. (278)","Lead with integrity even when no one is grading you. (279)","Build a career that feels like calling, not captivity. (280)","Today \u2014 You are not too young to start and not too old to restart.","Mistakes in your twenties are cheaper than regrets in your forties. (282)","Learn fast, forgive yourself faster. (283)","Remember: Your curiosity is a superpower \u2014 protect it from cynics.","Dream big enough to scare small minds. (285)","Education never ends at graduation \u2014 stay teachable. (286)","Your friends shape your future \u2014 choose wisely. (287)","Say yes to experiences that expand you, no to ones that shrink you. (288)","You will outgrow versions of yourself \u2014 let them go with grace. (289)","The world needs your fresh eyes and fearless questions. (290)","Remember: Storms pass \u2014 your roots decide whether you bend or break.","Today \u2014 Healing is not linear; neither is confidence \u2014 keep going anyway. Keep going.","You are harder to destroy than you think. (293)","Pain taught you empathy \u2014 that is power disguised as softness. (294)","Rise again \u2014 that is your signature move. (295)","Scars are proof you fought and stayed. (296)","When tired, rest \u2014 do not quit. (297)","Remember: Every comeback starts with one honest breath.","You have reframed worse \u2014 this chapter is manageable. (299)","Resilience is hope that learned to work out. (300)"],y.s)
 A.cFZ=x(["Meet for iced coffee at a cozy corner caf\xe9 \u2014 keep the first chat light and warm.","Grab matcha lattes and take a slow walk through a pretty downtown street.","Share a fruit smoothie at a sunny outdoor patio and people-watch together.","Try a dessert caf\xe9 \u2014 split a slice of cake and talk about favorite memories.","Meet for hot chocolate on a cool evening; bring a light jacket for them if it is chilly.","Visit a bookstore caf\xe9, pick a book each, and swap why you chose it.","Get bubble tea with two straws and play \u201cthis or that\u201d questions.","Meet at a farmers market, sample something small, and stroll the stalls.","Share artisan pizza at a small Italian spot \u2014 split a margherita and a salad.","Try tacos from a popular local truck, then sit in a park nearby.","Breakfast date: pancakes, fresh juice, and no rush to leave the table.","Sushi lunch at a calm spot \u2014 order a few rolls to share and one surprise roll.","Meet for fresh lemonade and sandwiches at a riverside bench.","Visit a tea house for jasmine tea and quiet conversation.","Grab gelato and walk through a garden or campus green.","Try a food hall: each pick one dish and taste from both plates.","Meet for soup and bread at a homestyle diner \u2014 comfort food builds comfort.","Share a charcuterie board and sparkling water at a wine-free bistro patio.","Visit a donut shop early and bring one extra for \u201clater.\u201d","Meet for acai bowls and talk about dreams, not just schedules.","Try a juice bar smoothie bowl after a short morning hike together.","Meet at a rooftop caf\xe9 at golden hour \u2014 photos optional, presence required.","Share pasta at a candle-free lunch spot; save candles for another time.","Visit a bakery, choose two pastries, and rank them honestly.","Meet for chai and samosas at a cozy Indian caf\xe9.","Try Korean street snacks at a small shop and share everything.","Meet for fresh spring rolls and iced tea \u2014 light, fresh, easy to talk.","Share fish and chips by the water if you live near a coast or lake.","Visit a plant-based caf\xe9 even if you are not vegan \u2014 curiosity is attractive.","Meet for espresso and cannoli \u2014 short, sweet, memorable.","Try a build-your-own bowl place; compare creations like a fun contest.","Meet at a dog-friendly patio if one of you has a calm pet \u2014 instant icebreaker.","Share crepes \u2014 one savory, one sweet \u2014 at a French-style caf\xe9.","Visit a chocolate shop for truffles and a five-minute tasting ritual.","Meet for pho or ramen; warm bowls make honest conversation easier.","Try a Mediterranean platter with hummus, pita, and grilled vegetables.","Meet for iced hibiscus tea and a shared salad on a shaded terrace.","Visit a comic shop with a caf\xe9 inside \u2014 laugh together early.","Share wings or sliders at a sports bar during an early, quiet hour.","Meet for cronuts or fresh croissants and talk about childhood favorites.","Try a pop-up food event \u2014 exploring something new together bonds fast.","Meet for coconut water and tropical fruit after a beach walk.","Share a cheese toastie and tomato soup on a rainy afternoon.","Visit a flower market and buy one stem each for the other.","Meet for lavender latte and shortbread at a calm neighborhood spot.","Try handmade pasta at a chef-owned trattoria \u2014 dress cute but casual.","Meet for boba and board games at a caf\xe9 that hosts game nights.","Share a picnic basket you prepared: sandwiches, grapes, and a kind note.","Visit a sunset viewpoint with thermoses of cider or sparkling juice.","End the first meet with a clear \u201cI enjoyed today\u201d \u2014 confidence is romantic."],y.s)
 A.aBs=x([4,6,10],y.t)
@@ -1573,13 +1573,13 @@ A.e5E=new B.cW("Reading 117: Health improves when rest becomes sacred.",A.aA1,"v
 A.e5u=new B.cW("Reading 118: Your name will be spoken with respect in a room you have not entered.",A.aAw,"crimson","Serene")
 A.e4N=new B.cW("Reading 119: Let go of one fear and watch three blessings appear.",A.aAZ,"silver","Electric")
 A.e5r=new B.cW("Reading 120: Fortune favors the prepared heart.",A.aBo,"jade","Grounded")
-A.cGm=x([A.e4n,A.e6d,A.e4L,A.e50,A.e4r,A.e4y,A.e5c,A.e56,A.e4z,A.e6c,A.e4s,A.e5R,A.e6e,A.e4V,A.e5d,A.e5S,A.e5W,A.e4W,A.e60,A.e4Q,A.e5P,A.e5M,A.e4J,A.e4T,A.e58,A.e5Q,A.e5Y,A.e55,A.e5I,A.e4Z,A.e5a,A.e4K,A.e5e,A.e5m,A.e4o,A.e65,A.e4G,A.e5p,A.e4q,A.e5k,A.e69,A.e4H,A.e4w,A.e67,A.e5w,A.e4t,A.e5H,A.e5N,A.e5V,A.e4p,A.e63,A.e6a,A.e5O,A.e4I,A.e5A,A.e5T,A.e4U,A.e5F,A.e5U,A.e51,A.e4C,A.e4O,A.e6_,A.e5i,A.e54,A.e5s,A.e5b,A.e6b,A.e5D,A.e4x,A.e5_,A.e5f,A.e5t,A.e5C,A.e5L,A.e4A,A.e5X,A.e4v,A.e5v,A.e68,A.e4X,A.e5h,A.e66,A.e57,A.e4Y,A.e4F,A.e5y,A.e5J,A.e4E,A.e5l,A.e4D,A.e5z,A.e4P,A.e62,A.e5g,A.e61,A.e4S,A.e6f,A.e5x,A.e4R,A.e64,A.e4M,A.e53,A.e5j,A.e6g,A.e4u,A.e5G,A.e5q,A.e5K,A.e52,A.e5n,A.e59,A.e5B,A.e5o,A.e5Z,A.e4B,A.e5E,A.e5u,A.e4N,A.e5r],C.ar("N<cW>"))
+A.cGm=x([A.e4n,A.e6d,A.e4L,A.e50,A.e4r,A.e4y,A.e5c,A.e56,A.e4z,A.e6c,A.e4s,A.e5R,A.e6e,A.e4V,A.e5d,A.e5S,A.e5W,A.e4W,A.e60,A.e4Q,A.e5P,A.e5M,A.e4J,A.e4T,A.e58,A.e5Q,A.e5Y,A.e55,A.e5I,A.e4Z,A.e5a,A.e4K,A.e5e,A.e5m,A.e4o,A.e65,A.e4G,A.e5p,A.e4q,A.e5k,A.e69,A.e4H,A.e4w,A.e67,A.e5w,A.e4t,A.e5H,A.e5N,A.e5V,A.e4p,A.e63,A.e6a,A.e5O,A.e4I,A.e5A,A.e5T,A.e4U,A.e5F,A.e5U,A.e51,A.e4C,A.e4O,A.e6_,A.e5i,A.e54,A.e5s,A.e5b,A.e6b,A.e5D,A.e4x,A.e5_,A.e5f,A.e5t,A.e5C,A.e5L,A.e4A,A.e5X,A.e4v,A.e5v,A.e68,A.e4X,A.e5h,A.e66,A.e57,A.e4Y,A.e4F,A.e5y,A.e5J,A.e4E,A.e5l,A.e4D,A.e5z,A.e4P,A.e62,A.e5g,A.e61,A.e4S,A.e6f,A.e5x,A.e4R,A.e64,A.e4M,A.e53,A.e5j,A.e6g,A.e4u,A.e5G,A.e5q,A.e5K,A.e52,A.e5n,A.e59,A.e5B,A.e5o,A.e5Z,A.e4B,A.e5E,A.e5u,A.e4N,A.e5r],C.as("N<cW>"))
 A.hOV=new B.a_K("Love","\ud83d\udc95",D.bG)
 A.hOT=new B.a_K("Confidence","\ud83d\udcaa",D.av)
 A.hOU=new B.a_K("Brain","\ud83e\udde0",D.b2)
 A.hOS=new B.a_K("Fortune","\ud83d\udd2e",D.bY)
-A.aD5=x([A.hOV,A.hOT,A.hOU,A.hOS],C.ar("N<a_K>"))
-A.diN=x(["Stargazing picnic with blankets, thermoses, and a constellation app.","Couples pottery or paint-and-sip night \u2014 laugh at the masterpieces.","Sunset kayak or paddleboat if you are both comfortable on water.","Dress up for dinner at a place with live acoustic music.","Home movie marathon: their pick, your pick, popcorn, dim lights.","Botanical garden walk with a camera and zero rush.","Rooftop or hilltop picnic at golden hour with sparkling juice.","Dance class intro: salsa, bachata, or swing \u2014 beginners welcome.","Visit a museum and choose one artwork that represents your mood.","Cook a new recipe together \u2014 assign roles: chef and sous-chef.","Ice skating or roller skating \u2014 hold on if balance needs help.","Book a couples massage or spa half-day for deep calm.","Drive to a small town you have never explored; caf\xe9 hop once there.","Build a blanket fort at home with fairy lights and playlists.","Volunteer together for a few hours \u2014 shared purpose bonds hearts.","Arcade date: playful competition, share tickets for a silly prize.","Wine-free vineyard tour or orchard visit in harvest season.","Photography walk: capture ten things that feel like \u201cus.\u201d","Attend a local theater play or improv show \u2014 shared laughter.","Plan a breakfast-in-bed surprise on a lazy weekend.","Take a scenic train or ferry ride with no destination pressure.","Visit an aquarium or planetarium \u2014 wonder feels romantic.","Host a fondue night: chocolate or cheese, choose your adventure.","Go thrifting and pick one outfit piece for each other.","Write wishes on paper lanterns or jars and read them aloud.","Plan a \u201cyes day\u201d with a small budget and big imagination.","Rent bikes and explore a trail ending at a lakeside bench.","Couples yoga or stretching session \u2014 gentle, grounding.","Attend a food festival and share every bite.","Set up a backyard fire pit with s\u2019mores and old stories.","Take a cooking class: pasta, sushi, or desserts.","Plan a surprise day trip to a waterfall or scenic overlook.","Visit a Christmas market or seasonal fair hand in hand.","Record a short video diary of your date \u2014 memory for later.","Book a cozy cabin or boutique hotel for one night away.","Go to a jazz lounge with mocktails if you prefer no alcohol.","Create a scavenger hunt with inside jokes as clues.","Plant something together \u2014 herbs, flowers, a tree if allowed.","Attend a poetry open mic and dedicate a line to them afterward.","Plan a themed dinner at home: Paris, Tokyo, or their dream city.","Watch the sunrise with hot drinks and silence first, words second.","Visit a cat caf\xe9 or animal shelter visit if you love gentle creatures.","Go bowling or mini-golf \u2014 playful rivalry, sweet truce.","Take a pottery mug home and use it on your next coffee date.","Plan a photo-book page of your favorite moments together.","Attend a lantern festival or night market with matching colors.","Write love letters and exchange them to open on a future date.","Plan a stargazing drive with their favorite snacks in the trunk.","Recreate your first meeting place with a small upgrade: better dessert.","End the night saying what you are grateful for about them \u2014 specific beats generic."],y.s)
+A.aD5=x([A.hOV,A.hOT,A.hOU,A.hOS],C.as("N<a_K>"))
+A.diM=x(["Stargazing picnic with blankets, thermoses, and a constellation app.","Couples pottery or paint-and-sip night \u2014 laugh at the masterpieces.","Sunset kayak or paddleboat if you are both comfortable on water.","Dress up for dinner at a place with live acoustic music.","Home movie marathon: their pick, your pick, popcorn, dim lights.","Botanical garden walk with a camera and zero rush.","Rooftop or hilltop picnic at golden hour with sparkling juice.","Dance class intro: salsa, bachata, or swing \u2014 beginners welcome.","Visit a museum and choose one artwork that represents your mood.","Cook a new recipe together \u2014 assign roles: chef and sous-chef.","Ice skating or roller skating \u2014 hold on if balance needs help.","Book a couples massage or spa half-day for deep calm.","Drive to a small town you have never explored; caf\xe9 hop once there.","Build a blanket fort at home with fairy lights and playlists.","Volunteer together for a few hours \u2014 shared purpose bonds hearts.","Arcade date: playful competition, share tickets for a silly prize.","Wine-free vineyard tour or orchard visit in harvest season.","Photography walk: capture ten things that feel like \u201cus.\u201d","Attend a local theater play or improv show \u2014 shared laughter.","Plan a breakfast-in-bed surprise on a lazy weekend.","Take a scenic train or ferry ride with no destination pressure.","Visit an aquarium or planetarium \u2014 wonder feels romantic.","Host a fondue night: chocolate or cheese, choose your adventure.","Go thrifting and pick one outfit piece for each other.","Write wishes on paper lanterns or jars and read them aloud.","Plan a \u201cyes day\u201d with a small budget and big imagination.","Rent bikes and explore a trail ending at a lakeside bench.","Couples yoga or stretching session \u2014 gentle, grounding.","Attend a food festival and share every bite.","Set up a backyard fire pit with s\u2019mores and old stories.","Take a cooking class: pasta, sushi, or desserts.","Plan a surprise day trip to a waterfall or scenic overlook.","Visit a Christmas market or seasonal fair hand in hand.","Record a short video diary of your date \u2014 memory for later.","Book a cozy cabin or boutique hotel for one night away.","Go to a jazz lounge with mocktails if you prefer no alcohol.","Create a scavenger hunt with inside jokes as clues.","Plant something together \u2014 herbs, flowers, a tree if allowed.","Attend a poetry open mic and dedicate a line to them afterward.","Plan a themed dinner at home: Paris, Tokyo, or their dream city.","Watch the sunrise with hot drinks and silence first, words second.","Visit a cat caf\xe9 or animal shelter visit if you love gentle creatures.","Go bowling or mini-golf \u2014 playful rivalry, sweet truce.","Take a pottery mug home and use it on your next coffee date.","Plan a photo-book page of your favorite moments together.","Attend a lantern festival or night market with matching colors.","Write love letters and exchange them to open on a future date.","Plan a stargazing drive with their favorite snacks in the trunk.","Recreate your first meeting place with a small upgrade: better dessert.","End the night saying what you are grateful for about them \u2014 specific beats generic."],y.s)
 A.dnW=x([D.bY,D.fC,D.pn],y.O)
 A.dsr=x(["Send a voice note saying one specific thing you appreciated about them today.","Plan a no-phone hour together \u2014 phones face down, eyes on each other.","Remember a small detail they mentioned and bring it up later; it shows you listen.","Compliment their character, not only their appearance \u2014 depth keeps hearts close.","Schedule a weekly check-in: \u201cHow are we feeling about us?\u201d","Share a playlist of songs that remind you of them \u2014 three tracks is enough.","Apologize quickly when you are wrong; pride is the enemy of closeness.","Celebrate their wins loudly, even the small ones \u2014 promotion, recipe, good day.","Ask \u201cWhat would make this week easier for you?\u201d and follow through once.","Leave a handwritten note in their bag, book, or on the mirror.","Plan surprise comfort: their favorite snack after a hard day.","Touch base mid-day with a kind text \u2014 not demanding, just warm.","Learn one thing they care about and ask a thoughtful question about it.","Defend them kindly in public; loyalty builds trust.","Create a shared inside joke \u2014 intimacy loves private language.","Book something to look forward to: concert, class, weekend trip.","Practice patience when they need space; trust is quiet confidence.","Cook or order their favorite meal without being asked.","Take photos together that are candid, not only posed perfection.","Say thank you for ordinary things: listening, driving, patience.","Introduce them proudly to friends \u2014 belonging matters.","Keep promises small and large; reliability is romance in action.","Flirt after you are comfortable \u2014 playfulness keeps sparks alive.","Ask about their family with genuine curiosity, not interrogation.","Share your feelings with calm words instead of guessing games.","Plan a tech-free walk and hold hands if you both want that.","Respect their boundaries without making them explain twice.","Send a meme or reel that made you think of them \u2014 light connection counts.","Celebrate anniversaries of small moments: first coffee, first laugh.","Offer help before they have to ask \u2014 dishes, errands, ride.","Speak their love language: time, words, gifts, acts, touch \u2014 learn which lands.","Do not weaponize the past in arguments; solve today\u2019s issue today.","Plan a double date with friends who bring good energy.","Write three things you love about them and read one aloud.","Protect their reputation online and offline.","Wake up early once to make breakfast \u2014 effort is attractive.","Listen without fixing unless they ask for advice.","Share goals and ask how you can support, not control.","Laugh at yourselves when plans fail \u2014 resilience is sexy.","Keep dating each other: dress up for no reason sometimes.","Remember important dates in your calendar with alerts.","Give them the last bite if they love it \u2014 generosity in small things.","Plan a cozy movie night with their favorite blanket rules.","Tell them when you are proud of how they handled something hard.","Be consistent with good morning and good night kindness.","Create a shared tradition: Sunday brunch, Friday playlist, monthly adventure.","Forgive fast when intent was good \u2014 hold grace like a gift.","Ask for what you need clearly instead of testing them.","Surprise them with flowers, a plant, or something living and hopeful.","Dream aloud about the future together \u2014 direction feels safe.","Choose them again today \u2014 love is a daily decision, not a one-time event."],y.s)
 A.eeX=new B.a3("love","I have a heart that never beats yet lovers chase me across centuries. What am I?","A love letter")
@@ -2582,7 +2582,7 @@ A.epM=new B.a3("love","Challenge 965: Seen in eyes before spoken on lips; I arri
 A.eiT=new B.a3("bible","Deep riddle #966 \u2014 I swallowed a man yet could not digest his prayer; I returned him on the third dawn. What am I? (Think carefully.)","The great fish")
 A.ef4=new B.a3("bible","[Set 32] Built with pitch and gopher wood, I rode forty days of rain. What am I?","Noah's ark")
 A.ejS=new B.a3("bible","[Set 32] I parted for a nation fleeing; walls of me stood like guards then fell flat. What am I?","The Red Sea")
-A.dxx=x([A.eeX,A.eiF,A.en9,A.esy,A.epZ,A.elE,A.eoQ,A.eeY,A.epK,A.egH,A.eri,A.eeL,A.en0,A.eo0,A.ejs,A.enB,A.efG,A.em_,A.emH,A.esL,A.enz,A.epo,A.eo8,A.egq,A.eo1,A.ens,A.emQ,A.esv,A.eid,A.eqg,A.enZ,A.ej3,A.eij,A.egj,A.erv,A.efn,A.ely,A.emJ,A.eok,A.em5,A.egI,A.eps,A.eoA,A.efT,A.esp,A.ejt,A.emf,A.er1,A.em0,A.eib,A.esM,A.epA,A.esh,A.ekT,A.egr,A.eo2,A.eia,A.emR,A.erK,A.ehZ,A.eqh,A.erZ,A.ej4,A.eik,A.eks,A.erw,A.eg8,A.elz,A.eqq,A.eol,A.em6,A.elS,A.ept,A.eeM,A.efU,A.eqj,A.eju,A.emg,A.eny,A.em1,A.ep_,A.esN,A.epB,A.esi,A.ekU,A.eiE,A.eo3,A.eqD,A.emS,A.erm,A.ei_,A.eqi,A.ejc,A.en8,A.eil,A.egk,A.erx,A.eg9,A.elA,A.eqr,A.edN,A.em7,A.enN,A.epu,A.ef9,A.efV,A.eqk,A.ejD,A.emh,A.er2,A.ejT,A.ep0,A.ehq,A.efN,A.epk,A.ekV,A.elj,A.efw,A.eqE,A.esD,A.ern,A.eqO,A.ekE,A.ehY,A.ej5,A.eim,A.egB,A.ery,A.eeT,A.esa,A.eqs,A.eom,A.eqd,A.eiK,A.epv,A.epV,A.erh,A.eql,A.ehW,A.emi,A.er3,A.ehn,A.ep1,A.egv,A.egw,A.esj,A.ekW,A.edF,A.edA,A.eqF,A.ep6,A.ero,A.ei0,A.ed8,A.eln,A.ej6,A.ein,A.epQ,A.eoZ,A.eoi,A.egP,A.eqt,A.eon,A.ehD,A.ekg,A.ekq,A.eoc,A.efW,A.eqm,A.edl,A.emj,A.er4,A.elh,A.ep2,A.ehK,A.ek3,A.esk,A.ekX,A.egn,A.epP,A.eqG,A.eot,A.erp,A.ei1,A.esI,A.eh2,A.ej7,A.eii,A.ell,A.erz,A.els,A.eoD,A.equ,A.eoo,A.ejq,A.edU,A.epw,A.ehG,A.efX,A.eqn,A.egX,A.ejv,A.er5,A.esQ,A.ep3,A.edb,A.efo,A.esl,A.eqT,A.ejW,A.epm,A.eqH,A.ekG,A.erq,A.ei2,A.edt,A.enk,A.ej8,A.eio,A.ehw,A.erA,A.eoN,A.ekw,A.eqx,A.eop,A.eh7,A.el3,A.epx,A.es1,A.efY,A.er8,A.epp,A.emk,A.er6,A.eq5,A.ep4,A.ejn,A.el6,A.esm,A.ekY,A.emt,A.ee6,A.eqI,A.eno,A.eeW,A.ei3,A.epT,A.eqB,A.ej9,A.eip,A.eiu,A.erB,A.ekN,A.emb,A.eqv,A.eoq,A.enS,A.ekz,A.epy,A.eiB,A.efZ,A.eqo,A.eiX,A.eml,A.er7,A.egU,A.egu,A.ehB,A.ep7,A.esn,A.ekZ,A.efd,A.ee_,A.enD,A.eem,A.err,A.ei4,A.eha,A.eoa,A.eja,A.eiq,A.eoy,A.erC,A.ee3,A.eld,A.eqw,A.eor,A.ejX,A.egl,A.epz,A.ef7,A.eg_,A.eqp,A.ejH,A.emm,A.eo6,A.efQ,A.ep5,A.edv,A.ekk,A.eso,A.el_,A.ek6,A.elG,A.eqJ,A.en3,A.ers,A.ei5,A.enK,A.elp,A.ekj,A.eqz,A.eni,A.enl,A.edh,A.emq,A.efr,A.elo,A.ekd,A.eoG,A.edO,A.ei7,A.er9,A.ejh,A.erS,A.eix,A.esS,A.emw,A.emV,A.edK,A.egK,A.edW,A.ega,A.eeB,A.eov,A.emC,A.epE,A.esz,A.ehV,A.emL,A.ek0,A.ekC,A.eeo,A.ed5,A.el9,A.ejx,A.edo,A.egs,A.edf,A.ekO,A.erP,A.eey,A.elX,A.esq,A.enw,A.edp,A.efg,A.erW,A.es7,A.eir,A.ejf,A.es_,A.esw,A.ehM,A.eh_,A.eq0,A.eev,A.egN,A.ekn,A.emz,A.em2,A.emn,A.ese,A.elU,A.erL,A.eqc,A.epL,A.ef5,A.ef2,A.ejQ,A.ejk,A.egh,A.esu,A.eg3,A.ehh,A.eee,A.eh5,A.eqP,A.ek1,A.egR,A.edE,A.egf,A.eeF,A.en1,A.ere,A.eiR,A.edZ,A.enC,A.ehj,A.eiG,A.en6,A.ejd,A.ek8,A.eig,A.ejE,A.enc,A.efH,A.erU,A.eqU,A.eq8,A.ejA,A.epl,A.enO,A.efj,A.efa,A.em9,A.enQ,A.eoV,A.epJ,A.esb,A.ejU,A.egd,A.ehr,A.efO,A.eoL,A.erg,A.elk,A.efx,A.ekJ,A.esE,A.elQ,A.ejM,A.esH,A.eej,A.elK,A.elI,A.egC,A.elC,A.eeU,A.eg1,A.eo_,A.eic,A.eqe,A.eiL,A.eo4,A.epW,A.epC,A.eo9,A.ehX,A.epN,A.eiz,A.eho,A.eqK,A.eer,A.enP,A.end,A.enE,A.edG,A.edB,A.eoI,A.esU,A.eoK,A.elq,A.ed9,A.el7,A.ena,A.enf,A.epR,A.eeC,A.eek,A.egQ,A.efJ,A.edS,A.ehE,A.ekh,A.eiV,A.epe,A.eds,A.ejF,A.edm,A.eoT,A.ekb,A.efE,A.epY,A.ehL,A.ek4,A.emY,A.ehP,A.ego,A.ert,A.eei,A.eou,A.eeZ,A.emT,A.esJ,A.enh,A.efl,A.egE,A.esC,A.egO,A.elt,A.eoE,A.ehz,A.eqM,A.efu,A.eiU,A.eqy,A.ehH,A.eoe,A.eku,A.egY,A.el1,A.eoz,A.esR,A.eog,A.edc,A.efp,A.emo,A.ejO,A.epr,A.epn,A.ef0,A.ekH,A.emN,A.ej1,A.ehf,A.emF,A.ei6,A.elr,A.ehx,A.er_,A.eoO,A.ekx,A.esW,A.erk,A.eh8,A.el4,A.erG,A.es2,A.emd,A.eie,A.eos,A.ent,A.eph,A.eq6,A.enu,A.ejo,A.edy,A.edr,A.en_,A.emu,A.ee7,A.erE,A.enp,A.egz,A.ekL,A.epU,A.ekr,A.enX,A.edI,A.eiv,A.ehu,A.eeR,A.efS,A.egG,A.efC,A.enT,A.ekA,A.erI,A.eeN,A.ehJ,A.enA,A.eiY,A.ehS,A.edX,A.egV,A.epH,A.ejg,A.ep8,A.es4,A.eqR,A.efe,A.ee0,A.eg6,A.erT,A.esO,A.epf,A.ehb,A.em8,A.ess,A.eqX,A.eet,A.edR,A.ee4,A.ele,A.ehl,A.epb,A.ejY,A.egS,A.ekM,A.ef8,A.eiI,A.enV,A.ejI,A.eeI,A.enI,A.egJ,A.elw,A.edw,A.ekl,A.ep9,A.ee9,A.eoX,A.eeg,A.ek7,A.en4,A.eg4,A.elM,A.enL,A.ene,A.efA,A.eob,A.enj,A.enm,A.edi,A.emr,A.efs,A.esc,A.eg0,A.eoH,A.edP,A.ei8,A.era,A.eji,A.eeP,A.ejm,A.esT,A.emx,A.emW,A.edL,A.egL,A.ek9,A.efc,A.eeD,A.eow,A.emD,A.epF,A.esA,A.elO,A.erd,A.efL,A.ekD,A.eep,A.ed6,A.ela,A.ejy,A.eq3,A.es6,A.edg,A.ekP,A.erQ,A.eez,A.elY,A.eiC,A.edu,A.edq,A.efh,A.erX,A.es8,A.eis,A.enG,A.erl,A.esx,A.ehN,A.eh0,A.eq1,A.eew,A.ehd,A.ejw,A.emA,A.em3,A.ej0,A.esf,A.elV,A.erM,A.eoR,A.eh4,A.ef6,A.ef3,A.ejR,A.ejl,A.egi,A.ejL,A.ejC,A.ehi,A.eef,A.eh6,A.eqQ,A.ek2,A.erc,A.edD,A.egg,A.eeG,A.en2,A.erf,A.eiS,A.epj,A.eo7,A.ehk,A.eiH,A.en7,A.eje,A.elT,A.eih,A.erD,A.ede,A.efI,A.erV,A.eqV,A.eq9,A.ejB,A.eel,A.esr,A.efk,A.efb,A.ema,A.enR,A.eoW,A.ekS,A.eqZ,A.ejV,A.ege,A.ehs,A.efP,A.eoM,A.epd,A.efM,A.efy,A.ekK,A.esF,A.elR,A.ejN,A.ekF,A.el0,A.emI,A.elJ,A.egD,A.elD,A.eeV,A.eg2,A.eeK,A.emB,A.eqf,A.eiM,A.eo5,A.epX,A.epD,A.elc,A.eoB,A.epO,A.eiA,A.ehp,A.eqL,A.ees,A.egx,A.eeh,A.enF,A.edH,A.edC,A.eoJ,A.esV,A.eq_,A.elF,A.eda,A.ekR,A.enb,A.eng,A.epS,A.eeE,A.eoj,A.eqa,A.efK,A.edT,A.ehF,A.eki,A.eiW,A.eod,A.ekp,A.ejG,A.edn,A.eoU,A.ekc,A.efF,A.eeH,A.erO,A.ek5,A.emZ,A.ehQ,A.egp,A.eru,A.eli,A.eed,A.ef_,A.emU,A.esK,A.eht,A.efm,A.egF,A.elm,A.egy,A.elu,A.eoF,A.ehA,A.eqN,A.efv,A.edV,A.ejr,A.ehI,A.eof,A.ekv,A.egZ,A.el2,A.ekt,A.eqC,A.eoh,A.edd,A.efq,A.emp,A.ejP,A.ejZ,A.eiO,A.ef1,A.ekI,A.emO,A.ej2,A.ehg,A.ehR,A.eiN,A.esP,A.ehy,A.er0,A.eoP,A.eky,A.esX,A.ee2,A.ee5,A.el5,A.erH,A.es3,A.eme,A.eif,A.epq,A.erj,A.epi,A.eq7,A.env,A.ejp,A.edz,A.egc,A.eiQ,A.emv,A.ee8,A.erF,A.enq,A.egA,A.efz,A.eoC,A.emK,A.enY,A.edJ,A.eiw,A.ehv,A.eeS,A.emc,A.eec,A.efD,A.enU,A.ekB,A.erJ,A.eeO,A.ej_,A.ehU,A.eiZ,A.ehT,A.edY,A.egW,A.epI,A.ehC,A.eqb,A.es5,A.eqS,A.eff,A.ee1,A.eg7,A.een,A.enr,A.epg,A.ehc,A.ekf,A.est,A.eqY,A.eeu,A.eqW,A.esG,A.elf,A.ehm,A.epc,A.ek_,A.egT,A.eh3,A.ejb,A.eiJ,A.enW,A.ejJ,A.eeJ,A.enJ,A.efR,A.elx,A.edx,A.ekm,A.epa,A.eea,A.eoY,A.elH,A.eiP,A.en5,A.eg5,A.elN,A.enM,A.egm,A.efB,A.eqA,A.elB,A.enn,A.edj,A.ems,A.eft,A.esd,A.eke,A.el8,A.edQ,A.ei9,A.erb,A.ejj,A.eeQ,A.eiy,A.elg,A.emy,A.emX,A.edM,A.egM,A.eka,A.egb,A.emG,A.eox,A.emE,A.epG,A.esB,A.elP,A.emM,A.eeb,A.emP,A.eeq,A.ed7,A.elb,A.ejz,A.eq4,A.egt,A.edk,A.ekQ,A.erR,A.eeA,A.elZ,A.eiD,A.enx,A.eh9,A.efi,A.erY,A.es9,A.eit,A.enH,A.es0,A.ejK,A.ehO,A.eh1,A.eq2,A.eex,A.ehe,A.eko,A.elv,A.em4,A.elL,A.esg,A.elW,A.erN,A.eoS,A.epM,A.eiT,A.ef4,A.ejS],C.ar("N<a3>"))
+A.dxx=x([A.eeX,A.eiF,A.en9,A.esy,A.epZ,A.elE,A.eoQ,A.eeY,A.epK,A.egH,A.eri,A.eeL,A.en0,A.eo0,A.ejs,A.enB,A.efG,A.em_,A.emH,A.esL,A.enz,A.epo,A.eo8,A.egq,A.eo1,A.ens,A.emQ,A.esv,A.eid,A.eqg,A.enZ,A.ej3,A.eij,A.egj,A.erv,A.efn,A.ely,A.emJ,A.eok,A.em5,A.egI,A.eps,A.eoA,A.efT,A.esp,A.ejt,A.emf,A.er1,A.em0,A.eib,A.esM,A.epA,A.esh,A.ekT,A.egr,A.eo2,A.eia,A.emR,A.erK,A.ehZ,A.eqh,A.erZ,A.ej4,A.eik,A.eks,A.erw,A.eg8,A.elz,A.eqq,A.eol,A.em6,A.elS,A.ept,A.eeM,A.efU,A.eqj,A.eju,A.emg,A.eny,A.em1,A.ep_,A.esN,A.epB,A.esi,A.ekU,A.eiE,A.eo3,A.eqD,A.emS,A.erm,A.ei_,A.eqi,A.ejc,A.en8,A.eil,A.egk,A.erx,A.eg9,A.elA,A.eqr,A.edN,A.em7,A.enN,A.epu,A.ef9,A.efV,A.eqk,A.ejD,A.emh,A.er2,A.ejT,A.ep0,A.ehq,A.efN,A.epk,A.ekV,A.elj,A.efw,A.eqE,A.esD,A.ern,A.eqO,A.ekE,A.ehY,A.ej5,A.eim,A.egB,A.ery,A.eeT,A.esa,A.eqs,A.eom,A.eqd,A.eiK,A.epv,A.epV,A.erh,A.eql,A.ehW,A.emi,A.er3,A.ehn,A.ep1,A.egv,A.egw,A.esj,A.ekW,A.edF,A.edA,A.eqF,A.ep6,A.ero,A.ei0,A.ed8,A.eln,A.ej6,A.ein,A.epQ,A.eoZ,A.eoi,A.egP,A.eqt,A.eon,A.ehD,A.ekg,A.ekq,A.eoc,A.efW,A.eqm,A.edl,A.emj,A.er4,A.elh,A.ep2,A.ehK,A.ek3,A.esk,A.ekX,A.egn,A.epP,A.eqG,A.eot,A.erp,A.ei1,A.esI,A.eh2,A.ej7,A.eii,A.ell,A.erz,A.els,A.eoD,A.equ,A.eoo,A.ejq,A.edU,A.epw,A.ehG,A.efX,A.eqn,A.egX,A.ejv,A.er5,A.esQ,A.ep3,A.edb,A.efo,A.esl,A.eqT,A.ejW,A.epm,A.eqH,A.ekG,A.erq,A.ei2,A.edt,A.enk,A.ej8,A.eio,A.ehw,A.erA,A.eoN,A.ekw,A.eqx,A.eop,A.eh7,A.el3,A.epx,A.es1,A.efY,A.er8,A.epp,A.emk,A.er6,A.eq5,A.ep4,A.ejn,A.el6,A.esm,A.ekY,A.emt,A.ee6,A.eqI,A.eno,A.eeW,A.ei3,A.epT,A.eqB,A.ej9,A.eip,A.eiu,A.erB,A.ekN,A.emb,A.eqv,A.eoq,A.enS,A.ekz,A.epy,A.eiB,A.efZ,A.eqo,A.eiX,A.eml,A.er7,A.egU,A.egu,A.ehB,A.ep7,A.esn,A.ekZ,A.efd,A.ee_,A.enD,A.eem,A.err,A.ei4,A.eha,A.eoa,A.eja,A.eiq,A.eoy,A.erC,A.ee3,A.eld,A.eqw,A.eor,A.ejX,A.egl,A.epz,A.ef7,A.eg_,A.eqp,A.ejH,A.emm,A.eo6,A.efQ,A.ep5,A.edv,A.ekk,A.eso,A.el_,A.ek6,A.elG,A.eqJ,A.en3,A.ers,A.ei5,A.enK,A.elp,A.ekj,A.eqz,A.eni,A.enl,A.edh,A.emq,A.efr,A.elo,A.ekd,A.eoG,A.edO,A.ei7,A.er9,A.ejh,A.erS,A.eix,A.esS,A.emw,A.emV,A.edK,A.egK,A.edW,A.ega,A.eeB,A.eov,A.emC,A.epE,A.esz,A.ehV,A.emL,A.ek0,A.ekC,A.eeo,A.ed5,A.el9,A.ejx,A.edo,A.egs,A.edf,A.ekO,A.erP,A.eey,A.elX,A.esq,A.enw,A.edp,A.efg,A.erW,A.es7,A.eir,A.ejf,A.es_,A.esw,A.ehM,A.eh_,A.eq0,A.eev,A.egN,A.ekn,A.emz,A.em2,A.emn,A.ese,A.elU,A.erL,A.eqc,A.epL,A.ef5,A.ef2,A.ejQ,A.ejk,A.egh,A.esu,A.eg3,A.ehh,A.eee,A.eh5,A.eqP,A.ek1,A.egR,A.edE,A.egf,A.eeF,A.en1,A.ere,A.eiR,A.edZ,A.enC,A.ehj,A.eiG,A.en6,A.ejd,A.ek8,A.eig,A.ejE,A.enc,A.efH,A.erU,A.eqU,A.eq8,A.ejA,A.epl,A.enO,A.efj,A.efa,A.em9,A.enQ,A.eoV,A.epJ,A.esb,A.ejU,A.egd,A.ehr,A.efO,A.eoL,A.erg,A.elk,A.efx,A.ekJ,A.esE,A.elQ,A.ejM,A.esH,A.eej,A.elK,A.elI,A.egC,A.elC,A.eeU,A.eg1,A.eo_,A.eic,A.eqe,A.eiL,A.eo4,A.epW,A.epC,A.eo9,A.ehX,A.epN,A.eiz,A.eho,A.eqK,A.eer,A.enP,A.end,A.enE,A.edG,A.edB,A.eoI,A.esU,A.eoK,A.elq,A.ed9,A.el7,A.ena,A.enf,A.epR,A.eeC,A.eek,A.egQ,A.efJ,A.edS,A.ehE,A.ekh,A.eiV,A.epe,A.eds,A.ejF,A.edm,A.eoT,A.ekb,A.efE,A.epY,A.ehL,A.ek4,A.emY,A.ehP,A.ego,A.ert,A.eei,A.eou,A.eeZ,A.emT,A.esJ,A.enh,A.efl,A.egE,A.esC,A.egO,A.elt,A.eoE,A.ehz,A.eqM,A.efu,A.eiU,A.eqy,A.ehH,A.eoe,A.eku,A.egY,A.el1,A.eoz,A.esR,A.eog,A.edc,A.efp,A.emo,A.ejO,A.epr,A.epn,A.ef0,A.ekH,A.emN,A.ej1,A.ehf,A.emF,A.ei6,A.elr,A.ehx,A.er_,A.eoO,A.ekx,A.esW,A.erk,A.eh8,A.el4,A.erG,A.es2,A.emd,A.eie,A.eos,A.ent,A.eph,A.eq6,A.enu,A.ejo,A.edy,A.edr,A.en_,A.emu,A.ee7,A.erE,A.enp,A.egz,A.ekL,A.epU,A.ekr,A.enX,A.edI,A.eiv,A.ehu,A.eeR,A.efS,A.egG,A.efC,A.enT,A.ekA,A.erI,A.eeN,A.ehJ,A.enA,A.eiY,A.ehS,A.edX,A.egV,A.epH,A.ejg,A.ep8,A.es4,A.eqR,A.efe,A.ee0,A.eg6,A.erT,A.esO,A.epf,A.ehb,A.em8,A.ess,A.eqX,A.eet,A.edR,A.ee4,A.ele,A.ehl,A.epb,A.ejY,A.egS,A.ekM,A.ef8,A.eiI,A.enV,A.ejI,A.eeI,A.enI,A.egJ,A.elw,A.edw,A.ekl,A.ep9,A.ee9,A.eoX,A.eeg,A.ek7,A.en4,A.eg4,A.elM,A.enL,A.ene,A.efA,A.eob,A.enj,A.enm,A.edi,A.emr,A.efs,A.esc,A.eg0,A.eoH,A.edP,A.ei8,A.era,A.eji,A.eeP,A.ejm,A.esT,A.emx,A.emW,A.edL,A.egL,A.ek9,A.efc,A.eeD,A.eow,A.emD,A.epF,A.esA,A.elO,A.erd,A.efL,A.ekD,A.eep,A.ed6,A.ela,A.ejy,A.eq3,A.es6,A.edg,A.ekP,A.erQ,A.eez,A.elY,A.eiC,A.edu,A.edq,A.efh,A.erX,A.es8,A.eis,A.enG,A.erl,A.esx,A.ehN,A.eh0,A.eq1,A.eew,A.ehd,A.ejw,A.emA,A.em3,A.ej0,A.esf,A.elV,A.erM,A.eoR,A.eh4,A.ef6,A.ef3,A.ejR,A.ejl,A.egi,A.ejL,A.ejC,A.ehi,A.eef,A.eh6,A.eqQ,A.ek2,A.erc,A.edD,A.egg,A.eeG,A.en2,A.erf,A.eiS,A.epj,A.eo7,A.ehk,A.eiH,A.en7,A.eje,A.elT,A.eih,A.erD,A.ede,A.efI,A.erV,A.eqV,A.eq9,A.ejB,A.eel,A.esr,A.efk,A.efb,A.ema,A.enR,A.eoW,A.ekS,A.eqZ,A.ejV,A.ege,A.ehs,A.efP,A.eoM,A.epd,A.efM,A.efy,A.ekK,A.esF,A.elR,A.ejN,A.ekF,A.el0,A.emI,A.elJ,A.egD,A.elD,A.eeV,A.eg2,A.eeK,A.emB,A.eqf,A.eiM,A.eo5,A.epX,A.epD,A.elc,A.eoB,A.epO,A.eiA,A.ehp,A.eqL,A.ees,A.egx,A.eeh,A.enF,A.edH,A.edC,A.eoJ,A.esV,A.eq_,A.elF,A.eda,A.ekR,A.enb,A.eng,A.epS,A.eeE,A.eoj,A.eqa,A.efK,A.edT,A.ehF,A.eki,A.eiW,A.eod,A.ekp,A.ejG,A.edn,A.eoU,A.ekc,A.efF,A.eeH,A.erO,A.ek5,A.emZ,A.ehQ,A.egp,A.eru,A.eli,A.eed,A.ef_,A.emU,A.esK,A.eht,A.efm,A.egF,A.elm,A.egy,A.elu,A.eoF,A.ehA,A.eqN,A.efv,A.edV,A.ejr,A.ehI,A.eof,A.ekv,A.egZ,A.el2,A.ekt,A.eqC,A.eoh,A.edd,A.efq,A.emp,A.ejP,A.ejZ,A.eiO,A.ef1,A.ekI,A.emO,A.ej2,A.ehg,A.ehR,A.eiN,A.esP,A.ehy,A.er0,A.eoP,A.eky,A.esX,A.ee2,A.ee5,A.el5,A.erH,A.es3,A.eme,A.eif,A.epq,A.erj,A.epi,A.eq7,A.env,A.ejp,A.edz,A.egc,A.eiQ,A.emv,A.ee8,A.erF,A.enq,A.egA,A.efz,A.eoC,A.emK,A.enY,A.edJ,A.eiw,A.ehv,A.eeS,A.emc,A.eec,A.efD,A.enU,A.ekB,A.erJ,A.eeO,A.ej_,A.ehU,A.eiZ,A.ehT,A.edY,A.egW,A.epI,A.ehC,A.eqb,A.es5,A.eqS,A.eff,A.ee1,A.eg7,A.een,A.enr,A.epg,A.ehc,A.ekf,A.est,A.eqY,A.eeu,A.eqW,A.esG,A.elf,A.ehm,A.epc,A.ek_,A.egT,A.eh3,A.ejb,A.eiJ,A.enW,A.ejJ,A.eeJ,A.enJ,A.efR,A.elx,A.edx,A.ekm,A.epa,A.eea,A.eoY,A.elH,A.eiP,A.en5,A.eg5,A.elN,A.enM,A.egm,A.efB,A.eqA,A.elB,A.enn,A.edj,A.ems,A.eft,A.esd,A.eke,A.el8,A.edQ,A.ei9,A.erb,A.ejj,A.eeQ,A.eiy,A.elg,A.emy,A.emX,A.edM,A.egM,A.eka,A.egb,A.emG,A.eox,A.emE,A.epG,A.esB,A.elP,A.emM,A.eeb,A.emP,A.eeq,A.ed7,A.elb,A.ejz,A.eq4,A.egt,A.edk,A.ekQ,A.erR,A.eeA,A.elZ,A.eiD,A.enx,A.eh9,A.efi,A.erY,A.es9,A.eit,A.enH,A.es0,A.ejK,A.ehO,A.eh1,A.eq2,A.eex,A.ehe,A.eko,A.elv,A.em4,A.elL,A.esg,A.elW,A.erN,A.eoS,A.epM,A.eiT,A.ef4,A.ejS],C.as("N<a3>"))
 A.dCN=x([D.b2,D.bY],y.O)
 A.aNG=new C.Ao("\u2728",16,null)
 A.ebV=new C.Ao("\ud83d\udcaa",40,null)
@@ -2623,4 +2623,4 @@ A.fN6=new C.I(!0,D.c,null,null,null,null,16,D.u,null,0.5,null,null,null,null,nul
 A.hj5=new C.D("Daily Confidence Boost",null,A.fN6,null,null,null,null,null,null,null,null,null)
 A.fSt=new C.I(!0,D.c,null,null,null,null,14,D.F,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 A.hm5=new C.D("Love Match",null,A.fSt,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["TuLDjxH1hgWPETv2assPfE7Y3Jc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ShcvNhuMVPHZFh6GERSEuy0vTzw="]=a.current})($__dart_deferred_initializers__);
