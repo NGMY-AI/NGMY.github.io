@@ -987,6 +987,8 @@ class NgmyCivicRegistryMembers {
       'idType',
       'homeAddress',
       'phone',
+      // The optional email given on the self-enrollment page.
+      'contactEmail',
       'city',
       'room',
       'linkedAppEmail',

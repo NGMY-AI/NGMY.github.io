@@ -32,8 +32,14 @@ Future<Map<String, dynamic>?> ngmyCivicInvoke(
   );
 }
 
+/// Tests only: answers the self-enrollment page's calls (catalog, enroll, self-update) without a server.
+@visibleForTesting
+Future<Map<String, dynamic>?> Function(Map<String, dynamic> body)? ngmyCivicInvokeAnonForTest;
+
 /// Anonymous guest enroll (no JWT required).
 Future<Map<String, dynamic>?> ngmyCivicInvokeAnon(Map<String, dynamic> body) async {
+  final fake = ngmyCivicInvokeAnonForTest;
+  if (fake != null) return fake(body);
   return ngmyEdgeInvoke(body, anonymous: true, timeout: _kCivicCloudTimeout);
 }
 

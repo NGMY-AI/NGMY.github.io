@@ -148,7 +148,7 @@ class _ResetCivicStateSwitchesSheetState extends State<_ResetCivicStateSwitchesS
 
     final query = _q.text.trim().toLowerCase();
 
-    final filtered = widget.users.where((u) {
+    final matches = widget.users.where((u) {
 
       if (query.isEmpty) return true;
 
@@ -156,9 +156,21 @@ class _ResetCivicStateSwitchesSheetState extends State<_ResetCivicStateSwitchesS
 
           u.username.toLowerCase().contains(query);
 
-    }).toList()
+    }).toList();
 
-      ..sort((a, b) => b.stateSwitchesUsed.compareTo(a.stateSwitchesUsed));
+    // People who used state changes come first; the rest keep the order they came in (newest sign-ups first).
+
+    final ranked = [for (var i = 0; i < matches.length; i++) (i, matches[i])]
+
+      ..sort((a, b) {
+
+        final c = b.$2.stateSwitchesUsed.compareTo(a.$2.stateSwitchesUsed);
+
+        return c != 0 ? c : a.$1.compareTo(b.$1);
+
+      });
+
+    final filtered = [for (final r in ranked) r.$2];
 
 
 

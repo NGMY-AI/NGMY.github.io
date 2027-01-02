@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'ngmy_platform_graphics.dart';
+import 'ngmy_civic_contact_email.dart';
 import 'ngmy_civic_enroll_link.dart';
 import 'ngmy_civic_family.dart';
 import 'ngmy_civic_registry_cloud.dart';
@@ -121,6 +122,8 @@ class _NgmyGuestCivicEnrollScreenState extends State<NgmyGuestCivicEnrollScreen>
   final _nameC = TextEditingController();
   final _addressC = TextEditingController();
   final _phoneC = TextEditingController();
+  /// Optional — saved on the record as contactEmail when filled in (see ngmy_civic_contact_email.dart).
+  final _emailC = TextEditingController();
   final _familyMembersC = TextEditingController();
   final _familyMalesC = TextEditingController();
   final _familyFemalesC = TextEditingController();
@@ -160,6 +163,7 @@ class _NgmyGuestCivicEnrollScreenState extends State<NgmyGuestCivicEnrollScreen>
     _nameC.dispose();
     _addressC.dispose();
     _phoneC.dispose();
+    _emailC.dispose();
     _familyMembersC.dispose();
     _familyMalesC.dispose();
     _familyFemalesC.dispose();
@@ -301,6 +305,8 @@ class _NgmyGuestCivicEnrollScreenState extends State<NgmyGuestCivicEnrollScreen>
     // The field shows dashes (123-456-7890); the registry stores digits only,
     // same as registrar enrollment, so matching and de-duplication still work.
     final phone = ngmyPhoneDigits(_phoneC.text);
+    // Optional: '' when left empty, null when what was typed is not an email.
+    final contactEmail = ngmyCivicContactEmailFromInput(_emailC.text);
     final familyRaw = _familyMembersC.text.trim();
     final familyMembers = int.tryParse(familyRaw) ?? 0;
     final malesRaw = _familyMalesC.text.trim();
@@ -330,6 +336,10 @@ class _NgmyGuestCivicEnrollScreenState extends State<NgmyGuestCivicEnrollScreen>
     }
     if (!RegExp(r'^\d{7,15}$').hasMatch(phone)) {
       _toast('Nambari ya simu iwe tarakimu 7–15.');
+      return;
+    }
+    if (contactEmail == null) {
+      _toast(kNgmyCivicEnrollEmailInvalidMessage);
       return;
     }
     if (familyRaw.isEmpty) {
@@ -389,6 +399,7 @@ class _NgmyGuestCivicEnrollScreenState extends State<NgmyGuestCivicEnrollScreen>
           'familyMales': males,
           'familyFemales': females,
           if (dob.isNotEmpty) 'dob': dob,
+          if (contactEmail.isNotEmpty) kNgmyCivicContactEmailKey: contactEmail,
         });
         if (!updated.ok) {
           // After two self-updates this year, treat like already enrolled —
@@ -416,6 +427,7 @@ class _NgmyGuestCivicEnrollScreenState extends State<NgmyGuestCivicEnrollScreen>
         'fullName': fullName,
         'homeAddress': address,
         'phone': phone,
+        if (contactEmail.isNotEmpty) kNgmyCivicContactEmailKey: contactEmail,
         'state': state,
         'familyMembers': familyMembers,
         'familyMales': males,
@@ -1143,6 +1155,21 @@ class _NgmyGuestCivicEnrollScreenState extends State<NgmyGuestCivicEnrollScreen>
                     keyboardType: TextInputType.phone,
                     inputFormatters: const [NgmyPhoneDashFormatter()],
                     decoration: _dec('Nambari ya simu').copyWith(hintText: '123-456-7890'),
+                  ),
+                ),
+                const SizedBox(height: 12),
+                // Optional; checked only when something is typed (see ngmy_civic_contact_email.dart).
+                _glassField(
+                  child: TextField(
+                    key: const ValueKey('civic_enroll_email'),
+                    controller: _emailC,
+                    style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 16),
+                    keyboardType: TextInputType.emailAddress,
+                    autocorrect: false,
+                    enableSuggestions: false,
+                    textCapitalization: TextCapitalization.none,
+                    autofillHints: const [AutofillHints.email],
+                    decoration: _dec(kNgmyCivicEnrollEmailLabel).copyWith(hintText: 'name@example.com'),
                   ),
                 ),
                 if (_unlockedRegistryId.isNotEmpty) ...[

@@ -6601,6 +6601,8 @@ function preferMemberRow(
     "dob",
     "city",
     "room",
+    // Optional email from the self-enrollment page: a phone that saved the row without it must not drop it.
+    "contactEmail",
   ]) {
     if (isRedactedCivicValue(preferred[key]) && !isRedactedCivicValue(other[key])) {
       preferred[key] = other[key];
@@ -8690,6 +8692,17 @@ function civicGender(v: unknown): string {
   return g === "male" || g === "female" ? g : "";
 }
 
+/**
+ * The optional email typed on the self-enrollment page, lower case; "" when empty or not an email.
+ * Saved on the record as contactEmail. The record's own `email` (civic.<phone>@guest.ngmy for self-enrolled
+ * people) stays the record key, so a typed email never links or merges the record with an app account.
+ */
+function civicContactEmail(v: unknown): string {
+  const s = String(v ?? "").trim().toLowerCase();
+  if (!s || s.length > 254) return "";
+  return /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/.test(s) ? s : "";
+}
+
 /** Clean one relative coming from a phone. */
 function civicCleanRel(r: CivicRel, depth = 0): CivicRel | null {
   const relation = String(r.relation ?? "").trim().toLowerCase() === "spouse" ? "spouse" : "child";
@@ -9445,6 +9458,8 @@ async function handleCivicGuestEnroll(body: Record<string, unknown>): Promise<Re
   const familyFemales = Number(body.familyFemales ?? 0) || 0;
   const registrarToken = String(body.registeredByToken ?? body.registrarToken ?? "").trim();
   const guestRelatives = civicRelList(body.relatives);
+  // Optional: left out of the record when empty or not an email.
+  const contactEmail = civicContactEmail(body.contactEmail);
 
   if (!fullName || !phone || !homeAddress || !state) {
     return jsonOk({ error: "fullName, phone, homeAddress, and state are required" }, 400);
@@ -9539,6 +9554,7 @@ async function handleCivicGuestEnroll(body: Record<string, unknown>): Promise<Re
     gender: civicGender(body.gender),
     maritalStatus: String(body.maritalStatus ?? "").trim().toLowerCase(),
     relatives: guestRelatives,
+    ...(contactEmail ? { contactEmail } : {}),
   };
 
   // Re-load right before write so concurrent self-enrolls are not overwritten.
@@ -9614,6 +9630,8 @@ async function handleCivicGuestSelfUpdate(body: Record<string, unknown>): Promis
   const homeAddress = String(body.homeAddress ?? body.address ?? "").trim();
   const registryId = String(body.registryId ?? "").trim();
   const dob = String(body.dob ?? "").trim();
+  // Optional email, saved in profile mode only (the member proved the record with its Registry ID).
+  const contactEmail = civicContactEmail(body.contactEmail);
   const familyRaw = body.familyMembers;
   const hasFamily = familyRaw !== undefined && familyRaw !== null && String(familyRaw).trim() !== "";
   const familyMembers = hasFamily ? (Number(familyRaw) || 0) : 0;
@@ -9659,7 +9677,7 @@ async function handleCivicGuestSelfUpdate(body: Record<string, unknown>): Promis
     if (dob && !/^\d{2}\/\d{2}\/\d{4}$/.test(dob)) {
       return jsonOk({ ok: false, error: "Birthday must be MM/DD/YYYY." }, 400);
     }
-    if (!homeAddress && !phone && !dob && !hasFamily) {
+    if (!homeAddress && !phone && !dob && !hasFamily && !contactEmail) {
       return jsonOk({ ok: false, error: "Nothing to update." }, 400);
     }
   }
@@ -9741,6 +9759,10 @@ async function handleCivicGuestSelfUpdate(body: Record<string, unknown>): Promis
     if (dob) {
       target.dob = dob;
       fieldsChanged.push("dob");
+    }
+    if (contactEmail) {
+      target.contactEmail = contactEmail;
+      fieldsChanged.push("contactEmail");
     }
     if (hasFamily) {
       target.familyMembers = familyMembers;

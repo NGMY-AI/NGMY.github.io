@@ -44,12 +44,14 @@ import 'ngmy_iron_triangle_panel.dart';
 import 'ngmy_invoice_guest.dart';
 import 'ngmy_menu_guest.dart';
 import 'ngmy_bio_guest.dart';
+import 'ngmy_civic_contact_email.dart';
 import 'ngmy_civic_enroll_guest.dart';
 import 'ngmy_civic_family.dart';
 import 'ngmy_civic_gives.dart';
 import 'ngmy_admin_ui_kit.dart';
 import 'ngmy_admin_alerts.dart';
 import 'ngmy_admin_game_timers.dart';
+import 'ngmy_admin_newest_first.dart';
 import 'ngmy_clock_day.dart';
 import 'ngmy_offline_icons.dart' show NgmyOfflineGlyphWarmup, ngmyLoadEmojiFontLater;
 import 'ngmy_crisp_frames.dart';
@@ -3603,6 +3605,25 @@ List<UserData> _civicRegistryMembersForDisplay(AppConfig config, List<UserData> 
       .toList();
 }
 
+/// Admin Dashboard → Users → Accounts: the newest sign-up at the very top, down to the oldest at the bottom
+/// (cloud `created_at`). Accounts with no sign-up time go to the bottom, in name order.
+List<UserData> ngmyAdminAccountsNewestFirst(Iterable<UserData> users) {
+  return ngmyNewestFirst<UserData>(
+    users,
+    (u) => u.createdAt,
+    tieKey: (u) => '${u.username.trim().toLowerCase()}\u0000${ngmyNormalizeEmail(u.email)}',
+  );
+}
+
+/// Admin Dashboard → Users → Civic Registry: the member who joined last at the very top (`enrolledAt` on the
+/// registry record, not the account's sign-up time). Records with no join date go to the bottom.
+List<UserData> ngmyAdminCivicMembersNewestFirst(AppConfig config, List<UserData> allUsers) {
+  return [
+    for (final m in ngmyCivicMembersNewestFirst(NgmyCivicRegistryMembers.listFrom(config)))
+      _civicMemberRecordToDisplayUser(m, allUsers),
+  ];
+}
+
 UserData _civicDeceasedRecordToDisplayUser(Map<String, dynamic> deceasedRow, List<UserData> allUsers) {
   final snap = NgmyCivicRegistryMembers.deceasedMemberSnapshot(deceasedRow) ?? deceasedRow;
   return _civicMemberRecordToDisplayUser(snap, allUsers);
@@ -5628,8 +5649,26 @@ void _stripUserMediaProfileFieldsFromBulkRow(Map<String, dynamic> row) {
   }
 }
 
+/// The admin account list (server adminUsersList and the relay read) asks for named columns only and leaves out
+/// these two counters. [UserData.fromJson] cannot read a row without them, so every row fell back to a bare copy
+/// with no sign-up time, balance or status, and the Accounts list could never be newest first. The admin list
+/// fills them in before it reads the row. (Other readers are left as they are.)
+Map<String, dynamic> ngmyAdminListUserRowForRead(Map<String, dynamic> row) => {
+      ...row,
+      'civicRegistryStateSwitchesUsed': row['civicRegistryStateSwitchesUsed'] ?? 0,
+      'clockInMissCount': row['clockInMissCount'] ?? 0,
+    };
+
+/// Keys [UserData.toJson] keeps only on this phone. The users table has no such columns, and one unknown column
+/// makes the database refuse the whole save, so every row sent up built from toJson goes through this first.
+Map<String, dynamic> ngmyStripLocalOnlyUserKeys(Map<String, dynamic> row) {
+  // Sign-up time: the cloud column is created_at, set by the database; it is read, never written.
+  row.remove('createdAt');
+  return row;
+}
+
 Map<String, dynamic> _userRowForBulkSync(UserData u, {bool includeFreeTrial = false, bool includeBalance = false}) {
-  final row = Map<String, dynamic>.from(u.toJson());
+  final row = ngmyStripLocalOnlyUserKeys(Map<String, dynamic>.from(u.toJson()));
   _stripUserMediaProfileFieldsFromBulkRow(row);
   row['referralCode'] = ngmyReferralCodeForEmail(u.email);
   // A phone with no number saved must never blank the number another phone already saved.
@@ -8923,7 +8962,10 @@ class UserData {
     if (full <= 0) return 0.0;
     return full * (1 - (clockInPenaltyPercent.clamp(0.0, 100.0) / 100));
   }
-  Map<String, dynamic> toJson() => {'email': email, 'phone': phone, 'username': username, 'accountBalance': accountBalance, 'totalProfit': totalProfit, 'isClockedIn': isClockedIn, 'clockInStartTime': clockInStartTime?.toUtc().toIso8601String(), 'isAdmin': isAdmin, 'activeInvestment': activeInvestment?.toJson(), 'status': status, 'forceLogout': forceLogout, 'referralCount': referralCount, 'points': points, 'profilePicturePath': profilePicturePath, 'isAuthorizedRegistrar': isAuthorizedRegistrar, 'isCivicRegistryKing': isCivicRegistryKing, 'isCivicRegistryAdmin': isCivicRegistryAdmin, 'civicRegistryStateSwitchesUsed': civicRegistryStateSwitchesUsed, 'civicRegistryAnchorState': civicRegistryAnchorState, 'civicRegistryStateSwitchLockedUntil': civicRegistryStateSwitchLockedUntil, 'isApprovedWorker': isApprovedWorker, 'isApprovedHelper': isApprovedHelper, 'canSellOnStore': canSellOnStore, 'lastClockInDate': lastClockInDate?.toUtc().toIso8601String(), 'lastClockInEarningsDate': lastClockInEarningsDate?.toUtc().toIso8601String(), 'todayClockInEarned': todayClockInEarned, 'passwordHash': passwordHash, 'state': state, 'helps': helps, 'missed': missed, 'isEnrolledInRegistry': isEnrolledInRegistry, 'fullName': fullName, 'dob': dob, 'idType': idType, 'registryId': registryId, 'homeAddress': homeAddress, 'city': city, 'room': room, 'referredByCode': referredByCode, 'clockInPenaltyPercent': clockInPenaltyPercent, 'pendingInvestmentName': pendingInvestmentName, 'pendingInvestmentAmount': pendingInvestmentAmount, 'pendingInvestmentRoi': pendingInvestmentRoi, 'savedCashAppTag': savedCashAppTag, 'savedZelleInfo': savedZelleInfo, 'savedBitcoinAddress': savedBitcoinAddress, 'crownBadge': crownBadge, 'freeFixCredit': freeFixCredit, 'freeTrialActive': freeTrialActive, 'freeTrialDailyAmount': freeTrialDailyAmount, 'mediaBio': mediaBio, 'isAppLoginAccount': isAppLoginAccount, 'mediaFollowers': mediaFollowers, 'mediaFollowing': mediaFollowing, 'mediaHighlights': mediaHighlights, 'mediaStories': mediaStories, 'readAnnouncementIds': readAnnouncementIds, 'openedContributionReceiptKeys': openedContributionReceiptKeys, 'dismissedContributionReceiptKeys': dismissedContributionReceiptKeys, 'clockInMissMonth': clockInMissMonth, 'clockInMissCount': clockInMissCount, 'clockInMissedDays': clockInMissedDays};
+  Map<String, dynamic> toJson() => {'email': email, 'phone': phone, 'username': username, 'accountBalance': accountBalance, 'totalProfit': totalProfit, 'isClockedIn': isClockedIn, 'clockInStartTime': clockInStartTime?.toUtc().toIso8601String(), 'isAdmin': isAdmin, 'activeInvestment': activeInvestment?.toJson(), 'status': status, 'forceLogout': forceLogout, 'referralCount': referralCount, 'points': points, 'profilePicturePath': profilePicturePath, 'isAuthorizedRegistrar': isAuthorizedRegistrar, 'isCivicRegistryKing': isCivicRegistryKing, 'isCivicRegistryAdmin': isCivicRegistryAdmin, 'civicRegistryStateSwitchesUsed': civicRegistryStateSwitchesUsed, 'civicRegistryAnchorState': civicRegistryAnchorState, 'civicRegistryStateSwitchLockedUntil': civicRegistryStateSwitchLockedUntil, 'isApprovedWorker': isApprovedWorker, 'isApprovedHelper': isApprovedHelper, 'canSellOnStore': canSellOnStore, 'lastClockInDate': lastClockInDate?.toUtc().toIso8601String(), 'lastClockInEarningsDate': lastClockInEarningsDate?.toUtc().toIso8601String(), 'todayClockInEarned': todayClockInEarned, 'passwordHash': passwordHash, 'state': state, 'helps': helps, 'missed': missed, 'isEnrolledInRegistry': isEnrolledInRegistry, 'fullName': fullName, 'dob': dob, 'idType': idType, 'registryId': registryId, 'homeAddress': homeAddress, 'city': city, 'room': room, 'referredByCode': referredByCode, 'clockInPenaltyPercent': clockInPenaltyPercent, 'pendingInvestmentName': pendingInvestmentName, 'pendingInvestmentAmount': pendingInvestmentAmount, 'pendingInvestmentRoi': pendingInvestmentRoi, 'savedCashAppTag': savedCashAppTag, 'savedZelleInfo': savedZelleInfo, 'savedBitcoinAddress': savedBitcoinAddress, 'crownBadge': crownBadge, 'freeFixCredit': freeFixCredit, 'freeTrialActive': freeTrialActive, 'freeTrialDailyAmount': freeTrialDailyAmount, 'mediaBio': mediaBio, 'isAppLoginAccount': isAppLoginAccount, 'mediaFollowers': mediaFollowers, 'mediaFollowing': mediaFollowing, 'mediaHighlights': mediaHighlights, 'mediaStories': mediaStories, 'readAnnouncementIds': readAnnouncementIds, 'openedContributionReceiptKeys': openedContributionReceiptKeys, 'dismissedContributionReceiptKeys': dismissedContributionReceiptKeys, 'clockInMissMonth': clockInMissMonth, 'clockInMissCount': clockInMissCount, 'clockInMissedDays': clockInMissedDays,
+        // Kept on this phone (the saved user list and copies) so the admin lists stay newest first; never sent
+        // up (ngmyStripLocalOnlyUserKeys) — the cloud column is created_at and the database sets it.
+        'createdAt': createdAt?.toUtc().toIso8601String()};
   factory UserData.fromJson(Map<String, dynamic> json) {
     DateTime? parseDate(dynamic v) {
       if (v == null || v == "null" || v.toString().isEmpty) return null;
@@ -9358,6 +9400,8 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
       _preserveLocalSessionState(local, remoteUser);
       _mergeUserMediaProfileFields(local, remoteUser);
       if (local.isAppLoginAccount) remoteUser.isAppLoginAccount = true;
+      // A read that did not carry the sign-up time must not drop it: the admin lists put the newest first.
+      remoteUser.createdAt ??= local.createdAt;
       merged[key] = remoteUser;
       if (local.passwordHash.trim().isNotEmpty && merged[key]!.passwordHash.trim().isEmpty) {
         merged[key]!.passwordHash = local.passwordHash;
@@ -9409,11 +9453,17 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
       final all = <UserData>[];
       for (final e in rows) {
         try {
-          all.add(UserData.fromJson(e));
+          all.add(UserData.fromJson(ngmyAdminListUserRowForRead(e)));
         } catch (_) {
-          // One odd row must not hide everybody else.
+          // One odd row must not hide everybody else (and keeps its sign-up time for the newest-first list).
           final mail = '${e['email'] ?? ''}'.trim();
-          if (mail.isNotEmpty) all.add(UserData(email: mail, username: '${e['username'] ?? mail.split('@').first}'));
+          if (mail.isNotEmpty) {
+            all.add(UserData(
+              email: mail,
+              username: '${e['username'] ?? mail.split('@').first}',
+              createdAt: DateTime.tryParse('${e['created_at'] ?? e['createdAt'] ?? ''}')?.toLocal(),
+            ));
+          }
         }
       }
       ngmyAdminUsersLoadNote = '';
@@ -10604,6 +10654,7 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
     unawaited(_loadTxnOutbox().then((_) => _flushTxnOutbox()));
     ngmyReceiptFiller = (email, items) => ngmyFillGameReceipts(email, items, _allTransactions);
     ngmyAppTransactionsForWallet = () => _allTransactions;
+    NgmyAdminLiveRefresh.readAllUsers = () => _allUsers;
     ngmyInAppNotify = ({required String title, required String body, String? tag, Duration cooldown = const Duration(seconds: 50)}) =>
         _pushInAppNotification(title: title, body: body, tag: tag, cooldown: cooldown);
     ngmyOnStoreOrdersChanged = (prevOrders, nextOrders) {
@@ -11001,6 +11052,7 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
     }
     ngmyOnGameWinNotify = null;
     ngmyInAppNotify = null;
+    NgmyAdminLiveRefresh.readAllUsers = null;
     NgmyAdminLiveRefresh.removeListener(_scheduleAdminAlertSweep);
     _adminAlertDebounce?.cancel();
     _houseJobsTimer?.cancel();
@@ -12211,7 +12263,7 @@ class _NGMYAppState extends State<NGMYApp> with WidgetsBindingObserver {
       try {
         await _safeUpsertRows(
           'users',
-          [Map<String, dynamic>.from(user.toJson())..remove('accountBalance')],
+          [ngmyStripLocalOnlyUserKeys(Map<String, dynamic>.from(user.toJson()))..remove('accountBalance')],
           onConflict: 'email',
         );
         ok = true;
@@ -17033,6 +17085,11 @@ class NgmyAdminLiveRefresh {
   NgmyAdminLiveRefresh._();
   static final Set<VoidCallback> _listeners = {};
 
+  /// Every account the app holds right now. Each cloud refresh swaps in a new list, and the Home screen hands
+  /// on only a slice of it when there are more than 100 accounts, so an open Admin Dashboard reads its user
+  /// lists here: the full list, newest sign-ups included.
+  static List<UserData> Function()? readAllUsers;
+
   static void addListener(VoidCallback listener) => _listeners.add(listener);
   static void removeListener(VoidCallback listener) => _listeners.remove(listener);
 
@@ -19693,6 +19750,14 @@ class NgmyAdminWalletApprovedArchive {
 class _AdminDashboardState extends State<AdminDashboard> {
   int _idx = 0; final _search = TextEditingController(); bool _isSearching = false; String _query = '';
   String _adminUserListMode = 'login';
+
+  /// Every account right now (see [NgmyAdminLiveRefresh.readAllUsers]): [AdminDashboard.allUsers] is the list
+  /// the dashboard opened with, which misses later sign-ups and, with more than 100 accounts, holds only a slice.
+  List<UserData> get _allUsersNow {
+    final live = NgmyAdminLiveRefresh.readAllUsers?.call();
+    if (live != null && live.isNotEmpty) return live;
+    return widget.allUsers;
+  }
   String? _selectedUserEmail;
   Timer? _adminRefreshTimer;
   bool _adminRefreshing = false;
@@ -19947,7 +20012,8 @@ class _AdminDashboardState extends State<AdminDashboard> {
     final mute = isDark ? const Color(0xFF94A3B8) : const Color(0xFF64748B);
     final registrarPending = NgmyAdminMenuCounts.pendingRegistrarApplications(widget.config.civicRegistrarApplications);
     final giftsPending = NgmyCivicHelperGifts.openPendingCount(widget.config);
-    final activeUsers = widget.allUsers.where((u) => u.status == 'active' || u.status == 'verified').length;
+    final allUsersNow = _allUsersNow;
+    final activeUsers = allUsersNow.where((u) => u.status == 'active' || u.status == 'verified').length;
     final now = DateTime.now();
     const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
     const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -19976,7 +20042,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             crossAxisSpacing: 12,
             childAspectRatio: wide ? 1.55 : 1.3,
             children: [
-              NgmyAdminStatCard(isDark: isDark, icon: Icons.group_rounded, color: const Color(0xFF6366F1), label: 'Accounts', value: '${widget.allUsers.length}', hint: '$activeUsers active', onTap: () => setState(() => _idx = 1)),
+              NgmyAdminStatCard(isDark: isDark, icon: Icons.group_rounded, color: const Color(0xFF6366F1), label: 'Accounts', value: '${allUsersNow.length}', hint: '$activeUsers active', onTap: () => setState(() => _idx = 1)),
               NgmyAdminStatCard(isDark: isDark, icon: Icons.account_balance_rounded, color: const Color(0xFF7C3AED), label: 'Civic members', value: '${NgmyCivicRegistryMembers.listFrom(widget.config).length}', hint: registrarPending > 0 ? '$registrarPending registrar apps' : null, onTap: () => unawaited(_openCivicRegistryAdmin(isDark))),
             ],
           ),
@@ -21297,7 +21363,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
                   showNgmyCivicRegistrarApplicationsSheet(
                     context,
                     config: widget.config,
-                    allUsers: widget.allUsers,
+                    allUsers: _allUsersNow,
                     reviewer: widget.user,
                     onDataChanged: widget.onDataChanged,
                   );
@@ -21321,22 +21387,24 @@ class _AdminDashboardState extends State<AdminDashboard> {
                       'South Dakota', 'Tennessee', 'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming',
                     ],
                     applications: widget.config.civicRegistrarApplications,
-                    users: widget.allUsers.map(_civicRegistryUserRow).toList(),
-                    readUsers: () => widget.allUsers.map(_civicRegistryUserRow).toList(),
+                    users: ngmyAdminAccountsNewestFirst(_allUsersNow).map(_civicRegistryUserRow).toList(),
+                    readUsers: () => ngmyAdminAccountsNewestFirst(_allUsersNow).map(_civicRegistryUserRow).toList(),
                     onToggleKing: (email, on) {
-                      final i = widget.allUsers.indexWhere((u) => u.email.toLowerCase().trim() == email.toLowerCase().trim());
+                      final users = _allUsersNow;
+                      final i = users.indexWhere((u) => u.email.toLowerCase().trim() == email.toLowerCase().trim());
                       if (i == -1) return;
-                      widget.allUsers[i].isCivicRegistryKing = on;
-                      if (on) widget.allUsers[i].isAuthorizedRegistrar = true;
-                      unawaited(_pushUserAuthorizedRegistrar(widget.allUsers[i]));
+                      users[i].isCivicRegistryKing = on;
+                      if (on) users[i].isAuthorizedRegistrar = true;
+                      unawaited(_pushUserAuthorizedRegistrar(users[i]));
                       widget.onDataChanged();
                     },
                     onToggleRegistryAdmin: (email, on) {
-                      final i = widget.allUsers.indexWhere((u) => u.email.toLowerCase().trim() == email.toLowerCase().trim());
+                      final users = _allUsersNow;
+                      final i = users.indexWhere((u) => u.email.toLowerCase().trim() == email.toLowerCase().trim());
                       if (i == -1) return;
-                      widget.allUsers[i].isCivicRegistryAdmin = on;
-                      if (on) widget.allUsers[i].isAuthorizedRegistrar = true;
-                      unawaited(_pushUserAuthorizedRegistrar(widget.allUsers[i]));
+                      users[i].isCivicRegistryAdmin = on;
+                      if (on) users[i].isAuthorizedRegistrar = true;
+                      unawaited(_pushUserAuthorizedRegistrar(users[i]));
                       widget.onDataChanged();
                     },
                   );
@@ -21349,10 +21417,10 @@ class _AdminDashboardState extends State<AdminDashboard> {
                 trailing: const Icon(Icons.chevron_right_rounded),
                 onTap: () {
                   Navigator.pop(ctx);
-                  final candidates = NgmyCivicRegistryMembers.listFrom(widget.config)
+                  // Newest member first, like the Civic Registry list; the search in the sheet keeps this order.
+                  final candidates = ngmyCivicMembersNewestFirst(NgmyCivicRegistryMembers.listFrom(widget.config))
                       .map(NgmyCivicTransferCandidate.fromMember)
-                      .toList()
-                    ..sort((a, b) => a.fullName.toLowerCase().compareTo(b.fullName.toLowerCase()));
+                      .toList();
                   showNgmyTransferCivicMemberStateSheet(
                     context,
                     isDark: isDark,
@@ -21384,22 +21452,24 @@ class _AdminDashboardState extends State<AdminDashboard> {
                   showNgmyResetCivicStateSwitchesSheet(
                     context,
                     isDark: isDark,
-                    users: widget.allUsers.map(_civicRegistryUserRow).toList(),
+                    // Newest sign-ups first; the sheet still puts people who used state changes above the rest.
+                    users: ngmyAdminAccountsNewestFirst(_allUsersNow).map(_civicRegistryUserRow).toList(),
                     onReset: (row) {
-                      final i = widget.allUsers.indexWhere((u) => u.email.toLowerCase().trim() == row.email.toLowerCase().trim());
+                      final users = _allUsersNow;
+                      final i = users.indexWhere((u) => u.email.toLowerCase().trim() == row.email.toLowerCase().trim());
                       if (i == -1) return;
-                      widget.allUsers[i].civicRegistryStateSwitchesUsed = 0;
-                      unawaited(_pushUserAuthorizedRegistrar(widget.allUsers[i]));
+                      users[i].civicRegistryStateSwitchesUsed = 0;
+                      unawaited(_pushUserAuthorizedRegistrar(users[i]));
                       unawaited(NgmyCivicStateSwitches.saveLocal(
-                        email: widget.allUsers[i].email,
+                        email: users[i].email,
                         switchesUsed: 0,
-                        anchorState: widget.allUsers[i].civicRegistryAnchorState,
+                        anchorState: users[i].civicRegistryAnchorState,
                         lockedUntil: null,
                       ));
                       widget.onDataChanged();
                       if (!context.mounted) return;
                       ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(content: Text('${widget.allUsers[i].username} can change state ${NgmyCivicStateSwitches.maxSwitches} more times.')),
+                        SnackBar(content: Text('${users[i].username} can change state ${NgmyCivicStateSwitches.maxSwitches} more times.')),
                       );
                     },
                   );
@@ -21443,7 +21513,8 @@ class _AdminDashboardState extends State<AdminDashboard> {
       }
     }
 
-    for (final u in widget.allUsers) {
+    final users = _allUsersNow;
+    for (final u in users) {
       final sameEmail = emailKey.isNotEmpty && NgmyCivicRegistryMembers.emailKey(u.email) == emailKey;
       final sameId = oldRid.isNotEmpty && (u.registryId ?? '').trim().toUpperCase() == oldRid;
       if (sameEmail || sameId) applyLinked(u);
@@ -21460,26 +21531,26 @@ class _AdminDashboardState extends State<AdminDashboard> {
     try {
       final prefs = await SharedPreferences.getInstance();
       await prefs.setString('app_config', jsonEncode(widget.config.toJson()));
-      await prefs.setString('all_users', jsonEncode(widget.allUsers.map((e) => e.toJson()).toList()));
+      await prefs.setString('all_users', jsonEncode(users.map((e) => e.toJson()).toList()));
       if (emailKey.isNotEmpty && selfEmail == emailKey) {
         await prefs.setString('current_user', jsonEncode(widget.user.toJson()));
       }
     } catch (_) {}
 
     if (await ngmyCanReachCloud() && emailKey.isNotEmpty) {
-      final idx = widget.allUsers.indexWhere((u) => NgmyCivicRegistryMembers.emailKey(u.email) == emailKey);
+      final idx = users.indexWhere((u) => NgmyCivicRegistryMembers.emailKey(u.email) == emailKey);
       if (idx >= 0) {
         try {
           await ngmyDbRelayUpsert(
             'users',
             [
               {
-                'email': widget.allUsers[idx].email.trim().toLowerCase(),
+                'email': users[idx].email.trim().toLowerCase(),
                 'state': target,
                 'city': '',
                 'room': '',
-                'registryId': widget.allUsers[idx].registryId,
-                'civicRegistryAnchorState': widget.allUsers[idx].civicRegistryAnchorState,
+                'registryId': users[idx].registryId,
+                'civicRegistryAnchorState': users[idx].civicRegistryAnchorState,
               },
             ],
             onConflict: 'email',
@@ -21777,6 +21848,10 @@ class _AdminDashboardState extends State<AdminDashboard> {
       );
 
   Widget _adminUserDetail(UserData u, bool isDark) {
+    // Civic Registry list: the email the member gave when they enrolled, if any (kept on their registry record).
+    final civicEmail = _adminUserListMode == 'civic'
+        ? ngmyCivicContactEmailOf(_civicMemberOrDeceasedRaw(widget.config, u))
+        : '';
     final displayBalance = ngmyAdminDisplayBalance(u, widget.allTransactions);
     final panelBg = NgmyAdminPalette.of(isDark).panel;
     final border = NgmyAdminPalette.of(isDark).border;
@@ -21831,6 +21906,23 @@ class _AdminDashboardState extends State<AdminDashboard> {
                           Text('@${u.username}', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: isDark ? Colors.white : Colors.black87)),
                           const SizedBox(height: 4),
                           Text(u.email, style: TextStyle(fontSize: 12, color: isDark ? Colors.white60 : Colors.black54)),
+                          if (civicEmail.isNotEmpty && civicEmail != ngmyNormalizeEmail(u.email)) ...[
+                            const SizedBox(height: 2),
+                            Row(
+                              children: [
+                                Icon(Icons.email_outlined, size: 13, color: isDark ? Colors.white60 : Colors.black54),
+                                const SizedBox(width: 4),
+                                Flexible(
+                                  child: Text(
+                                    'Email: $civicEmail',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: isDark ? Colors.white70 : Colors.black87),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ],
                           const SizedBox(height: 2),
                           Text(ngmyUserDisplayAccountId(u), style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: isDark ? Colors.white54 : Colors.black45)),
                           if (u.phone.trim().isNotEmpty) Text(ngmyFormatPhoneDisplay(u.phone), style: TextStyle(fontSize: 11, color: isDark ? Colors.white54 : Colors.black45)),
@@ -21934,7 +22026,14 @@ class _AdminDashboardState extends State<AdminDashboard> {
                 final deletedName = u.username;
                 ngmyMarkAdminDeletedUser(widget.config, u.email);
                 ngmySetAdminUserAccountStatus(widget.config, u.email, 'active');
-                widget.allUsers.removeWhere((x) => x.email.toLowerCase().trim() == emailKey);
+                final liveUsers = _allUsersNow;
+                liveUsers.removeWhere((x) => x.email.toLowerCase().trim() == emailKey);
+                if (!identical(liveUsers, widget.allUsers)) {
+                  // The list this page opened with can be the Home screen's fixed-size slice.
+                  try {
+                    widget.allUsers.removeWhere((x) => x.email.toLowerCase().trim() == emailKey);
+                  } catch (_) {}
+                }
                 ngmyAppLoginUserEmails.remove(emailKey);
                 unawaited(ngmyPersistAppLoginUserRegistry());
                 _selectedUserEmail = null;
@@ -21961,7 +22060,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
               }),
               _adminActionBtn('Referrals', Icons.link, const Color(0xFF06B6D4), () {
                 final code = 'REFD${u.email.hashCode.abs().toString().padLeft(6, '0').substring(0, 6)}';
-                final refs = widget.allUsers.where((x) => x.referredByCode.trim().toUpperCase() == code.toUpperCase()).toList();
+                final refs = _allUsersNow.where((x) => x.referredByCode.trim().toUpperCase() == code.toUpperCase()).toList();
                 unawaited(ngmyAdminReferralsSheet(context, isDark: isDark, name: u.username, code: code, total: u.referralCount, people: [for (final r in refs) (r.username, r.email)]));
               }),
               _adminActionBtn('Reimburse', Icons.sync, const Color(0xFF14B8A6), () => unawaited(_adminMoney(u, isDark, type: TransactionType.reimbursement, sign: 1, title: 'Reimburse', icon: Icons.sync_rounded, color: const Color(0xFF14B8A6), confirmLabel: 'Reimburse', detail: 'Admin reimbursement'))),
@@ -22133,7 +22232,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
   }) async {
     // From the Civic Registry list this is a copy of the person; money always goes to the real account.
     final key = ngmyNormalizeEmail(u.email);
-    u = widget.allUsers.firstWhere((x) => ngmyNormalizeEmail(x.email) == key, orElse: () => u);
+    u = _allUsersNow.firstWhere((x) => ngmyNormalizeEmail(x.email) == key, orElse: () => u);
     final before = ngmyAdminDisplayBalance(u, widget.allTransactions);
     final amt = await ngmyAdminMoneySheet(
       context,
@@ -22162,32 +22261,19 @@ class _AdminDashboardState extends State<AdminDashboard> {
     ));
   }
 
+  /// The list for the chosen mode, newest first: Accounts by sign-up time, Civic Registry by the time the
+  /// member joined the registry. The search below only filters, so the results keep this order.
   List<UserData> _adminUsersForCurrentMode() {
     if (_adminUserListMode == 'civic') {
-      return _civicRegistryMembersForDisplay(widget.config, widget.allUsers);
+      return ngmyAdminCivicMembersNewestFirst(widget.config, _allUsersNow);
     }
-    return widget.allUsers.where((u) => ngmyShowInAdminLoginUsersList(u, widget.config)).toList();
+    return ngmyAdminAccountsNewestFirst(_allUsersNow.where((u) => ngmyShowInAdminLoginUsersList(u, widget.config)));
   }
 
   Widget _adminUsers(bool isDark) {
     final q = _query.trim().toLowerCase();
     final modeUsers = _adminUsersForCurrentMode();
-    final filtered = modeUsers
-        .where((u) => _userMatchesQuery(u, q))
-        .toList()
-      ..sort((a, b) {
-        // Newest sign-ups first; accounts without a sign-up time follow, in name order.
-        final x = a.createdAt, y = b.createdAt;
-        if (x != null && y != null) {
-          final c = y.compareTo(x);
-          if (c != 0) return c;
-        } else if (x != null) {
-          return -1;
-        } else if (y != null) {
-          return 1;
-        }
-        return a.username.toLowerCase().compareTo(b.username.toLowerCase());
-      });
+    final filtered = modeUsers.where((u) => _userMatchesQuery(u, q)).toList();
     if (_selectedUserEmail != null) {
       UserData? selected;
       for (final x in modeUsers) {
@@ -35903,8 +35989,10 @@ class _CivicRegistryScreenState extends State<CivicRegistryScreen> with WidgetsB
                                 _contactRow('Home Address', homeAddress.isEmpty ? 'N/A' : homeAddress, isDark),
                                 _contactDivider(isDark),
                                 _contactRow('Phone Number', phone.isEmpty ? 'N/A' : phone, isDark),
-                                _contactDivider(isDark),
-                                _contactRow('Email Address', email.isEmpty ? 'N/A' : email, isDark),
+                                for (final row in ngmyCivicEmailRowsForRecord(raw, email)) ...[
+                                  _contactDivider(isDark),
+                                  _contactRow(row.$1, row.$2, isDark),
+                                ],
                               ],
                             ),
                           ),
@@ -36624,8 +36712,11 @@ class _CivicRegistryScreenState extends State<CivicRegistryScreen> with WidgetsB
                               _contactRow('Home Address', u.homeAddress ?? 'N/A', isDark),
                               _contactDivider(isDark),
                               _contactRow('Phone Number', u.phone.isEmpty ? 'N/A' : ngmyFormatPhoneDisplay(u.phone), isDark),
-                              _contactDivider(isDark),
-                              _contactRow('Email Address', u.email, isDark),
+                              // The email the member gave when enrolling (contactEmail), else the record's email as before.
+                              for (final row in ngmyCivicEmailRowsForRecord(_civicMemberOrDeceasedRaw(widget.config, u), u.email)) ...[
+                                _contactDivider(isDark),
+                                _contactRow(row.$1, row.$2, isDark),
+                              ],
                             ],
                           ),
                         ),
@@ -37078,8 +37169,11 @@ class _CivicRegistryScreenState extends State<CivicRegistryScreen> with WidgetsB
       ..writeln('')
       ..writeln('--- CONTACT ---')
       ..writeln('Home Address: ${u.homeAddress ?? 'N/A'}')
-      ..writeln('Phone: ${u.phone.isEmpty ? 'N/A' : ngmyFormatPhoneDisplay(u.phone)}')
-      ..writeln('Email: ${u.email}')
+      ..writeln('Phone: ${u.phone.isEmpty ? 'N/A' : ngmyFormatPhoneDisplay(u.phone)}');
+    for (final row in ngmyCivicEmailRowsForRecord(raw, u.email)) {
+      report.writeln('${row.$1 == 'Email Address' ? 'Email' : row.$1}: ${row.$2}');
+    }
+    report
       ..writeln('')
       ..writeln('--- ACTIVITY ---')
       ..writeln('Contributions (helps): ${u.helps}')
