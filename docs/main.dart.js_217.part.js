@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-hwc(d){var x=C.a.i(d.toLowerCase())
+hwk(d){var x=C.a.i(d.toLowerCase())
 return x.length===0?"device":x},
 b55(d,e){var x=0,w=A.j(y.e),v,u
 var $async$b55=A.e(function(f,g){if(f===1)return A.f(g,w)
@@ -9,7 +9,7 @@ x=1
 break}u=C.a.i(d)
 if(u.length===0){v=!1
 x=1
-break}v=A.lW(u,C.Vm)
+break}v=A.lW(u,C.Vq)
 x=1
 break
 case 1:return A.h(v,w)}})
@@ -19,7 +19,7 @@ var $async$b54=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=3
 return A.b(A.aB(),$async$b54)
 case 3:u=f
-t=B.hwc(d)
+t=B.hwk(d)
 t=A.ev(J.t(u.a,"ngmy_device_transfer_used_"+t))
 v=t==null?0:t
 x=1
@@ -31,7 +31,7 @@ var $async$b56=A.e(function(e,f){if(e===1)return A.f(f,w)
 for(;;)switch(x){case 0:x=2
 return A.b(A.aB(),$async$b56)
 case 2:v=f
-u="ngmy_device_transfer_used_"+B.hwc(d)
+u="ngmy_device_transfer_used_"+B.hwk(d)
 t=A.ev(J.t(v.a,u))
 x=3
 return A.b(v.aD("Int",u,(t==null?0:t)+1),$async$b56)
@@ -52,7 +52,7 @@ var $async$rb=A.e(function(g,h){if(g===1)return A.f(h,w)
 for(;;)switch(x){case 0:if(f){v=!0
 x=1
 break}u=C.a.i(e)
-if(u.length===0){if(d.e!=null)d.L(y.a).f.T(D.fCC)
+if(u.length===0){if(d.e!=null)d.L(y.a).f.T(D.fCH)
 v=!1
 x=1
 break}x=3
@@ -65,7 +65,7 @@ case 4:if(h<2){v=!0
 x=1
 break}if(d.e==null){v=!1
 x=1
-break}v=A.lw(!1,d,u,!1,null,C.Vm,null)
+break}v=A.lw(!1,d,u,!1,null,C.Vq,null)
 x=1
 break
 case 1:return A.h(v,w)}})
@@ -76,6 +76,6 @@ C=c[2]
 B=a.updateHolder(c[70],B)
 D=c[330]
 var z=a.updateTypes([])
-var y={a:A.as("lk"),e:A.as("O"),l:A.as("G"),f:A.as("~")};(function constants(){D.hbV=new A.D("Sign in to transfer files between devices.",null,null,null,null,null,null,null,null,null,null,null)
-D.fCC=new A.b3(D.hbV,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)})()};
-(a=>{a["kpT3Bjj2Py4VV008u2SkuF8FOu8="]=a.current})($__dart_deferred_initializers__);
+var y={a:A.ar("lk"),e:A.ar("O"),l:A.ar("F"),f:A.ar("~")};(function constants(){D.hc_=new A.D("Sign in to transfer files between devices.",null,null,null,null,null,null,null,null,null,null,null)
+D.fCH=new A.b3(D.hc_,null,null,null,null,null,null,null,null,null,null,null,null,C.Z,!1,null,null,null,C.t,null)})()};
+(a=>{a["Nyo0GDmQUahiaNmruiK4UANJIZM="]=a.current})($__dart_deferred_initializers__);
